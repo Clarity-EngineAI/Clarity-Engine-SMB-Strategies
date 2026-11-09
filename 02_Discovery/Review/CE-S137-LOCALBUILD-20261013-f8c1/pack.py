@@ -43,11 +43,13 @@ def load_card(path):
     for name in FEATURES:
         if name not in card['features']:
             raise PackRefused(f'The platform card {card["card"]} does not describe {name}.')
+        _check_write(card, name, card['features'][name])
     for plan, entry in card['plans'].items():
         for name in FEATURES:
             item = entry['features'].get(name)
             if not item or item['state'] not in STATES:
                 raise PackRefused(f'{card["card"]} {plan}: {name} needs one of {", ".join(STATES)}.')
+            _check_write(card, f'{plan} {name}', item)
             for code in item.get('sources', []) + card['features'][name].get('sources', []):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {plan}: source {code} is not listed.')
@@ -55,6 +57,7 @@ def load_card(path):
         if admin is not None:
             if not admin.get('name') or not admin.get('steps'):
                 raise PackRefused(f'{card["card"]} {plan}: workspace admin needs a name and steps.')
+            _check_write(card, f'{plan} admin', admin)
             for code in admin.get('sources', []):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {plan} admin: source {code} is not listed.')
@@ -68,6 +71,12 @@ def load_card(path):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {computer}: source {code} is not listed.')
     return card
+
+
+def _check_write(card, where, entry):
+    write = entry.get('write', [])
+    if not isinstance(write, list) or not all(isinstance(s, str) and s.strip() for s in write):
+        raise PackRefused(f'{card["card"]} {where}: each thing to write down needs a label.')
 
 
 def card_for(provider):
@@ -135,8 +144,47 @@ def who_agrees(prof):
     return f'The owner, and {control[0].lower() + control[1:]}, who can change the settings.'
 
 
+def _fields(prefix, write, shared=None):
+    """The things the facilitator writes down, as (id, label, choices). Choices is empty for a typed answer.
+    A label already in shared keeps that id, so the same finding is typed once and listed once under What we found."""
+    out = []
+    for i, s in enumerate(write or []):
+        m = re.match(r'^(.*?):? (\w+) / (\w+)$', s)
+        label = m.group(1) if m else s.rstrip(':')
+        out.append(((shared or {}).get(label, f'{prefix}-{i}'), label, [m.group(2), m.group(3)] if m else []))
+    return out
+
+
+def _admin_fields(admin):
+    return _fields('admin', admin.get('write'))
+
+
+def _feature_fields(card, plan, name):
+    item = card['plans'][plan]['features'][name]
+    if item['state'] == 'Not checked':
+        return [(f'{name}-0', 'What you found in the account and on the help page', [])]
+    if item['state'] != 'Available':
+        return []
+    admin = card['plans'][plan].get('admin')
+    shared = {label: fid for fid, label, _ in _admin_fields(admin)} if admin else {}
+    return _fields(name, item.get('write') or card['features'][name].get('write'), shared)
+
+
+def _write_box(prefix, fields):
+    rows = []
+    for n, (fid, label, choices) in enumerate(fields):
+        if choices:
+            box = (f'<span role="radiogroup" aria-label="{_e(label)}">'
+                   + ''.join(f'<label class="pick"><input type="radio" name="{prefix}-{n}" value="{_e(c)}" data-f="{fid}"> {_e(c)}</label>' for c in choices) + '</span>')
+        else:
+            box = f'<textarea id="{prefix}-{n}" rows="2" data-f="{fid}" aria-label="{_e(label)}"></textarea>'
+        rows.append(f'<li><span class="q">{_e(label)}</span>{box}</li>')
+    return '<p class="label">Write down this</p><ul class="write">' + ''.join(rows) + '</ul>'
+
+
 def _feature_block(card, plan, name, computers=(), agree='The owner.'):
     feature, item = card['features'][name], card['plans'][plan]['features'][name]
+    fields = _feature_fields(card, plan, name)
     extra = [card['computers'][c] for c in computers if name in card['computers'][c]['features']]
     codes = list(dict.fromkeys(item.get('sources', []) + feature.get('sources', []) + [s for e in extra for s in e['features'][name].get('sources', [])]))
     parts = [f'<h3>{_e(feature["name"])}</h3>', f'<p>{_e(feature["plain"])}</p>']
@@ -146,6 +194,7 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
     elif item['state'] == 'Not checked':
         parts.append(f'<p class="state check"><strong>Check before setting up.</strong>{note} Clarity Engine has not confirmed this for the {_e(plan)} plan. Look in the account and on the help page first, and write down what you find.</p>')
         parts.append(f'<p class="label">Who must agree before it is set up</p><p>{_e(agree)}</p>')
+        parts.append(_write_box(name, fields))
     else:
         steps = item.get('steps') or feature['steps']
         parts.append(f'<p class="state on"><strong>Available on this plan.</strong>{note}</p>')
@@ -154,19 +203,13 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
         parts.append('<p class="label">Do this</p><ol class="steps">' + ''.join(f'<li><label><input type="checkbox"> <span>{_e(s)}</span></label></li>' for s in steps) + '</ol>')
         for e in extra:
             parts.append(f'<p class="label">On a {_e(e["name"])}</p><ol class="steps">' + ''.join(f'<li>{_e(s)}</li>' for s in e['features'][name]['steps']) + '</ol>')
-        parts.append('<p class="label">Write down this</p><p>What it was before, what it is now, who agreed and the date. Use the change record at the end.</p>')
+        if fields:
+            parts.append(_write_box(name, fields))
+        else:
+            parts.append('<p class="label">Write down this</p><p>What it was before, what it is now, who agreed and the date. Use the change record at the end.</p>')
     if codes:
         parts.append(f'<p class="source">Help: {_links(card, codes)}</p>')
     return '<section class="feature">' + ''.join(parts) + '</section>'
-
-
-def _admin_fields(admin):
-    """The things the facilitator writes down, as (id, label, choices). Choices is empty for a typed answer."""
-    out = []
-    for i, s in enumerate(admin.get('write') or []):
-        m = re.match(r'^(.*?):? (\w+) / (\w+)$', s)
-        out.append((f'admin-{i}', (m.group(1) if m else s.rstrip(':')), [m.group(2), m.group(3)] if m else []))
-    return out
 
 
 def _admin_block(card, admin, agree):
@@ -178,15 +221,7 @@ def _admin_block(card, admin, agree):
     if admin.get('know'):
         parts.append('<p class="label">Good to know</p><ul class="know">' + ''.join(f'<li>{_e(s)}</li>' for s in admin['know']) + '</ul>')
     if admin.get('write'):
-        rows = []
-        for fid, label, choices in _admin_fields(admin):
-            if choices:
-                box = ''.join(f'<label class="pick"><input type="radio" name="{fid}" value="{_e(c)}" data-f="{fid}"> {_e(c)}</label>' for c in choices)
-            else:
-                box = f'<textarea id="{fid}" rows="2" data-f="{fid}" aria-label="{_e(label)}"></textarea>'
-            rows.append(f'<li><span class="q">{_e(label)}</span>{box}</li>')
-        parts.append('<p class="label">Write down this</p><ul class="write">' + ''.join(rows) + '</ul>')
-        parts.append('<p class="saved">What you type is kept in this browser and collected under What we found, at the end of the steps.</p>')
+        parts.append(_write_box('admin', _admin_fields(admin)))
     else:
         parts.append('<p class="label">Write down this</p><p>Who runs the workspace, each person\'s role, and what each workspace setting is now. Use the change record at the end for anything changed later.</p>')
     if admin.get('sources'):
@@ -213,6 +248,7 @@ function show(){document.querySelectorAll('[data-for]').forEach(function(td){td.
 document.querySelectorAll('[data-f]').forEach(function(el){var id=el.dataset.f;
 if(el.type==='radio'){el.checked=data[id]===el.value}else if(data[id]){el.value=data[id]}
 el.addEventListener('input',function(){if(el.type==='radio'){if(!el.checked)return;data[id]=el.value}else{data[id]=el.value.trim()}
+document.querySelectorAll('[data-f="'+id+'"]').forEach(function(o){if(o===el)return;if(o.type==='radio'){o.checked=o.value===data[id]}else{o.value=data[id]}});
 try{localStorage.setItem(key,JSON.stringify(data))}catch(e){}show()})});
 show()})();
 </script>"""
@@ -309,7 +345,8 @@ def render(code, record, card, today, out_dir):
                 '<p>A blank answer or Discuss first means that use waits.</p>')
 
     agree = who_agrees(prof)
-    guide = '<p>Work through each part with the owner, in this order. Protection comes first and the apps come last. Setting something up needs agreement first. Reviewing this plan does not give permission to change the account.</p>'
+    guide = ('<p>Work through each part with the owner, in this order. Protection comes first and the apps come last. Setting something up needs agreement first. Reviewing this plan does not give permission to change the account.</p>'
+             '<p class="saved">Type what you find into the boxes. They stay in this browser only and are gathered under What we found, after the steps. Write any change in the change record at the end.</p>')
     computers = computers_for(prof, card)
     guide += ''.join(f'<p class="state check"><strong>{_e(card["computers"][c]["name"])}.</strong> {_e(card["computers"][c]["not_checked"])}</p>' for c in computers)
     for n, (heading, group) in enumerate(SETUP_ORDER, 1):
@@ -318,11 +355,16 @@ def render(code, record, card, today, out_dir):
             guide += _admin_block(card, entry['admin'], agree)
         guide += ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
 
-    found = ''
-    if entry.get('admin') and entry['admin'].get('write'):
-        found = ('<p>Everything written down in the steps appears here. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
-                 '<table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in _admin_fields(entry['admin'])) + '</table>'
-                 '<p><button type="button" onclick="window.print()">Print this page</button></p>')
+    topics = ([(entry['admin']['name'], _admin_fields(entry['admin']))] if entry.get('admin') else []) + [(card['features'][f]['name'], _feature_fields(card, plan, f)) for f in ORDER]
+    found, listed = '', set()
+    for n, (topic, fields) in enumerate(topics, 1):
+        rows = ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields if fid not in listed)
+        listed.update(fid for fid, _, _ in fields)
+        if rows:
+            found += f'<h3>{n}. {_e(topic)}</h3><table class="found">{rows}</table>'
+    if found:
+        found = ('<p>Everything written down in the steps appears here, numbered as in the steps. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
+                 + found + '<p><button type="button" onclick="window.print()">Print this page</button></p>')
 
     ci = entry['features']['custom_instructions']
     style = _value(record, 'reply.style')

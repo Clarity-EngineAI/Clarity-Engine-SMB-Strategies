@@ -54,3 +54,36 @@ Also changed on the Business plan: the Sharing note now says Business has no swi
 ## Approval (4 November 2026)
 
 Brad approved the ChatGPT Business admin steps in this layout. Permits: using them in setup plans. Does not permit: use with a client, or boxes for the other topics (next task).
+
+## Typing boxes for every topic (10 November 2026)
+
+Status: Review. Brad chose this task on 9 November 2026 (D-FORMNEXT-20261109).
+
+In plain words: every topic in the setup steps now has its own typing boxes and on/off choices, like Workspace admin. Everything typed is gathered on the What we found page, numbered to match the steps. Nothing is sent anywhere; answers stay in the browser.
+
+Look at:
+- [ChatGPT Business sample, card 1.3](sample/CE-DEMO-03/outputs/CE-DEMO-03_chatgpt-1.3_setup-plan.html).
+- [Claude Team sample, card 0.4](../CE-CARD-CLAUDE-TEAM-20261103/sample/CE-DEMO-02/outputs/CE-DEMO-02_claude-0.4_setup-plan.html).
+
+Look for: a box an owner could not answer, something worth writing down that has no box, and a box that asks for more than the step needs.
+
+What changed:
+- Each topic lists what to write down in the platform card, the same way Workspace admin does. "Label: on / off" or "yes / no" makes a choice; anything else makes a typing box. A plan can replace the list, as Business and Enterprise do for Training on your chats (no switch, so it asks for the workspace and the date checked).
+- Any topic marked "Check before setting up" gets one box: What you found in the account and on the help page.
+- What we found now covers every topic, so every plan has that page, not only Business and Team.
+- Claude Team asks for Share projects and Public projects under both Workspace admin and Sharing. These are linked: choosing in one place ticks the other, and What we found lists them once.
+- The note about boxes staying in the browser moved from the admin topic to the top of the steps, once, with a pointer to the change record for anything changed.
+- On/off choices are now grouped under their question for screen readers. Before, a screen reader heard only "on" or "off".
+- Files: `pack.py`, `platform_cards/chatgpt.json` (1.2 to 1.3), `platform_cards/claude.json` (0.3 to 0.4), `test_setup_plan.py` (5 new tests, 1 updated), `test_pack.py` (page count 6 to 7). Help-page facts were not reread; the recheck dates stay.
+
+Checks:
+- `python3 -m unittest test_pack test_setup_plan`: 32 tests, all pass.
+- Both samples built with no warnings. In the Cursor browser: typed into boxes, picked on/off, saw the answers on What we found, reloaded the page and the answers were still there, checked the linked Claude Team choices, and checked the print view (all topics listed, print button hidden). Demo answers were cleared afterwards.
+- Every new box label read through as a non-technical owner. Menu names keep the provider's spelling, such as "Organization settings", so they match the screen.
+- Not done: other browsers, a phone, a real screen reader, a real account or a real owner.
+
+Still open:
+- The change record at the end is still a printed table to fill in by hand, not typing boxes.
+- The 1.2 and 0.3 samples are kept beside the new ones.
+
+Approval: Brad approves the boxes for the other topics. That permits using them in setup plans. It does not permit use with a client, output 2 or the button.

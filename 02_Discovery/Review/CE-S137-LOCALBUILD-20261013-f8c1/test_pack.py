@@ -83,7 +83,7 @@ class PackTests(unittest.TestCase):
                     self.assertNotIn(other_name, doc)
                     self.assertNotIn(other_code, doc)
                     self.assertNotIn(other_card['provider'], doc)
-            self.assertEqual(doc.count(f'<p class="stamp">Clarity Engine · {code}'), 6)
+            self.assertEqual(doc.count(f'<p class="stamp">Clarity Engine · {code}'), 7)
 
     def test_1b_builder_refuses_a_pack_holding_another_clients_name(self):
         d = self.client('CE-TEST-06', record('Tūī Cafe', 'ChatGPT (OpenAI)', 'Plus'))

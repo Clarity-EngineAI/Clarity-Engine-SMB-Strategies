@@ -144,7 +144,67 @@ class SetupPlanTests(unittest.TestCase):
         self.assertEqual(found.count('data-for="admin-'), 5)
         self.assertIn('Not found out yet', found)
         free, _, _ = self.build('CE-PLAN-46', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Free'))
-        self.assertNotIn('What we found', free)
+        self.assertNotIn('data-for="admin-', free)
+
+    def test_every_topic_has_boxes_listed_under_what_we_found_with_matching_numbers(self):
+        n = 50
+        for card_path in [CHATGPT, CLAUDE]:
+            card = pack.load_card(card_path)
+            for plan, entry in card['plans'].items():
+                n += 1
+                doc, _, _ = self.build(f'CE-PLAN-{n:02d}', record('Moa Joinery', card['provider'], plan))
+                steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
+                found = doc.split('<h2>What we found</h2>')[1].split('<section class="page">')[0]
+                self.assertNotIn('What it was before, what it is now', steps, f'{card["card"]} {plan}')
+                topics = ([(entry['admin']['name'], 'Available')] if entry.get('admin') else []) + [(card['features'][f]['name'], entry['features'][f]['state']) for f in pack.ORDER]
+                seen = set()
+                for i, (topic, state) in enumerate(topics, 1):
+                    block = steps.split(f'<h3>{topic}</h3>')[1].split('</section>')[0]
+                    if state == 'Not on this plan':
+                        self.assertNotIn('data-f=', block)
+                        continue
+                    ids = set(re.findall(r'data-f="([^"]+)"', block))
+                    self.assertTrue(ids, f'{card["card"]} {plan} {topic}')
+                    self.assertEqual(f'<h3>{i}. {topic}</h3>' in found, not ids <= seen, f'{card["card"]} {plan} {topic}')
+                    seen |= ids
+                    for fid in ids:
+                        self.assertEqual(found.count(f'data-for="{fid}"'), 1, f'{card["card"]} {plan} {fid}')
+
+    def test_topic_not_checked_on_the_plan_asks_what_was_found(self):
+        doc, _, _ = self.build('CE-PLAN-70', record('Moa Joinery', 'Claude (Anthropic)', 'Pro'))
+        block = doc.split('<h3>Memory</h3>')[1].split('</section>')[0]
+        self.assertIn('Check before setting up.', block)
+        self.assertIn('<textarea id="memory-0" rows="2" data-f="memory-0"', block)
+        self.assertIn('What you found in the account and on the help page', block)
+
+    def test_same_finding_in_two_topics_is_typed_once_and_listed_once(self):
+        rec = record('Moa Joinery', 'Claude (Anthropic)', 'Team')
+        rec['answers']['platform.account_type'] = answer('Business')
+        doc, _, _ = self.build('CE-PLAN-71', rec)
+        sharing = doc.split('<h3>Sharing</h3>')[1].split('</section>')[0]
+        self.assertIn('name="sharing-0" value="on" data-f="admin-2"', sharing)
+        self.assertIn('name="admin-2" value="on" data-f="admin-2"', doc)
+        found = doc.split('<h2>What we found</h2>')[1].split('<section class="page">')[0]
+        self.assertEqual(found.count('<th>Share projects</th>'), 1)
+        self.assertEqual(found.count('data-for="admin-2"'), 1)
+
+    def test_business_training_asks_for_the_workspace_and_date_not_a_switch(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business')
+        rec['answers']['platform.account_type'] = answer('Business')
+        doc, _, _ = self.build('CE-PLAN-72', rec)
+        block = doc.split('<h3>Training on your chats</h3>')[1].split('</section>')[0]
+        self.assertIn('The account is a Business workspace', block)
+        self.assertIn('Date checked', block)
+        self.assertNotIn('Improve the model for everyone', block)
+
+    def test_write_down_without_a_label_is_refused(self):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        for broken in [['  '], 'Memory: on / off', [3]]:
+            card['features']['memory']['write'] = broken
+            path = self.root / 'broken-write.json'
+            path.write_text(json.dumps(card), encoding='utf-8')
+            with self.assertRaises(pack.PackRefused):
+                pack.load_card(path)
 
     def test_admin_without_steps_or_with_unknown_source_is_refused(self):
         card = json.loads(CLAUDE.read_text(encoding='utf-8'))

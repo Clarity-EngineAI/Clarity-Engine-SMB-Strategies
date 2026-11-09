@@ -1,10 +1,10 @@
 {
   "card": "chatgpt",
   "provider": "ChatGPT (OpenAI)",
-  "version": "1.2",
+  "version": "1.3",
   "status": "Review",
   "checked_on": "2026-11-04",
-  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. On 4 November 2026 Claude read OpenAI's Business roles and memory help pages and added the Business workspace admin steps. Other plans were not rechecked, so the recheck date stays. Not yet checked in a real account or on a real computer.",
+  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. On 4 November 2026 Claude read OpenAI's Business roles and memory help pages and added the Business workspace admin steps. Other plans were not rechecked, so the recheck date stays. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/RESEARCH_CHATGPT.md",
   "sources": {
@@ -38,6 +38,7 @@
         "Paste the agreed text into the Custom Instructions box and save.",
         "On a phone, the same box is under Settings, then Customize ChatGPT."
       ],
+      "write": ["Enable customization, before any change: on / off", "Text already in the Custom Instructions box: yes / no"],
       "sources": ["O2"]
     },
     "projects": {
@@ -48,6 +49,7 @@
         "Open the project, select the ••• menu, then Project settings.",
         "Paste the agreed project instructions. They apply only inside this project and replace the account instructions there."
       ],
+      "write": ["Projects already in the account (their names):", "Projects made today (their names):"],
       "sources": ["O3"]
     },
     "memory": {
@@ -58,6 +60,7 @@
         "Look at Reference saved memories and Reference chat history. Write down whether each is on or off.",
         "Change them only after the owner agrees. A Temporary chat does not create or update memories."
       ],
+      "write": ["Reference saved memories, before any change: on / off", "Reference chat history, before any change: on / off"],
       "sources": ["O4", "O3"]
     },
     "files": {
@@ -68,6 +71,7 @@
         "Use the attach button in a chat, or add files in the project.",
         "Check the file name and one known fact in ChatGPT's answer."
       ],
+      "write": ["Files the owner agreed can go into ChatGPT:", "ChatGPT's answer got the file name and the known fact right: yes / no"],
       "sources": ["O5", "O6"]
     },
     "data_use": {
@@ -78,6 +82,7 @@
         "Find Improve the model for everyone. Write down whether it is on.",
         "Turn it off if the owner agrees. It then applies on the web and phone for that account."
       ],
+      "write": ["Improve the model for everyone, before any change: on / off"],
       "sources": ["O7", "O8"]
     },
     "sharing": {
@@ -88,6 +93,7 @@
         "Read the chat first. Anyone who can open the link sees what it holds.",
         "To see or delete links later, open Settings, then Data controls, then Shared links, Manage."
       ],
+      "write": ["Shared links already made: yes / no", "Links the owner wants deleted:"],
       "sources": ["O9", "O10", "O3"]
     },
     "desktop_app": {
@@ -97,6 +103,7 @@
         "Install the app on the computer. The steps for a Mac or a Windows computer follow.",
         "Sign in with the same account as the web, then check the account instructions show."
       ],
+      "write": ["Computers it is installed on:", "Account instructions show in the app: yes / no"],
       "sources": ["O13", "O14", "O16"]
     },
     "phone_app": {
@@ -106,6 +113,7 @@
         "Install the official ChatGPT app from the phone's app store.",
         "Sign in with the same account, then open Settings, then Customize ChatGPT, and check the instructions show."
       ],
+      "write": ["Phones it is installed on:", "Account instructions show on the phone: yes / no"],
       "sources": ["O2"]
     }
   },
@@ -209,7 +217,7 @@
         "projects": {"state": "Available", "note": "Up to 40 files a project. Projects follow the workspace settings.", "sources": ["O11", "O3"]},
         "memory": {"state": "Available", "note": "The workspace owner may need to turn workspace memory on first. Turning it off for the workspace deletes everyone's saved memories.", "sources": ["O3", "O12", "O19"]},
         "files": {"state": "Available", "note": "Up to 80 files every 3 hours. 20 GB of file storage.", "sources": ["O5", "O6"]},
-        "data_use": {"state": "Available", "note": "OpenAI does not train on Business workspace content by default.", "steps": ["There is no switch to change. Write down that the account is a Business workspace and the date you checked."], "sources": ["O8", "O11"]},
+        "data_use": {"state": "Available", "note": "OpenAI does not train on Business workspace content by default.", "steps": ["There is no switch to change. Write down that the account is a Business workspace and the date you checked."], "write": ["The account is a Business workspace: yes / no", "Date checked:"], "sources": ["O8", "O11"]},
         "sharing": {"state": "Available", "note": "Shared links open only for people in the same workspace. Business has no switch to turn shared links off for everyone; each person deletes their own links.", "sources": ["O10", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O15"]}
@@ -222,7 +230,7 @@
         "projects": {"state": "Available", "note": "Up to 40 files a project. Projects follow the workspace settings.", "sources": ["O3"]},
         "memory": {"state": "Available", "note": "Memory must also be turned on in Workspace settings.", "sources": ["O3"]},
         "files": {"state": "Not checked", "note": "Upload limits apply. File storage size was not checked.", "sources": ["O5"]},
-        "data_use": {"state": "Available", "note": "OpenAI does not train on Enterprise workspace content by default.", "steps": ["There is no switch to change. Write down that the account is an Enterprise workspace and the date you checked."], "sources": ["O8"]},
+        "data_use": {"state": "Available", "note": "OpenAI does not train on Enterprise workspace content by default.", "steps": ["There is no switch to change. Write down that the account is an Enterprise workspace and the date you checked."], "write": ["The account is an Enterprise workspace: yes / no", "Date checked:"], "sources": ["O8"]},
         "sharing": {"state": "Not checked", "note": "Enterprise sharing has its own help page, not read.", "sources": ["O9"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O15"]}

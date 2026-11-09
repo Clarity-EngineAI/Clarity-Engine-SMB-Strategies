@@ -1,10 +1,10 @@
 {
   "card": "claude",
   "provider": "Claude (Anthropic)",
-  "version": "0.3",
+  "version": "0.4",
   "status": "Review",
   "checked_on": "2026-11-03",
-  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. Not yet checked in a real account or on a real computer.",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
   "sources": {
@@ -32,6 +32,7 @@
         "On an older layout it is Settings, then Account, then Instructions for Claude.",
         "Paste the agreed text, save, then reopen the box and compare the whole text."
       ],
+      "write": ["Text already in the Instructions box: yes / no", "Saved text matches the agreed text in full: yes / no"],
       "sources": ["A1"]
     },
     "projects": {
@@ -42,6 +43,7 @@
         "In the project, use Set project instructions and paste only that project's agreed text.",
         "Reopen and compare the whole text."
       ],
+      "write": ["Projects already in the account (their names):", "Projects made today (their names):"],
       "sources": ["A2"]
     },
     "memory": {
@@ -75,6 +77,7 @@
         "Install the app on the computer. The steps for a Mac or a Windows computer follow.",
         "Sign in with the same account as the web, then check the account instructions show."
       ],
+      "write": ["Computers it is installed on:", "Account instructions show in the app: yes / no"],
       "sources": ["A4", "A3"]
     },
     "phone_app": {
@@ -187,10 +190,10 @@
       "features": {
         "custom_instructions": {"state": "Available", "note": "Each person sets their own. An Owner can also set organisation instructions that apply to everyone, up to 3,000 characters. They can take up to an hour to show.", "sources": ["A1", "T4"]},
         "projects": {"state": "Available", "note": "A project can be private or shared with everyone in the workspace. An Owner controls whether sharing is allowed.", "sources": ["A2", "T6"]},
-        "memory": {"state": "Available", "note": "Off for each person until they turn it on. Anthropic's memory page is not clear on whether an Owner can turn it off for the whole workspace. Check Organization settings, then Capabilities, and write down what shows.", "steps": ["Each person opens Settings, then Memory.", "Write down whether Generate memory from chats is on or off.", "Turn it on only after the owner agrees. Memory is context, not a record of the business."], "sources": ["T7"]},
+        "memory": {"state": "Available", "note": "Off for each person until they turn it on. Anthropic's memory page is not clear on whether an Owner can turn it off for the whole workspace. Check Organization settings, then Capabilities, and write down what shows.", "steps": ["Each person opens Settings, then Memory.", "Write down whether Generate memory from chats is on or off.", "Turn it on only after the owner agrees. Memory is context, not a record of the business."], "write": ["Generate memory from chats, before any change: on / off", "What Organization settings, then Capabilities, shows about memory:"], "sources": ["T7"]},
         "files": {"state": "Not checked", "note": "", "sources": []},
-        "data_use": {"state": "Available", "note": "Anthropic does not train on Team workspace chats by default. A thumbs up or down rating sends that whole chat to Anthropic.", "steps": ["There is no training switch to change. Write down that the account is a Team workspace and the date you checked.", "Ask the owner whether staff may rate chats. If not, an Owner turns off Rate chats in Organization settings, then Data and privacy."], "sources": ["T8", "T9"]},
-        "sharing": {"state": "Available", "note": "Projects can be shared only with people in the same workspace. Share projects and Public projects are both on when a workspace starts.", "steps": ["Open Organization settings, then Data and privacy, and find the Sharing section.", "Write down whether Share projects and Public projects are on.", "Turning Share projects off keeps existing shares but makes public projects private. An Owner changes it only after the owner of the business agrees."], "sources": ["T5", "T6"]},
+        "data_use": {"state": "Available", "note": "Anthropic does not train on Team workspace chats by default. A thumbs up or down rating sends that whole chat to Anthropic.", "steps": ["There is no training switch to change. Write down that the account is a Team workspace and the date you checked.", "Ask the owner whether staff may rate chats. If not, an Owner turns off Rate chats in Organization settings, then Data and privacy."], "write": ["The account is a Team workspace: yes / no", "Date checked:", "The owner says staff may rate chats: yes / no"], "sources": ["T8", "T9"]},
+        "sharing": {"state": "Available", "note": "Projects can be shared only with people in the same workspace. Share projects and Public projects are both on when a workspace starts.", "steps": ["Open Organization settings, then Data and privacy, and find the Sharing section.", "Write down whether Share projects and Public projects are on.", "Turning Share projects off keeps existing shares but makes public projects private. An Owner changes it only after the owner of the business agrees."], "write": ["Share projects: on / off", "Public projects: on / off"], "sources": ["T5", "T6"]},
         "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
         "phone_app": {"state": "Not checked", "note": "", "sources": []}
       }
