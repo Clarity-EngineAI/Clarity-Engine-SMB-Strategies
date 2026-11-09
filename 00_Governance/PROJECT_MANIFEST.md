@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Brand kit website records updated to v13 | 9 November 2026, 7:35 PM | CE-BRANDKIT-V13-20261109
+
+- Status: Review, waiting on Brad. Website records only (D-WEBV13-LOOK-20261109); documents unchanged at Brad's instruction.
+- Changed: `01_Brand_System/CURRENT_DESIGN_GUIDE.md` (website follows the document style, v13 is the reference), `01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md` (website section added at the end; no colour value changed), `DESIGN.md` (rewritten for v13; v12 rules kept as Superseded), `01_Brand_System/DESIGN_GUIDE_HISTORY.md` (9 November row and rewind route), `01_Brand_System/Current/CONSUMERS.md` (rows 14 to 16), `FIND_IT.md` (v13 is the current website look). New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-BRANDKIT_V13_UPDATED.md`, prompt `00_Governance/Sessions/Prompts/2026-11-09-BRANDKIT_V13_CHECK_THEN_FORM.md`.
+- Checks: every added hex is in v13 `site.css` or the document style; no change to `GUIDE_AND_DOCUMENT_STYLE.md`, `PRODUCT.md`, v12, v13 or any document file; links resolve (three older FIND_IT links point to another branch). `CONFLICTS.md` checked, unchanged.
+- Blocked: `GUIDE_AND_DOCUMENT_STYLE.md` line 14 still says the website is "not yet" in the document style; file is protected. Flagged in `CURRENT_DESIGN_GUIDE.md`.
+- Approval needed: Brad confirms the brand kit reads correctly; Brad says leave line 14 or allow a one-line change.
+- Next: Brand kit v13 check, then back to the form (setup plan sample review or ChatGPT Business admin review, Brad picks).
+
 ## Brad keeps the v13 website look | 9 November 2026, 6:55 PM | D-WEBV13-LOOK-20261109
 
 - Status: v13 look approved for the website (Brad, chat). First-screen gap at 1440 px left as it is. Mockup only; no publication, pricing, form wiring or other pages. Animation still a placeholder.

@@ -1,3 +1,18 @@
+# Brand kit v13 check, then back to the form
+
+In plain words: the brand kit's website records now describe the v13 look, and documents are untouched. Brad checks two short records, answers one small question about an out-of-date line in the document style, and picks which form item comes first.
+
+9 November 2026, 7:35 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-BRANDKIT_V13_UPDATED.md`.
+
+Main: Brand kit v13 check, then back to the form: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-BRANDKIT_V13_CHECK_THEN_FORM.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the session is Brad's short confirmation, then reading the form-track entries and asking which comes first.
+
+Previous version of this block, kept below.
+
+
 # Brand kit update to the v13 website look
 
 In plain words: Brad kept the v13 website look and left the first-screen gap. One short session now updates the brand kit's website records so future pages build from v13. The document style stays exactly as it is. Then work returns to the main form, guides and training.

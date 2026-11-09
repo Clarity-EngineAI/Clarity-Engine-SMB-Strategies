@@ -1,6 +1,6 @@
 # Find it
 
-In plain words: one page that says where the current copy of each thing lives. Old copies are left out on purpose. Updated 29 October 2026.
+In plain words: one page that says where the current copy of each thing lives. Old copies are left out on purpose. Updated 29 October 2026; website lines updated 9 November 2026, 7:30 PM.
 
 If a session changes where something lives, it updates this page before it finishes.
 
@@ -15,8 +15,8 @@ If a session changes where something lives, it updates this page before it finis
 - [Website strategy in pictures](12_Business/Marketing/WEBSITE_STRATEGY_DIAGRAMS.html): the same plan as diagrams.
 - [Website strategy, version 2](12_Business/Marketing/WEBSITE_STRATEGY_V2.md): the new plan, five stages and the builder walkthrough, approved 4 Nov 2026 ([pictures](12_Business/Marketing/WEBSITE_STRATEGY_V2_DIAGRAMS.html)).
 - [Website names to decide](12_Business/Marketing/TERMS_TO_DECIDE.md): every website name still open (stages, quiz, buttons, menu), with a recommendation for each.
-- [Website v12 home page](01_Brand_System/Website_Mockup_v12/index.html): the chosen website direction (Brad kept it, 6 Nov 2026). Mockup only, not live.
-- [Website v12 and v13 side by side](01_Brand_System/Website_Mockup_v13_Compare/index.html): the home page in the document style next to v12, for Brad to pick ([v13 page](01_Brand_System/Website_Mockup_v13_Document_Style/index.html)). Mockup only, not live.
+- [Website v13 home page](01_Brand_System/Website_Mockup_v13_Document_Style/index.html): the current website look, in the document style (Brad kept it, 9 Nov 2026). Build new pages from this. Mockup only, not live.
+- [Website v12 and v13 side by side](01_Brand_System/Website_Mockup_v13_Compare/index.html): the older teal look next to the current one. Mockup only, not live.
 - [Website v11 launch list](12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md): what must be true before the new home page goes live (approved by Brad, 6 Nov 2026).
 - [Website wireframes, version 2](12_Business/Marketing/Website/Wireframes_v2/index.html): a layout drawing for each of the 26 pages, with every picture's size and ratio (in review; [version 1](12_Business/Marketing/Website/Wireframes/index.html) kept).
 - [Website picture slot map](12_Business/Marketing/Website/SLOT_MAP.md): every place a picture goes on the website, its size, and which picture fills it (approved for sizes).

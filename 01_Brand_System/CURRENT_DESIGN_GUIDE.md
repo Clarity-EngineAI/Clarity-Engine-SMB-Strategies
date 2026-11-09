@@ -4,7 +4,13 @@
 
 [Open the brand kit](Current/LOGO_BRAND_KIT/KIT/index.html).
 
-**Forms, documents and diagrams: [guide and document style](Current/GUIDE_AND_DOCUMENT_STYLE.md) overrules every other branding rule below (D-DOCSTYLE-MASTER-20261107, Brad, 7 November 2026). Benchmark: the [Ridgeline Builders AI policy](../09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html). The website stays on Kōwhai and Tide until Brad approves a mockup in the document style.**
+Updated 9 November 2026, 7:30 PM NZDT (CE-BRANDKIT-V13-20261109): the website now follows the document style.
+
+**Forms, documents and diagrams: [guide and document style](Current/GUIDE_AND_DOCUMENT_STYLE.md) overrules every other branding rule below (D-DOCSTYLE-MASTER-20261107, Brad, 7 November 2026). Benchmark: the [Ridgeline Builders AI policy](../09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html).**
+
+**Website: follows the document style, as shown in the [v13 home page](Website_Mockup_v13_Document_Style/index.html) (D-WEBV13-LOOK-20261109, Brad, 9 November 2026). White sections, lilac stage labels, mint time labels, one gold button per view, no yellow line under headings. Colour roles: [website section of the colour record](Current/COLOUR_IDENTITY/DIRECTION_A/values.md#website-from-9-november-2026). Mockup only; publication, pricing, form wiring and other pages are not approved.**
+
+Until 9 November 2026 the website stayed on Kōwhai and Tide (teal bands, v12). That rule is retired and kept in the [history](DESIGN_GUIDE_HISTORY.md). The "Where it applies" line in the guide and document style still says "not yet" for the website; it is out of date and left unchanged because documents keep their style exactly as is (Brad, 9 November 2026). For the website, this page wins.
 
 Use these records for all design work. Where an older guide, mockup or template disagrees, these win.
 
@@ -12,9 +18,10 @@ Use these records for all design work. Where an older guide, mockup or template 
 - Fonts: [PP Frama and PP Neue Montreal](Current/FONT_DECISION.md) (locked, D-FONTS-LOCKED-304-9d2c and D-DOCFONTS-316-9d2c). Website headings: PP Object Sans Bold (D-HEADFONT-OBJECT-20261106, 6 November 2026).
 - Logo: [logo rules](Current/LOGO_BRAND_KIT/LOGO_RULES.md) and [master files](Current/LOGO_BRAND_KIT/MASTER_FILES/README.md) (Approved, D-LOGORULES-307-9d2c).
 - Movement: [movement rules](Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md). The animated mark is Sweep (D-ANIMMARK-325-9d2c).
+- Website look: [v13 home page](Website_Mockup_v13_Document_Style/index.html), its [notes](Website_Mockup_v13_Document_Style/README.md) and [DESIGN.md](../DESIGN.md) (Review). Build new website pages from these, not from v12.
 - Web pages and email: [HTML and email standard](Current/LOGO_BRAND_KIT/HTML_EMAIL_STANDARD.md).
 - Type sizes, print page and web widths: [BS1 draft 2](Current/BS1-draft-2/BRAND_SYSTEM.md), sections 2d and 4 (starting rules).
-- Guides, checklists, setup plans and documents: [guide and document style](Current/GUIDE_AND_DOCUMENT_STYLE.md) (Approved, D-GUIDESTYLE-20261104). Light lilac, mint and yellow, one instruction per line. An approved exception to the no-pale-tints rule for these uses and a website mockup.
+- Guides, checklists, setup plans and documents: [guide and document style](Current/GUIDE_AND_DOCUMENT_STYLE.md) (Approved, D-GUIDESTYLE-20261104). Light lilac, mint and yellow, one instruction per line. An approved exception to the no-pale-tints rule for these uses and, from 9 November 2026, the website.
 - Public contact: m +64 22 854 9696, e brad@clarityengine.co.nz (D-CONTACT-325-9d2c).
 
 Things that still use the older style and must switch, one task each: [consumers list](Current/CONSUMERS.md). Implementation, release and publication permissions stay separate.

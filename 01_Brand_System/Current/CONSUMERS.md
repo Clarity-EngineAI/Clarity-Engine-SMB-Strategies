@@ -1,6 +1,6 @@
 # Consumers that must switch to the specification later
 
-Status: Review (draft). 28 October 2026, updated 29 October 2026 (S326). This is a list only.
+Status: Review (draft). 28 October 2026, updated 29 October 2026 (S326) and 9 November 2026, 7:30 PM NZDT (rows 14 to 16, website v13). This is a list only.
 
 The brand to switch to is the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-9d2c): colours in `COLOUR_IDENTITY/DIRECTION_A/values.md`, fonts in `FONT_DECISION.md`, logo in `LOGO_BRAND_KIT/LOGO_RULES.md`. Switching happens one consumer at a time, each with its own task.
 
@@ -19,3 +19,6 @@ The brand to switch to is the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-
 | 11 | Context and menu files | `04_Memory_and_Knowledge/PROJECT_CONTEXT.md`, library menu, manifest routes | Add one route to `Current/`. Some are held by another writer; check the lock first. |
 | 12 | Training and user guides | `11_Training_and_Adoption/User_Guide/` | Check each guide's colours and fonts against the specification when next edited. |
 | 13 | Guides, checklists, setup plans and documents | Every existing guide and document, including the rows above | Read [guide and document style](GUIDE_AND_DOCUMENT_STYLE.md) (D-GUIDESTYLE-20261104). It wins over the no-pale-tints rule for these uses. Only the setup plan builder is done; move the others one task each. |
+| 14 | Website v12 home page | `Website_Mockup_v12/` (Tide bands, dark proof panel, 4 px Tide section rule) | Stays unchanged as history. The website look is now v13 (D-WEBV13-LOOK-20261109, 9 November 2026). |
+| 15 | Website v13 written plan | `Website_Mockup_v13_Document_Style/SPEC.md`, copied unchanged from v12: lines 36, 39 and 44 still say four colours, a 4 px Tide rule and Tide or ink bands | Out of date for the look. The page, `site.css`, [DESIGN.md](../../DESIGN.md) and the [website colours](COLOUR_IDENTITY/DIRECTION_A/values.md#website-from-9-november-2026) win. Update only in a task that may edit the v13 folder. |
+| 16 | Brand kit preview page | `LOGO_BRAND_KIT/KIT/kit.css` lines 140 to 143 (`.band-tide`, white text on Tide) | Shows Tide bands. Check with Brad whether the kit page follows the website or the document style before changing it; its own task. |
