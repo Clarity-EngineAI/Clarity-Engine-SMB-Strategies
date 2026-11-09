@@ -226,7 +226,7 @@ class SetupPlanTests(unittest.TestCase):
         self.assertEqual(re.findall(r'<tr><td>(.*?)</td><td>Proposed', changes), names)
         self.assertEqual(path.parent.name, pack.OUT)
         self.assertTrue(path.name.endswith('_setup-plan.html'))
-        self.assertIn('<h1>AI setup plan for Moa Joinery</h1>', doc)
+        self.assertIn('AI Setup Plan</span></p></header><h1 class="client" style="--n:11">Moa Joinery</h1>', doc)
 
 
 if __name__ == '__main__':

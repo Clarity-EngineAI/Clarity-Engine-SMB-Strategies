@@ -87,3 +87,21 @@ Still open:
 - The 1.2 and 0.3 samples are kept beside the new ones.
 
 Approval: Brad approves the boxes for the other topics. That permits using them in setup plans. It does not permit use with a client, output 2 or the button.
+
+## Document header and label alignment (10 November 2026, 12:45 PM)
+
+Status: Review. Same two samples, rebuilt.
+
+Brad asked (chat, with two screenshots): fix the alignment; put the Clarity Engine logo and "AI Setup Plan" on one line; put the business name on the next line, larger, never running over one line; mark each kind of document with a block of colour and an icon at the top right, so a pile of documents can be told apart at a glance (setup plan green, training guide purple).
+
+What changed:
+- Header: the Clarity Engine lockup (master file `ce-lockup-black.svg`) on the left; a mint block with the setup icon and "AI SETUP PLAN" on the right. Both 44 px tall on a computer, 32 px on a phone (the logo's minimum).
+- The business name is the page's main heading, in PP Frama. Its size is set from its length: up to 44 px, never below 24 px. Measured: one line up to 59 characters on a computer and in print; on a 375 px phone, one line up to about 28 characters, then it wraps rather than shrinking below 24 px.
+- Alignment: label bands outside a topic box (Still to find out; Permissions the owner gave Clarity Engine) were pulled in 16 px on each side while their box was not. They now line up with the box. Bullets in those boxes now sit inside the border.
+- Fonts: font files are never saved to git, so the worktree had none and the samples showed a stand-in font. The builder now uses the main copy's fonts when the worktree has none.
+
+Icons, from the approved icon register (`01_Brand_System/Current/LOGO_BRAND_KIT/ICONS/ICON_REGISTER.md`): setup plan uses "setup" (gear); the training plan would use "learning" (graduation cap) on lilac. Workflow sequences and focus areas have no fitting icon in the 24 yet; choose when those documents are built.
+
+Needs Brad's yes before it goes into the locked style guide: rule 2 there says each colour keeps one meaning. The header block gives mint and lilac a second meaning (kind of document), always with its icon and words.
+
+Checks: 32 tests pass. Cursor browser at 375 px and 1000 px: header on one row, no sideways scroll, name line counts as above. Not done: print to paper, other browsers.

@@ -12,7 +12,10 @@ import model
 
 ROOT = Path(__file__).resolve().parent
 CARDS = ROOT / 'platform_cards'
-FONTS = ROOT.parents[2] / '01_Brand_System/Current/fonts/web'
+# Font files are never saved to git, so a separate worktree uses the main copy's fonts.
+FONTS = next((p / '01_Brand_System/Current/fonts/web' for p in ROOT.parents if (p / '01_Brand_System/Current/fonts/web').is_dir()),
+             ROOT.parents[2] / '01_Brand_System/Current/fonts/web')
+KIT = ROOT.parents[2] / '01_Brand_System/Current/LOGO_BRAND_KIT'
 FEATURES = ['custom_instructions', 'projects', 'memory', 'files', 'data_use', 'sharing', 'desktop_app', 'phone_app']
 STATES = ['Available', 'Not on this plan', 'Not checked']
 CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
@@ -236,6 +239,17 @@ def _kind(text):
     return 'other'
 
 
+def _svg(path, attrs):
+    return path.read_text(encoding='utf-8').replace('<svg ', f'<svg {attrs} ', 1)
+
+
+def _doc_head(name):
+    logo = _svg(KIT / 'MASTER_FILES/svg/ce-lockup-black.svg', 'role="img" aria-label="Clarity Engine"')
+    icon = _svg(KIT / 'ICONS/svg/ce-icon-setup.svg', 'aria-hidden="true" focusable="false"')
+    return (f'<header class="doc-head"><span class="logo">{logo}</span><p class="doc-type setup">{icon}<span>AI Setup Plan</span></p></header>'
+            f'<h1 class="client" style="--n:{len(name)}">{_e(name)}</h1>')
+
+
 def _page(code, card, title, body):
     stamp = f'{_e(code)} · {_e(card["provider"])} card {_e(card["version"])}, checked {_date(card["checked_on"])}'
     return f'<section class="page"><p class="stamp">Clarity Engine · {stamp}</p><h2>{_e(title)}</h2>{body}</section>'
@@ -279,9 +293,17 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid
 .feature:nth-of-type(even)>h3::before{background:#cec8f4}
 .feature>*:not(h3){margin-left:1rem;margin-right:1rem}
 .feature>h3+p{margin-top:.75rem;color:var(--slate)}
-.label{font-weight:600;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1.25rem 1rem 0;background:#cec8f4;color:var(--ink)}
+.label{font-weight:600;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1.25rem 0 0;background:#cec8f4;color:var(--ink)}
 .label.do{background:#c5e5cb}.label.agree,.label.gap{background:#ebe9ef}.label.know{background:#ffd64e}.label.write{background:#cec8f4}
 .label+p,.label+ol,.label+ul,.label+table{border:1px solid var(--rule);border-top:0;padding:.75rem;margin-top:0;margin-bottom:0}
+.label+ul{padding-left:2rem}
+.doc-head{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+.logo svg{display:block;height:44px;width:auto}
+.doc-type{display:flex;align-items:center;gap:.6rem;height:44px;margin:0;padding:0 1rem;font-weight:500;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.doc-type svg{width:24px;height:24px;flex-shrink:0}
+.doc-type.setup{background:#c5e5cb}.doc-type.training{background:#cec8f4}
+.client{font-size:max(1.5rem,min(2.75rem,calc(min(100vw - 2rem,44rem)/(var(--n)*.5))));margin:1.5rem 0 1rem}
+@media (max-width:30rem){.doc-head{gap:1rem}.logo svg,.doc-type{height:32px}.doc-type{padding:0 .6rem;font-size:.75rem}.doc-type svg{width:20px;height:20px}}
 
 .label.ask+p{font-size:1.1rem;border-left:4px solid #cec8f4}
 .label.know+ul{border-color:#ffd64e;padding:.75rem .75rem .75rem 2rem}.know li{margin:.35rem 0}
@@ -386,7 +408,7 @@ def render(code, record, card, today, out_dir):
     changes += ''.join(f'<tr><td>{_e(card["features"][f]["name"])}</td><td>Proposed</td><td></td><td></td><td></td></tr>' for f in available) + '</table>'
 
     fonts = os.path.relpath(FONTS, out_dir)
-    body = (f'<p class="stamp">Clarity Engine</p><h1>AI setup plan for {_e(name)}</h1>{warn}'
+    body = (_doc_head(name) + warn
             + _page(code, card, 'Account profile', profile_body)
             + _page(code, card, 'What needs protecting', protect)
             + _page(code, card, 'Setup steps for the facilitator', guide)
