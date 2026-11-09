@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13 copy says "we", ready for Brad's verdict | 9 November 2026, 5:30 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Status: Review. Brad: do not present Clarity Engine as a one-person business. First-screen Brad line removed; "You work with Brad" is now "Working with us" in Brad's wording; "I/me" changed to "we/us" in What happens first and two answers; "new things to try".
+- Decision: "our team" allowed in website copy (Brad's own wording, 9 November 2026); never one-person still stands.
+- Changed: v13 `index.html`, `site.css`, `COPY_CHANGES.md` (items 34 to 37), `README.md`, `shots/v13-1440.png`, `shots/v13-375.png`; `Website_Mockup_v13_Compare/index.html` (phone offsets, labels). Local only: `.impeccable/live/config.json` (live mode for v13; started and stopped, no annotations).
+- Checks: shots retaken; desktop heights unchanged. Not rerun after the copy changes: contrast, one gold per view, sideways scroll (words only). Open: empty gap in the 1440 px first screen where the Brad line was.
+- Approval needed: Brad keeps v13, keeps v12, or adjusts.
+- Next: Website v13 verdict, prompt `00_Governance/Sessions/Prompts/2026-11-09-WEBSITE_V13_VERDICT.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_WE_VOICE.md`.
+
 ## Website v13 finished through Impeccable, ready for Brad | 9 November 2026, 3:15 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Status: Review. Completed through Impeccable (context, craft floor, polish): stage number tiles replaced by lilac stage-name bands; notes border, animation eyebrow and leftover keyframe removed; yellow heading lines and decorative hover underlines removed per Brad's "AI slop" rule (website only; documents keep the yellow topic line); hero proof box removed (box in a box).

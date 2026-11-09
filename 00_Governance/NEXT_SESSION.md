@@ -1,3 +1,18 @@
+# Website v13 verdict: Brad picks the look
+
+In plain words: v13 now says "we", not "I" (Brad's wording for "Working with us"), and the compare page shows the new version. Brad looks at the compare page and says keep v13, keep v12, or adjust. Then work returns to the main form, guides and training.
+
+9 November 2026, 5:30 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_WE_VOICE.md`. Compare page: `01_Brand_System/Website_Mockup_v13_Compare/index.html`.
+
+Main: Website v13 verdict: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-WEBSITE_V13_VERDICT.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: Brad's answer is likely small visual or wording adjustments, which need careful judgement against the document style.
+
+Previous version of this block, kept below.
+
+
 # Website v13 decision: Brad picks the look
 
 In plain words: website v13 (the home page in the document style, with the enquiry animation) is finished and checked. Brad looks at one compare page and says keep v13, keep v12, or adjust. Then work returns to the main form, guides and training.

@@ -1,6 +1,6 @@
 # Website v13 home page (v12 in the document style)
 
-9 November 2026, 3:10 PM NZDT. Task CE-WEB-V13-DOCSTYLE-20261107. Status: Review. Mockup folder only. Nothing live.
+9 November 2026, 3:10 PM NZDT; copy changes added 5:30 PM. Task CE-WEB-V13-DOCSTYLE-20261107. Status: Review. Mockup folder only. Nothing live.
 
 Compare page for Brad: [../Website_Mockup_v13_Compare/index.html](../Website_Mockup_v13_Compare/index.html).
 
@@ -17,6 +17,13 @@ Same words, order and layouts. Only the look changed, to the document style (D-D
 - Square corners, no shadows, switches in ink, focus ring in ink, text selection yellow.
 - The enquiry animation (placeholder Brad accepted on 9 November 2026) fills the empty picture space in "Fitted to your business". Copy in `assets/enquiry-animation.html`: font paths fixed; the "Example workflow", "Illustrative workflow" and "Blinds sales & installation" labels removed. The v5 originals are untouched.
 - `site.js`: the animation counts as a gold button for the header rule, and the frame takes the animation's height.
+
+## Copy changes, 9 November 2026 (Brad: do not present Clarity Engine as a one-person business)
+- First screen: the "You work with Brad Friis…" line and its small photo are removed (and their CSS).
+- "You work with Brad" is now "Working with us", in Brad's wording. "Our team" is Brad's own phrase and is now allowed.
+- "I" and "me" became "we" and "us" in "What happens first" and two answers in "Questions people ask". "Then" now says "new things to try".
+- Details and old wording: `COPY_CHANGES.md` items 34 to 37. These lines differ from v12, which is left unchanged.
+- Side effect: at 1440 px the first screen's left column has an empty gap where the Brad line was, because the right column sets the height. Left for Brad to judge.
 
 ## Colour meanings (one each)
 | Colour | Meaning on this page |
@@ -37,10 +44,11 @@ Inside the animation, kept as Brad accepted it: lilac, mint and yellow number ti
 - Reduced motion on: the animation starts paused.
 - The reply switch changes the reply on click and marks the chosen tab as selected.
 - Brand fonts load (PP Object Sans Bold, PP Neue Montreal Regular and Medium).
-- Screenshots: `shots/v12-1440.png`, `shots/v12-375.png`, `shots/v13-1440.png`, `shots/v13-375.png`.
+- Screenshots: `shots/v12-1440.png`, `shots/v12-375.png`, `shots/v13-1440.png`, `shots/v13-375.png`. The v13 shots were retaken at 5:25 PM after the copy changes and the compare page's phone offsets updated (desktop heights did not change). Contrast, one gold per view and sideways scroll were not rerun after the copy changes: only words changed and one link-and-photo was removed, with no new colours or buttons.
 
 ## Not done or not tested
 - Safari, Firefox, Edge, real phones, a full keyboard run-through, screen reader, no-JavaScript view, browser console.
 - The animation's heading uses PP Frama, the document heading font, while the page headings use PP Object Sans. Left as is (placeholder, not to be redesigned).
 - Menu and tool links point to pages not built yet, as in v12.
-- `SPEC.md` and `COPY_CHANGES.md` are v12's, copied unchanged.
+- `SPEC.md` is v12's, copied unchanged (section 8 still says "You work with Brad"). `COPY_CHANGES.md` is v12's with items 34 to 37 added.
+- The Impeccable live session (browser annotation) was started and stopped; no annotations came through it. Brad gave his changes in chat. `.impeccable/live/config.json` points live mode at this page only.
