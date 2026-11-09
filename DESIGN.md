@@ -188,7 +188,7 @@ Five section layouts only; every section uses one:
 1. **Split.** Text in 6 columns, proof in 6. The proof is an open column with a 2 px ink rule on top, so the sample email is the only box.
 2. **Statement band.** A white section with a Rule line on top. Big heading in 8 columns; a short paragraph or ruled fragments and one action in 4.
 3. **Ruled list.** Heading and one paragraph in 4 columns on the left (sticky on desktop); rows in 7 on the right between 2 px ink rules, with 1 px Rule lines between rows. Stages carry a lilac band, timeline rows a mint band.
-4. **Switch panel.** Heading above, a two-way switch, then one panel that changes.
+4. **Switch panel.** Heading above, a two-way switch, then one panel that changes. The builder walkthrough is a Ruled list with the switch in its left column: the steps stay put and only what happens at each step changes, so the two views line up row for row.
 5. **Picture.** One wide picture with four short points under a 2 px ink rule. The enquiry animation fills the picture slot until a picture is approved.
 
 The five stages must never appear as a numbered 1-2-3-4-5 strip (strategy v2, section 3; PRODUCT.md rule 11). Numbered steps are only for things really done in order, three to six of them.
@@ -225,7 +225,7 @@ Hairline Rule dividers between 2 px ink rules, a short title, one line of descri
 One to three large figures per view, each true and checkable with its words beside it. A pull quote is only a line repeated from the same page, or a real person's words with permission and name. Never invented.
 
 ### Switch panel
-A two-way switch in a 1 px ink border; the chosen tab is filled ink with white text. One panel changes below it. Used for the two emails and the builder walkthrough.
+A two-way switch in a 1 px ink border; the chosen tab is filled ink with white text. One panel changes below it. Used for the two emails and the builder walkthrough. In the walkthrough each step gets its rating chip and one plain sentence (what AI does, who checks, what stays private); no ratings key and no fold-out detail. A short "For this builder" tally beside the list counts the ratings.
 
 ### Sample paper
 The sample email is white with a 1 px Rule border, square corners and no shadow.
@@ -237,7 +237,7 @@ A Tidal ink band with white text and the white logo. Supporting text at 72 perce
 Black mark on white; white mark on Tidal ink or Tide. Never on a Kōwhai ground. Rules: [LOGO_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/LOGO_RULES.md). Masters: [MASTER_FILES](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/README.md). The animated mark is Sweep (D-ANIMMARK-325-9d2c).
 
 ### Motion
-Gentle only. The sample email wipes in over 520 ms and its notes rise 6 px, once per switch. Walkthrough rows rise and chips slide in when a panel opens. Hover and focus change colour only. Honour `prefers-reduced-motion` (no movement; the animation starts paused), and pages must work fully without script. Rules: [MOVEMENT_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md) (Review, not approved).
+Gentle only. The sample email wipes in over 520 ms and its notes rise 6 px, once per switch. When the walkthrough switches, each step's sentence rises and its chip slides in. Hover and focus change colour only. Honour `prefers-reduced-motion` (no movement; the animation starts paused), and pages must work fully without script. Rules: [MOVEMENT_RULES.md](01_Brand_System/Current/LOGO_BRAND_KIT/MOVEMENT_RULES.md) (Review, not approved).
 
 ### Pictures
 Brad's own photographs. Rules: `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/IMAGE_STYLE_GUIDE.md`. Until a picture is approved, leave an empty frame or the accepted placeholder.

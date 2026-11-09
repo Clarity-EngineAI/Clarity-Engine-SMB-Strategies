@@ -1,3 +1,18 @@
+# Walkthrough check, then brand kit v13 check
+
+In plain words: the builder walkthrough on the v13 home page was reworked into one clear list. Brad says whether it now reads clearly, then the brand kit v13 check and form choice below carry on as planned.
+
+9 November 2026, 7:49 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_WALKTHROUGH_REWORK.md`.
+
+Main: Walkthrough check, then brand kit v13 check: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-WALKTHROUGH_CHECK_THEN_BRANDKIT.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: Brad's reply on the walkthrough is likely visual or wording adjustments, which need careful design judgement.
+
+Previous version of this block, kept below.
+
+
 # Brand kit v13 check, then back to the form
 
 In plain words: the brand kit's website records now describe the v13 look, and documents are untouched. Brad checks two short records, answers one small question about an out-of-date line in the document style, and picks which form item comes first.

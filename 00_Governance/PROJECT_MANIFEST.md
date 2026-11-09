@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13: builder walkthrough reworked | 9 November 2026, 7:49 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Status: Review, waiting on Brad. Brad (chat, 7:41 PM): the enquiry-to-invoice walkthrough was "atrociously designed, incredibly messy and unclear". Mockup only.
+- Now one ruled list: heading, lead, switch and a "For this builder" tally on the left; eight steps on the right, each with its rating chip and one plain sentence. The switch changes only what happens at each step. Ratings key, counting sentence and fold-out detail removed; same facts kept (COPY_CHANGES items 39 to 42).
+- Changed: v13 `index.html`, `site.css`, `site.js`, `COPY_CHANGES.md`, `SPEC.md`; `DESIGN.md` (Layout 4, Switch panel, Motion lines). New: `shots/walk-*.png`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_WALKTHROUGH_REWORK.md`, prompt `00_Governance/Sessions/Prompts/2026-11-09-WALKTHROUGH_CHECK_THEN_BRANDKIT.md`.
+- Checks: 1440, 768 and 375 px in both views, no sideways scroll or script errors; works without script; Impeccable detector shows nothing new. Not done: other browsers, real phones, screen reader.
+- Approval needed: Brad says the walkthrough reads clearly, and confirms the merged step sentences.
+- Next: Walkthrough check, then brand kit v13 check (its questions still stand).
+
 ## Website v13: small "How we work" links removed | 9 November 2026, 7:45 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Brad (chat): remove the small teal "How we work" links; the page copy and the top menu should lead people on. Removed three (first screen, question band, "First safe. Then useful."); top menu and footer menu kept. Unused CSS removed.

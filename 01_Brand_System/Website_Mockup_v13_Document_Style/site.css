@@ -165,8 +165,8 @@ a { color: inherit; }
   font: var(--strong-weight) var(--fs-small)/1 var(--font-text); cursor: pointer;
   transition: background-color 200ms ease, color 200ms ease;
 }
-.switch button[aria-selected="true"] { background: var(--ink); color: var(--white); }
-.switch button:not([aria-selected="true"]):hover { background: rgba(5,28,31,0.06); }
+.switch button[aria-selected="true"], .switch button[aria-pressed="true"] { background: var(--ink); color: var(--white); }
+.switch button[aria-selected="false"]:hover, .switch button[aria-pressed="false"]:hover { background: rgba(5,28,31,0.06); }
 
 .replies { margin-top: var(--s5); }
 .reply + .reply { margin-top: var(--s6); }
@@ -258,47 +258,28 @@ a { color: inherit; }
 .qa h3 { font-size: var(--fs-h3); font-weight: var(--strong-weight); line-height: 1.3; max-width: 34em; }
 .qa p { margin-top: var(--s3); max-width: 36em; }
 
-/* ---------- Layout 4: Switch panel, light (builder walkthrough) ---------- */
-.walk-head { max-width: 50rem; }
-.switch-light { margin-top: var(--s6); border-color: var(--ink); }
-.switch-light button { color: var(--ink); }
-.switch-light button[aria-selected="true"] { background: var(--ink); color: var(--white); }
-.switch-light button:not([aria-selected="true"]):hover { background: rgba(5,28,31,0.06); }
-.walk-panels { margin-top: var(--s6); }
-.walk-panel[hidden] { display: none; }
-.walk-panel + .walk-panel { margin-top: var(--s8); }
-.js .walk-panel + .walk-panel { margin-top: 0; }
-.panel-label { font-size: var(--fs-small); font-weight: var(--strong-weight); margin-bottom: var(--s4); }
-.js .panel-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* ---------- Layout 3 with a switch: builder walkthrough ---------- */
+/* One list of steps. The switch only changes what happens at each step, so the two views line up row for row.
+   Without script both views show, the no-setup line labelled. */
+.walk[data-view="with"] .view-without, .walk[data-view="without"] .view-with { display: none; }
+.walk .switch { margin-top: var(--s6); }
+.tally, .walk-note { margin-top: var(--s6); }
+.tally-title { font-size: var(--fs-small); font-weight: var(--strong-weight); color: var(--slate); }
+.tally ul { margin-top: var(--s3); max-width: 20rem; border-top: 1px solid var(--rule); }
+.tally li { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); padding: var(--s2) 0; border-bottom: 1px solid var(--rule); }
+.tally-n { font-family: var(--font-display); font-weight: var(--heading-weight); font-size: var(--fs-h3); line-height: 1; font-variant-numeric: tabular-nums; }
+.walk-note { color: var(--slate); max-width: 24em; }
 
-.steps { border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); }
-.steps > li + li { border-top: 1px solid var(--rule); }
+.flow > li { padding: var(--s5) 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--s5); align-items: start; }
 .step-name { font-size: var(--fs-h3); font-weight: var(--strong-weight); line-height: 1.3; }
-.step-who { color: var(--slate); font-size: var(--fs-small); }
-.steps-day li, .steps-mapped summary {
-  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 3fr) minmax(0, 3fr) 24px;
-  column-gap: var(--s5); align-items: center; min-height: 72px; padding: var(--s3) 0;
-}
-.steps-day .step-ai { grid-column: 3 / 5; line-height: 1.4; text-wrap: balance; }
-.panel-note { max-width: 40rem; margin-bottom: var(--s5); color: var(--slate); }
-.steps-mapped summary { cursor: pointer; list-style: none; }
-.steps-mapped summary::-webkit-details-marker { display: none; }
-.steps-mapped summary::after {
-  content: ""; justify-self: end; width: 14px; height: 14px;
-  background: linear-gradient(var(--ink), var(--ink)) center / 14px 2px no-repeat, linear-gradient(var(--ink), var(--ink)) center / 2px 14px no-repeat;
-  transition: transform 220ms var(--ease-out);
-}
-.steps-mapped details[open] summary::after { transform: rotate(45deg); }
-.steps-mapped summary:hover .step-name { text-decoration: underline; text-underline-offset: 0.22em; }
-.steps-mapped .rate { justify-self: start; }
-.step-detail {
-  margin: 0 0 var(--s5); padding: var(--s5) 0 var(--s2);
-  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4) var(--s7);
-  border-top: 1px dashed var(--rule);
-}
-.step-detail div { display: grid; grid-template-columns: 8.5rem 1fr; column-gap: var(--s4); }
-.step-detail dt { font-size: var(--fs-small); font-weight: var(--strong-weight); color: var(--slate); padding-top: 0.15em; }
-.step-detail dd { margin: 0; }
+.step-who { margin-top: var(--s1); color: var(--slate); font-size: var(--fs-small); }
+.flow-what { grid-column: 2; }
+.walk:not([data-view]) .flow-what + .flow-what { margin-top: var(--s4); }
+.flow-what .rate { margin-bottom: var(--s3); }
+.flow-what p { max-width: 34em; }
+.flow-label { margin-bottom: var(--s1); color: var(--slate); font-size: var(--fs-small); font-weight: var(--strong-weight); }
+.js .flow-label { display: none; }
+@media (max-height: 820px) { .walk .ruled-head { position: static; } }
 
 /* Rating chips: the only place the rating colours appear. Shape repeats the meaning for colour-blind readers. */
 .rate { display: inline-flex; align-items: center; gap: 8px; min-height: 30px; padding: 3px 10px 3px 8px; border-radius: 2px; font: var(--strong-weight) 0.875rem/1.2 var(--font-text); color: var(--ink); white-space: nowrap; background: var(--white); border: 2px solid currentColor; }
@@ -311,14 +292,11 @@ a { color: inherit; }
 .rate-human::before { border-radius: 50%; }
 .rate-software { color: var(--slate); }
 .rate-software::before { border-radius: 1px; }
-.key { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4) var(--s5); margin-bottom: var(--s6); font-size: var(--fs-small); color: var(--slate); }
-.key li { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s2); }
 
 @media (prefers-reduced-motion: no-preference) {
-  .walk-panel.is-entering .steps > li { animation: rise 420ms var(--ease-out) both; animation-delay: calc(var(--i, 0) * 45ms); }
-  .walk-panel.is-entering .rate { animation: chip 360ms var(--ease-out) both; animation-delay: calc(200ms + var(--i, 0) * 45ms); }
-  .walk-panel.is-entering .key li { animation: rise 420ms var(--ease-out) both; }
-  .step-detail { animation: rise 320ms var(--ease-out) both; }
+  .walk.is-entering .flow-what { animation: rise 420ms var(--ease-out) both; animation-delay: calc(var(--i, 0) * 40ms); }
+  .walk.is-entering .flow-what .rate { animation: chip 360ms var(--ease-out) both; animation-delay: calc(120ms + var(--i, 0) * 40ms); }
+  .walk.is-entering .ruled-head .view-with, .walk.is-entering .ruled-head .view-without { animation: rise 420ms var(--ease-out) both; }
 }
 @keyframes chip { from { opacity: 0; transform: translateX(-8px); } to { opacity: 1; transform: none; } }
 
@@ -382,8 +360,6 @@ a { color: inherit; }
   .ruled-head { grid-column: 1 / -1; position: static; max-width: 760px; }
   .ruled-rows, .ruled-foot { grid-column: 1 / -1; }
   .ruled-rows { margin-top: var(--s7); }
-  .key { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .step-detail { grid-template-columns: 1fr; }
   .points { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--s6); }
   .picture-title, .picture-note { grid-column: 1 / -1; }
   .brad-text { grid-column: 1 / span 7; }
@@ -436,16 +412,9 @@ a { color: inherit; }
   .docs li { grid-template-columns: 1fr; }
   .docs .row-text { margin-top: var(--s2); }
   .ruled-head .btn { width: 100%; }
-  .key { grid-template-columns: 1fr; gap: var(--s3); }
-  .key li { gap: 6px; }
-  .steps-day li { grid-template-columns: 1fr; row-gap: var(--s2); padding: var(--s4) 0; }
-  .steps-day .step-ai { grid-column: 1; }
-  .steps-mapped summary { grid-template-columns: 1fr 24px; row-gap: var(--s2); padding: var(--s4) 0; }
-  .steps-mapped .step-name { grid-column: 1; }
-  .steps-mapped .step-who { grid-column: 1; grid-row: 2; }
-  .steps-mapped .rate { grid-column: 1; grid-row: 3; }
-  .steps-mapped summary::after { grid-column: 2; grid-row: 1; }
-  .step-detail div { grid-template-columns: 1fr; }
+  .flow > li { grid-template-columns: 1fr; }
+  .flow-what { grid-column: 1; margin-top: var(--s3); }
+  .tally ul { max-width: none; }
   .photo { margin-top: var(--s6); }
   .photo img, .photo-empty { aspect-ratio: 4 / 3; }
   .points { grid-template-columns: 1fr; row-gap: 0; }

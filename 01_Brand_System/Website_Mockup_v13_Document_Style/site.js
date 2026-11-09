@@ -8,7 +8,7 @@
     doc.classList.toggle('v2', location.hash === '#header-2');
   });
 
-  /* Switch panels: the two emails (Untuned AI / Clarity Engine) and the builder walkthrough (AI with no setup / Clarity Engine setup). */
+  /* Switch panels: the two emails (Untuned AI / Clarity Engine). */
   document.querySelectorAll('.switch[role="tablist"]').forEach(function (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     tablist.hidden = false;
@@ -50,6 +50,29 @@
     });
     select(tabs[0], false);
   });
+
+  /* Builder walkthrough: the steps stay put; the switch changes what happens at each one. */
+  var walk = document.getElementById('walk');
+  if (walk) {
+    var viewBtns = Array.prototype.slice.call(walk.querySelectorAll('[data-view-btn]'));
+    walk.querySelectorAll('.flow > li').forEach(function (li, i) { li.style.setProperty('--i', i); });
+    var show = function (view, animate) {
+      walk.setAttribute('data-view', view);
+      viewBtns.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-view-btn') === view ? 'true' : 'false'); });
+      walk.classList.remove('is-entering');
+      if (animate) {
+        void walk.offsetWidth; /* restart the animation */
+        walk.classList.add('is-entering');
+      }
+    };
+    viewBtns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (b.getAttribute('aria-pressed') !== 'true') show(b.getAttribute('data-view-btn'), true);
+      });
+    });
+    walk.querySelector('.switch').hidden = false;
+    show('with', false);
+  }
 
   /* One gold button per view: the header button turns gold only once the hero's gold button
      has scrolled away and no other gold button on the page is on screen. */

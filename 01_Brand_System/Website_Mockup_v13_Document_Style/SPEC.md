@@ -43,7 +43,7 @@ Sizes between 375 and 1440 scale smoothly (CSS clamp). Body measure 60 to 70 cha
 1. **Split.** Text in 6 columns, proof in 6. Used by: first screen, you work with Brad.
 2. **Statement band.** A full-width Tide or ink band. Big heading over 8 columns, a short paragraph and one action in 4. Used by: the question, the close.
 3. **Ruled list.** Heading and one paragraph in 4 columns on the left, ruled rows in 8 on the right. Used by: how we work, what happens first, what you get, questions.
-4. **Switch panel.** Heading above, a two-way or step switch, then one panel that changes. Used by: the two emails (inside the first screen), the builder walkthrough.
+4. **Switch panel.** Heading above, a two-way or step switch, then one panel that changes. Used by: the two emails (inside the first screen). The builder walkthrough's switch sits inside a Ruled list from 9 Nov 2026.
 5. **Picture.** One wide photo with a short caption line. Used by: the people picture.
 
 ## Word budget per section
@@ -54,7 +54,7 @@ Headline up to 14 words, one paragraph up to 40 words, one action. Lists keep on
 2. The question (Statement band).
 3. How we work, five stages (Ruled list).
 4. What happens first, ruled timeline (Ruled list).
-5. Builder walkthrough, rated steps, "AI with no setup" / "Clarity Engine setup" (Switch panel; renamed 6 Nov 2026 from "Their day" / "Mapped with us").
+5. Builder walkthrough, rated steps, "AI with no setup" / "Clarity Engine setup" (renamed 6 Nov 2026 from "Their day" / "Mapped with us"). From 9 Nov 2026 a Ruled list with the switch in the left column: the steps stay put and only what happens at each one changes (COPY_CHANGES items 39 to 42).
 6. Safe and fitted, folded in with the people picture (Picture).
 7. What you get (Ruled list).
 8. You work with Brad (Split).

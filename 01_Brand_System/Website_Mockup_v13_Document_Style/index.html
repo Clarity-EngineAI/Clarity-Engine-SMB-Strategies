@@ -202,64 +202,70 @@ RISK: the hero carries a lot. If it reads busy, the notes move under the panel o
     </div>
   </section>
 
-  <!-- Layout 4: Switch panel. Builder walkthrough. -->
-  <section class="sec walk" aria-labelledby="walk-title">
-    <div class="wrap">
-      <div class="walk-head">
+  <!-- Layout 3: Ruled list with a switch. Builder walkthrough. The steps stay put; the switch changes what happens at each one. -->
+  <section class="sec ruled walk" id="walk" aria-labelledby="walk-title">
+    <div class="wrap grid">
+      <div class="ruled-head">
         <h2 id="walk-title" class="h2">A building company, from enquiry to paid invoice</h2>
-        <p class="ruled-lead">We map your work with you, step by step, and rate where AI helps and where it stays out. For this builder: 2 good fits, 3 with checks, 2 kept human and 1 left to their software.</p>
-      </div>
-
-      <div class="switch switch-light" role="tablist" aria-label="Which view" hidden>
-        <button type="button" role="tab" id="tab-day" aria-controls="panel-day" aria-selected="true">AI with no setup</button>
-        <button type="button" role="tab" id="tab-mapped" aria-controls="panel-mapped" aria-selected="false" tabindex="-1">Clarity Engine setup</button>
-      </div>
-
-      <div class="walk-panels">
-        <div class="walk-panel" id="panel-day" role="tabpanel" aria-labelledby="tab-day">
-          <h3 class="panel-label">AI with no setup</h3>
-          <p class="panel-note">Everyone uses AI their own way. No rules on what goes in, and nobody checks what comes out.</p>
-          <ol class="steps steps-day">
-            <li><span class="step-name">Enquiry comes in</span><span class="step-who">Office</span><span class="step-ai">Pasted into a free AI app. The reply goes out unread.</span></li>
-            <li><span class="step-name">Site visit and measure</span><span class="step-who">Builder</span><span class="step-ai">No AI.</span></li>
-            <li><span class="step-name">Site notes to job note</span><span class="step-who">Builder</span><span class="step-ai">Client's name and address pasted in with the notes.</span></li>
-            <li><span class="step-name">Price the job</span><span class="step-who">Owner</span><span class="step-ai">Costs and margins pasted in to check the price.</span></li>
-            <li><span class="step-name">Quote letter and scope</span><span class="step-who">Office</span><span class="step-ai">AI writes the scope. Nobody checks what's included.</span></li>
-            <li><span class="step-name">Follow up quiet quotes</span><span class="step-who">Office</span><span class="step-ai">Left to memory. Some quotes are never chased.</span></li>
-            <li><span class="step-name">Variations</span><span class="step-who">Builder and office</span><span class="step-ai">Written up later, if at all.</span></li>
-            <li><span class="step-name">Invoice and reminders</span><span class="step-who">Office</span><span class="step-ai">Retyped through AI, though the software already does it.</span></li>
-          </ol>
+        <p class="ruled-lead">We map your work with you, step by step, and rate where AI helps and where it stays out.</p>
+        <div class="switch" role="group" aria-label="Which view" hidden>
+          <button type="button" data-view-btn="without" aria-controls="walk-steps" aria-pressed="false">AI with no setup</button>
+          <button type="button" data-view-btn="with" aria-controls="walk-steps" aria-pressed="true">Clarity Engine setup</button>
         </div>
-
-        <div class="walk-panel" id="panel-mapped" role="tabpanel" aria-labelledby="tab-mapped">
-          <h3 class="panel-label">Clarity Engine setup</h3>
-          <p class="panel-note">Each step rated, with who checks it and what stays private.</p>
-          <ul class="key" aria-label="What the ratings mean">
-            <li><span class="rate rate-good">Good fit</span> AI drafts, a person checks quickly.</li>
-            <li><span class="rate rate-checks">Fit with checks</span> A named person checks facts, money and promises.</li>
-            <li><span class="rate rate-human">Keep it human</span> Judgement, money and promises stay with people.</li>
-            <li><span class="rate rate-software">Use your software</span> Software you already pay for does this.</li>
+        <div class="tally view-with">
+          <p class="tally-title">For this builder</p>
+          <ul>
+            <li><span class="rate rate-good">Good fit</span><span class="tally-n">2</span></li>
+            <li><span class="rate rate-checks">Fit with checks</span><span class="tally-n">3</span></li>
+            <li><span class="rate rate-human">Keep it human</span><span class="tally-n">2</span></li>
+            <li><span class="rate rate-software">Use your software</span><span class="tally-n">1</span></li>
           </ul>
-          <ol class="steps steps-mapped">
-            <li><details open><summary><span class="step-name">Enquiry comes in</span><span class="step-who">Office</span><span class="rate rate-checks">Fit with checks</span></summary>
-              <dl class="step-detail"><div><dt>In</dt><dd>The customer's email or web form.</dd></div><div><dt>Out</dt><dd>A friendly reply in the company's voice.</dd></div><div><dt>Who checks</dt><dd>Whoever's on the office desk, before it goes.</dd></div><div><dt>Stays private</dt><dd>Nothing sensitive needed.</dd></div><div><dt>If it's wrong</dt><dd>A person reads every reply before it's sent.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Site visit and measure</span><span class="step-who">Builder</span><span class="rate rate-human">Keep it human</span></summary>
-              <dl class="step-detail"><div><dt>Why</dt><dd>This is the builder's judgement on site. AI has no part here.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Site notes to job note</span><span class="step-who">Builder</span><span class="rate rate-good">Good fit</span></summary>
-              <dl class="step-detail"><div><dt>In</dt><dd>A voice memo or rough notes.</dd></div><div><dt>Out</dt><dd>A tidy job note.</dd></div><div><dt>Who checks</dt><dd>The builder, especially the measurements.</dd></div><div><dt>Stays private</dt><dd>The client's address stays in the job system.</dd></div><div><dt>If it's wrong</dt><dd>The builder corrects it before pricing.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Price the job</span><span class="step-who">Owner</span><span class="rate rate-human">Keep it human</span></summary>
-              <dl class="step-detail"><div><dt>Why</dt><dd>Pricing is a business decision. Use your estimating spreadsheet or software.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Quote letter and scope</span><span class="step-who">Office</span><span class="rate rate-checks">Fit with checks</span></summary>
-              <dl class="step-detail"><div><dt>In</dt><dd>The job note.</dd></div><div><dt>Out</dt><dd>Scope wording for the quote.</dd></div><div><dt>Who checks</dt><dd>The owner, for inclusions, exclusions and price.</dd></div><div><dt>Stays private</dt><dd>Margins never go into AI.</dd></div><div><dt>If it's wrong</dt><dd>The owner signs off every quote.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Follow up quiet quotes</span><span class="step-who">Office</span><span class="rate rate-good">Good fit</span></summary>
-              <dl class="step-detail"><div><dt>In</dt><dd>The quote and the date it went out.</dd></div><div><dt>Out</dt><dd>A short follow-up.</dd></div><div><dt>Who checks</dt><dd>The person who sends it.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Variations</span><span class="step-who">Builder and office</span><span class="rate rate-checks">Fit with checks</span></summary>
-              <dl class="step-detail"><div><dt>In</dt><dd>What changed on site.</dd></div><div><dt>Out</dt><dd>A variation note.</dd></div><div><dt>Who checks</dt><dd>The builder. Client sign-off stays with people.</dd></div></dl></details></li>
-            <li><details><summary><span class="step-name">Invoice and reminders</span><span class="step-who">Office</span><span class="rate rate-software">Use your software</span></summary>
-              <dl class="step-detail"><div><dt>Why</dt><dd>Your accounting software already does this. No AI needed.</dd></div></dl></details></li>
-          </ol>
         </div>
+        <p class="walk-note view-without">Everyone uses AI their own way. No rules on what goes in, and nobody checks what comes out.</p>
       </div>
+
+      <ol class="ruled-rows flow" id="walk-steps">
+        <li>
+          <div class="flow-step"><h3 class="step-name">Enquiry comes in</h3><p class="step-who">Office</p></div>
+          <div class="flow-what view-with"><span class="rate rate-checks">Fit with checks</span><p>AI drafts a friendly reply in the company's voice. Whoever's on the office desk reads it before it goes.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>Pasted into a free AI app. The reply goes out unread.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Site visit and measure</h3><p class="step-who">Builder</p></div>
+          <div class="flow-what view-with"><span class="rate rate-human">Keep it human</span><p>The builder's judgement on site. AI has no part here.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>No AI.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Site notes to job note</h3><p class="step-who">Builder</p></div>
+          <div class="flow-what view-with"><span class="rate rate-good">Good fit</span><p>A voice memo or rough notes become a tidy job note. The builder checks it before pricing, especially the measurements. The client's address stays in the job system.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>Client's name and address pasted in with the notes.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Price the job</h3><p class="step-who">Owner</p></div>
+          <div class="flow-what view-with"><span class="rate rate-human">Keep it human</span><p>Pricing is a business decision. It stays in your estimating spreadsheet or software.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>Costs and margins pasted in to check the price.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Quote letter and scope</h3><p class="step-who">Office</p></div>
+          <div class="flow-what view-with"><span class="rate rate-checks">Fit with checks</span><p>AI writes the scope wording from the job note. The owner checks inclusions, exclusions and price, and signs off every quote. Margins never go into AI.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>AI writes the scope. Nobody checks what's included.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Follow up quiet quotes</h3><p class="step-who">Office</p></div>
+          <div class="flow-what view-with"><span class="rate rate-good">Good fit</span><p>AI drafts a short follow-up from the quote and the date it went out. The person who sends it checks it.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>Left to memory. Some quotes are never chased.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Variations</h3><p class="step-who">Builder and office</p></div>
+          <div class="flow-what view-with"><span class="rate rate-checks">Fit with checks</span><p>AI turns what changed on site into a variation note. The builder checks it. Client sign-off stays with people.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>Written up later, if at all.</p></div>
+        </li>
+        <li>
+          <div class="flow-step"><h3 class="step-name">Invoice and reminders</h3><p class="step-who">Office</p></div>
+          <div class="flow-what view-with"><span class="rate rate-software">Use your software</span><p>Your accounting software already does this. No AI needed.</p></div>
+          <div class="flow-what view-without"><p class="flow-label">AI with no setup</p><p>Retyped through AI, though the software already does it.</p></div>
+        </li>
+      </ol>
     </div>
   </section>
 
