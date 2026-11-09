@@ -1,3 +1,18 @@
+# Setup plan typing boxes, after a quick brand kit and website size check
+
+In plain words: the v13 home page was audited with Impeccable. The oversized "Working with us" paragraph, the "About Brad" link and several wording clashes are fixed. Brad says what he meant by "Other" on text sizes, answers the two brand kit questions, then the setup plan gets its typing boxes.
+
+9 November 2026, 11:15 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_AUDIT.md`.
+
+Main: Setup plan typing boxes, after a quick brand kit and website size check: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-AUDIT_LEFTOVERS_THEN_SETUP_PLAN_BOXES.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: the main job is code and tests in the setup plan builder on a separate branch, keeping the approved layout and the document style intact.
+
+Previous version of this block, kept below.
+
+
 # Setup plan typing boxes, after a quick brand kit check
 
 In plain words: Brad accepted the "Your AI, set up" row and the walkthrough. Next, Brad answers two short brand kit questions, then the setup plan gets typing boxes for the rest of its topics, like Workspace admin already has. The setup plan builder is on its own branch and working folder; the prompt says where.

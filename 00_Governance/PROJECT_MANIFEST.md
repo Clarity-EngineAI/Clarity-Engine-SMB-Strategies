@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13: Impeccable audit and fixes; "About Brad" link removed | 9 November 2026, 11:15 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Brad (chat, 11:03 PM): "why is the copy on this page so large"; audit for copy consistency and layout with Impeccable; remove "About Brad". Mockup only.
+- Answer: normal text 18 px and openers 21 px follow DESIGN.md; the outlier was the "Working with us" paragraph at 32 px. Audit record: `01_Brand_System/Website_Mockup_v13_Document_Style/AUDIT_2026-11-09.md` (13 findings).
+- Brad's choices (chat form): quote comes after the free chat, before the assessment (D-WEBV13-QUOTE-20261109). Fixed: "About Brad" removed; paragraph at opener size; "First safe" opener ("agree your setup plan", no quote); email switch "AI with no setup / Clarity Engine setup"; close button "Book a free chat"; "We read every answer" once; animation says "AI", not "agent" or "trained". COPY_CHANGES items 48 to 54.
+- Left as they are: stage lines at 32 px, walkthrough heading size, band side-text sizes, the repeated message on the first two screens. Brad ticked "Other" on sizes with no text.
+- Changed: v13 `index.html`, `site.css`, `site.js` (comment), `assets/enquiry-animation.html`, `COPY_CHANGES.md`. New: `AUDIT_2026-11-09.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_AUDIT.md`, prompt `00_Governance/Sessions/Prompts/2026-11-09-AUDIT_LEFTOVERS_THEN_SETUP_PLAN_BOXES.md`.
+- Checks: 1440 px headless Chrome, 375 px Cursor browser; no sideways scroll; switches fit at 44 px; detector unchanged (12 known). Not done: other browsers, real phones, screen reader.
+- Next: unchanged. Setup plan typing boxes after the brand kit check; first ask Brad what "Other" meant on sizes.
+
 ## Website v13 setup row accepted; walkthrough confirmed; form track caught up | 9 November 2026, 9:15 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Brad (chat form, about 9:00 PM): accepts the "Your AI, set up" row with the calendar line "Your calendar connected, to help book meetings. You confirm each one." (D-WEBV13-SETUPROW-20261109); "Tailored setup" to name the same items; the builder walkthrough rework reads clearly, including the merged step sentences (D-WEBV13-WALK-20261109). Mockup only.

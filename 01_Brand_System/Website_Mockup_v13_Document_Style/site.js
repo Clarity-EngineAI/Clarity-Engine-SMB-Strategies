@@ -8,7 +8,7 @@
     doc.classList.toggle('v2', location.hash === '#header-2');
   });
 
-  /* Switch panels: the two emails (Untuned AI / Clarity Engine). */
+  /* Switch panels: the two emails (AI with no setup / Clarity Engine setup). */
   document.querySelectorAll('.switch[role="tablist"]').forEach(function (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     tablist.hidden = false;
