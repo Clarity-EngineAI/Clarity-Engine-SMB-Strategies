@@ -105,3 +105,5 @@ Icons, from the approved icon register (`01_Brand_System/Current/LOGO_BRAND_KIT/
 Needs Brad's yes before it goes into the locked style guide: rule 2 there says each colour keeps one meaning. The header block gives mint and lilac a second meaning (kind of document), always with its icon and words.
 
 Checks: 32 tests pass. Cursor browser at 375 px and 1000 px: header on one row, no sideways scroll, name line counts as above. Not done: print to paper, other browsers.
+
+Brad, chat, 10 November 2026, 12:57 PM: "approved", and the look and layout "looks great". Header rule recorded in the style guide (D-DOCHEADER-20261110). The setup plan's contents are not approved: Brad reopened coverage (Cowork, Claude Desktop, Claude Code, ChatGPT desktop and browser, Codex, trusted folders, brand voice, design rules). Assessment first, in a new session: `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_COVERAGE_ASSESSMENT.md` on `claude/website-rethink-20261104`.
