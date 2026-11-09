@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clarity Engine website: v12 and v13 side by side</title>
+<!-- 9 November 2026, 3:05 PM NZDT. Task CE-WEB-V13-DOCSTYLE-20261107. Rows are cut from the full-page screenshots in
+     ../Website_Mockup_v13_Document_Style/shots/ at each section's measured top (headless Chrome, 9 November 2026). -->
+<style>
+@font-face { font-family: "PP Object Sans"; src: url("../Current/fonts/web/PPObjectSans-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../Current/fonts/web/PPNeueMontreal-Regular.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "PP Neue Montreal"; src: url("../Current/fonts/web/PPNeueMontreal-Medium.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+:root { --ink: #051C1F; --slate: #445D60; --rule: #D0D9DD; --tide: #005860; --white: #FFFFFF; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 400 17px/1.55 "PP Neue Montreal", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, ul { margin: 0; }
+p, li { text-wrap: pretty; }
+a { color: var(--tide); text-underline-offset: 0.22em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wrap { max-width: 1440px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 48px); }
+.top { padding: 32px 0 48px; border-bottom: 1px solid var(--rule); }
+.top img { width: 150px; display: block; }
+h1 { margin-top: 48px; font: 700 clamp(2rem, 1.4rem + 2.4vw, 3.25rem)/1.06 "PP Object Sans", "Helvetica Neue", Arial, sans-serif; letter-spacing: -0.025em; max-width: 18em; }
+.intro { margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px 48px; max-width: 1100px; }
+.intro h2 { font-size: 1rem; font-weight: 500; }
+.intro ul { margin-top: 8px; padding-left: 1.1em; }
+.intro li + li { margin-top: 4px; }
+.jump { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 8px 32px; font-weight: 500; }
+.size { padding: 64px 0 0; }
+.size > h2 { font: 700 clamp(1.5rem, 1.3rem + 0.8vw, 2rem)/1.2 "PP Object Sans", "Helvetica Neue", Arial, sans-serif; }
+.cols { position: sticky; top: 0; z-index: 2; background: var(--white); margin-top: 24px; padding: 12px 0; border-bottom: 2px solid var(--ink); display: grid; grid-template-columns: 1fr 1fr; gap: 24px; font-weight: 500; }
+.row { padding: 24px 0 32px; border-bottom: 1px solid var(--rule); }
+.row h3 { font-size: 0.9375rem; font-weight: 500; color: var(--slate); margin-bottom: 12px; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+.phone .cols, .phone .pair { grid-template-columns: repeat(2, minmax(0, 375px)); justify-content: start; gap: 48px; }
+/* One screenshot per version; each row shows its slice. margin-top in % is measured against the slice width. */
+.slice { overflow: hidden; aspect-ratio: var(--w) / var(--h); border: 1px solid var(--rule); }
+.slice img { display: block; width: 100%; height: auto; margin-top: calc(-100% * var(--top) / var(--w)); }
+.foot { padding: 48px 0 64px; color: var(--slate); font-size: 0.9375rem; }
+@media (max-width: 640px) { .cols, .pair { gap: 12px; } .phone .cols, .phone .pair { gap: 12px; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <img src="../Website_Mockup_v13_Document_Style/assets/brand/ce-lockup-black.svg" alt="Clarity Engine" width="150" height="37">
+    <h1>The home page in two styles, side by side</h1>
+    <div class="intro">
+      <div>
+        <h2>What changed in v13</h2>
+        <ul>
+          <li>Same words and order as v12.</li>
+          <li>The teal bands are white sections.</li>
+          <li>Stage names sit on lilac labels, timeline steps on mint labels, as in the documents.</li>
+          <li>No lines or underlines under headings.</li>
+          <li>Square corners and no shadows.</li>
+          <li>The enquiry animation fills the empty picture space under "Fitted to your business".</li>
+        </ul>
+      </div>
+      <div>
+        <h2>Things to look for</h2>
+        <ul>
+          <li>Does v13 still feel like Clarity Engine, or too plain without the teal?</li>
+          <li>Are the five stages easy to follow without numbers?</li>
+          <li>Does the animation sit well in its section?</li>
+          <li>Is the gold button still the one thing your eye goes to?</li>
+        </ul>
+      </div>
+    </div>
+    <p class="jump">
+      <a href="#desktop">Desktop</a>
+      <a href="#phone">Phone</a>
+      <a href="../Website_Mockup_v12/index.html">Open v12</a>
+      <a href="../Website_Mockup_v13_Document_Style/index.html">Open v13</a>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section class="size" id="desktop" aria-labelledby="desktop-title">
+    <div class="wrap">
+      <h2 id="desktop-title">Desktop, 1440 pixels wide</h2>
+      <div class="cols" aria-hidden="true"><span>v12, teal bands</span><span>v13, document style</span></div>
+      <div class="row"><h3>First screen</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:0;--h:1126"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 first screen"></div>
+        <div class="slice" style="--w:1440;--top:0;--h:1063"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 first screen"></div></div></div>
+      <div class="row"><h3>The question</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:1126;--h:423"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 the question" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:1063;--h:425"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 the question" loading="lazy"></div></div></div>
+      <div class="row"><h3>How we work</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:1549;--h:1240"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 how we work" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:1488;--h:1305"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 how we work" loading="lazy"></div></div></div>
+      <div class="row"><h3>What happens first</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:2789;--h:694"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 what happens first" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:2793;--h:692"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 what happens first" loading="lazy"></div></div></div>
+      <div class="row"><h3>Building company walkthrough</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:3483;--h:1297"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 building company walkthrough" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:3485;--h:1294"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 building company walkthrough" loading="lazy"></div></div></div>
+      <div class="row"><h3>Fitted to your business</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:4780;--h:1266"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 fitted to your business, with an empty picture space" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:4779;--h:1259"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 fitted to your business, with the enquiry animation" loading="lazy"></div></div></div>
+      <div class="row"><h3>What you get</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:6046;--h:860"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 what you get" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:6038;--h:856"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 what you get" loading="lazy"></div></div></div>
+      <div class="row"><h3>You work with Brad</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:6906;--h:943"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 you work with Brad" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:6894;--h:940"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 you work with Brad" loading="lazy"></div></div></div>
+      <div class="row"><h3>Questions people ask</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:7849;--h:1270"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 questions people ask" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:7834;--h:1267"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 questions people ask" loading="lazy"></div></div></div>
+      <div class="row"><h3>The close and footer</h3><div class="pair">
+        <div class="slice" style="--w:1440;--top:9119;--h:891"><img src="../Website_Mockup_v13_Document_Style/shots/v12-1440.png" alt="v12 the close and footer" loading="lazy"></div>
+        <div class="slice" style="--w:1440;--top:9101;--h:893"><img src="../Website_Mockup_v13_Document_Style/shots/v13-1440.png" alt="v13 the close and footer" loading="lazy"></div></div></div>
+    </div>
+  </section>
+
+  <section class="size phone" id="phone" aria-labelledby="phone-title">
+    <div class="wrap">
+      <h2 id="phone-title">Phone, 375 pixels wide</h2>
+      <div class="cols" aria-hidden="true"><span>v12, teal bands</span><span>v13, document style</span></div>
+      <div class="row"><h3>First screen</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:0;--h:2002"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 first screen on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:0;--h:1913"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 first screen on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>The question</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:2002;--h:413"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 the question on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:1913;--h:450"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 the question on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>How we work</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:2415;--h:1759"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 how we work on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:2363;--h:1809"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 how we work on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>What happens first</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:4174;--h:1134"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 what happens first on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:4172;--h:1131"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 what happens first on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>Building company walkthrough</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:5308;--h:1753"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 building company walkthrough on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:5303;--h:1750"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 building company walkthrough on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>Fitted to your business</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:7061;--h:1233"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 fitted to your business on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:7053;--h:1609"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 fitted to your business on a phone, with the enquiry animation" loading="lazy"></div></div></div>
+      <div class="row"><h3>What you get</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:8294;--h:1070"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 what you get on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:8662;--h:1068"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 what you get on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>You work with Brad</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:9364;--h:915"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 you work with Brad on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:9730;--h:911"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 you work with Brad on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>Questions people ask</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:10279;--h:1464"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 questions people ask on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:10641;--h:1462"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 questions people ask on a phone" loading="lazy"></div></div></div>
+      <div class="row"><h3>The close and footer</h3><div class="pair">
+        <div class="slice" style="--w:375;--top:11743;--h:1193"><img src="../Website_Mockup_v13_Document_Style/shots/v12-375.png" alt="v12 the close and footer on a phone" loading="lazy"></div>
+        <div class="slice" style="--w:375;--top:12103;--h:1238"><img src="../Website_Mockup_v13_Document_Style/shots/v13-375.png" alt="v13 the close and footer on a phone" loading="lazy"></div></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Clarity Engine. Pictures taken 9 November 2026 in Chrome. Open v12 or v13 above to scroll the real pages and try the switches.</p>
+  </div>
+</footer>
+</body>
+</html>

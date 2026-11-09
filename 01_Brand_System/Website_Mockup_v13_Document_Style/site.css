@@ -7,8 +7,8 @@
 @font-face { font-family: "PP Neue Montreal"; src: url("../Current/fonts/web/PPNeueMontreal-Italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
 
 :root {
-  /* Document style colours. Each fill keeps one meaning: mint and lilac number tiles, mint step labels,
-     yellow heading lines and things worth knowing. Gold: one button per view. Tide: links only. */
+  /* Document style colours. Each fill keeps one meaning: lilac names a stage of the service, mint labels
+     a step in time, yellow is text selection only. Gold: one button per view. Tide: links only. */
   --mint: #c5e5cb;
   --lilac: #cec8f4;
   --yellow: #ffd64e;
@@ -64,6 +64,7 @@ body {
 }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, ul, ol, dl, figure { margin: 0; }
+p, li, dd { text-wrap: pretty; }
 ul, ol { padding: 0; list-style: none; }
 a { color: inherit; }
 ::selection { background: var(--yellow); color: var(--ink); }
@@ -99,12 +100,10 @@ a { color: inherit; }
 .text-link {
   font-weight: var(--strong-weight); font-size: var(--fs-small);
   color: var(--tide);
-  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px;
-  text-decoration-color: color-mix(in srgb, var(--tide) 35%, transparent);
-  transition: text-decoration-color 160ms ease;
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em;
   padding: 12px 0;
 }
-.text-link:hover { text-decoration-color: var(--tide); }
+.text-link:hover { text-decoration-thickness: 2px; }
 /* v12's on-dark links sit on white in v13, so they read as normal links. */
 
 /* ---------- Header ---------- */
@@ -118,8 +117,8 @@ a { color: inherit; }
 .logo img { width: 164px; height: auto; }
 .nav { margin-left: auto; }
 .nav ul { display: flex; gap: var(--s6); }
-.nav a { font-size: var(--fs-small); font-weight: var(--strong-weight); text-decoration: none; padding: 10px 0; background: linear-gradient(var(--tide), var(--tide)) 0 100% / 0 2px no-repeat; transition: background-size 220ms var(--ease-out); }
-.nav a:hover { background-size: 100% 2px; }
+.nav a { font-size: var(--fs-small); font-weight: var(--strong-weight); text-decoration: none; padding: 10px 0; text-underline-offset: 0.22em; }
+.nav a:hover { text-decoration: underline; }
 .btn-header { min-height: 44px; background: transparent; color: var(--ink); }
 .btn-header:hover { background: var(--ink); color: var(--white); }
 .site-header.is-past .btn-header { background: var(--gold); border-color: var(--gold); color: var(--ink); }
@@ -148,18 +147,18 @@ a { color: inherit; }
 .tool-list { margin-top: var(--s4); display: flex; flex-wrap: wrap; gap: var(--s2) var(--s6); }
 .tool-list a { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; text-decoration: none; font-size: var(--fs-body); }
 .tool-list img { width: 28px; height: 28px; object-fit: contain; }
-.tool-list span { background: linear-gradient(var(--tide), var(--tide)) 0 100% / 0 2px no-repeat; transition: background-size 220ms var(--ease-out); }
-.tool-list a:hover span { background-size: 100% 2px; }
+.tool-list a:hover span { text-decoration: underline; text-underline-offset: 0.22em; }
 .tools-note { margin-top: var(--s3); color: var(--slate); font-size: var(--fs-small); }
 
 /* ---------- Proof panel (Layout 4 Switch panel) ---------- */
+/* An open ruled column, so the sample paper is the only box. */
 .proof {
   grid-column: 7 / span 6;
-  background: var(--white); color: var(--ink);
-  border: 1px solid var(--rule);
-  padding: var(--s7) var(--s7) var(--s6);
+  color: var(--ink);
+  border-top: 2px solid var(--ink);
+  padding-top: var(--s6);
 }
-.proof-title { font-family: var(--font-display); font-weight: var(--heading-weight); font-size: var(--fs-statement); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; padding-bottom: var(--s4); border-bottom: 4px solid var(--yellow); }
+.proof-title { font-family: var(--font-display); font-weight: var(--heading-weight); font-size: var(--fs-statement); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance; }
 .proof-title .proof-sub { display: block; text-wrap: pretty; margin-top: var(--s3); font-family: var(--font-text); font-weight: 400; font-size: var(--fs-lead); line-height: 1.45; letter-spacing: 0; color: var(--slate); }
 .proof-ask { margin-top: var(--s5); color: var(--ink); font-weight: var(--strong-weight); font-size: var(--fs-body); }
 
@@ -188,24 +187,19 @@ a { color: inherit; }
   font-size: 1rem; line-height: 1.6;
 }
 .paper p + p { margin-top: var(--s3); }
-.paper mark {
-  color: inherit; background: none;
-  padding-bottom: 2px;
-}
-.notes { margin-top: var(--s5); display: grid; gap: var(--s2); font-size: var(--fs-small); color: var(--ink); border-left: 4px solid var(--yellow); padding: var(--s2) 0 var(--s2) var(--s4); }
+.paper mark { color: inherit; background: none; }
+.notes { margin-top: var(--s5); display: grid; gap: var(--s2); font-size: var(--fs-small); color: var(--ink); }
 .notes li { padding-left: var(--s5); position: relative; }
 .notes li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 12px; height: 2px; background: var(--ink); opacity: 0.6; }
 .notes b { color: var(--ink); font-weight: var(--strong-weight); }
 .proof-foot { margin-top: var(--s6); padding-top: var(--s5); border-top: 1px solid var(--rule); font-size: var(--fs-body); }
 
-/* The one authored moment: paper wipes in, marks underline themselves. */
+/* The one authored moment: paper wipes in, then the notes name what changed. */
 @media (prefers-reduced-motion: no-preference) {
   .reply.is-entering .paper { animation: wipe 520ms var(--ease-out) both; }
-  .reply.is-entering .paper mark { animation: underline 560ms var(--ease-out) both; animation-delay: calc(260ms + var(--i, 0) * 110ms); }
   .reply.is-entering .notes li { animation: rise 420ms var(--ease-out) both; animation-delay: calc(360ms + var(--i, 0) * 70ms); }
 }
 @keyframes wipe { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
-@keyframes underline { from { background-size: 0 2px; } to { background-size: 100% 2px; } }
 @keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
 /* ---------- Statement band (Layout 2) ---------- */
@@ -217,7 +211,6 @@ a { color: inherit; }
   font-family: var(--font-display); font-weight: var(--heading-weight);
   font-size: var(--fs-h2); line-height: 1.06; letter-spacing: var(--display-track);
   text-wrap: balance; margin-right: var(--s6);
-  padding-bottom: var(--s4); border-bottom: 4px solid var(--yellow);
 }
 .band-title .soft { color: var(--slate); }
 .band-side { grid-column: 9 / span 4; align-self: start; padding-top: var(--s3); }
@@ -231,16 +224,15 @@ a { color: inherit; }
 
 /* ---------- Gate 2: shared section parts ---------- */
 .sec { padding: var(--section-pad) 0; }
-/* Sections turn on a quiet rule; the yellow line belongs to each heading. */
+/* Sections turn on a quiet rule. Headings carry no line of their own (Brad, 9 November 2026). */
 .sec + .sec { border-top: 1px solid var(--rule); }
 .h2 {
   font-family: var(--font-display); font-weight: var(--heading-weight);
   font-size: var(--fs-h2); line-height: 1.06; letter-spacing: var(--display-track);
   text-wrap: balance;
-  padding-bottom: var(--s4); border-bottom: 4px solid var(--yellow);
 }
 .ruled-lead { margin-top: var(--s5); font-size: var(--fs-lead); line-height: 1.5; max-width: 30em; }
-.inline-link { color: var(--tide); font-weight: var(--strong-weight); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.inline-link { color: var(--tide); font-weight: var(--strong-weight); text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
 
 /* ---------- Layout 3: Ruled list ---------- */
 .ruled-head { grid-column: 1 / span 4; align-self: start; position: sticky; top: calc(var(--header-h) + var(--s7)); }
@@ -251,18 +243,18 @@ a { color: inherit; }
 .row-text { color: var(--ink); max-width: 36em; }
 .ruled-foot { grid-column: 6 / span 7; margin-top: var(--s5); color: var(--slate); font-size: var(--fs-small); }
 
-/* How we work: five stages with mint and lilac number tiles, as in the document style. */
-.stages { counter-reset: stage; }
-.stages li { counter-increment: stage; padding: var(--s6) 0; display: grid; grid-template-columns: 11rem 1fr; column-gap: var(--s5); }
-.stages .row-name { grid-row: 1 / span 2; padding-top: 0.2em; color: var(--ink); font-size: var(--fs-small); font-weight: var(--strong-weight); display: flex; align-items: center; gap: var(--s3); line-height: 1.25; }
-.stages .row-name::before { content: counter(stage); flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2.1rem; height: 2.1rem; background: var(--mint); font-size: 1.05rem; }
-.stages li:nth-child(even) .row-name::before { background: var(--lilac); }
+/* How we work: five stages, each named on a lilac band and never numbered (PRODUCT.md rule 11). */
+.stages li { padding: var(--s6) 0; display: grid; grid-template-columns: 12rem 1fr; column-gap: var(--s5); }
+.stages .row-name { grid-row: 1 / span 2; align-self: start; justify-self: start; margin-top: 0.3em; }
 .row-line { font-family: var(--font-display); font-weight: var(--heading-weight); font-size: var(--fs-statement); line-height: 1.2; letter-spacing: -0.01em; text-wrap: balance; }
 .stages .row-text { margin-top: var(--s3); }
 
 /* What happens first: ruled timeline. */
 .timeline li { padding: var(--s5) 0; display: grid; grid-template-columns: 11rem 1fr; column-gap: var(--s5); }
-.when { align-self: start; justify-self: start; padding: 0.4rem 0.75rem; background: var(--mint); color: var(--ink); font-weight: var(--strong-weight); font-size: 0.78rem; letter-spacing: 0.07em; text-transform: uppercase; line-height: 1.3; }
+/* Label bands, as in the document style: small capitals, dark text on the fill. */
+.when, .stages .row-name { padding: 0.4rem 0.75rem; color: var(--ink); font-weight: var(--strong-weight); font-size: 0.78rem; letter-spacing: 0.07em; text-transform: uppercase; line-height: 1.3; }
+.when { align-self: start; justify-self: start; background: var(--mint); }
+.stages .row-name { background: var(--lilac); }
 
 /* What you get. */
 .docs li { padding: var(--s5) 0; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--s5); align-items: baseline; }
@@ -304,7 +296,7 @@ a { color: inherit; }
   transition: transform 220ms var(--ease-out);
 }
 .steps-mapped details[open] summary::after { transform: rotate(45deg); }
-.steps-mapped summary:hover .step-name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; text-decoration-color: var(--yellow); }
+.steps-mapped summary:hover .step-name { text-decoration: underline; text-underline-offset: 0.22em; }
 .steps-mapped .rate { justify-self: start; }
 .step-detail {
   margin: 0 0 var(--s5); padding: var(--s5) 0 var(--s2);
@@ -440,14 +432,14 @@ a { color: inherit; }
   .tools { margin-top: var(--s6); }
   .actions .text-link { padding: 4px 0; }
   .tool-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--s4); }
-  .proof { margin-top: var(--s7); padding: var(--s6) var(--s5) var(--s5); margin-left: calc(-1 * var(--s2)); margin-right: calc(-1 * var(--s2)); }
+  .proof { margin-top: var(--s7); padding-top: var(--s5); }
   .paper { padding: var(--s5) var(--s4) var(--s4); font-size: 0.9375rem; }
   .switch { display: flex; }
   .switch:not([hidden]) { display: flex; }
   .switch button { flex: 1; padding: 0 var(--s3); }
   .band-side { grid-column: 1 / -1; }
   .stages li, .timeline li { grid-template-columns: 1fr; }
-  .stages .row-name { grid-row: auto; padding-top: 0; margin-bottom: var(--s2); }
+  .stages .row-name { grid-row: auto; margin: 0 0 var(--s3); }
   .timeline .row-text { margin-top: var(--s2); }
   .docs li { grid-template-columns: 1fr; }
   .docs .row-text { margin-top: var(--s2); }

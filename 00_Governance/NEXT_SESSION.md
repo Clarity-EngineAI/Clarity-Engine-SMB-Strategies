@@ -1,3 +1,18 @@
+# Website v13 decision: Brad picks the look
+
+In plain words: website v13 (the home page in the document style, with the enquiry animation) is finished and checked. Brad looks at one compare page and says keep v13, keep v12, or adjust. Then work returns to the main form, guides and training.
+
+9 November 2026, 3:15 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_READY_FOR_BRAD.md`. Compare page: `01_Brand_System/Website_Mockup_v13_Compare/index.html`.
+
+Main: Website v13 decision: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-WEBSITE_V13_DECISION.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: Brad's likely answer is small visual adjustments, which need careful judgement against the document style.
+
+Previous version of this block, kept below.
+
+
 # Website v13: finish through Impeccable
 
 In plain words: the website restyle (v13) is started, with the enquiry animation in place. The next session runs it through Impeccable, fixes the faults it found, checks it and builds one compare page for Brad.

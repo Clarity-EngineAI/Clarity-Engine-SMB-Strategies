@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13 finished through Impeccable, ready for Brad | 9 November 2026, 3:15 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Status: Review. Completed through Impeccable (context, craft floor, polish): stage number tiles replaced by lilac stage-name bands; notes border, animation eyebrow and leftover keyframe removed; yellow heading lines and decorative hover underlines removed per Brad's "AI slop" rule (website only; documents keep the yellow topic line); hero proof box removed (box in a box).
+- Changed: `01_Brand_System/Website_Mockup_v13_Document_Style/` (`site.css`, `site.js`, `index.html` comment, `assets/enquiry-animation.html`, `README.md`). New: `shots/v12-1440.png`, `v12-375.png`, `v13-1440.png`, `v13-375.png`; `01_Brand_System/Website_Mockup_v13_Compare/index.html`.
+- Checks: no sideways scroll at 1440, 768, 375 px; 0 text below 4.5 to 1 (page and animation); one gold button per view; reduced motion starts the animation paused; brand fonts load. Not tested: Safari, Firefox, Edge, real phones, full keyboard, screen reader, no-JS, console.
+- Approval needed: Brad keeps v13's look for the website, keeps v12, or adjusts. Keep v13 permits a separate brand kit and DESIGN.md update task; not publication.
+- Next: Website v13 decision, prompt `00_Governance/Sessions/Prompts/2026-11-09-WEBSITE_V13_DECISION.md`, checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_READY_FOR_BRAD.md`.
+
 ## Website v13 started, paused for context | 9 November 2026, 2:25 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Status: In progress. Brad: enquiry pictures "average", keep the placeholder and move on. `01_Brand_System/Website_Mockup_v13_Document_Style/` created from v12, partly restyled in the document style, v5 animation placed in the "Fitted to your business" picture slot (copy in `assets/`, labels removed). `Website_Mockup_v13_Compare/` empty.

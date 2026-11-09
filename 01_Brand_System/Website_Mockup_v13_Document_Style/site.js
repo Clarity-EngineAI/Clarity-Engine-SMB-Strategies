@@ -14,7 +14,7 @@
     tablist.hidden = false;
 
     var indexItems = function (panel) {
-      ['mark', '.notes li', '.steps > li', '.rate'].forEach(function (sel) {
+      ['.notes li', '.steps > li', '.rate'].forEach(function (sel) {
         panel.querySelectorAll(sel).forEach(function (el, i) { el.style.setProperty('--i', i); });
       });
     };
