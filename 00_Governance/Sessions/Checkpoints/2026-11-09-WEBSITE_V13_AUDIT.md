@@ -23,4 +23,4 @@
 
 ## Save receipt
 
-Recorded in the receipt commit that follows the content commit on `claude/website-rethink-20261104`.
+Content commit 6d20f2ad on `claude/website-rethink-20261104`, pushed 9 November 2026; remote tip read back and matched exactly. Included: the 11 files in that commit. Local only, as before: font files; v5 `frames/`, `video-source/`, `__pycache__/`; `.impeccable/`; the two unrelated modified review files (`CE-S303-RELEASE` and `CE-S307-LOGOKIT`) and the untracked backlog, not touched or saved here.
