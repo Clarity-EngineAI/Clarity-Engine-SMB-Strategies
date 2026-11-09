@@ -1,3 +1,18 @@
+# Setup plan typing boxes, after a quick brand kit check
+
+In plain words: Brad accepted the "Your AI, set up" row and the walkthrough. Next, Brad answers two short brand kit questions, then the setup plan gets typing boxes for the rest of its topics, like Workspace admin already has. The setup plan builder is on its own branch and working folder; the prompt says where.
+
+9 November 2026, 9:15 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_SETUP_ROW_ACCEPTED.md`.
+
+Main: Setup plan typing boxes, after a quick brand kit check: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-09-BRANDKIT_CHECK_THEN_SETUP_PLAN_BOXES.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: the main job is code and tests in the setup plan builder on a separate branch, keeping the approved layout and document style intact.
+
+Previous version of this block, kept below.
+
+
 # Setup row check, then walkthrough and brand kit checks
 
 In plain words: "What you get" on the v13 home page now has a "Your AI, set up" row after the setup plan (brand voice, security, email, calendar, daily brief). Brad checks the wording and says whether "Tailored setup" should list the same items. The walkthrough and brand kit questions below still stand.

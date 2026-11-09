@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Website v13 setup row accepted; walkthrough confirmed; form track caught up | 9 November 2026, 9:15 PM | CE-WEB-V13-DOCSTYLE-20261107
+
+- Brad (chat form, about 9:00 PM): accepts the "Your AI, set up" row with the calendar line "Your calendar connected, to help book meetings. You confirm each one." (D-WEBV13-SETUPROW-20261109); "Tailored setup" to name the same items; the builder walkthrough rework reads clearly, including the merged step sentences (D-WEBV13-WALK-20261109). Mockup only.
+- Changed: v13 `index.html` (calendar line, "Tailored setup" sentence), `COPY_CHANGES.md` items 45 to 47.
+- Checks: Cursor browser at about 500 px and 1440 px (emulated), both rows wrap cleanly; Impeccable detector identical to the pre-session copy (8 known ruled-line findings). Not done: other browsers, real phones, screen reader.
+- Form track catch-up: this branch's records were behind `claude/form-platforms-chatgpt-20261030`. Already approved there: setup plan format, 3 November (dd13c1be); Claude Team entry and admin steps (f7c67b11); ChatGPT Business admin steps in the banded layout with typing boxes and What we found page, 4 November (4a6c267d). Recorded next on 4 November: typing boxes for the other topics. Brad chose that as the next form task (D-FORMNEXT-20261109). Builder lives in worktree `.claude/worktrees/chatgpt-business`; that branch's own NEXT_SESSION is old.
+- Open: brand kit v13 check not yet done by Brad (two questions). Email drafting, calendar help and daily brief are on the page but not built or tested; blocks publication only.
+- New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-09-WEBSITE_V13_SETUP_ROW_ACCEPTED.md`, prompt `00_Governance/Sessions/Prompts/2026-11-09-BRANDKIT_CHECK_THEN_SETUP_PLAN_BOXES.md`.
+- Next: Setup plan typing boxes, after a quick brand kit check. Model: Claude Opus 5.5, high.
+
 ## Website v13: setup step added to "What you get" | 9 November 2026, 8:45 PM | CE-WEB-V13-DOCSTYLE-20261107
 
 - Status: Review, waiting on Brad. Brad (chat, 8:35 PM): "What you get" was missing the step after the setup plan where the client's environment is set up (brand voice, security and safety, email in their writing style, calendar for meeting bookings, daily brief).
