@@ -25,4 +25,4 @@ Manifest top entry, scope summary v0.39, `FIND_IT.md` one line, NEXT_SESSION and
 
 ## Saves
 
-CE-130 save on `claude/website-rethink-20261104`, details in the receipt commit. Builder branch untouched.
+CE-130 save on `claude/website-rethink-20261104`: commit 4dc57a2e (8 files: change plan, checkpoint, prompt, manifest, scope summary, NEXT_SESSION, NEXT_SESSION_MANIFEST, FIND_IT), committed from a separate index, pushed; remote tip read back and matched exactly. Builder branch `claude/form-platforms-chatgpt-20261030` untouched. Local only: the same unrelated working-copy files as before; nothing merged or published.
