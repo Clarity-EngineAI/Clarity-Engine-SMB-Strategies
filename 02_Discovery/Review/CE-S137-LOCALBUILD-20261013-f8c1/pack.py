@@ -334,7 +334,7 @@ h1{font-size:2.4rem;margin:.5rem 0 1rem}h2{font-size:1.8rem;margin:.25rem 0 1rem
 .state{border-left:4px solid var(--rule);padding-left:.75rem}
 .on{border-color:var(--leaf)}.check{border-color:var(--kowhai)}.off{border-color:var(--red)}
 .warn{border:2px solid var(--red);padding:.75rem}
-.source{font-size:.85rem;color:var(--slate)}a{color:var(--tide)}
+.source{font-size:.85rem;color:var(--slate)}a{color:var(--ink)}
 table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid var(--rule);padding:.4rem;text-align:left;vertical-align:top}
 .group{background:#cec8f4;color:var(--ink);padding:.7rem 1rem;margin:2.5rem 0 0;border-left:10px solid var(--ink)}
 .feature{counter-increment:f;border:1px solid var(--rule);margin:1.25rem 0;padding:0 0 1rem}

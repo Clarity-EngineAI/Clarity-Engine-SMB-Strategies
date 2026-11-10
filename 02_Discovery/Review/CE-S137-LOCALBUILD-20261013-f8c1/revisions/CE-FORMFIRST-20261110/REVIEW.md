@@ -12,6 +12,8 @@ CE-FORMFIRST-PART1-20261110. 10 November 2026, 5:55 PM NZDT. Status: Review. Bui
 
 ## Look at
 
+10 November 2026, 7:20 PM: the screenshots below are out of date. They were taken without the brand fonts and before the form was moved to the guide and document style with no teal (D-NOTEAL-DOCS-20261110). Retake them before Brad reviews part 1. The wording and logic they show have not changed.
+
 All screenshots are of a made-up business, Moa Joinery, at a 1000 px wide screen and a 375 px phone.
 
 1. What the owner sees at the top of a section: [1000 px](screenshots/01-owner-section-status-1000.png), [phone](screenshots/01-owner-section-status-375.png).
