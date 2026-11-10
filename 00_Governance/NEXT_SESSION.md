@@ -1,3 +1,33 @@
+# Finish the form first, part 1 build
+
+In plain words: Brad decided the main form must be fully answered before any document is made. If questions are open, the form says so and lists them. Once it is complete (and Brad has done his review and at least one piece of work is walked through), the setup plan, training plan and the rest are made from it. Brad approved the change plan. The next session builds the form part: the completeness check, the open-question lists on screen, and four questions rewritten so an owner can answer them. The setup plan builder changes come after Brad reviews that.
+
+10 November 2026, 4:55 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_FIRST_PLAN_APPROVED.md`. Change plan: `02_Discovery/Review/CE-SETUPPLAN-PURPOSE-20261110/CHANGE_PLAN.md`.
+
+Main: Finish the form first, part 1 build: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-FORM_FIRST_PART1_BUILD.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: one completeness rule is shared by the form, Brad's screen and later every document builder, and four questions change with old-record carry-over that must stay exact.
+
+Previous version of this block, kept below.
+
+
+# Setup plan purpose check
+
+In plain words: Brad read the sample setup plan and asked what parts of it are for. "Plan last seen in the account", "What information needs protecting?" and "Who checks your backups?" are questions from the main form that the plan copies back, and blanks become "Still to find out". A setup guide should give the recommended settings and the steps, not ask questions. The next session checks what the plan is for, sorts every item (form answer, recommended step, check on the day, or a gap for the form), and recommends how to realign it. Nothing is changed until Brad agrees. Step 1 stays in review.
+
+10 November 2026, 3:55 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_PURPOSE_HANDOVER.md`.
+
+Main: Setup plan purpose check and realignment: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_PURPOSE_REALIGN.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: this re-examines what the setup plan is for and how it relates to the main form, so the answer reshapes the form, the cards and the builder together.
+
+Previous version of this block, kept below. The step 1 review prompt (`2026-11-10-SETUP_PLAN_STEP1_REVIEW.md`) is still valid for the samples once the purpose is settled.
+
+
 # Setup plan step 1 review
 
 In plain words: step 1 is built. The main assessment form now asks for every AI service a business uses. Every setup plan has an "at a glance" first page, three new protection topics (connected apps, folders the AI can open, and how much it may do without asking, each starting with whether there is one yet), and a "Business rules this setup uses" page. A business using both ChatGPT and Claude gets one plan with a steps page for each. Brad looks at three sample plans and says whether they are right.

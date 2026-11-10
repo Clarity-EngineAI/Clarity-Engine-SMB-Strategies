@@ -1,4 +1,8 @@
-# Clarity Engine | Clean handover and roles scope v0.39
+# Clarity Engine | Clean handover and roles scope v0.40
+
+## Finish the form first | 10 November 2026, 4:55 PM
+
+D-SETUPPLAN-FORMFIRST-20261110 (Brad, chat question forms): the main form must be completed in full before any document (setup plan, training plan, workflow sequences, focus pages) is made; an unfinished form says so and lists open questions. Open: blank, "I don't know yet", "Leave for later", conflict. "Prefer not to answer" counts as answered. Brad's Summary review and at least one workflow are needed before documents, after the owner's part. The discovery report still works on an unfinished form. Four owner-unanswerable questions rewritten or moved into the setup plan's steps. The setup plan becomes recommended settings and steps only, with no unanswered questions; outputs plan line amended accordingly. Permits: building part 1 (form) then, after Brad's review, part 2 (builders) on `claude/form-platforms-chatgpt-20261030`. Waits: "What we found" tidy, card rechecks, backup and export provider research, other outputs, the button, client use. Source: `02_Discovery/Review/CE-SETUPPLAN-PURPOSE-20261110/CHANGE_PLAN.md`. Snapshot: `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_FIRST_PLAN_APPROVED.md`.
 
 ## Setup plan change plan approved | 10 November 2026, 2:45 PM
 

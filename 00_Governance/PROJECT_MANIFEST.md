@@ -1,5 +1,23 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Finish the form first: plan approved | 10 November 2026, 4:55 PM | CE-SETUPPLAN-PURPOSE-20261110, D-SETUPPLAN-FORMFIRST-20261110
+
+- Done: Brad set the rule that the main form must be complete before any document is made, and the form must list open questions; the fix belongs in the form, not the setup plan. Assessment and change plan written; Brad answered three definitions ("I don't know yet" stays open; Summary is his separate review; at least one workflow required) and approved the plan. "What we found" tidy left for later.
+- Findings: form finish screen says "Leaving a question blank is fine"; `pack.py` builds from any record (CE-DEMO-03: 12 of 33 required answered); approved outputs plan never defined "finished"; four questions an owner cannot answer; setup plan builder skips the permission check the report uses.
+- New: `02_Discovery/Review/CE-SETUPPLAN-PURPOSE-20261110/ASSESSMENT.md`, `CHANGE_PLAN.md` (Approved as a plan); checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_FIRST_PLAN_APPROVED.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-FORM_FIRST_PART1_BUILD.md`. Changed: `OUTPUTS_PLAN.md` on `claude/form-platforms-chatgpt-20261030` (two dated lines); `FIND_IT.md` (one line); scope summary v0.40.
+- Status: change plan Approved; setup plan step 1 contents stay Review. No code changed. Checks: read-only counts against the three samples; no tests run (nothing built).
+- Approval needed: none now. Brad reviews part 1 after it is built.
+- Next: finish the form first, part 1 build (completeness check, form screens, four question rewrites), Claude (Opus 5.5, high).
+
+## Setup plan purpose questioned by Brad | 10 November 2026, 3:55 PM | CE-SETUPPLAN-PURPOSE-20261110
+
+- Done: Brad's feedback on the CE-DEMO-03 sample recorded; cause traced in the code (`model.py` lines 67 to 69 are main form questions that `pack.py` replays in the plan, with blanks listed as "Still to find out"); prompt and checkpoint written. No code, card or sample changed.
+- Status: step 1 stays Review; Brad's feedback is not recorded as approval or rejection.
+- New: prompt `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_PURPOSE_REALIGN.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_PURPOSE_HANDOVER.md`.
+- Approval needed: none yet. Brad agrees the purpose and the sorted list after the assessment.
+- Next: setup plan purpose check and realignment, assessment first, Claude (Opus 5.5, high).
+- Saves: local only, not committed.
+
 ## Setup plan step 1 built; three samples ready for Brad | 10 November 2026, 3:35 PM | CE-SETUPPLAN-STEP1-20261110, D-SETUPPLAN-CHANGEPLAN-20261110
 
 - Done, Review, on `claude/form-platforms-chatgpt-20261030` (worktree `.claude/worktrees/chatgpt-business`), one commit per step, each pushed and read back: A c476f3eb main assessment form asks for every AI service with per-service plan, account and settings questions, work apps question, Claude Ultra, old records carried forward; B c08da06e three new "Check before setting up" topics under Protect first, "Your AI at a glance" and "Business rules this setup uses" pages, cards ChatGPT 1.4 and Claude 0.5; C 945bf043 one plan from several cards with service-named box ids and new refusals; D d35e6f35 review file.
