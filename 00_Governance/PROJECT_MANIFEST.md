@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Finish the form first: part 1 built; waiting on Brad | 10 November 2026, 5:55 PM | CE-FORMFIRST-PART1-20261110, D-SETUPPLAN-FORMFIRST-20261110
+
+- Done: one completeness rule in the form (`model.py`), sent by the server with the session, each save and shared-response updates; section open counts with links, a last page listing every open question ("Leaving a question blank is fine" removed; "I have finished" only when nothing is open); Brad's three states on the managed record; four questions rewritten (two retired, three replaced by new questions; old answers kept and shown to Brad beside the new question, nothing guessed; older links gain the new questions).
+- Changed (form branch `claude/form-platforms-chatgpt-20261030`): `model.py`, `server.py`, `collaboration.py`, `web/app.js`, `web/style.css`, `test_completeness.py` (new, 23 tests), `test_first_corrections.py` (one count, 147 to 154). New: `revisions/CE-FORMFIRST-20261110/REVIEW.md` and 16 screenshots with browser notes. `pack.py` unchanged. Main copy: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_FIRST_PART1_BUILT.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-FORM_FIRST_PART1_REVIEW.md`; `FIND_IT.md` (one line); CE-136 (one evidence line for CE-OPP-136-03). Scope summary unchanged (build within the approved plan).
+- Status: part 1 Review. Setup plan step 1 stays Review. Checks: 198 tests before, 221 after, same 9 local-file failures; Playwright Chromium screenshots at 375 px and 1000 px (no sideways scroll; open-question links focus the question); owner read-through of the last page (one wording change), not a trial. Not checked: shared response in a browser, Node browser scripts, real phone, screen reader, real owner.
+- Found, not changed: the "Which towns, regions or countries" hint mentions an "I don't know yet" choice owners do not have.
+- Approval needed: Brad reviews part 1; approval permits part 2 (setup plan refuses an unfinished form, shared permission check, "Still to find out" removed, samples rebuilt).
+- Next: finish the form first, part 1 review, Brad with Claude (Sonnet 5.5, medium).
+- Saves (CE-130): b9612955, fa3b5d87, e6be6efc, dd521ae6 on `claude/form-platforms-chatgpt-20261030`, pushed and matched to the remote. Shared records on `claude/website-rethink-20261104`, then one receipt commit. Not a complete backup.
+
 ## Finish the form first: plan approved | 10 November 2026, 4:55 PM | CE-SETUPPLAN-PURPOSE-20261110, D-SETUPPLAN-FORMFIRST-20261110
 
 - Done: Brad set the rule that the main form must be complete before any document is made, and the form must list open questions; the fix belongs in the form, not the setup plan. Assessment and change plan written; Brad answered three definitions ("I don't know yet" stays open; Summary is his separate review; at least one workflow required) and approved the plan. "What we found" tidy left for later.

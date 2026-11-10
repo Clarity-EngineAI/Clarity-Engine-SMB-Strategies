@@ -1,3 +1,18 @@
+# Finish the form first, part 1 review
+
+In plain words: part 1 is built. The form now uses one rule for "finished". Each section says how many questions are still open, with links to them. The owner's last page lists every open question, and "I have finished" only appears when nothing is open. Brad's screen shows whether the owner's part is open, waiting for his review, or ready to make documents. Four protection and platform questions are rewritten so an owner can answer them; old answers are kept and shown to Brad. Brad looks at the screenshots and says whether part 1 is right. The setup plan builder changes (part 2) wait for that.
+
+10 November 2026, 5:55 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_FIRST_PART1_BUILT.md`. Review file: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORMFIRST-20261110/REVIEW.md` on branch `claude/form-platforms-chatgpt-20261030` (worktree `.claude/worktrees/chatgpt-business`).
+
+Main: Finish the form first, part 1 review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-FORM_FIRST_PART1_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the session is Brad's review of screenshots and, at most, owner-facing wording changes in the form, then a rerun of the tests.
+
+Previous version of this block, kept below.
+
+
 # Finish the form first, part 1 build
 
 In plain words: Brad decided the main form must be fully answered before any document is made. If questions are open, the form says so and lists them. Once it is complete (and Brad has done his review and at least one piece of work is walked through), the setup plan, training plan and the rest are made from it. Brad approved the change plan. The next session builds the form part: the completeness check, the open-question lists on screen, and four questions rewritten so an owner can answer them. The setup plan builder changes come after Brad reviews that.
