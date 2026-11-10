@@ -21,4 +21,4 @@ Finish the form first, part 1 build, Claude. Recommended model: Claude Opus 5.5,
 
 ## Saves
 
-See the manifest entry for the commits and remote check.
+9799174b on `claude/website-rethink-20261104` and 0b82bab0 on `claude/form-platforms-chatgpt-20261030`, both pushed and matched to the remote, then one receipt commit.

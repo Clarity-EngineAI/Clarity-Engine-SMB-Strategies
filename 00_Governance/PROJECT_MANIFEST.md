@@ -8,6 +8,7 @@
 - Status: change plan Approved; setup plan step 1 contents stay Review. No code changed. Checks: read-only counts against the three samples; no tests run (nothing built).
 - Approval needed: none now. Brad reviews part 1 after it is built.
 - Next: finish the form first, part 1 build (completeness check, form screens, four question rewrites), Claude (Opus 5.5, high).
+- Saves (CE-130): 9799174b on `claude/website-rethink-20261104` (11 shared records, including the 3:55 PM purpose handover that was local only) and 0b82bab0 on `claude/form-platforms-chatgpt-20261030` (outputs plan), both pushed and matched to the remote. Then this receipt commit. Not a complete backup; other untracked files in the main copy are untouched.
 
 ## Setup plan purpose questioned by Brad | 10 November 2026, 3:55 PM | CE-SETUPPLAN-PURPOSE-20261110
 
