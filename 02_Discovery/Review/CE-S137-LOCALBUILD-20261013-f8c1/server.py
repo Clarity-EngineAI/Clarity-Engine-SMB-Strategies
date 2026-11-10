@@ -95,7 +95,9 @@ class App:
         return model.permitted(record)
     def visible_fields(self,a=None):
         terms=self.terms(a);proposed=terms.get('proposed',['notes','sharing'])
-        allowed=a['fields'] if a else [d['id'] for d in model.FIELDS if not d['id'].startswith('staff.')]
+        allowed=set(a['fields']) if a else {d['id'] for d in model.FIELDS if not d['id'].startswith('staff.')}
+        # A link made before a question was rewritten also asks the new question.
+        allowed|={r for d in model.FIELDS if d['id'] in allowed for r in d.get('replaced_by',[])}
         return [d for d in model.FIELDS if (d['id'] in allowed or d['id'] in ['consent.restrictions','consent.no_limits','consent.terms','consent.terms_version'] or d['id'].startswith('consent.') and d['id'].split('.')[1] in proposed) and (not d['id'].startswith('consent.') or d['id'] in ['consent.restrictions','consent.no_limits','consent.terms','consent.terms_version'] or d['id'].split('.')[1] in proposed)]
     def workflow_subset(self,master,ids):
         result=model.new_record();result['revision']=master['revision'];ids=set(ids)

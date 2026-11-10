@@ -137,6 +137,89 @@ class Completeness(unittest.TestCase):
         self.assertNotIn('business.other_area', model.permitted(model.validate(r))['answers'])
 
 
+RETIRED = ['platform.seen_date', 'protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup']
+OLD_ANSWERS = {'platform.seen_date': answer('30 October 2026'), 'protection.information': answer('Customer job sheets and invoices'),
+               'protection.backup_help': answer('Our IT person, Sam'), 'protection.signin_help': answer('', 'unknown'),
+               'protection.setup': answer('Check the backup covers the shared drive')}
+
+
+def descriptor(key):
+    return next(d for d in model.FIELDS if d['id'] == key)
+
+
+class QuestionRewrites(unittest.TestCase):
+    def test_two_questions_leave_the_form_and_three_are_replaced(self):
+        for key in RETIRED:
+            d = descriptor(key)
+            self.assertTrue(d['legacy_hidden'] and d['retired'], key)
+            self.assertFalse(model.shown(d, {}), key)
+        self.assertEqual({k: descriptor(k)['replaced_by'] for k in RETIRED},
+                         {'platform.seen_date': [], 'protection.setup': [], 'protection.information': ['protection.kinds', 'protection.kinds_other'],
+                          'protection.backup_help': ['protection.backup_by'], 'protection.signin_help': ['protection.signin_by']})
+
+    def test_the_tick_list_follows_the_ai_policy(self):
+        d = descriptor('protection.kinds')
+        self.assertEqual(d['type'], 'multi')
+        self.assertEqual(d['options'], ['Customer contact details', 'Passwords, login codes and security answers', 'Bank account, card and payment details',
+                                        'IRD, driver licence and passport numbers', 'Health information', 'Staff pay, performance or personal matters',
+                                        'Anything a customer or contract says is confidential', 'Something else', 'None of these', model.UNKNOWN])
+        for alone in ['None of these', model.UNKNOWN]:
+            r = model.new_record()
+            r['answers']['protection.kinds'] = answer([alone, 'Health information'])
+            with self.assertRaises(ValueError):
+                model.validate(r)
+        r = complete_record()
+        r['answers']['protection.kinds'] = answer(['Health information'])
+        r['answers'].pop('protection.kinds_other')
+        self.assertEqual(model.completeness(r)['stage'], 'ready')
+        r['answers']['protection.kinds'] = answer(['Health information', 'Something else'])
+        self.assertEqual(ids(model.completeness(r)['owner_open']), ['protection.kinds_other'])
+
+    def test_backups_and_signing_in_are_choices(self):
+        for key in ['protection.backup_by', 'protection.signin_by']:
+            d = descriptor(key)
+            self.assertEqual((d['type'], d['options']), ('select', ['Me (the owner)', 'Someone else in the business', 'An outside IT company',
+                                                                    'Nobody does this yet', model.UNKNOWN]))
+        r = complete_record()
+        r['answers']['protection.backup_by'] = answer('Nobody does this yet')
+        self.assertEqual(model.completeness(r)['stage'], 'ready')
+
+    def test_an_old_record_keeps_its_typed_answers_and_nothing_is_guessed(self):
+        r = complete_record()
+        for key in ['protection.kinds', 'protection.kinds_other', 'protection.backup_by', 'protection.signin_by']:
+            r['answers'].pop(key)
+        r['answers'].update(OLD_ANSWERS)
+        saved = model.validate(r)
+        for key, a in OLD_ANSWERS.items():
+            self.assertEqual(saved['answers'][key], a, key)
+        for key in ['protection.kinds', 'protection.backup_by', 'protection.signin_by']:
+            self.assertNotIn(key, saved['answers'])
+        self.assertEqual(ids(model.completeness(saved)['owner_open']), ['protection.kinds', 'protection.backup_by', 'protection.signin_by'])
+        self.assertEqual(model.validate(saved), saved)
+
+    def test_the_full_questionnaire_reuses_the_new_questions(self):
+        import server  # loads the full questionnaire
+        self.assertEqual(descriptor('CE-Q04-01')['reuse_of'], 'protection.kinds')
+        self.assertEqual(descriptor('CE-Q02-07')['reuse_of'], 'protection.signin_by')
+
+    def test_every_saved_sample_record_still_loads(self):
+        from pathlib import Path
+        import json
+        samples = sorted(Path(__file__).resolve().parent.glob('revisions/*/sample/*/record.json'))
+        self.assertTrue(samples)
+        for path in samples:
+            raw = json.loads(path.read_text(encoding='utf-8'))
+            saved = model.validate(raw)
+            for key in RETIRED:
+                if key in raw.get('answers', {}):
+                    self.assertEqual(saved['answers'][key], raw['answers'][key], f'{path.parent.name} {key}')
+
+    def test_the_setup_plan_still_reads_the_old_answers_safely_until_part_2(self):
+        import pack
+        self.assertEqual(pack.PROTECTION_FIELDS[:4], ['protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup'])
+        self.assertEqual(pack._label('platform.seen_date'), 'When was the plan last seen in the account?')
+
+
 class ServerSendsTheOpenList(unittest.TestCase):
     """The screen shows the server's list, so it can never count differently from the builders."""
     def setUp(self):
@@ -199,6 +282,23 @@ class ServerSendsTheOpenList(unittest.TestCase):
         code, saved, _ = owner.save(rec)
         self.assertEqual((saved['completeness']['stage'], saved['completeness']['owner_open']), ('review', []))
         self.assertNotIn('Kitchen joinery', repr(saved['completeness']))
+
+    def test_a_link_made_before_the_rewrite_asks_the_new_questions_and_keeps_old_answers(self):
+        code, data, _ = self.admin.request('/api/assign', {'name': 'Owner', 'role': 'owner', 'fields': ['protection.information', 'protection.backup_help'],
+                                                           'shared_fields': [], 'sharing': 'Yes', 'terms': self.TERMS})
+        self.assertEqual(code, 200, data)
+        owner = self.Client(self.base, data['url'].split('key=')[1])
+        session = owner.request('/api/session')[1]
+        self.assertEqual([f['id'] for f in session['fields'] if not f['id'].startswith('consent.')],
+                         ['protection.information', 'protection.backup_help', 'protection.kinds', 'protection.kinds_other', 'protection.backup_by'])
+        self.assertEqual(ids(session['completeness']['owner_open']), ['protection.kinds', 'protection.backup_by'])
+        rec = session['record']
+        rec['answers'].update(self.agreed(session))
+        rec['answers'].update({'protection.information': answer('Job sheets'), 'protection.backup_by': answer('An outside IT company')})
+        code, saved, _ = owner.save(rec)
+        self.assertEqual(code, 200, saved)
+        self.assertEqual(saved['record']['answers']['protection.information'], answer('Job sheets'))
+        self.assertEqual(ids(saved['completeness']['owner_open']), ['protection.kinds'])
 
 
 if __name__ == '__main__':

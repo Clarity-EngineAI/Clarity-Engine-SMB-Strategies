@@ -56,7 +56,7 @@ class FirstCorrections(unittest.TestCase):
                 else:
                     self.assertEqual(code,400,response);self.assertNotIn('Retained source',response['error']);self.assertEqual(self.http.app.store.db.execute('SELECT count(*) FROM assignments').fetchone()[0],before)
                 self.assertEqual(self.admin.record()['answers'][f['id']],r['answers'][f['id']]);count+=1
-        self.assertEqual(count,147) # 84 before the four platform follow-ups (CE-FORM-PLATFORMS-CHATGPT), 112 before the per-service questions (CE-SETUPPLAN-STEP1)
+        self.assertEqual(count,154) # 84 before the four platform follow-ups (CE-FORM-PLATFORMS-CHATGPT), 112 before the per-service questions (CE-SETUPPLAN-STEP1), 147 before protection.kinds_other (CE-FORMFIRST-PART1)
         r=self.admin.record();r['answers']['business.areas']=h.answer(['The whole business']);r['answers']['work.people']=h.answer('General training');self.assertEqual(self.admin.save(r)[0],200)
         _,staff,_=self.assign('staff',shared=['work.people']);self.assertEqual(staff.record()['context']['work.people'],h.answer('General training'))
 

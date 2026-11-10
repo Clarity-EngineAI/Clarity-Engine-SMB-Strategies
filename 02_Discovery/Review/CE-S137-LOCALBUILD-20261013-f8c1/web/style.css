@@ -242,6 +242,7 @@ a{color:var(--focus)}
 /* Finish the form first (CE-FORMFIRST-PART1, 10 November 2026): what is still open, per section, at the finish and for Brad. */
 .open-status{max-width:800px;margin:0 0 24px;padding:14px 18px;background:var(--mist);border-left:4px solid var(--ink);overflow-wrap:anywhere}
 .open-status .open-count{font-weight:600;margin:0 0 .4rem}.open-status .small{margin:.5rem 0 0}
-.open-list{padding-left:1.3rem;margin:.5rem 0}.open-list li{margin:0}.open-list a{display:inline-block;padding:10px 0;min-height:44px}
+.open-list{padding-left:1.3rem;margin:.5rem 0}.open-list li{margin:0 0 .5rem}.open-list a{display:block;width:fit-content;padding:10px 0 2px}.open-list .open-reason{display:block}
 .finish-panel .open-list{margin:.75rem 0 1.25rem}
-.progress-status details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.earlier-answer,.retired-answers{max-width:800px;margin:12px 0;padding:12px 16px;background:var(--mist);overflow-wrap:anywhere}.earlier-answer p,.retired-answers p{margin:0 0 .4rem}.retired-answers .earlier-answer{padding:8px 0;margin:0;border-top:1px solid var(--line)}
+.progress-status details>summary{cursor:pointer;padding:11px 0;font-weight:600}

@@ -69,6 +69,17 @@ field('protection.information','protection','What information needs protecting?'
 field('protection.backup_help','protection','Who checks your backups or can help confirm how files would be recovered?','A role or support company is enough.')
 field('protection.signin_help','protection','Who can help with signing in?','Keep this separate from backup and recovery help. Do not enter credentials.')
 field('protection.setup','protection','What setup checks are still needed?','For example: confirm access, file keeping periods, backup scope or recovery. An interview answer does not prove a check worked.')
+# Rewritten 10 November 2026 (D-SETUPPLAN-FORMFIRST-20261110) so an owner can answer them. Old answers stay in the record and are shown to Brad; nothing is copied from them.
+# Checking the plan in the account and working out setup checks move to the setup plan. The tick list follows the AI policy's "Never put these into AI" list.
+NEVER_IN_AI=['Customer contact details','Passwords, login codes and security answers','Bank account, card and payment details','IRD, driver licence and passport numbers','Health information','Staff pay, performance or personal matters','Anything a customer or contract says is confidential','Something else']
+LOOKS_AFTER=['Me (the owner)','Someone else in the business','An outside IT company','Nobody does this yet',UNKNOWN]
+field('protection.kinds','protection','Which of these kinds of information does the business keep?','Tick every kind the business keeps, on a computer or on paper. Tick the kind only. Never type the information itself.',type='multi',options=[*NEVER_IN_AI,'None of these',UNKNOWN],alone=['None of these'])
+field('protection.kinds_other','protection','What else needs keeping private?','Name the kind of information, not the information itself.',when={'id':'protection.kinds','values':['Something else']})
+field('protection.backup_by','protection',"Who looks after backups of the business's files?",'A backup is a second copy of your files, kept somewhere safe in case something goes wrong. Nobody does this yet is a fine answer.',type='select',options=LOOKS_AFTER)
+field('protection.signin_by','protection','Who helps when someone cannot sign in?','For example, after a forgotten password or a lost phone. Never type passwords here.',type='select',options=LOOKS_AFTER)
+for d in FIELDS:
+    replaced={'protection.information':['protection.kinds','protection.kinds_other'],'protection.backup_help':['protection.backup_by'],'protection.signin_help':['protection.signin_by'],'platform.seen_date':[],'protection.setup':[]}.get(d['id'])
+    if replaced is not None: d.update(legacy_hidden=True,retired=True,replaced_by=replaced)
 field('work.ordinary','work','Follow one ordinary piece of work. What happens?','Start to finish, using general labels rather than customer names. Add or reopen its workflow below.')
 field('work.sales','work','How do you record and follow up a new enquiry?',when={'id':'business.areas','values':['Sales and customer relationships']})
 field('work.sales_gaps','work','Where do enquiries or follow-ups get missed, delayed or repeated?',when={'id':'business.areas','values':['Sales and customer relationships']})
@@ -92,7 +103,7 @@ def add_full_questions(path):
         for q in s['questions']:
             if q['id'] in [f['id'] for f in FIELDS]: continue
             field(q['id'],'followup',q['title'],q.get('hint',''),followup=True)
-            exact_reuse={'CE-Q01-01':'business.work','CE-Q01-06':'ai.personal','CE-Q01-07':'ai.tried','CE-Q01-11':'ai.help','CE-Q02-07':'protection.signin_help','CE-Q03-01':'tools.overview','CE-Q04-01':'protection.information','CE-Q10-01':'frustrations.work'}
+            exact_reuse={'CE-Q01-01':'business.work','CE-Q01-06':'ai.personal','CE-Q01-07':'ai.tried','CE-Q01-11':'ai.help','CE-Q02-07':'protection.signin_by','CE-Q03-01':'tools.overview','CE-Q04-01':'protection.kinds','CE-Q10-01':'frustrations.work'}
             if q['id'] in exact_reuse:FIELDS[-1]['reuse_of']=exact_reuse[q['id']]
             if q['id']=='CE-Q01-03':
                 FIELDS[-1].update(label='Do the work arrangement and location answers need more detail?',hint='Reopen Your business to change the work arrangements or types of locations. Do not give home addresses.')
