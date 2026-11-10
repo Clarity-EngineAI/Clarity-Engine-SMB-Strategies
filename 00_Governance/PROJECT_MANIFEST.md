@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Setup plan change plan approved | 10 November 2026, 2:45 PM | CE-SETUPPLAN-CHANGEPLAN-20261110, D-SETUPPLAN-CHANGEPLAN-20261110
+
+- Done: change plan `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/CHANGE_PLAN.md` for step 1 (record and links): one page for Brad, then build detail (files, functions, new card keys `connected_apps`, `folders`, `permission_mode` and `record`, form fields `platform.services`, per-service account and settings fields, `platform.work_apps`, old-record carry-over, several-card join, tests). Pages stay at seven for one service: "Your AI at a glance" replaces Account profile; "Business rules this setup uses" replaces Account instructions and keeps its content.
+- Brad (chat question form, 2:38 PM), D-SETUPPLAN-CHANGEPLAN-20261110: tick-all form change; new topics printed "Check before setting up" with record boxes, each first asking whether there is one yet (Brad: may be no folder or no folder with the right content); Claude Ultra added as "Check before setting up"; Claude card recheck first, then ChatGPT, after step 1 and before step 2; "Approve with my answers above", assuming the work begins with the main assessment form. Build order changed so the form is step A.
+- Status: change plan Approved as a plan. Setup plan contents still not approved; look and layout Approved (D-DOCHEADER-20261110).
+- Checks: every change traces to one of Brad's five coverage answers; every new topic "Not checked" until researched; 32 builder tests named must-still-pass, two counted expectations changing with reasons; full suite baseline on the builder worktree 151 Python tests, 144 pass, 7 fail from local-only files a worktree lacks (PDF add-ons, logo file, blank database), no new failure allowed. Em dashes 0. Read-through as a non-technical owner, not a trial.
+- Changed: scope summary v0.39, `FIND_IT.md` (one line). New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_CHANGE_PLAN_APPROVED.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_STEP1_BUILD.md`. Builder branch untouched.
+- Waiting: card research beyond "Check before setting up", step 2, writing voice and design rules methods, client use, training plan, button.
+- Next: setup plan step 1 build on the builder branch, Claude.
+
 ## Setup plan coverage assessed; Brad agreed the recommendation | 10 November 2026, 2:10 PM | CE-SETUPPLAN-COVERAGE-20261110, D-SETUPPLAN-COVERAGE-20261110
 
 - Done: assessment `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/ASSESSMENT.md` with evidence `BACKGROUND.md` (local sources and provider pages read on the day, with dates). Coverage table for eight AI products and surfaces against nine setup areas; business documents table; recommendation; five questions.

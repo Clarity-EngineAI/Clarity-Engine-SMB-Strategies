@@ -1,4 +1,8 @@
-# Clarity Engine | Clean handover and roles scope v0.38
+# Clarity Engine | Clean handover and roles scope v0.39
+
+## Setup plan change plan approved | 10 November 2026, 2:45 PM
+
+D-SETUPPLAN-CHANGEPLAN-20261110 (Brad, chat question form, all four recommended options, then "Approve with my answers above"): the main assessment form asks for every AI service used (tick all), then plan, whose account and who can change settings for each, plus one question on apps that work on the computer or write code; connected apps, folders the AI can open and how much it may do without asking print as "Check before setting up" with record boxes, each starting with whether there is one yet (Brad: the workflow may be new, so there may be no folder or no folder with the right content; nothing is made on the day, making and filling the folder is step 2 guided by the AI policy); Claude Ultra added with every topic "Check before setting up"; Claude card rechecked first, then ChatGPT, after step 1 and before step 2. Build order: the form first, then new topics, then joining several cards, then checks. Permits: building step 1 on `claude/form-platforms-chatgpt-20261030` in its own session. Waits: card research beyond "Check before setting up", step 2, writing voice and design rules methods, client use, training plan, button. Source: `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/CHANGE_PLAN.md`. Snapshot: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_CHANGE_PLAN_APPROVED.md`. Next gate: Brad reviews the step 1 build.
 
 ## Setup plan coverage agreed | 10 November 2026, 2:10 PM
 

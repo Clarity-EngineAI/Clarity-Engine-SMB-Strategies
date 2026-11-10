@@ -1,3 +1,18 @@
+# Setup plan step 1 build
+
+In plain words: Brad approved the change plan. The next session builds it, starting with the main assessment form: it will ask for every AI service the business uses. Then the setup plan gets its "at a glance" first page, three new protection topics (each first asks whether there is one yet, since a business new to this may have no folder), the "Business rules this setup uses" page, and one plan for a business using both ChatGPT and Claude. Claude Ultra is added as "check before setting up". Brad then reviews three samples.
+
+10 November 2026, 2:45 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_CHANGE_PLAN_APPROVED.md`. Change plan: `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/CHANGE_PLAN.md`.
+
+Main: Setup plan step 1 build: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_STEP1_BUILD.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: the build changes the main assessment form, both platform cards and the setup plan builder together, with old-record carry-over and safety refusals that must stay exact.
+
+Previous version of this block, kept below.
+
+
 # Setup plan change plan
 
 In plain words: Brad agreed what the setup plan must cover. One plan per business for every AI service it uses. A new first page shows all its AI at a glance. Three new protection topics cover connected apps, trusted folders and how much the AI may do without asking. A "Business rules" page names the AI policy, writing voice and design style rules. Coding tools are recorded only. The next session writes the plan for those changes (what changes in the form, cards and builder, and in what order). Nothing is built until Brad approves that plan.
