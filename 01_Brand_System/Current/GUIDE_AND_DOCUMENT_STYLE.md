@@ -8,6 +8,8 @@ Locked 7 November 2026, 12:50 PM (D-DOCSTYLE-MASTER-20261107). Brad, in chat: th
 
 Updated 10 November 2026, 1:05 PM: "Document header" added with Brad's approval (D-DOCHEADER-20261110); reference build moved to the current setup plan sample.
 
+Updated 10 November 2026, 7:15 PM: no teal in forms and documents (D-NOTEAL-DOCS-20261110). Brad, in chat: "I hate the teal tbh", then "approved" to taking it out of links everywhere in forms and documents. Links and focus outlines are Tidal ink with a plain underline. The website is not changed by this.
+
 Benchmark build: [Ridgeline Builders AI policy](../../09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/example/AI_POLICY_EXAMPLE_BUILDER_v0.1_Review.html). When this page and a new build disagree, match the benchmark.
 
 ## Where it applies
@@ -29,11 +31,11 @@ The colour record [values.md](COLOUR_IDENTITY/DIRECTION_A/values.md) says no pal
 | Mint | #c5e5cb | Labels for steps to do; step number tiles; a chosen answer |
 | Yellow | #ffd64e | Labels for things worth knowing; the line under a topic heading |
 | Pale grey | #ebe9ef | Labels for who must agree and for gaps |
-| Tidal ink | #051C1F | All text, tick boxes, focus outline |
+| Tidal ink | #051C1F | All text, links (plain underline), tick boxes, focus outline |
 | White | #FFFFFF | The page and the inside of every box |
 | Rule | #D0D9DD | Box borders and dividers |
 | Kōwhai | #FCBB20 | Buttons only, one main button a view |
-| Tide | #005860 | Links |
+| Tide | #005860 | Not used in forms or documents (D-NOTEAL-DOCS-20261110) |
 | Deep red, Leaf | #8D1B19, #276438 | Problem, and Done, as in the colour record |
 
 Rules:
@@ -81,6 +83,6 @@ PP Frama for headings and PP Neue Montreal for text, as in [the font decision](F
 
 ## Applying it
 
-Nothing is restyled yet except the setup plan builder. Existing documents keep their look until each is moved, one task each, and listed in [the consumers list](CONSUMERS.md). Until then, build every new guide, checklist and document to this page.
+Restyled so far: the setup plan builder, and the discovery form (10 November 2026, on branch `claude/form-platforms-chatgpt-20261030`: lilac record band, mint for the current section and chosen answers, pale grey for questions still open, yellow for a must-know note, one gold main button). Existing documents keep their look until each is moved, one task each, and listed in [the consumers list](CONSUMERS.md). Until then, build every new guide, checklist and document to this page.
 
 Not checked: contrast ratios for dark text on each fill, and the layout at phone width. Check both on the first website mockup.

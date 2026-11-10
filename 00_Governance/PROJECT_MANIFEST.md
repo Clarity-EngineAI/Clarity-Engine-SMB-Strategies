@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Form moved to the document style, no teal | 10 November 2026, 7:20 PM | CE-FORMSTYLE-NOTEAL-20261110, D-NOTEAL-DOCS-20261110
+
+- Done: form fonts restored in the worktree (font files were missing); 6 November colour change merged into the form branch; part 1 boxes made quiet; form restyled to the guide and document style (lilac record band, mint current section and chosen answers, pale grey still open, yellow must-know, one gold main button); teal removed from links in the form, setup plan builder and style guide; three setup plan samples rebuilt (link colour only).
+- Decision: D-NOTEAL-DOCS-20261110, Brad in chat ("I hate the teal tbh", then "approved"). Website unchanged.
+- Changed (form branch `claude/form-platforms-chatgpt-20261030`): `web/style.css`, `web/app.js`, `pack.py`, three sample plans, part 1 `REVIEW.md`. Main copy: `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_RESTYLE_NO_TEAL.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-FORM_PART1_REVIEW_RESTYLED.md`.
+- Status: form look Approved; part 1 wording and logic still Review; part 1 screenshots out of date. Checks: 55 of 55 setup plan and form tests; browser check at laptop width. Not checked: phone width, Node browser test, contrast on each fill.
+- Approval needed: Brad reviews part 1 once the screenshots are retaken.
+- Next: retake part 1 screenshots, then part 1 review with Brad, Claude (Sonnet 5.5, medium).
+
 ## Finish the form first: part 1 built; waiting on Brad | 10 November 2026, 5:55 PM | CE-FORMFIRST-PART1-20261110, D-SETUPPLAN-FORMFIRST-20261110
 
 - Done: one completeness rule in the form (`model.py`), sent by the server with the session, each save and shared-response updates; section open counts with links, a last page listing every open question ("Leaving a question blank is fine" removed; "I have finished" only when nothing is open); Brad's three states on the managed record; four questions rewritten (two retired, three replaced by new questions; old answers kept and shown to Brad beside the new question, nothing guessed; older links gain the new questions).

@@ -1,3 +1,18 @@
+# Finish the form first, part 1 review in the new look
+
+In plain words: the form now looks like the documents. Coloured areas show where you are and what is still open, there is one gold main button, and there is no teal anywhere in forms or documents (Brad approved, 10 November 2026). Part 1's screenshots were taken before this and must be retaken. Then Brad reviews part 1 as planned below.
+
+10 November 2026, 7:20 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-FORM_RESTYLE_NO_TEAL.md`.
+
+Main: Finish the form first, part 1 review in the new look: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-FORM_PART1_REVIEW_RESTYLED.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the work is retaking screenshots with an existing method and walking Brad through a review, with at most small wording fixes.
+
+Previous version of this block, kept below.
+
+
 # Finish the form first, part 1 review
 
 In plain words: part 1 is built. The form now uses one rule for "finished". Each section says how many questions are still open, with links to them. The owner's last page lists every open question, and "I have finished" only appears when nothing is open. Brad's screen shows whether the owner's part is open, waiting for his review, or ready to make documents. Four protection and platform questions are rewritten so an owner can answer them; old answers are kept and shown to Brad. Brad looks at the screenshots and says whether part 1 is right. The setup plan builder changes (part 2) wait for that.
