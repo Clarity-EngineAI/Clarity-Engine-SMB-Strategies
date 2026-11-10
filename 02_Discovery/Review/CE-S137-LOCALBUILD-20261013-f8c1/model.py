@@ -380,11 +380,42 @@ def permitted(record):
             out['answers'].setdefault(d['id'],dict(state='unanswered',value=[] if d['type']=='multi' else ''))
     # Inactive follow-ups remain in history, never used in derived outputs.
     for d in FIELDS:
-        if d.get('legacy_hidden'):
-            out['answers'].pop(d['id'],None);continue
-        when=d.get('when')
-        if when:
-            a=out['answers'].get(when['id'],{});v=a.get('value');values=v if isinstance(v,list) else [v]
-            if when['id']=='business.areas' and 'The whole business' in values: values=AREAS
-            if a.get('state')!='answered' or not set(values)&set(when['values']):out['answers'].pop(d['id'],None)
+        if not shown(d,out['answers']):out['answers'].pop(d['id'],None)
     return out
+
+def shown(d,answers):
+    """Whether the form shows this question. A retired question never shows; one that follows a choice shows only while that choice is made."""
+    if d.get('legacy_hidden'): return False
+    when=d.get('when')
+    if not when: return True
+    a=answers.get(when['id'],{});v=a.get('value');values=v if isinstance(v,list) else [v]
+    if when['id']=='business.areas' and 'The whole business' in values: values=[x for x in AREAS if x!='Something else']
+    return a.get('state')=='answered' and bool(set(values)&set(when['values']))
+
+# Brad, 10 November 2026 (D-SETUPPLAN-FORMFIRST-20261110): documents are made only from a complete form.
+OPEN_REASONS={'unanswered':'Not answered yet','unknown':UNKNOWN,'deferred':'Leave for later','conflict':'Conflicting answers'}
+
+def open_reason(a):
+    """Why an answer is still open, or None. Prefer not to answer is an answer: the owner may say no."""
+    a=a if isinstance(a,dict) else {}
+    state=a.get('state','unanswered');value=a.get('value')
+    if state=='declined': return None
+    if state in ('unknown','deferred','conflict'): return OPEN_REASONS[state]
+    if value in (UNKNOWN,[UNKNOWN]): return OPEN_REASONS['unknown']
+    return None if state=='answered' and meaningful(value) else OPEN_REASONS['unanswered']
+
+def completeness(record,fields=None):
+    """The one completeness rule for the form, Brad's screen and every document builder.
+    Counts main questions only, and only while they show. fields limits it to an assigned view's questions.
+    stage is owner (questions still open), review (waiting for Brad: the Summary questions and one workflow) or ready (documents may be made)."""
+    allowed=set(fields) if fields is not None else None
+    answers=record.get('answers') or {}
+    lookup={**(record.get('context') or {}),**answers}
+    owner,review=[],[]
+    for d in FIELDS:
+        if d.get('followup') or d['id'].startswith(('staff.','consent.')) or allowed is not None and d['id'] not in allowed or not shown(d,lookup): continue
+        reason=open_reason(answers.get(d['id']))
+        if reason:(review if d['section']=='summary' else owner).append(dict(id=d['id'],label=d['label'],section=d['section'],reason=reason))
+    if not any(meaningful(w.get('name')) and any(meaningful(t.get('name')) for t in w.get('tasks') or []) for w in record.get('workflows') or []):
+        review.append(dict(id='workflow',label='Walk through at least one piece of work: a workflow with a name and at least one task',section='work',reason='Not done yet'))
+    return dict(stage='owner' if owner else 'review' if review else 'ready',owner_open=owner,review_open=review)
