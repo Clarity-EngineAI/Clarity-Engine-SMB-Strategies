@@ -12,14 +12,14 @@ CE-FORMFIRST-PART1-20261110. 10 November 2026, 5:55 PM NZDT. Status: Review. Bui
 
 ## Look at
 
-10 November 2026, 7:20 PM: the screenshots below are out of date. They were taken without the brand fonts and before the form was moved to the guide and document style with no teal (D-NOTEAL-DOCS-20261110). Retake them before Brad reviews part 1. The wording and logic they show have not changed.
+10 November 2026, 7:40 PM: all screenshots below were retaken in the new look (brand fonts loaded, no teal, coloured areas as in the guide and document style, D-NOTEAL-DOCS-20261110). The wording and logic are unchanged.
 
 All screenshots are of a made-up business, Moa Joinery, at a 1000 px wide screen and a 375 px phone.
 
 1. What the owner sees at the top of a section: [1000 px](screenshots/01-owner-section-status-1000.png), [phone](screenshots/01-owner-section-status-375.png).
 2. The owner's last page with questions still open: [1000 px](screenshots/02-owner-finish-list-1000.png), [phone](screenshots/02-owner-finish-list-375.png). After "Save and come back later": [1000 px](screenshots/03-owner-saved-1000.png), [phone](screenshots/03-owner-saved-375.png).
 3. Your three states: [owner's part open](screenshots/04-brad-owner-1000.png), [waiting for your review](screenshots/05-brad-review-1000.png), [ready to make documents](screenshots/06-brad-ready-1000.png). Phone versions end in `-375.png`.
-4. The new protection questions with old answers beside them: [1000 px](screenshots/07-brad-earlier-answers-1000.png), and the old answer to a removed question: [1000 px](screenshots/08-brad-retired-answers-1000.png).
+4. The new protection questions with old answers beside them, and at the bottom the old answer to a removed question: [1000 px](screenshots/07-brad-earlier-answers-1000.png), [phone](screenshots/07-brad-earlier-answers-375.png).
 
 Look for:
 - Wording on the owner's last page that would worry an owner or make them think they have done something wrong.
