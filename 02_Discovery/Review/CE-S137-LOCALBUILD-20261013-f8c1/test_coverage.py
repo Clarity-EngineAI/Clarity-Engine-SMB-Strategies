@@ -187,11 +187,83 @@ class CoverageTests(unittest.TestCase):
         block = doc.split('<h3>Folders the AI can open</h3>')[1].split('</section>')[0]
         self.assertIn('name="folders-0" value="yes" data-f="folders-0"', block)
 
-    def test_12_two_carded_services_are_refused_until_the_builder_joins_them(self):
-        d = self.client('CE-TWO-01', services_record('Moa Joinery', ['ChatGPT (OpenAI)', 'Claude (Anthropic)'],
-                                                     {'ChatGPT (OpenAI)': 'Plus', 'Claude (Anthropic)': 'Pro'}))
-        with self.assertRaisesRegex(pack.PackRefused, 'more than one AI service'):
-            pack.build(d, CHATGPT, TODAY)
+    def two(self, plans=None, accounts=None, controls=None):
+        plans = plans or {'ChatGPT (OpenAI)': 'Business', 'Claude (Anthropic)': 'Pro'}
+        return services_record('Moa Joinery', list(plans), plans, accounts, controls)
+
+    def test_5_two_services_make_one_file_with_unlinked_boxes(self):
+        rec = self.two(controls={'ChatGPT (OpenAI)': 'The owner', 'Claude (Anthropic)': 'An outside IT helper'})
+        d = self.client('CE-TWO-01', rec)
+        path, _ = pack.build(d, None, TODAY)
+        self.assertEqual(path.name, 'CE-TWO-01_chatgpt-1.4_claude-0.5_setup-plan.html')
+        self.assertEqual(len(list((d / pack.OUT).iterdir())), 1)
+        doc = path.read_text(encoding='utf-8')
+        self.assertEqual(pack.build(self.client('CE-TWO-02', rec), [CLAUDE, CHATGPT], TODAY)[0].read_text(encoding='utf-8').replace('CE-TWO-02', 'CE-TWO-01'), doc)
+        html = doc.split('<script>')[0]
+        steps = html.split('<h2>Setup steps for the facilitator</h2>')[1:]
+        self.assertEqual(len(steps), 2)
+        self.assertIn('These steps are for ChatGPT (OpenAI), on the Business plan.', steps[0])
+        self.assertIn('These steps are for Claude (Anthropic), on the Pro plan.', steps[1])
+        self.assertNotIn('Claude', steps[0].split('<section class="page">')[0])
+        self.assertIn('<p class="label agree">Who must agree</p><p>The owner.</p>', steps[0])
+        self.assertNotIn('<p>The owner.</p>', steps[1].split('<section class="page">')[0])
+        ids = re.findall(r'data-f="([^"]+)"', html)
+        self.assertTrue(ids)
+        self.assertTrue(all(i.startswith(('chatgpt-', 'claude-', 'rules-')) for i in ids), ids)
+        self.assertIn('chatgpt-memory-0', ids)
+        self.assertIn('claude-memory-0', ids)
+        radios = {}
+        for name, fid in re.findall(r'<input type="radio" name="([^"]+)" value="[^"]*" data-f="([^"]+)"', html):
+            radios.setdefault(fid, set()).add(name)
+        self.assertTrue(radios)
+        self.assertTrue(all(len(names) == 1 for names in radios.values()))
+        self.assertEqual(len({n for names in radios.values() for n in names}), len(radios))
+        boxes = re.findall(r'<(?:textarea|input type="text")[^>]*data-f="([^"]+)"', html)
+        self.assertEqual(len(boxes), len(set(boxes)))
+        found = html.split('<h2>What we found</h2>')[1].split('<section class="page">')[0]
+        for fid in set(ids):
+            self.assertEqual(found.count(f'data-for="{fid}"'), 1, fid)
+        self.assertLess(found.index('<p class="group">ChatGPT (OpenAI)</p>'), found.index('<p class="group">Claude (Anthropic)</p>'))
+        rules = html.split('<h2>Business rules this setup uses</h2>')[1].split('<section class="page">')[0]
+        self.assertIn('<li>ChatGPT Business</li><li>Claude Pro</li>', rules)
+        self.assertEqual(re.findall(r'>Fit check, (\w+)<', rules), ['ChatGPT', 'Claude'])
+        for page in ['Your setup in short', 'Change record']:
+            part = html.split(f'<h2>{page}</h2>')[1].split('<section class="page">')[0]
+            self.assertLess(part.index('ChatGPT (OpenAI)'), part.index('Claude (Anthropic)'), page)
+        for stamp in re.findall(r'<p class="stamp">(.*?)</p>', html):
+            self.assertIn('chatgpt', stamp.lower())
+            self.assertIn('claude', stamp.lower())
+
+    def test_6_two_service_refusals_save_nothing(self):
+        cases = [(self.two(), CHATGPT, 'The record also uses Claude, but its card was not given'),
+                 (services_record('Moa Joinery', ['ChatGPT (OpenAI)'], {'ChatGPT (OpenAI)': 'Plus'}), [CHATGPT, CLAUDE], 'but the card is for Claude'),
+                 (self.two({'ChatGPT (OpenAI)': 'Plus', 'Claude (Anthropic)': model.UNKNOWN}), None, 'is not on the Claude'),
+                 (self.two(), [CHATGPT, CHATGPT], 'given twice')]
+        for n, (rec, cards, message) in enumerate(cases, 1):
+            d = self.client(f'CE-REFUSE-{n:02d}', rec)
+            with self.assertRaisesRegex(pack.PackRefused, message):
+                pack.build(d, cards, TODAY)
+            self.assertFalse((d / pack.OUT).exists(), message)
+
+    def test_7_a_service_without_a_card_gets_one_line_and_no_steps(self):
+        rec = services_record('Moa Joinery', ['ChatGPT (OpenAI)', 'Gemini (Google)'], {'ChatGPT (OpenAI)': 'Plus', 'Gemini (Google)': 'Gemini Pro'})
+        path, _ = pack.build(self.client('CE-GEMINI-01', rec), None, TODAY)
+        self.assertEqual(path.name, 'CE-GEMINI-01_chatgpt-1.4_setup-plan.html')
+        doc = path.read_text(encoding='utf-8')
+        self.assertIn('<th>Gemini (Google)</th><td>No Clarity Engine card yet. Nothing in this plan sets it up.</td>', self.glance(doc))
+        self.assertEqual(doc.count('Gemini (Google)'), 1)
+        self.assertEqual(doc.count('<h2>Setup steps for the facilitator</h2>'), 1)
+        self.assertNotIn('Gemini', doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0])
+        self.assertIn('<li>ChatGPT Plus</li><li>Gemini</li>', doc)
+        d = self.client('CE-GEMINI-02', services_record('Moa Joinery', ['Gemini (Google)'], {'Gemini (Google)': 'Gemini Pro'}))
+        with self.assertRaisesRegex(pack.PackRefused, 'no platform card for Gemini'):
+            pack.build(d, None, TODAY)
+        self.assertFalse((d / pack.OUT).exists())
+
+    def test_10_another_clients_name_in_a_two_service_plan_is_refused(self):
+        d = self.client('CE-OTHER-01', self.two())
+        with self.assertRaisesRegex(pack.PackRefused, 'Another client'):
+            pack.build(d, None, TODAY, other_clients=['Moa Joinery'])
         self.assertFalse((d / pack.OUT).exists())
 
 

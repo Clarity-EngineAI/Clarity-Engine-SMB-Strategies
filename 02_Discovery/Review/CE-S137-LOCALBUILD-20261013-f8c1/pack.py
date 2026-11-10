@@ -1,5 +1,5 @@
 """Setup plan builder, output 1 of the outputs plan (CE-FORM-SETUPPLAN, D-OUTPUTSPLAN-20261103). Replaces the CE-FORM-PLATFORMS-CHATGPT pack.
-Joins one client record with the one platform card that matches its profile, and lists the setup items in a fixed safe order: protection first, apps last.
+Joins one client record with the platform card for each AI service it uses (CE-SETUPPLAN-STEP1), and lists the setup items in a fixed safe order: protection first, apps last.
 No model calls, no network, no account changes. A feature marked Not on this plan or Not checked never prints as steps."""
 import datetime
 import html
@@ -111,21 +111,22 @@ def _label(key):
 
 
 def profile(record):
-    services = [s for s in _value(record, 'platform.services') or [] if s not in ('None yet', model.UNKNOWN)]
-    carded = [s for s in services if s in PLAN_FIELDS]
-    if len(carded) > 1:
-        raise PackRefused('This record uses more than one AI service. The builder cannot join them yet. Nothing was built.')
-    provider = (carded or services or [None])[0]
-    plan_field = PLAN_FIELDS.get(provider, 'platform.plan_other')
-    k = model.SERVICE_KEYS.get(provider)
-    fields = dict(account_type=f'platform.account_{k}' if k else None, devices='platform.devices',
-                  settings_control=f'platform.control_{k}' if k else None, seen_date='platform.seen_date')
-    out = dict(provider=provider, plan=_value(record, plan_field), plan_field=plan_field)
-    for name, key in fields.items():
-        out[name] = _value(record, key) if key else None
-    out['gaps'] = [_label(key) for key in ['platform.services', plan_field, *filter(None, fields.values())] if _value(record, key) is None]
-    out['work_apps'] = _value(record, 'platform.work_apps')
-    return out
+    """Business-level answers, and one entry in services for each AI service ticked in the form."""
+    services, keys = [], ['platform.services']
+    for provider in [s for s in _value(record, 'platform.services') or [] if s not in ('None yet', model.UNKNOWN)]:
+        k = model.SERVICE_KEYS.get(provider)
+        fields = dict(plan=PLAN_FIELDS.get(provider, 'platform.plan_other'),
+                      account_type=f'platform.account_{k}' if k else None, settings_control=f'platform.control_{k}' if k else None)
+        services.append(dict(provider=provider, plan_field=fields['plan'], **{n: _value(record, f) if f else None for n, f in fields.items()}))
+        keys += filter(None, fields.values())
+    keys += ['platform.devices', 'platform.seen_date']
+    return dict(services=services, devices=_value(record, 'platform.devices'), seen_date=_value(record, 'platform.seen_date'),
+                work_apps=_value(record, 'platform.work_apps'), gaps=[_label(k) for k in dict.fromkeys(keys) if _value(record, k) is None])
+
+
+def cards_for(providers):
+    """The card for each service that has one, in the form's order. Never a near match."""
+    return [path for path in (card_for(p) for p in model.PROVIDERS if p in providers) if path]
 
 
 def app_lines(prof, providers):
@@ -145,11 +146,24 @@ def app_lines(prof, providers):
     return out
 
 
-def check_match(prof, card):
-    if prof['provider'] != card['provider']:
-        raise PackRefused(f'The record says {prof["provider"] or "no AI service"}, but the card is for {card["provider"]}. Nothing was built.')
-    if prof['plan'] not in card['plans']:
-        raise PackRefused(f'The record plan "{prof["plan"] or "not answered"}" is not on the {card["provider"]} card. Nothing was built.')
+def check_match(prof, cards):
+    """Pairs each card with its ticked service. Refuses a card for a service the record does not use,
+    a used service whose card was left out, and a plan that is not on its card."""
+    ticked = {s['provider']: s for s in prof['services']}
+    given = [c['provider'] for c in cards]
+    if len(set(given)) != len(given):
+        raise PackRefused('The same card was given twice. Nothing was built.')
+    for provider in given:
+        if provider not in ticked:
+            raise PackRefused(f'The record says {", ".join(ticked) or "no AI service"}, but the card is for {provider}. Nothing was built.')
+    for provider in ticked:
+        if provider not in given and card_for(provider):
+            raise PackRefused(f'The record also uses {provider.split()[0]}, but its card was not given. Nothing was built.')
+    for card in cards:
+        plan = ticked[card['provider']]['plan']
+        if plan not in card['plans']:
+            raise PackRefused(f'The record plan "{plan or "not answered"}" is not on the {card["provider"]} card. Nothing was built.')
+    return [(card, ticked[card['provider']]) for card in cards]
 
 
 def _e(value):
@@ -193,20 +207,21 @@ def _fields(prefix, write, shared=None):
     return out
 
 
-def _admin_fields(admin):
-    return _fields('admin', admin.get('write'))
+def _admin_fields(admin, pre=''):
+    return _fields(pre + 'admin', admin.get('write'))
 
 
-def _feature_fields(card, plan, name):
+def _feature_fields(card, plan, name, pre=''):
+    """pre is the card name when one plan covers several services, so the same topic on two services is never linked."""
     item = card['plans'][plan]['features'][name]
     if item['state'] == 'Not checked':
         record = card['features'][name].get('record', [])
-        return _fields(name, record) + [(f'{name}-{len(record)}', 'What you found in the account and on the help page', [])]
+        return _fields(pre + name, record) + [(f'{pre}{name}-{len(record)}', 'What you found in the account and on the help page', [])]
     if item['state'] != 'Available':
         return []
     admin = card['plans'][plan].get('admin')
-    shared = {label: fid for fid, label, _ in _admin_fields(admin)} if admin else {}
-    return _fields(name, item.get('write') or card['features'][name].get('write'), shared)
+    shared = {label: fid for fid, label, _ in _admin_fields(admin, pre)} if admin else {}
+    return _fields(pre + name, item.get('write') or card['features'][name].get('write'), shared)
 
 
 def _write_box(prefix, fields):
@@ -221,9 +236,9 @@ def _write_box(prefix, fields):
     return '<p class="label">Write down this</p><ul class="write">' + ''.join(rows) + '</ul>'
 
 
-def _feature_block(card, plan, name, computers=(), agree='The owner.'):
+def _feature_block(card, plan, name, computers=(), agree='The owner.', pre=''):
     feature, item = card['features'][name], card['plans'][plan]['features'][name]
-    fields = _feature_fields(card, plan, name)
+    fields = _feature_fields(card, plan, name, pre)
     extra = [card['computers'][c] for c in computers if name in card['computers'][c]['features']]
     codes = list(dict.fromkeys(item.get('sources', []) + feature.get('sources', []) + [s for e in extra for s in e['features'][name].get('sources', [])]))
     parts = [f'<h3>{_e(feature["name"])}</h3>', f'<p>{_e(feature["plain"])}</p>']
@@ -233,7 +248,7 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
     elif item['state'] == 'Not checked':
         parts.append(f'<p class="state check"><strong>Check before setting up.</strong>{note} Clarity Engine has not confirmed this for the {_e(plan)} plan. Look in the account and on the help page first, and write down what you find.</p>')
         parts.append(f'<p class="label">Who must agree before it is set up</p><p>{_e(agree)}</p>')
-        parts.append(_write_box(name, fields))
+        parts.append(_write_box(pre + name, fields))
     else:
         steps = item.get('steps') or feature['steps']
         parts.append(f'<p class="state on"><strong>Available on this plan.</strong>{note}</p>')
@@ -243,7 +258,7 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
         for e in extra:
             parts.append(f'<p class="label">On a {_e(e["name"])}</p><ol class="steps">' + ''.join(f'<li>{_e(s)}</li>' for s in e['features'][name]['steps']) + '</ol>')
         if fields:
-            parts.append(_write_box(name, fields))
+            parts.append(_write_box(pre + name, fields))
         else:
             parts.append('<p class="label">Write down this</p><p>What it was before, what it is now, who agreed and the date. Use the change record at the end.</p>')
     if codes:
@@ -251,7 +266,7 @@ def _feature_block(card, plan, name, computers=(), agree='The owner.'):
     return '<section class="feature">' + ''.join(parts) + '</section>'
 
 
-def _admin_block(card, admin, agree):
+def _admin_block(card, admin, agree, pre=''):
     """Workspace admin for shared-workspace plans such as Claude Team. Comes first because its settings apply to everyone."""
     parts = [f'<h3>{_e(admin["name"])}</h3>', f'<p>{_e(admin["plain"])}</p>',
              f'<p class="label">Who must agree before anything changes</p><p>{_e(agree)}</p>',
@@ -260,7 +275,7 @@ def _admin_block(card, admin, agree):
     if admin.get('know'):
         parts.append('<p class="label">Good to know</p><ul class="know">' + ''.join(f'<li>{_e(s)}</li>' for s in admin['know']) + '</ul>')
     if admin.get('write'):
-        parts.append(_write_box('admin', _admin_fields(admin)))
+        parts.append(_write_box(pre + 'admin', _admin_fields(admin, pre)))
     else:
         parts.append('<p class="label">Write down this</p><p>Who runs the workspace, each person\'s role, and what each workspace setting is now. Use the change record at the end for anything changed later.</p>')
     if admin.get('sources'):
@@ -286,8 +301,8 @@ def _doc_head(name):
             f'<h1 class="client" style="--n:{len(name)}">{_e(name)}</h1>')
 
 
-def _page(code, card, title, body):
-    stamp = f'{_e(code)} · {_e(card["provider"])} card {_e(card["version"])}, checked {_date(card["checked_on"])}'
+def _page(code, cards, title, body):
+    stamp = f'{_e(code)} · ' + '; '.join(f'{_e(c["provider"])} card {_e(c["version"])}, checked {_date(c["checked_on"])}' for c in cards)
     return f'<section class="page"><p class="stamp">Clarity Engine · {stamp}</p><h2>{_e(title)}</h2>{body}</section>'
 
 
@@ -367,32 +382,82 @@ button{font:500 1rem 'PP Neue Montreal',sans-serif;background:var(--kowhai);bord
 @media print{.page{break-before:page;margin-top:0}}"""
 
 
-def render(code, record, card, today, out_dir):
-    prof = profile(record)
-    check_match(prof, card)
-    plan = prof['plan']
-    name = _value(record, 'business.name') or 'Business name not recorded'
+def _rows(rows):
+    return '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in rows) + '</table>'
+
+
+def _apps(prof, provider):
+    apps = app_lines(prof, [provider])
+    if not apps:
+        return ''
+    return ('<p class="label">Apps that work on the computer or write code</p><table>'
+            + ''.join(f'<tr><th>{_e(a)}</th><td>{_e(line)}</td></tr>' for a, line in apps) + '</table>')
+
+
+def _guide(card, svc, computers, pre, multi):
+    """One service's setup steps page."""
+    plan, entry, agree = svc['plan'], card['plans'][svc['plan']], who_agrees(svc)
+    guide = f'<p><strong>These steps are for {_e(card["provider"])}, on the {_e(plan)} plan.</strong></p>' if multi else ''
+    guide += ('<p>Work through each part with the owner, in this order. Protection comes first and the apps come last. Setting something up needs agreement first. Reviewing this plan does not give permission to change the account.</p>'
+              '<p class="saved">Type what you find into the boxes. They stay in this browser only and are gathered under What we found, after the steps. Write any change in the change record at the end.</p>')
+    guide += ''.join(f'<p class="state check"><strong>{_e(card["computers"][c]["name"])}.</strong> {_e(card["computers"][c]["not_checked"])}</p>' for c in computers)
+    for n, (heading, group) in enumerate(SETUP_ORDER, 1):
+        guide += f'<p class="group">{n}. {_e(heading)}</p>'
+        if n == 1 and entry.get('admin'):
+            guide += _admin_block(card, entry['admin'], agree, pre)
+        guide += ''.join(_feature_block(card, plan, f, computers, agree, pre) for f in group)
+    return guide
+
+
+def _topics(card, plan, pre):
     entry = card['plans'][plan]
+    return (([(entry['admin']['name'], _admin_fields(entry['admin'], pre))] if entry.get('admin') else [])
+            + [(card['features'][f]['name'], _feature_fields(card, plan, f, pre)) for f in ORDER])
+
+
+def render(code, record, cards, today, out_dir):
+    """One setup plan for the business. With one card the box ids carry no card name; with several, every id does."""
+    cards = cards if isinstance(cards, list) else [cards]
+    prof = profile(record)
+    pairs = check_match(prof, cards)
+    multi = len(pairs) > 1
+    short = lambda card: card['provider'].split()[0]
+    pre = lambda card: f'{card["card"]}-' if multi else ''
+    name = _value(record, 'business.name') or 'Business name not recorded'
     warnings = []
-    if today > datetime.date.fromisoformat(card['recheck_by']):
-        warnings.append(f'This card was due for a recheck on {_date(card["recheck_by"])}. Check the provider\'s help pages before using these steps.')
-    if prof['account_type'] and entry.get('account_types') and prof['account_type'] not in entry['account_types']:
-        warnings.append(f'The record says the account is {prof["account_type"]}, but the {plan} plan is for {" or ".join(entry["account_types"])} accounts. Check the account before setting anything up.')
-    if not entry.get('account_types'):
-        warnings.append(f'Which account types the {plan} plan covers has not been checked.')
+    for card, svc in pairs:
+        plan, entry, lead = svc['plan'], card['plans'][svc['plan']], f'{short(card)}: ' if multi else ''
+        if today > datetime.date.fromisoformat(card['recheck_by']):
+            warnings.append(f'{f"The {short(card)} card" if multi else "This card"} was due for a recheck on {_date(card["recheck_by"])}. Check the provider\'s help pages before using these steps.')
+        if svc['account_type'] and entry.get('account_types') and svc['account_type'] not in entry['account_types']:
+            warnings.append(f'{lead}The record says the account is {svc["account_type"]}, but the {plan} plan is for {" or ".join(entry["account_types"])} accounts. Check the account before setting anything up.')
+        if not entry.get('account_types'):
+            warnings.append(f'{lead}Which account types the {plan} plan covers has not been checked.')
     if _value(record, 'consent.terms') != 'Yes' or _value(record, 'consent.notes') != 'Yes':
         warnings.append('The owner has not yet agreed the privacy terms and saved notes. Do not act on these answers until they have.')
     warn = ''.join(f'<p class="warn">{_e(w)}</p>' for w in warnings)
 
     shown = lambda v: ', '.join(v) if isinstance(v, list) else v
-    rows = [('AI service', prof['provider']), ('Plan', plan), ('Whose account', prof['account_type']), ('Where it is used', shown(prof['devices'])),
-            ('Who can change settings', prof['settings_control']), ('Plan last seen in the account', prof['seen_date'])]
-    glance = '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in rows) + '</table>'
-    glance += _write_box('glance', GLANCE)
-    apps = app_lines(prof, [prof['provider']])
-    if apps:
-        glance += ('<p class="label">Apps that work on the computer or write code</p><table>'
-                   + ''.join(f'<tr><th>{_e(a)}</th><td>{_e(line)}</td></tr>' for a, line in apps) + '</table>')
+    loose = [s['provider'] for s in prof['services'] if s['provider'] not in [c['provider'] for c in cards]]
+    if multi:
+        glance = _rows([('AI services', ', '.join(s['provider'] for s in prof['services'])), ('Where it is used', shown(prof['devices'])),
+                        ('Plan last seen in the account', prof['seen_date'])])
+        glance_fields = []
+        for card, svc in pairs:
+            box = [(f'{pre(card)}glance-0', f'Who uses {short(card)}, and on which computer', [])]
+            glance_fields += box
+            glance += (f'<h3>{_e(card["provider"])}</h3>'
+                       + _rows([('Plan', svc['plan']), ('Whose account', svc['account_type']), ('Who can change settings', svc['settings_control'])])
+                       + _write_box(f'{pre(card)}glance', box) + _apps(prof, card['provider']))
+    else:
+        card, svc = pairs[0]
+        glance = _rows([('AI service', card['provider']), ('Plan', svc['plan']), ('Whose account', svc['account_type']), ('Where it is used', shown(prof['devices'])),
+                        ('Who can change settings', svc['settings_control']), ('Plan last seen in the account', prof['seen_date'])])
+        glance += _write_box('glance', GLANCE) + _apps(prof, card['provider'])
+        glance_fields = GLANCE
+    if loose:
+        glance += ('<p class="label">Other AI services</p><table>'
+                   + ''.join(f'<tr><th>{_e(p)}</th><td>No Clarity Engine card yet. Nothing in this plan sets it up.</td></tr>' for p in loose) + '</table>')
     if prof['gaps']:
         glance += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
 
@@ -407,27 +472,20 @@ def render(code, record, card, today, out_dir):
                 + ''.join(f'<tr><th>{_e(_label(k))}</th><td>{_e(_value(record, k) or "Not answered")}</td></tr>' for k in CONSENT_FIELDS) + '</table>'
                 '<p>A blank answer or Discuss first means that use waits.</p>')
 
-    agree = who_agrees(prof)
-    guide = ('<p>Work through each part with the owner, in this order. Protection comes first and the apps come last. Setting something up needs agreement first. Reviewing this plan does not give permission to change the account.</p>'
-             '<p class="saved">Type what you find into the boxes. They stay in this browser only and are gathered under What we found, after the steps. Write any change in the change record at the end.</p>')
-    computers = computers_for(prof, card)
-    guide += ''.join(f'<p class="state check"><strong>{_e(card["computers"][c]["name"])}.</strong> {_e(card["computers"][c]["not_checked"])}</p>' for c in computers)
-    for n, (heading, group) in enumerate(SETUP_ORDER, 1):
-        guide += f'<p class="group">{n}. {_e(heading)}</p>'
-        if n == 1 and entry.get('admin'):
-            guide += _admin_block(card, entry['admin'], agree)
-        guide += ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
+    steps = ''.join(_page(code, cards, 'Setup steps for the facilitator', _guide(card, svc, computers_for(prof, card), pre(card), multi)) for card, svc in pairs)
 
-    topics = ([(entry['admin']['name'], _admin_fields(entry['admin']))] if entry.get('admin') else []) + [(card['features'][f]['name'], _feature_fields(card, plan, f)) for f in ORDER]
     rule_fields = _fields('rules', [w for _, _, write in RULES for w in write])
     titles = [title for title, _, write in RULES for _ in write]
     found, listed = '', set()
-    for n, (topic, fields) in enumerate(topics, 1):
-        rows = ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields if fid not in listed)
-        listed.update(fid for fid, _, _ in fields)
-        if rows:
-            found += f'<h3>{n}. {_e(topic)}</h3><table class="found">{rows}</table>'
-    for topic, fields in [('At a glance', GLANCE), ('Business rules', [(fid, f'{t}: {l}', c) for t, (fid, l, c) in zip(titles, rule_fields)])]:
+    for card, svc in pairs:
+        if multi:
+            found += f'<p class="group">{_e(card["provider"])}</p>'
+        for n, (topic, fields) in enumerate(_topics(card, svc['plan'], pre(card)), 1):
+            rows = ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields if fid not in listed)
+            listed.update(fid for fid, _, _ in fields)
+            if rows:
+                found += f'<h3>{n}. {_e(topic)}</h3><table class="found">{rows}</table>'
+    for topic, fields in [('At a glance', glance_fields), ('Business rules', [(fid, f'{t}: {l}', c) for t, (fid, l, c) in zip(titles, rule_fields)])]:
         found += f'<h3>{topic}</h3><table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields) + '</table>'
     found = ('<p>Everything written down in the steps and on the at a glance and business rules pages appears here, numbered as in the steps. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
              + found + '<p><button type="button" onclick="window.print()">Print this page</button></p>')
@@ -437,37 +495,46 @@ def render(code, record, card, today, out_dir):
         rules += f'<h3>{_e(title)}</h3><p>{_e(plain)}</p>' + _write_box(f'rules{r}', rule_fields[start:start + len(write)])
         start += len(write)
         if r == 0:
-            account = f'{prof["provider"].split()[0]} {plan}'
-            rules += f'<p class="label">Work accounts for the AI policy</p><ul><li>{_e(account)}</li></ul><p>List only accounts that are set up and checked.</p>'
-    ci = entry['features']['custom_instructions']
+            accounts = [f'{short(c)} {s["plan"]}' for c, s in pairs] + [p.split()[0] for p in loose]
+            rules += ('<p class="label">Work accounts for the AI policy</p><ul>' + ''.join(f'<li>{_e(a)}</li>' for a in accounts) + '</ul>'
+                      '<p>List only accounts that are set up and checked.</p>')
     style = _value(record, 'reply.style')
-    rules += ('<h3>Account instructions</h3><p>The account instruction text is prepared on the Instruction setup screen of the form. It is not printed here until it has been reviewed.</p>'
-              f'<p class="label">Fit check</p><p>{_e(ci.get("note") or "Limit not recorded.")} Count the whole final text before pasting.</p>'
-              f'<p class="label">Reply style chosen</p><p>{_e(style or "Not chosen yet")}</p>')
-    if ci['state'] != 'Available':
-        rules += '<p class="state check"><strong>Check before setting up.</strong> Account instructions are not confirmed for this plan.</p>'
+    rules += '<h3>Account instructions</h3><p>The account instruction text is prepared on the Instruction setup screen of the form. It is not printed here until it has been reviewed.</p>'
+    for card, svc in pairs:
+        ci = card['plans'][svc['plan']]['features']['custom_instructions']
+        rules += f'<p class="label">Fit check{f", {short(card)}" if multi else ""}</p><p>{_e(ci.get("note") or "Limit not recorded.")} Count the whole final text before pasting.</p>'
+    rules += f'<p class="label">Reply style chosen</p><p>{_e(style or "Not chosen yet")}</p>'
+    for card, svc in pairs:
+        if card['plans'][svc['plan']]['features']['custom_instructions']['state'] != 'Available':
+            which = f'the {short(card)} {svc["plan"]} plan' if multi else 'this plan'
+            rules += f'<p class="state check"><strong>Check before setting up.</strong> Account instructions are not confirmed for {_e(which)}.</p>'
     rules += '<p>Until a line is filled in, treat it as not ready. Anything that depends on it waits.</p>'
 
-    available = [f for f in ORDER if entry['features'][f]['state'] == 'Available']
-    waiting = [f for f in ORDER if f not in available]
-    client = '<p>This is what your AI setup covers. Brad goes through each part with you.</p><ul>'
-    client += ''.join(f'<li><strong>{_e(card["features"][f]["name"])}.</strong> {_e(card["features"][f]["plain"])}</li>' for f in available) + '</ul>'
-    if waiting:
-        client += '<p>These parts are still being checked for your plan: ' + _e(', '.join(card['features'][f]['name'] for f in waiting)) + '.</p>'
-    client += '<p>Never type passwords, sign-in codes or bank details into the AI.</p>'
-
+    client = '<p>This is what your AI setup covers. Brad goes through each part with you.</p>'
     changes = '<p>One line for each change. A change is only done once someone has checked it worked.</p><table><tr><th>Change</th><th>Proposed</th><th>Approved by and date</th><th>Done</th><th>Checked</th></tr>'
-    changes += ''.join(f'<tr><td>{_e(card["features"][f]["name"])}</td><td>Proposed</td><td></td><td></td><td></td></tr>' for f in available) + '</table>'
+    for card, svc in pairs:
+        entry = card['plans'][svc['plan']]
+        available = [f for f in ORDER if entry['features'][f]['state'] == 'Available']
+        waiting = [f for f in ORDER if f not in available]
+        if multi:
+            client += f'<h3>{_e(card["provider"])}</h3>'
+            changes += f'<tr><th colspan="5">{_e(card["provider"])}</th></tr>'
+        client += '<ul>' + ''.join(f'<li><strong>{_e(card["features"][f]["name"])}.</strong> {_e(card["features"][f]["plain"])}</li>' for f in available) + '</ul>'
+        if waiting:
+            client += '<p>These parts are still being checked for your plan: ' + _e(', '.join(card['features'][f]['name'] for f in waiting)) + '.</p>'
+        changes += ''.join(f'<tr><td>{_e(card["features"][f]["name"])}</td><td>Proposed</td><td></td><td></td><td></td></tr>' for f in available)
+    client += '<p>Never type passwords, sign-in codes or bank details into the AI.</p>'
+    changes += '</table>'
 
     fonts = os.path.relpath(FONTS, out_dir)
     body = (_doc_head(name) + warn
-            + _page(code, card, 'Your AI at a glance', glance)
-            + _page(code, card, 'What needs protecting', protect)
-            + _page(code, card, 'Setup steps for the facilitator', guide)
-            + _page(code, card, 'What we found', found)
-            + _page(code, card, 'Business rules this setup uses', rules)
-            + _page(code, card, 'Your setup in short', client)
-            + _page(code, card, 'Change record', changes))
+            + _page(code, cards, 'Your AI at a glance', glance)
+            + _page(code, cards, 'What needs protecting', protect)
+            + steps
+            + _page(code, cards, 'What we found', found)
+            + _page(code, cards, 'Business rules this setup uses', rules)
+            + _page(code, cards, 'Your setup in short', client)
+            + _page(code, cards, 'Change record', changes))
     doc = re.sub(r'<p class="label">([^<]*)</p>', lambda m: f'<p class="label {_kind(m.group(1))}">{m.group(1)}</p>', f'{body}')
     body = doc
     doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
@@ -484,16 +551,21 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
         raise PackRefused(f'"{code}" is not a client code like CE-DEMO-01. Nothing was built.')
     record = model.validate(json.loads((client_dir / 'record.json').read_text(encoding='utf-8')))
     prof = profile(record)
-    card_path = Path(card_path) if card_path else card_for(prof['provider'])
     if card_path is None:
-        raise PackRefused(f'There is no platform card for {prof["provider"] or "an unanswered AI service"} yet. Nothing was built.')
-    card = load_card(card_path)
+        paths = cards_for([s['provider'] for s in prof['services']])
+    else:
+        paths = [Path(p) for p in (card_path if isinstance(card_path, (list, tuple)) else [card_path])]
+    if not paths:
+        first = prof['services'][0]['provider'] if prof['services'] else None
+        raise PackRefused(f'There is no platform card for {first or "an unanswered AI service"} yet. Nothing was built.')
+    rank = lambda c: model.PROVIDERS.index(c['provider']) if c['provider'] in model.PROVIDERS else len(model.PROVIDERS)
+    cards = sorted((load_card(p) for p in paths), key=rank)
     out_dir = client_dir / OUT
-    doc, warnings = render(code, record, card, today or datetime.date.today(), out_dir)
+    doc, warnings = render(code, record, cards, today or datetime.date.today(), out_dir)
     for other in other_clients:
         if other and other.casefold() in doc.casefold():
             raise PackRefused('Another client\'s name was found in this setup plan. Nothing was saved.')
     out_dir.mkdir(exist_ok=True)
-    path = out_dir / f'{code}_{card["card"]}-{card["version"]}_setup-plan.html'
+    path = out_dir / (f'{code}_' + '_'.join(f'{c["card"]}-{c["version"]}' for c in cards) + '_setup-plan.html')
     path.write_text(doc, encoding='utf-8')
     return path, warnings
