@@ -1,0 +1,99 @@
+{
+ "schema": "ce-managed-1",
+ "revision": 0,
+ "answers": {
+  "business.name": {
+   "state": "answered",
+   "value": "Kererū Lane Framing"
+  },
+  "business.work": {
+   "state": "answered",
+   "value": "We frame pictures and sell art supplies."
+  },
+  "reply.style": {
+   "state": "answered",
+   "value": "Plain explanation"
+  },
+  "platform.devices": {
+   "state": "answered",
+   "value": [
+    "Web browser",
+    "iPhone or iPad app"
+   ]
+  },
+  "platform.seen_date": {
+   "state": "unknown",
+   "value": ""
+  },
+  "protection.information": {
+   "state": "answered",
+   "value": "Customer names, addresses and job prices"
+  },
+  "protection.signin_help": {
+   "state": "answered",
+   "value": "The owner"
+  },
+  "protection.setup": {
+   "state": "answered",
+   "value": "Confirm who can see shared chats"
+  },
+  "people.outside": {
+   "state": "answered",
+   "value": "Our bookkeeper"
+  },
+  "consent.terms": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.notes": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.recording": {
+   "state": "answered",
+   "value": "No"
+  },
+  "consent.ai": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.sharing": {
+   "state": "answered",
+   "value": "Discuss first"
+  },
+  "platform.plan_claude": {
+   "state": "answered",
+   "value": "Team"
+  },
+  "platform.services": {
+   "state": "answered",
+   "value": [
+    "Claude (Anthropic)"
+   ]
+  },
+  "platform.account_claude": {
+   "state": "answered",
+   "value": "Business"
+  },
+  "platform.control_claude": {
+   "state": "answered",
+   "value": "Someone else in the business"
+  },
+  "platform.work_apps": {
+   "state": "answered",
+   "value": [
+    "None of these"
+   ]
+  }
+ },
+ "people": [],
+ "tools": [],
+ "materials": [],
+ "workflows": [],
+ "improvements": [],
+ "review": {
+  "corrections": "",
+  "limits": "",
+  "next": ""
+ }
+}

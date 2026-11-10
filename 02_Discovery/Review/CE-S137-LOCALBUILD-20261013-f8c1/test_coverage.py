@@ -1,13 +1,16 @@
 """CE-SETUPPLAN-STEP1: checks for setup plan coverage step 1, record and links (CHANGE_PLAN.md, D-SETUPPLAN-CHANGEPLAN-20261110).
 The form asks for every AI service, old one-service records still build, and the builder never prints a half plan."""
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
 
 import model
 import pack
-from test_pack import CHATGPT, TODAY, answer, record
+from test_pack import CHATGPT, CLAUDE, TODAY, answer, record
+
+NEW = ['connected_apps', 'folders', 'permission_mode']
 
 
 def services_record(name, services, plans, accounts=None, controls=None):
@@ -102,6 +105,87 @@ class CoverageTests(unittest.TestCase):
         steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
         self.assertNotIn('<ol class="steps">', steps)
         self.assertEqual(steps.count('Check before setting up.'), len(pack.FEATURES))
+
+    def build(self, code, rec, card=None):
+        return pack.build(self.client(code, rec), card, TODAY)[0].read_text(encoding='utf-8')
+
+    def test_1_new_topics_sit_under_protect_first_and_only_record(self):
+        n = 0
+        for card_path in [CHATGPT, CLAUDE]:
+            card = pack.load_card(card_path)
+            for plan in card['plans']:
+                n += 1
+                doc = self.build(f'CE-NEW-{n:02d}', services_record('Moa Joinery', [card['provider']], {card['provider']: plan}))
+                steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
+                protect = steps.split('1. Protect first')[1].split('2. Then set up how it works')[0]
+                for f in NEW:
+                    name = card['features'][f]['name']
+                    self.assertIn(f'<h3>{name}</h3>', protect, f'{card["card"]} {plan} {f}')
+                    self.assertLess(steps.index(f'<h3>{name}</h3>'), steps.index('<h3>Account instructions</h3>'))
+                    block = steps.split(f'<h3>{name}</h3>')[1].split('</section>')[0]
+                    self.assertIn('Check before setting up.', block)
+                    self.assertNotIn('<ol class="steps">', block)
+                    for label in card['features'][f]['record']:
+                        self.assertIn(re.sub(r':? \w+ / \w+$', '', label).rstrip(':'), block)
+
+    def test_2_record_label_that_is_empty_or_not_text_is_refused(self):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        for broken in [[''], ['  '], [3], 'Read only: yes / no']:
+            card['features']['folders']['record'] = broken
+            path = self.root / 'broken-record.json'
+            path.write_text(json.dumps(card), encoding='utf-8')
+            with self.assertRaises(pack.PackRefused):
+                pack.load_card(path)
+
+    def glance(self, doc):
+        return doc.split('<h2>Your AI at a glance</h2>')[1].split('<section class="page">')[0]
+
+    def test_3_at_a_glance_shows_the_service_who_uses_it_and_each_app(self):
+        rec = services_record('Moa Joinery', ['Claude (Anthropic)'], {'Claude (Anthropic)': 'Pro'}, {'Claude (Anthropic)': 'Personal'})
+        page = self.glance(self.build('CE-GLANCE-01', rec))
+        self.assertIn('<td>Claude (Anthropic)</td>', page)
+        self.assertIn('<td>Pro</td>', page)
+        self.assertIn('data-f="glance-0"', page)
+        self.assertIn('Who uses it, and on which computer', page)
+        self.assertEqual(page.count('Not known yet. Find out before setting up.'), 2)
+        self.assertNotIn('ChatGPT', page)
+        rec['answers']['platform.work_apps'] = answer(['Claude Cowork (Claude doing tasks)'])
+        page = self.glance(self.build('CE-GLANCE-02', rec))
+        self.assertIn('<th>Claude Cowork (Claude doing tasks)</th><td>Used. See Connected apps', page)
+        self.assertIn('<th>Claude Code (writes code)</th><td>Not used. Ask before anyone starts using it.</td>', page)
+        rec['answers']['platform.work_apps'] = answer(['Claude Code (writes code)'])
+        page = self.glance(self.build('CE-GLANCE-03', rec))
+        self.assertIn('<th>Claude Code (writes code)</th><td>Used. Coding work is set up as its own project, scoped separately.</td>', page)
+        doc = self.build('CE-GLANCE-04', rec)
+        self.assertNotIn('Claude Code', doc.split('<h2>Setup steps for the facilitator</h2>')[1])
+
+    def test_4_business_rules_page_names_four_rules_and_never_copies_them(self):
+        rec = services_record('Moa Joinery', ['ChatGPT (OpenAI)'], {'ChatGPT (OpenAI)': 'Business'}, {'ChatGPT (OpenAI)': 'Business'})
+        doc = self.build('CE-RULES-01', rec)
+        page = doc.split('<h2>Business rules this setup uses</h2>')[1].split('<section class="page">')[0]
+        self.assertEqual(re.findall(r'<h3>(.*?)</h3>', page), ['AI policy (staff agreement)', 'Writing voice', 'Design style rules', 'Account instructions'])
+        self.assertIn('Until a line is filled in, treat it as not ready. Anything that depends on it waits.', page)
+        self.assertIn('<li>ChatGPT Business</li>', page)
+        self.assertIn('List only accounts that are set up and checked.', page)
+        self.assertEqual(len(set(re.findall(r'data-f="(rules-\d+)"', page))), 8)
+        found = doc.split('<h2>What we found</h2>')[1].split('<section class="page">')[0]
+        for fid in set(re.findall(r'data-f="([^"]+)"', doc.split('<script>')[0])):
+            self.assertEqual(found.count(f'data-for="{fid}"'), 1, fid)
+        self.assertIn('<th>Writing voice: Version or date</th>', found)
+        self.assertNotIn('Section 1', found)
+        claude = self.build('CE-RULES-02', services_record('Moa Joinery', ['Claude (Anthropic)'], {'Claude (Anthropic)': 'Pro'}))
+        self.assertIn('<li>Claude Pro</li>', claude)
+
+    def test_11_each_new_topic_first_asks_whether_there_is_one_yet(self):
+        for card_path in [CHATGPT, CLAUDE]:
+            card = pack.load_card(card_path)
+            for f in NEW:
+                feature = card['features'][f]
+                self.assertRegex(feature['record'][0], r' yet: yes / no$')
+                self.assertRegex(feature['plain'], r'Nothing is (made|connected|changed) today\.$')
+        doc = self.build('CE-YET-01', services_record('Moa Joinery', ['ChatGPT (OpenAI)'], {'ChatGPT (OpenAI)': 'Plus'}))
+        block = doc.split('<h3>Folders the AI can open</h3>')[1].split('</section>')[0]
+        self.assertIn('name="folders-0" value="yes" data-f="folders-0"', block)
 
     def test_12_two_carded_services_are_refused_until_the_builder_joins_them(self):
         d = self.client('CE-TWO-01', services_record('Moa Joinery', ['ChatGPT (OpenAI)', 'Claude (Anthropic)'],

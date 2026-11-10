@@ -1,10 +1,10 @@
 {
   "card": "chatgpt",
   "provider": "ChatGPT (OpenAI)",
-  "version": "1.3",
+  "version": "1.4",
   "status": "Review",
   "checked_on": "2026-11-04",
-  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. On 4 November 2026 Claude read OpenAI's Business roles and memory help pages and added the Business workspace admin steps. Other plans were not rechecked, so the recheck date stays. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. Not yet checked in a real account or on a real computer.",
+  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. On 4 November 2026 Claude read OpenAI's Business roles and memory help pages and added the Business workspace admin steps. Other plans were not rechecked, so the recheck date stays. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added three topics, Connected apps, Folders the AI can open and How much it may do without asking, as Not checked on every plan with things to write down; no help pages were reread. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/RESEARCH_CHATGPT.md",
   "sources": {
@@ -115,6 +115,27 @@
       ],
       "write": ["Phones it is installed on:", "Account instructions show on the phone: yes / no"],
       "sources": ["O2"]
+    },
+    "connected_apps": {
+      "name": "Connected apps",
+      "plain": "Other apps the AI can reach, such as email, calendar or Google Drive. Some can only read. Some can also make changes. If none are connected yet, tick no. Nothing is connected today.",
+      "steps": [],
+      "record": ["Any apps connected yet: yes / no", "Apps connected now (their names):", "Who connected each one:", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"],
+      "sources": []
+    },
+    "folders": {
+      "name": "Folders the AI can open",
+      "plain": "A folder on the computer that an AI app can open and change. Use one working folder, never the whole computer. What may go in it comes from the AI policy. Many businesses do not have one yet. If not, tick no. Nothing is made today.",
+      "steps": [],
+      "record": ["A folder is linked to the AI yet: yes / no", "Folders it can open (folder name and which computer):", "Which app opens them:", "Read only: yes / no", "Only what the AI policy allows is in the folder: yes / no", "Who agreed, and the date:"],
+      "sources": []
+    },
+    "permission_mode": {
+      "name": "How much it may do without asking",
+      "plain": "Whether the AI checks with you before each step, or carries on by itself. Only apps that do tasks have this setting. If it does not show in the account yet, tick no. Nothing is changed today.",
+      "steps": [],
+      "record": ["This setting shows in the account yet: yes / no", "What the setting shows now (such as Auto or Ask):", "The owner wants it to ask before each step: yes / no", "Who can change this setting:"],
+      "sources": []
     }
   },
   "computers": {
@@ -167,7 +188,10 @@
         "data_use": {"state": "Available", "note": "Training is on until you turn it off.", "sources": ["O7"]},
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
-        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Go": {
@@ -180,7 +204,10 @@
         "data_use": {"state": "Not checked", "note": "The pricing page says you can opt out. Whether it starts on was not checked.", "sources": ["O1"]},
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
-        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Plus": {
@@ -193,7 +220,10 @@
         "data_use": {"state": "Available", "note": "Training is on until you turn it off.", "sources": ["O7"]},
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
-        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Pro": {
@@ -206,7 +236,10 @@
         "data_use": {"state": "Available", "note": "Training is on until you turn it off.", "sources": ["O7"]},
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
-        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]}
+        "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Business": {
@@ -220,7 +253,10 @@
         "data_use": {"state": "Available", "note": "OpenAI does not train on Business workspace content by default.", "steps": ["There is no switch to change. Write down that the account is a Business workspace and the date you checked."], "write": ["The account is a Business workspace: yes / no", "Date checked:"], "sources": ["O8", "O11"]},
         "sharing": {"state": "Available", "note": "Shared links open only for people in the same workspace. Business has no switch to turn shared links off for everyone; each person deletes their own links.", "sources": ["O10", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
-        "phone_app": {"state": "Available", "note": "", "sources": ["O15"]}
+        "phone_app": {"state": "Available", "note": "", "sources": ["O15"]},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Enterprise": {
@@ -233,7 +269,10 @@
         "data_use": {"state": "Available", "note": "OpenAI does not train on Enterprise workspace content by default.", "steps": ["There is no switch to change. Write down that the account is an Enterprise workspace and the date you checked."], "write": ["The account is an Enterprise workspace: yes / no", "Date checked:"], "sources": ["O8"]},
         "sharing": {"state": "Not checked", "note": "Enterprise sharing has its own help page, not read.", "sources": ["O9"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
-        "phone_app": {"state": "Available", "note": "", "sources": ["O15"]}
+        "phone_app": {"state": "Available", "note": "", "sources": ["O15"]},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     }
   }

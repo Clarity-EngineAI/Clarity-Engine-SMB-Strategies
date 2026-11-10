@@ -74,7 +74,7 @@ class SetupPlanTests(unittest.TestCase):
         rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Go')
         rec['answers']['platform.settings_control'] = answer('An outside IT helper')
         doc, _, _ = self.build('CE-PLAN-32', rec)
-        self.assertEqual(doc.count('The owner, and an outside IT helper, who can change the settings.'), 8)
+        self.assertEqual(doc.count('The owner, and an outside IT helper, who can change the settings.'), len(pack.FEATURES))
         unknown = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
         doc, _, _ = self.build('CE-PLAN-33', unknown)
         self.assertIn('Who else can change the settings is still to find out.', doc)
@@ -219,7 +219,7 @@ class SetupPlanTests(unittest.TestCase):
     def test_summary_and_change_record_follow_the_same_order(self):
         doc, _, path = self.build('CE-PLAN-37', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus'))
         card = pack.load_card(CHATGPT)
-        names = [card['features'][f]['name'] for f in pack.ORDER]
+        names = [card['features'][f]['name'] for f in pack.ORDER if card['plans']['Plus']['features'][f]['state'] == 'Available']
         summary = doc.split('<h2>Your setup in short</h2>')[1].split('<section class="page">')[0]
         self.assertEqual(re.findall(r'<li><strong>(.*?)\.</strong>', summary), names)
         changes = doc.split('<h2>Change record</h2>')[1]

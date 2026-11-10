@@ -16,12 +16,21 @@ CARDS = ROOT / 'platform_cards'
 FONTS = next((p / '01_Brand_System/Current/fonts/web' for p in ROOT.parents if (p / '01_Brand_System/Current/fonts/web').is_dir()),
              ROOT.parents[2] / '01_Brand_System/Current/fonts/web')
 KIT = ROOT.parents[2] / '01_Brand_System/Current/LOGO_BRAND_KIT'
-FEATURES = ['custom_instructions', 'projects', 'memory', 'files', 'data_use', 'sharing', 'desktop_app', 'phone_app']
+FEATURES = ['custom_instructions', 'projects', 'memory', 'files', 'data_use', 'sharing', 'desktop_app', 'phone_app',
+            'connected_apps', 'folders', 'permission_mode']
 STATES = ['Available', 'Not on this plan', 'Not checked']
 CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 COMPUTERS = ['Mac app', 'Windows app']
-SETUP_ORDER = [('Protect first', ['data_use', 'sharing', 'memory']),
+APPS = {'ChatGPT (OpenAI)': model.WORK_APPS[:2], 'Claude (Anthropic)': model.WORK_APPS[2:]}
+GLANCE = [('glance-0', 'Who uses it, and on which computer', [])]
+RULES = [('AI policy (staff agreement)', "This business's own copy of the Clarity Engine AI policy. Section 1 lists the work accounts below.",
+          ['Version and date signed:', 'Signed by the team: yes / no']),
+         ('Writing voice', 'How the business sounds in writing. Its own document, tested with the owner.',
+          ['Version or date:', 'Where it is kept in the AI (such as a project file or a skill):', 'The owner has agreed it: yes / no']),
+         ('Design style rules', "How the business's documents look: colours, fonts and layout. Its own document.",
+          ['Version or date:', 'Where it is kept in the AI (such as a project file or a skill):', 'The owner has agreed it: yes / no'])]
+SETUP_ORDER = [('Protect first', ['data_use', 'sharing', 'memory', 'connected_apps', 'folders', 'permission_mode']),
                ('Then set up how it works', ['custom_instructions', 'projects', 'files']),
                ('Apps last', ['desktop_app', 'phone_app'])]
 ORDER = [f for _, group in SETUP_ORDER for f in group]
@@ -46,6 +55,7 @@ def load_card(path):
         if name not in card['features']:
             raise PackRefused(f'The platform card {card["card"]} does not describe {name}.')
         _check_write(card, name, card['features'][name])
+        _check_write(card, name, card['features'][name], 'record')
     for plan, entry in card['plans'].items():
         for name in FEATURES:
             item = entry['features'].get(name)
@@ -75,8 +85,9 @@ def load_card(path):
     return card
 
 
-def _check_write(card, where, entry):
-    write = entry.get('write', [])
+def _check_write(card, where, entry, key='write'):
+    """write: what to note for a topic that is set up. record: what to note while a topic is still Not checked."""
+    write = entry.get(key, [])
     if not isinstance(write, list) or not all(isinstance(s, str) and s.strip() for s in write):
         raise PackRefused(f'{card["card"]} {where}: each thing to write down needs a label.')
 
@@ -113,6 +124,24 @@ def profile(record):
     for name, key in fields.items():
         out[name] = _value(record, key) if key else None
     out['gaps'] = [_label(key) for key in ['platform.services', plan_field, *filter(None, fields.values())] if _value(record, key) is None]
+    out['work_apps'] = _value(record, 'platform.work_apps')
+    return out
+
+
+def app_lines(prof, providers):
+    """One line per app that works on the computer or writes code, for the services in use only. Coding tools are recorded, never set up here."""
+    known = prof['work_apps'] not in (None, [model.UNKNOWN])
+    out = []
+    for app in [a for p in providers for a in APPS.get(p, [])]:
+        if not known:
+            line = 'Not known yet. Find out before setting up.'
+        elif app not in prof['work_apps']:
+            line = 'Not used. Ask before anyone starts using it.'
+        elif '(writes code)' in app:
+            line = 'Used. Coding work is set up as its own project, scoped separately.'
+        else:
+            line = 'Used. See Connected apps, Folders the AI can open and How much it may do without asking, under Protect first.'
+        out.append((app, line))
     return out
 
 
@@ -171,7 +200,8 @@ def _admin_fields(admin):
 def _feature_fields(card, plan, name):
     item = card['plans'][plan]['features'][name]
     if item['state'] == 'Not checked':
-        return [(f'{name}-0', 'What you found in the account and on the help page', [])]
+        record = card['features'][name].get('record', [])
+        return _fields(name, record) + [(f'{name}-{len(record)}', 'What you found in the account and on the help page', [])]
     if item['state'] != 'Available':
         return []
     admin = card['plans'][plan].get('admin')
@@ -357,9 +387,14 @@ def render(code, record, card, today, out_dir):
     shown = lambda v: ', '.join(v) if isinstance(v, list) else v
     rows = [('AI service', prof['provider']), ('Plan', plan), ('Whose account', prof['account_type']), ('Where it is used', shown(prof['devices'])),
             ('Who can change settings', prof['settings_control']), ('Plan last seen in the account', prof['seen_date'])]
-    profile_body = '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in rows) + '</table>'
+    glance = '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in rows) + '</table>'
+    glance += _write_box('glance', GLANCE)
+    apps = app_lines(prof, [prof['provider']])
+    if apps:
+        glance += ('<p class="label">Apps that work on the computer or write code</p><table>'
+                   + ''.join(f'<tr><th>{_e(a)}</th><td>{_e(line)}</td></tr>' for a, line in apps) + '</table>')
     if prof['gaps']:
-        profile_body += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
+        glance += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
 
     protect_rows = [(_label(k), _value(record, k)) for k in PROTECTION_FIELDS]
     protect = ('<p>Read this before changing anything. It says what must stay safe and who can help.</p><table>'
@@ -384,23 +419,34 @@ def render(code, record, card, today, out_dir):
         guide += ''.join(_feature_block(card, plan, f, computers, agree) for f in group)
 
     topics = ([(entry['admin']['name'], _admin_fields(entry['admin']))] if entry.get('admin') else []) + [(card['features'][f]['name'], _feature_fields(card, plan, f)) for f in ORDER]
+    rule_fields = _fields('rules', [w for _, _, write in RULES for w in write])
+    titles = [title for title, _, write in RULES for _ in write]
     found, listed = '', set()
     for n, (topic, fields) in enumerate(topics, 1):
         rows = ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields if fid not in listed)
         listed.update(fid for fid, _, _ in fields)
         if rows:
             found += f'<h3>{n}. {_e(topic)}</h3><table class="found">{rows}</table>'
-    if found:
-        found = ('<p>Everything written down in the steps appears here, numbered as in the steps. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
-                 + found + '<p><button type="button" onclick="window.print()">Print this page</button></p>')
+    for topic, fields in [('At a glance', GLANCE), ('Business rules', [(fid, f'{t}: {l}', c) for t, (fid, l, c) in zip(titles, rule_fields)])]:
+        found += f'<h3>{topic}</h3><table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields) + '</table>'
+    found = ('<p>Everything written down in the steps and on the at a glance and business rules pages appears here, numbered as in the steps. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
+             + found + '<p><button type="button" onclick="window.print()">Print this page</button></p>')
 
+    rules, start = '', 0
+    for r, (title, plain, write) in enumerate(RULES):
+        rules += f'<h3>{_e(title)}</h3><p>{_e(plain)}</p>' + _write_box(f'rules{r}', rule_fields[start:start + len(write)])
+        start += len(write)
+        if r == 0:
+            account = f'{prof["provider"].split()[0]} {plan}'
+            rules += f'<p class="label">Work accounts for the AI policy</p><ul><li>{_e(account)}</li></ul><p>List only accounts that are set up and checked.</p>'
     ci = entry['features']['custom_instructions']
     style = _value(record, 'reply.style')
-    instr = ('<p>The account instruction text is prepared on the Instruction setup screen of the form. It is not printed here until it has been reviewed.</p>'
-             f'<p class="label">Fit check</p><p>{_e(ci.get("note") or "Limit not recorded.")} Count the whole final text before pasting.</p>'
-             f'<p class="label">Reply style chosen</p><p>{_e(style or "Not chosen yet")}</p>')
+    rules += ('<h3>Account instructions</h3><p>The account instruction text is prepared on the Instruction setup screen of the form. It is not printed here until it has been reviewed.</p>'
+              f'<p class="label">Fit check</p><p>{_e(ci.get("note") or "Limit not recorded.")} Count the whole final text before pasting.</p>'
+              f'<p class="label">Reply style chosen</p><p>{_e(style or "Not chosen yet")}</p>')
     if ci['state'] != 'Available':
-        instr += '<p class="state check"><strong>Check before setting up.</strong> Account instructions are not confirmed for this plan.</p>'
+        rules += '<p class="state check"><strong>Check before setting up.</strong> Account instructions are not confirmed for this plan.</p>'
+    rules += '<p>Until a line is filled in, treat it as not ready. Anything that depends on it waits.</p>'
 
     available = [f for f in ORDER if entry['features'][f]['state'] == 'Available']
     waiting = [f for f in ORDER if f not in available]
@@ -415,11 +461,11 @@ def render(code, record, card, today, out_dir):
 
     fonts = os.path.relpath(FONTS, out_dir)
     body = (_doc_head(name) + warn
-            + _page(code, card, 'Account profile', profile_body)
+            + _page(code, card, 'Your AI at a glance', glance)
             + _page(code, card, 'What needs protecting', protect)
             + _page(code, card, 'Setup steps for the facilitator', guide)
-            + (_page(code, card, 'What we found', found) if found else '')
-            + _page(code, card, 'Account instructions', instr)
+            + _page(code, card, 'What we found', found)
+            + _page(code, card, 'Business rules this setup uses', rules)
             + _page(code, card, 'Your setup in short', client)
             + _page(code, card, 'Change record', changes))
     doc = re.sub(r'<p class="label">([^<]*)</p>', lambda m: f'<p class="label {_kind(m.group(1))}">{m.group(1)}</p>', f'{body}')

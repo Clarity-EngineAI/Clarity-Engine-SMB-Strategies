@@ -4,7 +4,7 @@
   "version": "0.5",
   "status": "Review",
   "checked_on": "2026-11-03",
-  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added the Ultra plan with every topic Not checked, so an Ultra business gets a plan that says check before setting up; no help pages were reread. Not yet checked in a real account or on a real computer.",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added the Ultra plan with every topic Not checked, so an Ultra business gets a plan that says check before setting up, and added three topics, Connected apps, Folders the AI can open and How much it may do without asking, as Not checked on every plan with things to write down; no help pages were reread. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
   "sources": {
@@ -85,6 +85,27 @@
       "plain": "Claude on an iPhone or Android phone.",
       "steps": [],
       "sources": []
+    },
+    "connected_apps": {
+      "name": "Connected apps",
+      "plain": "Other apps the AI can reach, such as email, calendar or Google Drive. Some can only read. Some can also make changes. If none are connected yet, tick no. Nothing is connected today.",
+      "steps": [],
+      "record": ["Any apps connected yet: yes / no", "Apps connected now (their names):", "Who connected each one:", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"],
+      "sources": []
+    },
+    "folders": {
+      "name": "Folders the AI can open",
+      "plain": "A folder on the computer that an AI app can open and change. Use one working folder, never the whole computer. What may go in it comes from the AI policy. Many businesses do not have one yet. If not, tick no. Nothing is made today.",
+      "steps": [],
+      "record": ["A folder is linked to the AI yet: yes / no", "Folders it can open (folder name and which computer):", "Which app opens them:", "Read only: yes / no", "Only what the AI policy allows is in the folder: yes / no", "Who agreed, and the date:"],
+      "sources": []
+    },
+    "permission_mode": {
+      "name": "How much it may do without asking",
+      "plain": "Whether the AI checks with you before each step, or carries on by itself. Only apps that do tasks have this setting. If it does not show in the account yet, tick no. Nothing is changed today.",
+      "steps": [],
+      "record": ["This setting shows in the account yet: yes / no", "What the setting shows now (such as Auto or Ask):", "The owner wants it to ask before each step: yes / no", "Who can change this setting:"],
+      "sources": []
     }
   },
   "computers": {
@@ -137,7 +158,10 @@
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
         "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
-        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+        "phone_app": {"state": "Not checked", "note": "", "sources": []},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Max": {
@@ -150,7 +174,10 @@
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
         "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
-        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+        "phone_app": {"state": "Not checked", "note": "", "sources": []},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Ultra": {
@@ -163,7 +190,10 @@
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
         "desktop_app": {"state": "Not checked", "note": "", "sources": []},
-        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+        "phone_app": {"state": "Not checked", "note": "", "sources": []},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     },
     "Team": {
@@ -208,7 +238,10 @@
         "data_use": {"state": "Available", "note": "Anthropic does not train on Team workspace chats by default. A thumbs up or down rating sends that whole chat to Anthropic.", "steps": ["There is no training switch to change. Write down that the account is a Team workspace and the date you checked.", "Ask the owner whether staff may rate chats. If not, an Owner turns off Rate chats in Organization settings, then Data and privacy."], "write": ["The account is a Team workspace: yes / no", "Date checked:", "The owner says staff may rate chats: yes / no"], "sources": ["T8", "T9"]},
         "sharing": {"state": "Available", "note": "Projects can be shared only with people in the same workspace. Share projects and Public projects are both on when a workspace starts.", "steps": ["Open Organization settings, then Data and privacy, and find the Sharing section.", "Write down whether Share projects and Public projects are on.", "Turning Share projects off keeps existing shares but makes public projects private. An Owner changes it only after the owner of the business agrees."], "write": ["Share projects: on / off", "Public projects: on / off"], "sources": ["T5", "T6"]},
         "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
-        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+        "phone_app": {"state": "Not checked", "note": "", "sources": []},
+        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
+        "folders": {"state": "Not checked", "note": "", "sources": []},
+        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
       }
     }
   }
