@@ -8,6 +8,8 @@ When a client's form is finished, one button makes four documents for that clien
 
 ## How every output works
 
+- A finished form comes first (added 10 November 2026, D-SETUPPLAN-FORMFIRST-20261110). Every output refuses to build until the owner's part has no open questions and Brad's review (Summary questions and at least one workflow) is done, and lists what is open. See `02_Discovery/Review/CE-SETUPPLAN-PURPOSE-20261110/CHANGE_PLAN.md` in the main copy.
+
 - It reads one client folder (named by a client code like CE-DEMO-01) and the one matching card. This is the same join the setup pack uses now (`pack.py`).
 - It keeps the pack's safety rules: refuse if the card does not match, refuse if another client's name appears, save nothing on a refusal.
 - A feature marked Not on this plan never gets steps. Not checked prints "Check before setting up".
@@ -21,7 +23,7 @@ What it holds: the account profile, then each setup item in a safe order. Protec
 
 Fed by: `platform.*` answers, `protection.*` answers, `consent.*` answers, `people.outside`; card features, plans and computers.
 
-Checks: the current pack tests still pass; protection items always come before files; every protection gap the client left blank is listed as "still to find out".
+Checks: the current pack tests still pass; protection items always come before files; the setup plan is made only from a finished form and holds no unanswered questions (changed 10 November 2026 under D-SETUPPLAN-FORMFIRST-20261110; the earlier wording listed blanks as "still to find out").
 
 Note: this is the current setup pack with a fixed order and the protection answers added. It replaces the pack rather than sitting beside it.
 
