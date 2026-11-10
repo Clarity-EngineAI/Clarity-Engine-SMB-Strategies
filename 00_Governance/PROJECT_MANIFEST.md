@@ -8,7 +8,7 @@
 - Found, not changed: the "Which towns, regions or countries" hint mentions an "I don't know yet" choice owners do not have.
 - Approval needed: Brad reviews part 1; approval permits part 2 (setup plan refuses an unfinished form, shared permission check, "Still to find out" removed, samples rebuilt).
 - Next: finish the form first, part 1 review, Brad with Claude (Sonnet 5.5, medium).
-- Saves (CE-130): b9612955, fa3b5d87, e6be6efc, dd521ae6 on `claude/form-platforms-chatgpt-20261030`, pushed and matched to the remote. Shared records on `claude/website-rethink-20261104`, then one receipt commit. Not a complete backup.
+- Saves (CE-130): b9612955, fa3b5d87, e6be6efc, dd521ae6 on `claude/form-platforms-chatgpt-20261030`, pushed and matched to the remote. b4ea6119 on `claude/website-rethink-20261104` (7 shared records), pushed and matched to the remote. Then this receipt commit. Not a complete backup; other untracked files in the main copy are untouched.
 
 ## Finish the form first: plan approved | 10 November 2026, 4:55 PM | CE-SETUPPLAN-PURPOSE-20261110, D-SETUPPLAN-FORMFIRST-20261110
 

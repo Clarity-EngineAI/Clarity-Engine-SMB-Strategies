@@ -23,4 +23,4 @@ Brad reviews part 1. Recommended model: Claude Sonnet 5.5, medium reasoning. Par
 
 ## Saves
 
-Form branch `claude/form-platforms-chatgpt-20261030`: b9612955, fa3b5d87, e6be6efc, dd521ae6, pushed and matched to the remote. Shared records on `claude/website-rethink-20261104`, then one receipt commit.
+Form branch `claude/form-platforms-chatgpt-20261030`: b9612955, fa3b5d87, e6be6efc, dd521ae6, pushed and matched to the remote. Shared records b4ea6119 on `claude/website-rethink-20261104`, pushed and matched to the remote, then one receipt commit.
