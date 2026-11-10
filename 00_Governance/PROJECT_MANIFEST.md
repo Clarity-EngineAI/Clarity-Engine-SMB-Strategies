@@ -1,5 +1,16 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Setup plan coverage assessed; Brad agreed the recommendation | 10 November 2026, 2:10 PM | CE-SETUPPLAN-COVERAGE-20261110, D-SETUPPLAN-COVERAGE-20261110
+
+- Done: assessment `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/ASSESSMENT.md` with evidence `BACKGROUND.md` (local sources and provider pages read on the day, with dates). Coverage table for eight AI products and surfaces against nine setup areas; business documents table; recommendation; five questions.
+- Findings: browser use well covered; Claude Desktop with Cowork, ChatGPT desktop with Work, Claude Code and Codex barely covered; no record of linked folders, connected apps or permission setting (Claude Auto by default on Pro, Max, Ultra, Team; ChatGPT Business apps on by default); writing voice, design style rules and AI policy not named; form takes one AI service per business; October Claude guide pair (Review) folder, voice and visual material not carried across.
+- Brad (chat question form, 2:05 PM), D-SETUPPLAN-COVERAGE-20261110, all five recommended: one plan per business covering every AI service; coding tools "used / not used" only; writing voice and design style rules as own documents named on a "Business rules this setup uses" page; trusted folders, connected apps and permission setting recorded in the plan under "Protect first", folder rules from the AI policy; record and links first, step-by-step later. Permits planning only.
+- Status: assessment complete; setup plan contents still not approved; look and layout Approved (D-DOCHEADER-20261110).
+- Changed: CE-136 (evidence for CE-OPP-136-02), `FIND_IT.md` (one line), scope summary v0.38. New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_COVERAGE_AGREED.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_CHANGE_PLAN.md`.
+- Checks: every product statement has a dated source; every gap names where it would go; em dashes 0; read-through as a non-technical owner, not a participant trial. Not done: any real account or app check; several pages read as search extracts (marked).
+- Waiting: building, form change, card research and early card recheck, writing voice and design rules methods, client use, training plan, button.
+- Next: setup plan change plan (planning only), Claude.
+
 ## Document header approved; setup plan coverage reopened for a new session | 10 November 2026, 1:10 PM | D-DOCHEADER-20261110, CE-SETUPPLAN-COVERAGE-20261110
 
 - Brad (chat, 12:57 PM): "approved"; the setup plan's look and layout "looks great". Raised: no coverage of Cowork, Claude Desktop, Claude Code, ChatGPT desktop versus browser, Codex, the trusted folder linked to a desktop app project, brand voice or design style rules; separate documents should still be named in the setup plan; assess in a new session before continuing.

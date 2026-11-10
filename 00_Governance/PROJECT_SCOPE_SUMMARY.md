@@ -1,4 +1,8 @@
-# Clarity Engine | Clean handover and roles scope v0.37
+# Clarity Engine | Clean handover and roles scope v0.38
+
+## Setup plan coverage agreed | 10 November 2026, 2:10 PM
+
+D-SETUPPLAN-COVERAGE-20261110 (Brad, chat question form, all five recommended options): one setup plan per business covering every AI service it uses, with an "at a glance" first page; coding tools (Claude Code, Codex) recorded "used / not used" only; writing voice and design style rules become their own documents, named with the AI policy and account instructions on a "Business rules this setup uses" page; trusted folders, connected apps and how much the AI may do without asking are recorded in the plan under "Protect first", with folder content rules taken from the AI policy; record and links first, step-by-step instructions later after each card is researched. Permits planning the changes only. Waits: building, form change, card research and early recheck of both cards, writing voice and design rules methods, client use, training plan, button. Source: `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/ASSESSMENT.md`. Snapshot: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_COVERAGE_AGREED.md`. Next gate: Brad approves the setup plan change plan.
 
 ## Setup plan: look approved, coverage reopened | 10 November 2026
 

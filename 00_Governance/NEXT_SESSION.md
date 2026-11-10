@@ -1,3 +1,18 @@
+# Setup plan change plan
+
+In plain words: Brad agreed what the setup plan must cover. One plan per business for every AI service it uses. A new first page shows all its AI at a glance. Three new protection topics cover connected apps, trusted folders and how much the AI may do without asking. A "Business rules" page names the AI policy, writing voice and design style rules. Coding tools are recorded only. The next session writes the plan for those changes (what changes in the form, cards and builder, and in what order). Nothing is built until Brad approves that plan.
+
+10 November 2026, 2:10 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_COVERAGE_AGREED.md`. Assessment: `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/ASSESSMENT.md`.
+
+Main: Setup plan change plan: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_CHANGE_PLAN.md.
+
+Recommended next-session model: Claude Opus 5.5.
+Reasoning level: high.
+Reason: the plan changes the form, the card format and the builder together, and must keep the approved look and the safety rules.
+
+Previous version of this block, kept below.
+
+
 # Setup plan coverage assessment
 
 In plain words: Brad approved the setup plan's look and its new header. He spotted what it does not cover yet: Cowork, Claude Desktop, Claude Code, the ChatGPT desktop app and browser, Codex, the trusted folder linked to a desktop project, the business's brand voice and its design rules. The next session checks what the setup plan should cover, what already exists in other documents, and recommends how the setup plan names them all. Nothing is built until Brad agrees.
