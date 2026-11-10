@@ -33,4 +33,4 @@ Brad reviews the three samples. Approval permits using the new form questions, t
 
 ## Saves
 
-CE-130 save on `claude/website-rethink-20261104`: pending at the time of writing.
+CE-130 save on `claude/website-rethink-20261104`: commit de29830f (6 files: manifest, NEXT_SESSION, NEXT_SESSION_MANIFEST, FIND_IT, this checkpoint, the review prompt), committed from a separate index, pushed; remote tip read back and matched exactly. Builder branch `claude/form-platforms-chatgpt-20261030` at d35e6f35, also matched on GitHub. Local only: the same unrelated working-copy files as before; nothing merged or published.
