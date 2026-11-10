@@ -6,10 +6,11 @@ STATES = ['unanswered','answered','unknown','declined','deferred','conflict']
 UNKNOWN = "I don't know yet"
 AREAS = ['Sales and customer relationships','Marketing and promotion','People and HR','Finance and administration','Operations, jobs and service delivery','Purchasing, suppliers and stock','Customer support','IT, information and security','Management and planning','Something else']
 FIELDS=[]
-def field(id, section, label, hint='', type='text', options=None, when=None, followup=False):
+def field(id, section, label, hint='', type='text', options=None, when=None, followup=False, alone=None):
     d=dict(id=id,section=section,label=label,hint=hint,type=type,followup=followup)
     if options: d['options']=options
     if when: d['when']=when
+    if alone: d['alone']=alone
     FIELDS.append(d)
 def yes(id,section,label,detail=None):
     field(id,section,label,type='select',options=['Yes','No',UNKNOWN])
@@ -43,15 +44,26 @@ field('people.outside','people','Who helps from outside the business?','A role o
 field('tools.overview','tools','Which accounts and tools do you already use?','List names only. Never enter passwords, sign-in codes or private account links. Add shared software below for task links.')
 # Platform profile (CE-FORM-PLATFORMS-CHATGPT). Plan choices match the plan names in platform_cards/; a provider without a card keeps a written answer.
 PROVIDERS=['ChatGPT (OpenAI)','Claude (Anthropic)','Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else','None yet']
-PLANS={'ChatGPT (OpenAI)':['Free','Go','Plus','Pro','Business','Enterprise'],'Claude (Anthropic)':['Pro','Max','Team']}
+PLANS={'ChatGPT (OpenAI)':['Free','Go','Plus','Pro','Business','Enterprise'],'Claude (Anthropic)':['Pro','Max','Ultra','Team']}
+SERVICE_KEYS={p:p.split()[0].lower() for p in PLANS}
+ACCOUNT_TYPES=['Personal','Business','Managed by work or school',UNKNOWN]
+SETTINGS_CONTROL=['The owner','Someone else in the business','An outside IT helper','A workplace administrator',UNKNOWN]
+WORK_APPS=['ChatGPT Work (in the ChatGPT desktop app)','Codex (writes code)','Claude Cowork (Claude doing tasks)','Claude Code (writes code)']
+# One service per setup until CE-SETUPPLAN-STEP1. Kept so old records still read; _validate copies them into the per-service questions.
 field('platform.provider','tools','Which AI service will this setup use?','Pick the one the business uses most. You can add others later.',type='select',options=[*PROVIDERS,UNKNOWN])
-field('platform.provider_other','tools','Which other AI service?',when={'id':'platform.provider','values':['Something else']})
-field('platform.plan_chatgpt','tools','Which ChatGPT plan is it?','The plan name shows in ChatGPT under Settings. No sign-in needed now.',type='select',options=[*PLANS['ChatGPT (OpenAI)'],UNKNOWN],when={'id':'platform.provider','values':['ChatGPT (OpenAI)']})
-field('platform.plan_claude','tools','Which Claude plan is it?','The plan name shows in Claude under Settings. No sign-in needed now.',type='select',options=[*PLANS['Claude (Anthropic)'],'Another plan',UNKNOWN],when={'id':'platform.provider','values':['Claude (Anthropic)']})
-field('platform.plan_other','tools','Which plan is it?','Write the plan name as it shows in the account.',when={'id':'platform.provider','values':['Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else']})
-field('platform.account_type','tools','Whose account is it?','Personal means someone pays for it themselves. Managed means a workplace or school controls it.',type='select',options=['Personal','Business','Managed by work or school',UNKNOWN])
+field('platform.account_type','tools','Whose account is it?','Personal means someone pays for it themselves. Managed means a workplace or school controls it.',type='select',options=ACCOUNT_TYPES)
+field('platform.settings_control','tools','Who can change the account settings?','A role or support company is enough.',type='select',options=SETTINGS_CONTROL)
+for f in FIELDS[-3:]: f['legacy_hidden']=True
+field('platform.services','tools','Which AI services does the business use?','Tick every one anyone uses for work, even a free plan. Names only, never passwords.',type='multi',options=[*PROVIDERS,UNKNOWN],alone=['None yet'])
+field('platform.provider_other','tools','Which other AI service?',when={'id':'platform.services','values':['Something else']})
+for p,k in SERVICE_KEYS.items():
+    name=p.split()[0];shown={'id':'platform.services','values':[p]}
+    field('platform.plan_'+k,'tools',f'Which {name} plan is it?',f'The plan name shows in {name} under Settings. No sign-in needed now.',type='select',options=[*PLANS[p],*(['Another plan'] if k=='claude' else []),UNKNOWN],when=shown)
+    field('platform.account_'+k,'tools',f'Whose {name} account is it?','Personal means someone pays for it themselves. Managed means a workplace or school controls it.',type='select',options=ACCOUNT_TYPES,when=shown)
+    field('platform.control_'+k,'tools',f'Who can change the {name} settings?','A role or support company is enough.',type='select',options=SETTINGS_CONTROL,when=shown)
+field('platform.plan_other','tools','Which plan is each one?','Write each service and its plan name as it shows in the account.',when={'id':'platform.services','values':['Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else']})
+field('platform.work_apps','tools','Does anyone use AI that works on the computer or writes code?','These can open files and do tasks by themselves, so they need extra care. Tick any you know about.',type='multi',options=[*WORK_APPS,'None of these',UNKNOWN],when={'id':'platform.services','values':list(PLANS)},alone=['None of these'])
 field('platform.devices','tools','Where will people use it?',type='multi',options=['Web browser','Mac app','Windows app','iPhone or iPad app','Android app',UNKNOWN])
-field('platform.settings_control','tools','Who can change the account settings?','A role or support company is enough.',type='select',options=['The owner','Someone else in the business','An outside IT helper','A workplace administrator',UNKNOWN])
 field('platform.seen_date','tools','When was the plan last seen in the account?','For example: 30 October 2026. Leave it blank if nobody has looked yet.')
 field('protection.information','protection','What information needs protecting?','Name types of information, not private contents.')
 field('protection.backup_help','protection','Who checks your backups or can help confirm how files would be recovered?','A role or support company is enough.')
@@ -216,6 +228,17 @@ def validate(input,allowed_fields=None,assigned=False,*,baseline=None):
     finally:_historic_long_text.reset(token)
 
 
+def carry_platform(answers,allowed):
+    """A record saved before services could be ticked keeps its one-service answers and gains the new questions from them."""
+    old=answers.get('platform.provider')
+    if not old or 'platform.services' in answers or 'platform.services' not in allowed: return
+    answers['platform.services']=dict(state=old['state'],value=[old['value']] if old['value'] else [])
+    k=SERVICE_KEYS.get(old['value'])
+    if not k: return
+    for legacy,new in [('platform.account_type','platform.account_'+k),('platform.settings_control','platform.control_'+k)]:
+        if legacy in answers and new not in answers and new in allowed: answers[new]=dict(answers[legacy])
+
+
 def _validate(input,allowed_fields=None,assigned=False):
     if not isinstance(input,dict) or input.get('schema')!='ce-managed-1': raise ValueError('This saved format is not supported. Keep the original and ask Clarity Engine for help.')
     if set(input)-{'schema','revision','answers','people','tools','materials','workflows','improvements','review','instruction_setup'}: raise ValueError('The record contains unsupported fields.')
@@ -233,11 +256,14 @@ def _validate(input,allowed_fields=None,assigned=False):
             if any(v not in d['options'] for v in value): raise ValueError('Choose a listed answer.')
             if k=='business.areas' and 'The whole business' in value and len(value)>1: raise ValueError('Choose the whole business on its own, or select particular parts.')
             if UNKNOWN in value and len(value)>1: raise ValueError('Choose unknown on its own, or choose the known answers.')
+            for x in d.get('alone',[]):
+                if x in value and len(value)>1: raise ValueError(f'Choose {x} on its own, or choose the others.')
         else:
             value=text(value)
             if d['type']=='select' and value and value not in d['options']: raise ValueError('Choose a listed answer.')
         if k.startswith('consent.') and k!='consent.restrictions' and state!='answered' and value: raise ValueError('A permission choice must be explicitly answered.')
         out['answers'][k]=dict(state=state,value=value)
+    carry_platform(out['answers'],allowed)
     if assigned:
         if 'instruction_setup' in input: raise ValueError('Instruction setup is available only in the managed record.')
         if any(input.get(k) for k in ['people','tools','materials','workflows','improvements']) or any(input.get('review',{}).values()): raise ValueError('An assigned form cannot change the managed workflows.')

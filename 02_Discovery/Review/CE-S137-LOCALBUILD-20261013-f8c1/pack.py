@@ -20,7 +20,6 @@ FEATURES = ['custom_instructions', 'projects', 'memory', 'files', 'data_use', 's
 STATES = ['Available', 'Not on this plan', 'Not checked']
 CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
-PROFILE_FIELDS = ['platform.provider', 'platform.account_type', 'platform.devices', 'platform.settings_control', 'platform.seen_date']
 COMPUTERS = ['Mac app', 'Windows app']
 SETUP_ORDER = [('Protect first', ['data_use', 'sharing', 'memory']),
                ('Then set up how it works', ['custom_instructions', 'projects', 'files']),
@@ -101,12 +100,19 @@ def _label(key):
 
 
 def profile(record):
-    provider = _value(record, 'platform.provider')
+    services = [s for s in _value(record, 'platform.services') or [] if s not in ('None yet', model.UNKNOWN)]
+    carded = [s for s in services if s in PLAN_FIELDS]
+    if len(carded) > 1:
+        raise PackRefused('This record uses more than one AI service. The builder cannot join them yet. Nothing was built.')
+    provider = (carded or services or [None])[0]
     plan_field = PLAN_FIELDS.get(provider, 'platform.plan_other')
+    k = model.SERVICE_KEYS.get(provider)
+    fields = dict(account_type=f'platform.account_{k}' if k else None, devices='platform.devices',
+                  settings_control=f'platform.control_{k}' if k else None, seen_date='platform.seen_date')
     out = dict(provider=provider, plan=_value(record, plan_field), plan_field=plan_field)
-    for key in PROFILE_FIELDS[1:]:
-        out[key.split('.')[1]] = _value(record, key)
-    out['gaps'] = [_label(key) for key in [PROFILE_FIELDS[0], plan_field, *PROFILE_FIELDS[1:]] if _value(record, key) is None]
+    for name, key in fields.items():
+        out[name] = _value(record, key) if key else None
+    out['gaps'] = [_label(key) for key in ['platform.services', plan_field, *filter(None, fields.values())] if _value(record, key) is None]
     return out
 
 

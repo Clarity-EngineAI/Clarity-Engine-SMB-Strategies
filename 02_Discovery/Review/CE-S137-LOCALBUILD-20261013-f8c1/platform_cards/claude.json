@@ -1,10 +1,10 @@
 {
   "card": "claude",
   "provider": "Claude (Anthropic)",
-  "version": "0.4",
+  "version": "0.5",
   "status": "Review",
   "checked_on": "2026-11-03",
-  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. Not yet checked in a real account or on a real computer.",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added the Ultra plan with every topic Not checked, so an Ultra business gets a plan that says check before setting up; no help pages were reread. Not yet checked in a real account or on a real computer.",
   "recheck_by": "2027-01-28",
   "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
   "sources": {
@@ -150,6 +150,19 @@
         "data_use": {"state": "Not checked", "note": "", "sources": []},
         "sharing": {"state": "Not checked", "note": "", "sources": []},
         "desktop_app": {"state": "Available", "note": "Anthropic's install page lists chat in the desktop app on this plan.", "sources": ["A4"]},
+        "phone_app": {"state": "Not checked", "note": "", "sources": []}
+      }
+    },
+    "Ultra": {
+      "account_types": [],
+      "features": {
+        "custom_instructions": {"state": "Not checked", "note": "", "sources": []},
+        "projects": {"state": "Not checked", "note": "", "sources": []},
+        "memory": {"state": "Not checked", "note": "", "sources": []},
+        "files": {"state": "Not checked", "note": "", "sources": []},
+        "data_use": {"state": "Not checked", "note": "", "sources": []},
+        "sharing": {"state": "Not checked", "note": "", "sources": []},
+        "desktop_app": {"state": "Not checked", "note": "", "sources": []},
         "phone_app": {"state": "Not checked", "note": "", "sources": []}
       }
     },
