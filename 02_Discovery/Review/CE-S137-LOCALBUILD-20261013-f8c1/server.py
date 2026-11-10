@@ -135,6 +135,9 @@ class App:
             for key in ['people','tools','materials','workflows','improvements']:own[key]=[]
         own['source_revision']=a['source_revision'] if own['context'] or a.get('workflow_record') and sharing_current else None
         return own
+    def completeness(self,a=None,record=None):
+        """What is still open in this view, by the one rule in model.completeness. Labels only, never answers."""
+        return model.completeness(record if record is not None else self.visible(a),[d['id'] for d in self.visible_fields(a)])
     def filtered_diagram(self,a,workflow):
         if a['role']!='owner' or not a['downloads'] or not set(workflow if isinstance(workflow,list) else [workflow])<=set(a['download_workflows']):raise PermissionError('Diagram downloads are not enabled for this assigned view.')
         master=self.store.record()
@@ -236,7 +239,7 @@ class Handler(BaseHTTPRequestHandler):
         if path.startswith('/api/collab/'):
             return self.send(200,app.collaboration.handle(path,write,s,a,q,self.body() if write else None))
         if path=='/api/session' and not write:
-            return self.send(200,dict(instruction_fields=[dict(key=k,label=v['label'],rule=v['binding_rule']) for k,v in instructions.specs().items()] if not a else [],secure_rehearsal=app.secure,collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
+            return self.send(200,dict(instruction_fields=[dict(key=k,label=v['label'],rule=v['binding_rule']) for k,v in instructions.specs().items()] if not a else [],secure_rehearsal=app.secure,collaborative=bool(a and app.collaboration.enabled(a['id'])),role=s['role'],csrf=s['csrf'],fields=app.visible_fields(a),editable_workflows=bool(a and a.get('workflow_record') and app.visible(a)['workflows']),assignment_fields=model.FIELDS if not a else [],context_labels={k:next((d['label'] for d in model.FIELDS if d['id']==k),k) for k in app.visible(a).get('context',{})},record=app.visible(a),completeness=app.completeness(a),terms=app.terms(a),policies=policies.bundle(),terms_version=policies.fingerprint(app.terms(a)),accepted=app.accepted(app.visible(a),a),assignment={k:v for k,v in a.items() if k in ['id','name','role','fields','terms','downloads','download_workflows','workflow_ids']} if a else None))
         if path=='/api/record' and not write:return self.send(200,app.visible(a))
         data=self.body() if write else None
         if path=='/api/save' and write:
@@ -279,7 +282,8 @@ class Handler(BaseHTTPRequestHandler):
             if app.accepted(incoming,a) and not app.accepted(current,a):
                 store.db.execute('INSERT INTO acceptances VALUES (?,?,?,?,?)',(a['id'] if a else '',saved['revision'],time.time(),policies.fingerprint(app.terms(a)),dumps(dict(policies=policies.bundle(),terms=app.terms(a)))))
                 store.db.commit()
-            return self.send(200,dict(record=app.visible(a),message='Saved.'))
+            visible=app.visible(a)
+            return self.send(200,dict(record=visible,completeness=app.completeness(a,visible),message='Saved.'))
         if path=='/api/diagram' and not write:
             from outputs import diagram_bundle
             workflow=q.get('workflow',['all'])[0];fmt=q.get('format',['svg'])[0]

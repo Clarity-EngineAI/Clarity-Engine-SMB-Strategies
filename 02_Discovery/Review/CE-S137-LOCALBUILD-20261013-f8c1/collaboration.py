@@ -143,7 +143,7 @@ class Collaboration:
     def snapshot(self, session, assignment):
         visible = self.app.visible(assignment)
         business_name = visible['answers'].get('business.name', {}).get('value') or visible.get('context', {}).get('business.name', {}).get('value') or 'Assigned business ' + self.business[:8]
-        return dict(record=visible, versions=dict(self.db.execute('SELECT field,version FROM field_versions WHERE response=?', (assignment['id'],))),
+        return dict(record=visible, completeness=self.app.completeness(assignment, visible), versions=dict(self.db.execute('SELECT field,version FROM field_versions WHERE response=?', (assignment['id'],))),
                     locks=self.locks(assignment['id']), business=self.business, response=assignment['id'], name=assignment['name'],
                     business_name=business_name,
                     server_time=time.time(), terms=self.app.terms(assignment), terms_hash=__import__('policies').fingerprint(self.app.terms(assignment)), terms_version=self.app.accepted(self.store.own(assignment), assignment))

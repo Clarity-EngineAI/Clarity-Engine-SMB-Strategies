@@ -137,5 +137,69 @@ class Completeness(unittest.TestCase):
         self.assertNotIn('business.other_area', model.permitted(model.validate(r))['answers'])
 
 
+class ServerSendsTheOpenList(unittest.TestCase):
+    """The screen shows the server's list, so it can never count differently from the builders."""
+    def setUp(self):
+        import tempfile
+        import threading
+        from pathlib import Path
+        import server
+        from test_app import Client, TERMS
+        self.temp = tempfile.TemporaryDirectory(prefix='ce-completeness-')
+        self.http = server.make_server(Path(self.temp.name) / 'record.sqlite3', 0)
+        self.thread = threading.Thread(target=self.http.serve_forever, daemon=True)
+        self.thread.start()
+        self.base = 'http://127.0.0.1:' + str(self.http.server_port)
+        self.Client, self.TERMS = Client, TERMS
+        self.admin = Client(self.base, self.http.app.admin_key)
+        self.assertEqual(self.admin.request('/api/terms', {'terms': TERMS})[0], 200)
+
+    def tearDown(self):
+        self.http.shutdown()
+        self.thread.join(timeout=5)
+        self.http.server_close()
+        self.http.app.store.db.close()
+        self.temp.cleanup()
+
+    def agreed(self, session):
+        return {'consent.notes': answer('Yes'), 'consent.no_limits': answer('Yes'), 'consent.sharing': answer('Yes'),
+                'consent.terms': answer('Yes'), 'consent.terms_version': answer(session['terms_version'])}
+
+    def test_brad_sees_the_owner_part_open_then_his_review_then_ready(self):
+        session = self.admin.request('/api/session')[1]
+        self.assertEqual(session['completeness']['stage'], 'owner')
+        self.assertIn('business.name', ids(session['completeness']['owner_open']))
+        r = complete_record(workflow=False)
+        r['answers'].update(self.agreed(session))
+        code, saved, _ = self.admin.save(r, session['record']['revision'])
+        self.assertEqual(code, 200, saved)
+        self.assertEqual((saved['completeness']['stage'], ids(saved['completeness']['review_open'])), ('review', ['workflow']))
+        rec = saved['record']
+        rec['workflows'] = [dict(id='w1', name='New enquiry', tasks=[dict(id='t1', name='Reply to the enquiry')])]
+        code, saved, _ = self.admin.save(rec)
+        self.assertEqual(code, 200, saved)
+        self.assertEqual(saved['completeness'], dict(stage='ready', owner_open=[], review_open=[]))
+        self.assertEqual(self.admin.request('/api/session')[1]['completeness']['stage'], 'ready')
+
+    def test_an_owner_view_counts_only_its_assigned_questions(self):
+        code, data, _ = self.admin.request('/api/assign', {'name': 'Owner', 'role': 'owner', 'fields': ['business.name', 'business.work'],
+                                                           'shared_fields': [], 'sharing': 'Yes', 'terms': self.TERMS})
+        self.assertEqual(code, 200, data)
+        owner = self.Client(self.base, data['url'].split('key=')[1])
+        session = owner.request('/api/session')[1]
+        self.assertEqual(ids(session['completeness']['owner_open']), ['business.name', 'business.work'])
+        rec = session['record']
+        rec['answers'].update(self.agreed(session))
+        rec['answers'].update({'business.name': answer('Moa Joinery'), 'business.work': answer(model.UNKNOWN, 'unknown')})
+        code, saved, _ = owner.save(rec)
+        self.assertEqual(code, 200, saved)
+        self.assertEqual(saved['completeness']['owner_open'], [dict(id='business.work', label='What does the business do?', section='business', reason=model.UNKNOWN)])
+        rec = saved['record']
+        rec['answers']['business.work'] = answer('Kitchen joinery')
+        code, saved, _ = owner.save(rec)
+        self.assertEqual((saved['completeness']['stage'], saved['completeness']['owner_open']), ('review', []))
+        self.assertNotIn('Kitchen joinery', repr(saved['completeness']))
+
+
 if __name__ == '__main__':
     unittest.main()

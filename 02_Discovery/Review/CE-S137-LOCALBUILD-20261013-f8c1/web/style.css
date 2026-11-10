@@ -238,3 +238,10 @@ a{color:var(--focus)}
 .save-area button{color:var(--ink)}
 .bad-link-message{font-weight:600;color:var(--error);border:2px solid var(--error);border-radius:5px;padding:14px 16px;background:#fff}
 .brand{min-height:44px}.mobile-section select,.route-control select,select{min-height:44px}
+
+/* Finish the form first (CE-FORMFIRST-PART1, 10 November 2026): what is still open, per section, at the finish and for Brad. */
+.open-status{max-width:800px;margin:0 0 24px;padding:14px 18px;background:var(--mist);border-left:4px solid var(--ink);overflow-wrap:anywhere}
+.open-status .open-count{font-weight:600;margin:0 0 .4rem}.open-status .small{margin:.5rem 0 0}
+.open-list{padding-left:1.3rem;margin:.5rem 0}.open-list li{margin:0}.open-list a{display:inline-block;padding:10px 0;min-height:44px}
+.finish-panel .open-list{margin:.75rem 0 1.25rem}
+.progress-status details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
