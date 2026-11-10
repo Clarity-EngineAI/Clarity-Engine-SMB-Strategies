@@ -27,4 +27,4 @@ Permits: planning the setup plan changes. Still waits: building, the form change
 
 ## Saves
 
-CE-130 save on `claude/website-rethink-20261104`; result in the save receipt commit that follows. Builder branch `claude/form-platforms-chatgpt-20261030` untouched.
+CE-130 save on `claude/website-rethink-20261104`: commit 032a5a9d (10 files: assessment, background, checkpoint, prompt, manifest, next-session files, scope summary, CE-136, FIND_IT), committed from a separate index, pushed; remote tip read back and matched exactly. Builder branch `claude/form-platforms-chatgpt-20261030` untouched. Local only: the same unrelated working-copy files as before; nothing merged or published.
