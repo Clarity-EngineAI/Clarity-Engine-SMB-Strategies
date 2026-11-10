@@ -1,5 +1,15 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Setup plan step 1 built; three samples ready for Brad | 10 November 2026, 3:35 PM | CE-SETUPPLAN-STEP1-20261110, D-SETUPPLAN-CHANGEPLAN-20261110
+
+- Done, Review, on `claude/form-platforms-chatgpt-20261030` (worktree `.claude/worktrees/chatgpt-business`), one commit per step, each pushed and read back: A c476f3eb main assessment form asks for every AI service with per-service plan, account and settings questions, work apps question, Claude Ultra, old records carried forward; B c08da06e three new "Check before setting up" topics under Protect first, "Your AI at a glance" and "Business rules this setup uses" pages, cards ChatGPT 1.4 and Claude 0.5; C 945bf043 one plan from several cards with service-named box ids and new refusals; D d35e6f35 review file.
+- Review file: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-SETUPPLAN-STEP1-20261110/REVIEW.md`, samples CE-DEMO-03 (ChatGPT Business), CE-DEMO-02 (Claude Team), CE-DEMO-04 (ChatGPT Business and Claude Pro). 11 building choices recorded there, including Codex shown as "Not used. Ask before anyone starts using it." rather than "not known", and one older test's question count changed.
+- Checks: whole suite 183, 190, 195, 198 tests across the steps, the same 9 local-file failures each time (plan baseline 151 and 7 was out of date), no new failure; 15 new tests pass; one-service samples unchanged by step C; Cursor browser at 375 px and 1000 px (typing, picking, reload, print, header). Not run: Node browser checks (one already failing, two need settings the worktree lacks). Not done: paper print, other browsers, real phone, screen reader, real account or owner.
+- Status: step 1 Review. Setup plan look and layout Approved (D-DOCHEADER-20261110); contents not approved.
+- New: checkpoint `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_STEP1_BUILT.md`; prompt `00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_STEP1_REVIEW.md`. Changed: `FIND_IT.md` (one line). Scope summary unchanged (v0.39).
+- Approval needed: Brad reviews the three samples. Permits using the new questions, topics, pages and two-service plans in setup plans. Waiting: client use, step 2, card research (Claude recheck first, then ChatGPT), writing voice and design rules methods, training plan, button.
+- Next: setup plan step 1 review with Brad, Claude.
+
 ## Setup plan change plan approved | 10 November 2026, 2:45 PM | CE-SETUPPLAN-CHANGEPLAN-20261110, D-SETUPPLAN-CHANGEPLAN-20261110
 
 - Done: change plan `02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/CHANGE_PLAN.md` for step 1 (record and links): one page for Brad, then build detail (files, functions, new card keys `connected_apps`, `folders`, `permission_mode` and `record`, form fields `platform.services`, per-service account and settings fields, `platform.work_apps`, old-record carry-over, several-card join, tests). Pages stay at seven for one service: "Your AI at a glance" replaces Account profile; "Business rules this setup uses" replaces Account instructions and keeps its content.

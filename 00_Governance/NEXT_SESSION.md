@@ -1,3 +1,18 @@
+# Setup plan step 1 review
+
+In plain words: step 1 is built. The main assessment form now asks for every AI service a business uses. Every setup plan has an "at a glance" first page, three new protection topics (connected apps, folders the AI can open, and how much it may do without asking, each starting with whether there is one yet), and a "Business rules this setup uses" page. A business using both ChatGPT and Claude gets one plan with a steps page for each. Brad looks at three sample plans and says whether they are right.
+
+10 November 2026, 3:35 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-10-SETUP_PLAN_STEP1_BUILT.md`. Review file: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-SETUPPLAN-STEP1-20261110/REVIEW.md` on branch `claude/form-platforms-chatgpt-20261030` (worktree `.claude/worktrees/chatgpt-business`).
+
+Main: Setup plan step 1 review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-10-SETUP_PLAN_STEP1_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: the session is Brad's review of three samples and, at most, wording changes in the two platform cards or builder text, then a rebuild and rerun of the tests.
+
+Previous version of this block, kept below.
+
+
 # Setup plan step 1 build
 
 In plain words: Brad approved the change plan. The next session builds it, starting with the main assessment form: it will ask for every AI service the business uses. Then the setup plan gets its "at a glance" first page, three new protection topics (each first asks whether there is one yet, since a business new to this may have no folder), the "Business rules this setup uses" page, and one plan for a business using both ChatGPT and Claude. Claude Ultra is added as "check before setting up". Brad then reviews three samples.

@@ -1,6 +1,6 @@
 # Find it
 
-In plain words: one page that says where the current copy of each thing lives. Old copies are left out on purpose. Updated 29 October 2026; website lines updated 9 November 2026, 7:30 PM; setup plan coverage line added 10 November 2026, 2:05 PM.
+In plain words: one page that says where the current copy of each thing lives. Old copies are left out on purpose. Updated 29 October 2026; website lines updated 9 November 2026, 7:30 PM; setup plan coverage line added 10 November 2026, 2:05 PM; setup plan step 1 review line added 10 November 2026, 3:35 PM.
 
 If a session changes where something lives, it updates this page before it finishes.
 
@@ -54,6 +54,7 @@ If a session changes where something lives, it updates this page before it finis
 - [Setup plan from a finished form](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-SETUPPLAN-20261103/REVIEW.md): replaces the setup pack; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
 - [What the setup plan must cover](02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/ASSESSMENT.md): which AI apps, folders, connected apps and business documents the setup plan should cover; Brad agreed the recommendation on 10 Nov 2026.
 - [Setup plan change plan](02_Discovery/Review/CE-SETUPPLAN-COVERAGE-20261110/CHANGE_PLAN.md): what changes in the form and the setup plan for step 1, in build order; Brad approved it on 10 Nov 2026.
+- [Setup plan step 1 review](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-SETUPPLAN-STEP1-20261110/REVIEW.md): what step 1 changed and the three sample plans to look at; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
 - [Claude Team card entry](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CLAUDE-TEAM-20261103/REVIEW.md): Team plan and workspace admin steps; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
 - [ChatGPT Business admin steps](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARD-CHATGPT-BUSINESS-20261104/REVIEW.md): Business workspace admin steps; review copy, on branch `claude/form-platforms-chatgpt-20261030` until merged.
 - [Practical user guide](USER_GUIDE.md): Brad's step-by-step guides. The topics are in `11_Training_and_Adoption/User_Guide/`.
