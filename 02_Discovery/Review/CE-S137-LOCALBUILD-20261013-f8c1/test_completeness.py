@@ -301,5 +301,22 @@ class ServerSendsTheOpenList(unittest.TestCase):
         self.assertEqual(ids(saved['completeness']['owner_open']), ['protection.kinds'])
 
 
+class SharedResponseSendsTheOpenList(unittest.TestCase):
+    """Brad and the owner editing one response see the same count after each save."""
+    import test_collaboration as _c
+    C = _c.CollaborationChecks
+    setUp, tearDown, terms, seed, assign, current_agreement, join, lock, patch, state = (
+        C.setUp, C.tearDown, C.terms, C.seed, C.assign, C.current_agreement, C.join, C.lock, C.patch, C.state)
+
+    def test_join_save_and_refresh_carry_the_count(self):
+        code, data, _ = self.client.request('/api/collab/join', {'response': self.response})
+        self.assertEqual(code, 200, data)
+        self.assertEqual(ids(data['completeness']['owner_open']), ['business.name', 'business.work', 'business.areas', 'ai.business'])
+        code, data = self.patch(self.client, self.c, 'answers/business.name', answer('Moa Joinery'))
+        self.assertEqual(code, 200, data)
+        self.assertEqual(ids(data['completeness']['owner_open']), ['business.work', 'business.areas', 'ai.business'])
+        self.assertEqual(ids(self.state()['completeness']['owner_open']), ['business.work', 'business.areas', 'ai.business'])
+
+
 if __name__ == '__main__':
     unittest.main()
