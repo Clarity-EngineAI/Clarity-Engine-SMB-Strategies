@@ -1,6 +1,8 @@
 # Teaching requirements: what every lesson must have
 
-14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Review. Permitted by D-TRAININGPLAN-PATH-20261114. No lessons are built.
+14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: ON HOLD (D-LEARNAPPROACH-PLAN-20261114). Permitted by D-TRAININGPLAN-PATH-20261114. No lessons are built.
+
+**On hold, 14 November 2026.** Brad found a fault in the example lesson: "Your turn" asks the owner to write their own line from scratch. Project rule from Brad: never ask someone to create something they do not understand. Offer a few options, show what each one is and what it must include, have them copy and paste, then make each step harder only as they show they know it. Check 12 ("no example") breaks that rule. Lessons must also come from each person's own answers, and staff cannot yet choose a reply style. This file waits for the learning approach plan (`revisions/CE-LEARNAPPROACH-20261114/`) and will be rewritten to match it. Do not approve or build from it.
 
 **Done:** 15 checks that every lesson must pass, a plain meaning of "can do it alone", and one example lesson marked against them.
 **Next:** Brad reads the 15 checks and the example lesson.

@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Learning approach plan first | 14 November 2026
+
+- Brad found the example lesson asked the owner to write from scratch. His rule: offer options, show what they are, copy and paste, harder only as they show they know. Lessons must come from each person's own answers.
+- D-LEARNAPPROACH-PLAN-20261114: plan the whole learning cycle before building (questionnaire, staff check possibly run by an AI agent, personal plans, breadcrumb lessons, shared workflow library, reporting to Brad).
+- CE-TEACHREQ-20261114 ON HOLD: do not approve or build from it.
+- Next: learning approach plan. Prompt `Sessions/Prompts/2026-11-14-LEARNING_APPROACH_PLAN.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PLAN_SET.md`.
+
 ## Teaching requirements written | 14 November 2026
 
 - Brad confirmed the training plan path (D-TRAININGPLAN-PATH-20261114): teaching requirements next, then training plan version 1, training plan ahead of workflow sequences. Outputs plan build order swapped and `staff.support` removed from its "Fed by" line.

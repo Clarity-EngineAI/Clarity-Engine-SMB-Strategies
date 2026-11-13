@@ -1,3 +1,15 @@
+# Learning approach plan
+
+In plain words: the teaching requirements are on hold. Next is one planning session that maps the whole learning cycle, from the big questionnaire to shared workflows and Brad's reporting, before anything more is built.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PLAN_SET.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Learning approach plan: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-LEARNING_APPROACH_PLAN.md.
+
+Recommended next-session model: Claude Opus 5.5, high, for system design across tools, privacy and automation.
+
+Previous version of this block, kept below.
+
 # Teaching requirements review
 
 In plain words: the teaching requirements are written and wait for Brad's review. Building the training plan comes after, with its own yes.
