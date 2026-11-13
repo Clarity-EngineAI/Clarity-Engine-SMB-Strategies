@@ -140,6 +140,9 @@ class CoverageTests(unittest.TestCase):
                     self.assertIn(f'<h3>{name}</h3>', protect, f'{card["card"]} {plan} {f}')
                     self.assertLess(steps.index(f'<h3>{name}</h3>'), steps.index('<h3>Account instructions</h3>'))
                     block = steps.split(f'<h3>{name}</h3>')[1].split('</section>')[0]
+                    if card['plans'][plan]['features'][f]['state'] != 'Not checked':
+                        self.assertIn('Available on this plan.', block)
+                        continue
                     self.assertIn('Check before setting up.', block)
                     self.assertNotIn('<ol class="steps">', block)
                     for label in card['features'][f]['record']:
@@ -213,7 +216,7 @@ class CoverageTests(unittest.TestCase):
         rec = self.two(controls={'ChatGPT (OpenAI)': 'The owner', 'Claude (Anthropic)': 'An outside IT helper'})
         d = self.client('CE-TWO-01', rec)
         path, _ = pack.build(d, None, TODAY)
-        self.assertEqual(path.name, 'CE-TWO-01_chatgpt-1.4_claude-0.5_setup-plan.html')
+        self.assertEqual(path.name, f'CE-TWO-01_chatgpt-1.4_claude-{pack.load_card(CLAUDE)["version"]}_setup-plan.html')
         self.assertEqual(len(list((d / pack.OUT).iterdir())), 1)
         doc = path.read_text(encoding='utf-8')
         self.assertEqual(pack.build(self.client('CE-TWO-02', rec), [CLAUDE, CHATGPT], TODAY)[0].read_text(encoding='utf-8').replace('CE-TWO-02', 'CE-TWO-01'), doc)

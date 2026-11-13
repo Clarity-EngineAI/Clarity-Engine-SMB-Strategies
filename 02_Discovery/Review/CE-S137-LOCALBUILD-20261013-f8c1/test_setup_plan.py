@@ -230,7 +230,7 @@ class SetupPlanTests(unittest.TestCase):
                         self.assertEqual(found.count(f'data-for="{fid}"'), 1, f'{card["card"]} {plan} {fid}')
 
     def test_topic_not_checked_on_the_plan_asks_what_was_found(self):
-        doc, _, _ = self.build('CE-PLAN-70', record('Moa Joinery', 'Claude (Anthropic)', 'Pro'))
+        doc, _, _ = self.build('CE-PLAN-70', record('Moa Joinery', 'Claude (Anthropic)', 'Ultra'))
         block = doc.split('<h3>Memory</h3>')[1].split('</section>')[0]
         self.assertIn('Check before setting up.', block)
         self.assertIn('<textarea id="memory-0" rows="2" data-f="memory-0"', block)
