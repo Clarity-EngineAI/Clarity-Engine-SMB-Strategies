@@ -34,7 +34,7 @@ class FourCorrections(unittest.TestCase):
             for state in model.STATES:
                 r=c.record();a=h.answer('Kāpiti explanation\nKept exactly',state);r['answers'][field]=a
                 self.assertEqual(c.save(r)[0],200);self.assertEqual(c.record()['answers'][field],a)
-        for field,value in [('business.areas',[]),('ai.personal','')]:
+        for field,value in [('business.priority_1',''),('ai.personal','')]:
             r=self.admin.record();r['answers'][field]=h.answer(value);self.assertEqual(self.admin.save(r)[0],400)
     def test_trusted_history_exemption_and_correction_are_same_record_only(self):
         for role,aid,c,field in self.clients():

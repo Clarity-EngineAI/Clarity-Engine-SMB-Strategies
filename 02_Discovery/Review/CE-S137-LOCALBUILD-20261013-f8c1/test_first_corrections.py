@@ -44,11 +44,16 @@ class FirstCorrections(unittest.TestCase):
     def test_every_question_condition_uses_only_active_permitted_context(self):
         self.seed();count=0
         for f in model.FIELDS:
-            if not f.get('when'):continue
-            w=f['when'];parent=next(x for x in model.FIELDS if x['id']==w['id'])
-            active=w['values'][0];other=next(x for x in parent['options'] if x not in w['values'] and x!='The whole business')
+            if not f.get('when') or f.get('legacy_hidden'):continue
+            w=f['when'];parent_id=(w.get('ids') or [w['id']])[0];parent=next(x for x in model.FIELDS if x['id']==parent_id)
+            active=w['values'][0];other=next(x for x in parent['options'] if x not in w['values'] and x not in ('The whole business','None of these'))
             for value,state,allowed in [(active,'answered',True),(other,'answered',False),(active,'unknown',False),(active,'declined',False),(active,'deferred',False),(active,'conflict',False),(active,'unanswered',False)]:
-                r=self.admin.record();r['answers'][w['id']]=h.answer([value] if parent['type']=='multi' else value,state);r['answers'][f['id']]=h.answer(f['options'][0] if f['type']=='select' else [f['options'][0]] if f['type']=='multi' else 'Retained source '+f['id']);self.assertEqual(self.admin.save(r)[0],200)
+                r=self.admin.record()
+                # Ranking keeps nested area follow-ons visible in permitted() when their own parent matches.
+                r['answers']['business.priority_1']=h.answer('Sales and customer relationships')
+                r['answers']['business.priority_2']=h.answer('Marketing and promotion')
+                r['answers']['business.priority_3']=h.answer('People and HR')
+                r['answers'][parent_id]=h.answer([value] if parent['type']=='multi' else value,state);r['answers'][f['id']]=h.answer(f['options'][0] if f['type']=='select' else [f['options'][0]] if f['type']=='multi' else 'Retained source '+f['id']);self.assertEqual(self.admin.save(r)[0],200)
                 before=self.http.app.store.db.execute('SELECT count(*) FROM assignments').fetchone()[0]
                 code,response,_=self.admin.request('/api/assign',dict(name='Neutral conditional probe',role='staff',fields=['staff.work'],shared_fields=[f['id']],sharing='Yes',terms=h.TERMS))
                 if allowed:
@@ -56,8 +61,9 @@ class FirstCorrections(unittest.TestCase):
                 else:
                     self.assertEqual(code,400,response);self.assertNotIn('Retained source',response['error']);self.assertEqual(self.http.app.store.db.execute('SELECT count(*) FROM assignments').fetchone()[0],before)
                 self.assertEqual(self.admin.record()['answers'][f['id']],r['answers'][f['id']]);count+=1
-        self.assertEqual(count,154) # 84 before the four platform follow-ups (CE-FORM-PLATFORMS-CHATGPT), 112 before the per-service questions (CE-SETUPPLAN-STEP1), 147 before protection.kinds_other (CE-FORMFIRST-PART1)
-        r=self.admin.record();r['answers']['business.areas']=h.answer(['The whole business']);r['answers']['work.people']=h.answer('General training');self.assertEqual(self.admin.save(r)[0],200)
+        # 154 before CE-FORMQUESTIONS-20261113; area follow-ons now gate on priority_1, plus new private/frustration follow-ons.
+        self.assertEqual(count,189)
+        r=self.admin.record();r['answers']['business.priority_1']=h.answer('Sales and customer relationships');r['answers']['work.people']=h.answer('General training');self.assertEqual(self.admin.save(r)[0],200)
         _,staff,_=self.assign('staff',shared=['work.people']);self.assertEqual(staff.record()['context']['work.people'],h.answer('General training'))
 
     def test_existing_snapshot_filters_current_inactivity_without_rewrite_or_refresh(self):

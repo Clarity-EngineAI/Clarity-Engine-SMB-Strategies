@@ -280,7 +280,7 @@ def _workflow_text(record, workflow):
         for identifier in sorted(used[key]):
             result.extend(_lines(index.get(identifier, {"id": identifier, "gap": "Reference not available"}), 1))
     result.extend(["", "Workflow review", _value(workflow.get("review")),
-                   "Does this show how the work happens? What is missing or wrong?",
+                   "Does this describe how your work really happens? What is missing or wrong?",
                    "Task finished is the recorded confirmation only. It does not prove checks, approvals or missing facts.",
 ])
     return "\n".join(result)

@@ -42,7 +42,7 @@ class PrivacyChecks(unittest.TestCase):
         self.assertEqual(self.admin.record()['answers']['business.name']['value'],'Sample Service Workshop')
 
     def test_whole_business_activates_relevant_questions_in_outputs(self):
-        r=fixture();r['answers']['business.areas']=answer(['The whole business']);r['answers']['work.marketing']=answer('Referrals');r['answers']['work.people']=answer('Training')
+        r=fixture();r['answers']['business.priority_1']=answer('Sales and customer relationships');r['answers']['work.marketing']=answer('Referrals');r['answers']['work.people']=answer('Training')
         permitted=model.permitted(model.validate(r));self.assertEqual(permitted['answers']['work.marketing']['value'],'Referrals');self.assertEqual(permitted['answers']['work.people']['value'],'Training')
 
     def test_old_location_answer_preserved_and_direct_questions_active(self):

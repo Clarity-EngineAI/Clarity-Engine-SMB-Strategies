@@ -34,7 +34,9 @@ def fixture():
         'consent.terms': answer('Yes'), 'consent.terms_version': answer(server.policies.fingerprint(TERMS)),
         'business.name': answer('Sample Service Workshop'),
         'business.work': answer('Receive and repair general equipment'),
-        'business.areas': answer(['Sales and customer relationships', 'Operations, jobs and service delivery']),
+        'business.priority_1': answer('Sales and customer relationships'),
+        'business.priority_2': answer('Operations, jobs and service delivery'),
+        'business.priority_3': answer('Marketing and promotion'),
         'ai.personal': answer('No'), 'ai.business': answer('Yes'),
         'ai.business.detail': answer('A support colleague summarises general instructions'),
         'ai.tried': answer('Earlier personal example must be inactive'),
@@ -804,7 +806,11 @@ class ModelChecks(unittest.TestCase):
         for state in model.STATES:
             record['answers']['business.work'] = answer('Statement retained', state)
             self.assertEqual(model.validate(record)['answers']['business.work']['state'], state)
-        record['answers']['business.areas'] = answer([model.UNKNOWN, 'Finance and administration'])
+        record['answers']['business.priority_1'] = answer('Sales and customer relationships')
+        record['answers']['business.priority_2'] = answer('Sales and customer relationships')
+        with self.assertRaises(ValueError): model.validate(record)
+        record['answers']['business.priority_2'] = answer('Operations, jobs and service delivery')
+        record['answers']['frustrations.kinds'] = answer([model.UNKNOWN, 'Replying to the same questions'])
         with self.assertRaises(ValueError): model.validate(record)
 
     def test_long_input_urls_and_no_unknown_fields(self):

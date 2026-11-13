@@ -10,7 +10,7 @@ try{
  assert.equal(new URL(a.url()).searchParams.has('key'),false);
  await a.locator('#shared-response').waitFor();await c.locator('#shared-response').waitFor();
  assert.equal(await a.locator('.signed-in-role').textContent(),'Brad: helping with this response');
- assert.equal(await c.locator('.signed-in-role').textContent(),'Client: your response');
+ assert.equal(await c.locator('.signed-in-role').textContent(),'Your response');
  for(const page of [a,c]){
    assert.equal(await page.locator('#shared-business').textContent(),'Business: Meeting workshop');
    assert.match(await page.locator('#shared-response').textContent(),/Response: Meeting client/);
@@ -62,7 +62,7 @@ try{
  await go(a,'business');await a.getByRole('button',{name:'Change history',exact:true}).click();assert.equal(await a.locator('dialog h3').filter({hasText:'answers/'}).count(),0);assert.equal(await a.locator('dialog pre').filter({hasText:'"state"'}).count(),0);await a.screenshot({path:output+'/history-readable.png',fullPage:true});const historical=a.locator('dialog section').filter({hasText:'Brad meeting answer'}).first();await historical.getByRole('button',{name:'Restore this answer',exact:true}).click();await a.locator('dialog').waitFor({state:'detached'});assert.equal(await a.locator('#question-business-name').inputValue(),'Brad meeting answer');await a.screenshot({path:output+'/shared-desktop.png',fullPage:true});await c.setViewportSize({width:390,height:844});await go(c,'business');await c.waitForFunction(()=>document.querySelector('#question-business-name').value==='Brad meeting answer');assert.equal(await c.locator('#save-state').isVisible(),true);assert.equal(await c.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);await c.screenshot({path:output+'/shared-mobile.png',fullPage:true});
  // Returning opens the unchanged managed record, with a distinct role/record label.
  await a.getByRole('button',{name:'Return to managed record',exact:true}).click();await a.locator('#record-context').waitFor();
- assert.equal(await a.locator('.signed-in-role').textContent(),'Brad: managed business record');
+ assert.equal(await a.locator('.signed-in-role').textContent(),"Brad's view");
  assert.match(await a.locator('#record-context').textContent(),/Business: Sample Service Workshop/);
  assert.equal(await a.locator('#shared-response').count(),0);
  const managed=await a.evaluate(async()=>(await (await fetch('/api/record')).json()).answers['business.name'].value);

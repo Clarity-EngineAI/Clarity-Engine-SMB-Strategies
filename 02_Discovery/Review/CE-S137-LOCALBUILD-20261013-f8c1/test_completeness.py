@@ -14,16 +14,22 @@ def main_fields():
 
 
 def filled(d):
+    if d.get('optional'):
+        return answer('', 'unanswered')
     if d['type'] == 'select':
         return answer(next(o for o in d['options'] if o != model.UNKNOWN))
     if d['type'] == 'multi':
-        return answer([next(o for o in d['options'] if o not in ('The whole business', model.UNKNOWN))])
+        return answer([next(o for o in d['options'] if o not in ('The whole business', 'None of these', model.UNKNOWN, 'Something else'))])
     return answer('Made-up answer')
 
 
 def complete_record(workflow=True):
     r = model.new_record()
     r['answers'] = {d['id']: filled(d) for d in main_fields()}
+    # Distinct ranking for the three priority places.
+    r['answers']['business.priority_1'] = answer('Sales and customer relationships')
+    r['answers']['business.priority_2'] = answer('Marketing and promotion')
+    r['answers']['business.priority_3'] = answer('People and HR')
     if workflow:
         r['workflows'] = [dict(id='w1', name='New enquiry', tasks=[dict(id='t1', name='Reply to the enquiry')])]
     return r
@@ -69,19 +75,15 @@ class Completeness(unittest.TestCase):
 
     def test_a_question_shown_only_after_a_choice_counts_only_while_showing(self):
         r = complete_record()
-        r['answers']['business.areas'] = answer(['Marketing and promotion'])
         self.assertNotIn('business.other_area', ids(model.completeness(r)['owner_open']))
-        r['answers']['business.areas'] = answer(['The whole business'])
-        self.assertNotIn('business.other_area', ids(model.completeness(r)['owner_open']))
-        r['answers']['business.areas'] = answer(['Something else'])
+        r['answers']['business.priority_1'] = answer('Something else')
         r['answers']['business.other_area'] = answer('')
         self.assertIn('business.other_area', ids(model.completeness(r)['owner_open']))
-        r['answers']['business.areas'] = answer(['Something else'], 'deferred')
+        r['answers']['business.priority_1'] = answer('Something else', 'deferred')
         self.assertNotIn('business.other_area', ids(model.completeness(r)['owner_open']))
 
-    def test_the_whole_business_shows_every_area_question(self):
+    def test_ranking_shows_every_area_question(self):
         r = complete_record()
-        r['answers']['business.areas'] = answer(['The whole business'])
         for key in ['work.sales', 'work.marketing', 'work.people']:
             r['answers'][key] = answer('')
         self.assertEqual(ids(model.completeness(r)['owner_open']), ['work.sales', 'work.marketing', 'work.people'])
@@ -117,7 +119,7 @@ class Completeness(unittest.TestCase):
     def test_an_assigned_view_counts_only_its_own_questions(self):
         r = model.new_record()
         r['answers'] = {'business.work': answer('Garden repairs'), 'work.marketing': answer('')}
-        r['context'] = {'business.areas': answer(['Marketing and promotion'])}
+        r['context'] = {'business.priority_1': answer('Marketing and promotion')}
         c = model.completeness(r, ['business.work', 'work.marketing', 'consent.terms'])
         self.assertEqual(ids(c['owner_open']), ['work.marketing'])
         r['answers']['work.marketing'] = answer('Referrals')
@@ -131,16 +133,19 @@ class Completeness(unittest.TestCase):
 
     def test_the_report_and_the_form_agree_on_which_questions_show(self):
         r = complete_record()
-        r['answers'].update({'consent.terms': answer('Yes'), 'consent.notes': answer('Yes'), 'consent.no_limits': answer('Yes'),
-                             'business.areas': answer(['The whole business'])})
-        r['answers'].pop('business.other_area')
+        r['answers'].update({'consent.terms': answer('Yes'), 'consent.notes': answer('Yes'), 'consent.no_limits': answer('Yes')})
+        r['answers'].pop('business.other_area', None)
         self.assertNotIn('business.other_area', model.permitted(model.validate(r))['answers'])
 
 
-RETIRED = ['platform.seen_date', 'protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup']
+RETIRED = ['platform.seen_date', 'protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup',
+           'business.areas', 'work.marketing_checks', 'work.people_privacy', 'frustrations.work']
 OLD_ANSWERS = {'platform.seen_date': answer('30 October 2026'), 'protection.information': answer('Customer job sheets and invoices'),
                'protection.backup_help': answer('Our IT person, Sam'), 'protection.signin_help': answer('', 'unknown'),
-               'protection.setup': answer('Check the backup covers the shared drive')}
+               'protection.setup': answer('Check the backup covers the shared drive'),
+               'business.areas': answer(['Sales and customer relationships', 'Marketing and promotion']),
+               'work.marketing_checks': answer('I read every post'), 'work.people_privacy': answer('Pay stays with me'),
+               'frustrations.work': answer('Writing the same quotes')}
 
 
 def descriptor(key):
@@ -155,7 +160,11 @@ class QuestionRewrites(unittest.TestCase):
             self.assertFalse(model.shown(d, {}), key)
         self.assertEqual({k: descriptor(k)['replaced_by'] for k in RETIRED},
                          {'platform.seen_date': [], 'protection.setup': [], 'protection.information': ['protection.kinds', 'protection.kinds_other'],
-                          'protection.backup_help': ['protection.backup_by'], 'protection.signin_help': ['protection.signin_by']})
+                          'protection.backup_help': ['protection.backup_by'], 'protection.signin_help': ['protection.signin_by'],
+                          'business.areas': ['business.priority_1', 'business.priority_2', 'business.priority_3'],
+                          'work.marketing_checks': ['work.marketing_planned', 'work.marketing_checked', 'work.marketing_approved'],
+                          'work.people_privacy': ['work.people_private_kinds', 'work.people_private_other', 'work.people_private_who'],
+                          'frustrations.work': ['frustrations.kinds', 'frustrations.kinds_other', 'frustrations.extra']})
 
     def test_the_tick_list_follows_the_ai_policy(self):
         d = descriptor('protection.kinds')
@@ -186,21 +195,29 @@ class QuestionRewrites(unittest.TestCase):
 
     def test_an_old_record_keeps_its_typed_answers_and_nothing_is_guessed(self):
         r = complete_record()
-        for key in ['protection.kinds', 'protection.kinds_other', 'protection.backup_by', 'protection.signin_by']:
-            r['answers'].pop(key)
+        for key in ['protection.kinds', 'protection.kinds_other', 'protection.backup_by', 'protection.signin_by',
+                    'business.priority_1', 'business.priority_2', 'business.priority_3',
+                    'work.marketing_planned', 'work.marketing_checked', 'work.marketing_approved',
+                    'work.people_private_kinds', 'work.people_private_other', 'work.people_private_who',
+                    'frustrations.kinds', 'frustrations.kinds_other', 'frustrations.extra']:
+            r['answers'].pop(key, None)
         r['answers'].update(OLD_ANSWERS)
         saved = model.validate(r)
         for key, a in OLD_ANSWERS.items():
             self.assertEqual(saved['answers'][key], a, key)
-        for key in ['protection.kinds', 'protection.backup_by', 'protection.signin_by']:
+        for key in ['protection.kinds', 'protection.backup_by', 'protection.signin_by', 'business.priority_1',
+                    'work.marketing_planned', 'work.people_private_kinds', 'frustrations.kinds']:
             self.assertNotIn(key, saved['answers'])
-        self.assertEqual(ids(model.completeness(saved)['owner_open']), ['protection.kinds', 'protection.backup_by', 'protection.signin_by'])
+        self.assertEqual(ids(model.completeness(saved)['owner_open']),
+                         ['business.priority_1', 'business.priority_2', 'business.priority_3', 'protection.kinds',
+                          'protection.backup_by', 'protection.signin_by', 'frustrations.kinds'])
         self.assertEqual(model.validate(saved), saved)
 
     def test_the_full_questionnaire_reuses_the_new_questions(self):
         import server  # loads the full questionnaire
         self.assertEqual(descriptor('CE-Q04-01')['reuse_of'], 'protection.kinds')
         self.assertEqual(descriptor('CE-Q02-07')['reuse_of'], 'protection.signin_by')
+        self.assertEqual(descriptor('CE-Q10-01')['reuse_of'], 'frustrations.kinds')
 
     def test_every_saved_sample_record_still_loads(self):
         from pathlib import Path
@@ -311,11 +328,14 @@ class SharedResponseSendsTheOpenList(unittest.TestCase):
     def test_join_save_and_refresh_carry_the_count(self):
         code, data, _ = self.client.request('/api/collab/join', {'response': self.response})
         self.assertEqual(code, 200, data)
-        self.assertEqual(ids(data['completeness']['owner_open']), ['business.name', 'business.work', 'business.areas', 'ai.business'])
+        self.assertEqual(ids(data['completeness']['owner_open']),
+                         ['business.name', 'business.work', 'business.priority_1', 'business.priority_2', 'business.priority_3', 'ai.business'])
         code, data = self.patch(self.client, self.c, 'answers/business.name', answer('Moa Joinery'))
         self.assertEqual(code, 200, data)
-        self.assertEqual(ids(data['completeness']['owner_open']), ['business.work', 'business.areas', 'ai.business'])
-        self.assertEqual(ids(self.state()['completeness']['owner_open']), ['business.work', 'business.areas', 'ai.business'])
+        self.assertEqual(ids(data['completeness']['owner_open']),
+                         ['business.work', 'business.priority_1', 'business.priority_2', 'business.priority_3', 'ai.business'])
+        self.assertEqual(ids(self.state()['completeness']['owner_open']),
+                         ['business.work', 'business.priority_1', 'business.priority_2', 'business.priority_3', 'ai.business'])
 
 
 if __name__ == '__main__':

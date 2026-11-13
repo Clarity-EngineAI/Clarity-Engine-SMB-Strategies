@@ -9,7 +9,7 @@ const browser=await chromium.launch({headless:true,executablePath:'/Applications
 const context=await browser.newContext({viewport:{width:1440,height:1000},acceptDownloads:true});const page=await context.newPage(),errors=[],external=[];
 page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(/^https?:/.test(r.url())&&!r.url().startsWith('http://127.0.0.1:8767/'))external.push(r.url());});
 await page.goto('http://127.0.0.1:8767/access?key='+key);await page.getByRole('button',{name:'10 Summary and next step',exact:true}).click();
-assert.equal(await page.getByLabel('What was not checked or could not be seen?',{exact:true}).inputValue(),'');
+assert.equal(await page.getByLabel('What could we not check?',{exact:true}).inputValue(),'');
 await page.getByRole('button',{name:'Show permitted report and diagrams',exact:true}).click();await page.getByText('Source answer version 2',{exact:true}).waitFor();
 assert.equal(await page.locator('.output svg').count(),9);
 const reportDetails=page.locator('.output details').filter({has:page.locator('summary').filter({hasText:'Discovery report, findings and project plan'})}).first();

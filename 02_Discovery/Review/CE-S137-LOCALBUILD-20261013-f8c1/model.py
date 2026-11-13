@@ -23,8 +23,12 @@ field('consent.restrictions','agreement','Are there any limits on these uses?','
 field('consent.no_limits','agreement','No extra limits',type='select',options=['Yes'])
 field('business.name','business','What is the business called?')
 field('business.work','business','What does the business do?','For example: we repair garden equipment.')
+# Ranking replaces the old tick list (CE-FORMQUESTIONS-20261113). All area follow-on questions still show once 1st priority is set.
 field('business.areas','business','Which parts of the business should we understand?','Choose the whole business or select particular parts.',type='multi',options=['The whole business',*AREAS,UNKNOWN])
-field('business.other_area','business','Which other part?',when={'id':'business.areas','values':['Something else']})
+field('business.priority_1','business','Which part matters most right now? (1st)','We still ask about every part. Your ranking only sets what we tackle first.',type='select',options=[*AREAS,UNKNOWN])
+field('business.priority_2','business','Which part is second?',type='select',options=[*AREAS,UNKNOWN])
+field('business.priority_3','business','Which part is third?','The parts you did not pick show as not a priority yet.',type='select',options=[*AREAS,UNKNOWN])
+field('business.other_area','business','Which other part?',when={'ids':['business.priority_1','business.priority_2','business.priority_3'],'values':['Something else']})
 field('business.arrangements','business','How is work arranged?','Hybrid means a mix of work at business premises and elsewhere.',type='multi',options=['Office based','Remote','Hybrid','Varying',UNKNOWN])
 field('business.locations','business','Where does the work happen?','Choose types of places. Do not give home addresses.',type='multi',options=['Business premises','Home','Customer sites','Travelling','Somewhere else',UNKNOWN])
 field('business.location_other','business','Where else?','No private addresses.',when={'id':'business.locations','values':['Somewhere else']})
@@ -35,9 +39,9 @@ field('business.service_areas','business','Which towns, regions or countries do 
 field('ai.personal','ai','Have you used AI before?','AI means artificial intelligence: software that can help with writing or summarising. It can make mistakes.',type='select',options=['Yes','A little','No',UNKNOWN])
 field('ai.tried','ai','What have you tried?',when={'id':'ai.personal','values':['Yes','A little']})
 yes('ai.business','ai','Does anyone use AI for this business?','What do staff or outside helpers use it for?')
-field('ai.help','ai','What would you like help understanding?')
+field('ai.help','ai','What would you like help understanding?','For example: how to keep customer details out of it.')
 REPLY_STYLES=['Quick update','Plain explanation','Step by step','Help me decide']
-field('reply.style','ai','Which everyday reply style would you like?','Plain explanation is a good start. You can change it later.',type='select',options=[*REPLY_STYLES,UNKNOWN])
+field('reply.style','ai','Which everyday reply style would you like?','This sets how the AI answers you. Quick update: "Quote sent. Waiting to hear back." Plain explanation: "The quote is late because the supplier has not replied yet." Step by step: "1. Open the quote. 2. Check the total. 3. Send it." Help me decide: "Option A costs less. Option B is quicker." Plain explanation is a good start. You can change it later.',type='select',options=[*REPLY_STYLES,UNKNOWN])
 field('reply.tried','ai','Which styles did you try before choosing?','For example: Plain explanation and Quick update.',when={'id':'reply.style','values':REPLY_STYLES})
 field('people.roles','people','Who does the work?','Roles or teams are enough. Add shared people below if you need to link them to tasks.')
 field('people.outside','people','Who helps from outside the business?','A role or support company is enough.')
@@ -61,9 +65,9 @@ for p,k in SERVICE_KEYS.items():
     field('platform.plan_'+k,'tools',f'Which {name} plan is it?',f'The plan name shows in {name} under Settings. No sign-in needed now.',type='select',options=[*PLANS[p],*(['Another plan'] if k=='claude' else []),UNKNOWN],when=shown)
     field('platform.account_'+k,'tools',f'Whose {name} account is it?','Personal means someone pays for it themselves. Managed means a workplace or school controls it.',type='select',options=ACCOUNT_TYPES,when=shown)
     field('platform.control_'+k,'tools',f'Who can change the {name} settings?','A role or support company is enough.',type='select',options=SETTINGS_CONTROL,when=shown)
-field('platform.plan_other','tools','Which plan is each one?','Write each service and its plan name as it shows in the account.',when={'id':'platform.services','values':['Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else']})
-field('platform.work_apps','tools','Does anyone use AI that works on the computer or writes code?','These can open files and do tasks by themselves, so they need extra care. Tick any you know about.',type='multi',options=[*WORK_APPS,'None of these',UNKNOWN],when={'id':'platform.services','values':list(PLANS)},alone=['None of these'])
-field('platform.devices','tools','Where will people use it?',type='multi',options=['Web browser','Mac app','Windows app','iPhone or iPad app','Android app',UNKNOWN])
+field('platform.plan_other','tools','Write the plan name for each service you ticked.','Use the plan name as it shows in the account. If you are not sure, choose I don\'t know yet.',when={'id':'platform.services','values':['Gemini (Google)','Copilot (Microsoft)','Grok (xAI)','Something else']})
+field('platform.work_apps','tools','Do you currently have any AI tools that open your files or run tasks by themselves?','These need extra care because they can change things without asking. Tick any you know about.',type='multi',options=[*WORK_APPS,'None of these',UNKNOWN],when={'id':'platform.services','values':list(PLANS)},alone=['None of these'])
+field('platform.devices','tools','Where will people use it?','Tick every place anyone would use it.',type='multi',options=['Web browser','Mac app','Windows app','iPhone or iPad app','Android app',UNKNOWN])
 field('platform.seen_date','tools','When was the plan last seen in the account?','For example: 30 October 2026. Leave it blank if nobody has looked yet.')
 field('protection.information','protection','What information needs protecting?','Name types of information, not private contents.')
 field('protection.backup_help','protection','Who checks your backups or can help confirm how files would be recovered?','A role or support company is enough.')
@@ -77,25 +81,44 @@ field('protection.kinds','protection','Which of these kinds of information does 
 field('protection.kinds_other','protection','What else needs keeping private?','Name the kind of information, not the information itself.',when={'id':'protection.kinds','values':['Something else']})
 field('protection.backup_by','protection',"Who looks after backups of the business's files?",'A backup is a second copy of your files, kept somewhere safe in case something goes wrong. Nobody does this yet is a fine answer.',type='select',options=LOOKS_AFTER)
 field('protection.signin_by','protection','Who helps when someone cannot sign in?','For example, after a forgotten password or a lost phone. Never type passwords here.',type='select',options=LOOKS_AFTER)
-for d in FIELDS:
-    replaced={'protection.information':['protection.kinds','protection.kinds_other'],'protection.backup_help':['protection.backup_by'],'protection.signin_help':['protection.signin_by'],'platform.seen_date':[],'protection.setup':[]}.get(d['id'])
-    if replaced is not None: d.update(legacy_hidden=True,retired=True,replaced_by=replaced)
-field('work.ordinary','work','Follow one ordinary piece of work. What happens?','Start to finish, using general labels rather than customer names. Add or reopen its workflow below.')
-field('work.sales','work','How do you record and follow up a new enquiry?',when={'id':'business.areas','values':['Sales and customer relationships']})
-field('work.sales_gaps','work','Where do enquiries or follow-ups get missed, delayed or repeated?',when={'id':'business.areas','values':['Sales and customer relationships']})
-field('work.marketing','work','What do you do now to promote the business?','For example: referrals, a website or social posts.',when={'id':'business.areas','values':['Marketing and promotion']})
-field('work.marketing_checks','work','How is that work planned, checked and approved?',when={'id':'business.areas','values':['Marketing and promotion']})
-field('work.marketing_results','work','How do you tell whether it helped?','Record the source and period. Keep estimates separate from measured results.',when={'id':'business.areas','values':['Marketing and promotion']})
-field('work.people','work','Which work involving people should we understand?','For example: hiring, starting work, leave, rosters, training or leaving. Do not give private employment case details.',when={'id':'business.areas','values':['People and HR']})
-field('work.people_privacy','work','Which parts need to stay private, and who may use them?',when={'id':'business.areas','values':['People and HR']})
-field('exceptions.case','exceptions','What changes when the usual steps do not work?','Record useful exceptions, returns or waiting work in the same workflow.')
+# Area follow-ons show once 1st priority is set (any named area), so every area is understood. Ranking is order only.
+RANKED_AREAS=list(AREAS)
+field('work.ordinary','work','Follow one ordinary piece of work. What happens?','Start to finish, using general labels rather than customer names. For example: a customer asks for a price, we measure the job, write the quote and send it. Add the steps below.')
+field('work.sales','work','How do you record and follow up a new enquiry?',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.sales_gaps','work','Where do enquiries or follow-ups get missed, delayed or repeated?','For example: emails left unread over a weekend.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.marketing','work','What do you do now to promote the business?','For example: referrals, a website or social posts.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.marketing_checks','work','How is that work planned, checked and approved?',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.marketing_planned','work','How is that promotional work planned?','For example: we plan posts each Monday.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.marketing_checked','work','Who checks it before it goes out?','For example: I read every post before it goes out.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.marketing_approved','work','Who gives the final say?','For example: only I approve paid ads.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.marketing_results','work','How do you tell whether it helped?','Record the source and period. Keep estimates separate from measured results.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.people','work','Which work involving people should we understand?','For example: hiring, starting work, leave, rosters, training or leaving. Do not give private employment case details.',when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.people_privacy','work','Which parts need to stay private, and who may use them?',when={'id':'business.priority_1','values':RANKED_AREAS})
+PEOPLE_PRIVATE=['Pay and wages','Performance or warnings','Leave and sick leave','Hiring and job applications','Health or injury notes','Something else']
+field('work.people_private_kinds','work','Which people-related parts need to stay private?','Tick every kind. Never type the private details themselves.',type='multi',options=[*PEOPLE_PRIVATE,'None of these',UNKNOWN],alone=['None of these'],when={'id':'business.priority_1','values':RANKED_AREAS})
+field('work.people_private_other','work','What else needs to stay private?','Name the kind only.',when={'id':'work.people_private_kinds','values':['Something else']})
+field('work.people_private_who','work','Who may see each kind you ticked?','For example: pay stays with me and the bookkeeper.',when={'id':'work.people_private_kinds','values':PEOPLE_PRIVATE})
+field('exceptions.case','exceptions','What changes when the usual steps do not work?','For example: the glass breaks, so we remake it. Include work that comes back or has to wait.')
 field('frustrations.work','frustrations','What work feels slow, repeated or frustrating?')
+FRUSTRATION_KINDS=['Replying to the same questions','Chasing quotes or unpaid invoices','Reworking jobs that come back','Finding the latest file or price','Booking or changing appointments','Writing the same kind of message again','Something else']
+field('frustrations.kinds','frustrations','What work feels slow, repeated or frustrating?','Tick every one that fits. You can add more in the next boxes.',type='multi',options=[*FRUSTRATION_KINDS,'None of these',UNKNOWN],alone=['None of these'])
+field('frustrations.kinds_other','frustrations','What else feels slow or frustrating?',when={'id':'frustrations.kinds','values':['Something else']})
+field('frustrations.extra','frustrations','Anything else to add?','Optional. Leave blank if the ticks cover it.')
+FIELDS[-1]['optional']=True
 field('frustrations.frequency','frustrations','How often does it happen, and how long does it take?','Include checking and correction. Say whether this is an estimate or a measurement.')
-field('summary.review','summary','Does this show how the work happens? What is missing or wrong?','Correct the underlying answer or workflow, then refresh the summary.')
-field('summary.limits','summary','What was not checked or could not be seen?','Record what you could not check and how that limits the result.')
-field('summary.next','summary','What is the next step, and who will follow it up?','Reviewing answers does not give permission to change anything.')
+field('summary.review','summary','Does this describe how your work really happens?','Say what is missing or wrong. For example: "We also take orders by text message, and that is not here." If you are not sure, choose I don\'t know yet. To fix an answer, go back to that section and change it there.')
+field('summary.limits','summary','What could we not check?','Everything here is what you told us. For example: "Nobody has looked at the account settings yet" or "We did not see how the backups work."')
+field('summary.next','summary','What happens next, and who follows it up?','For example: "Brad sends the setup plan by Friday." Looking over your answers does not give anyone permission to change your accounts or systems.')
 for key,label in [('role','What is your role?'),('work','What work do you usually do?'),('tools','Which tools or AI do you use for this work?'),('frustrations','What feels slow, repeated or frustrating?'),('checks','How do you check the result?'),('handovers','Who do you pass work to, what do they receive and what do they do next?'),('support','What support or training would help?')]:
     field('staff.'+key,'work' if key in ['work','checks','handovers'] else 'people' if key=='role' else 'tools' if key=='tools' else 'frustrations',label)
+# Retire rewritten questions after every replacement id exists. Old answers stay in the record for Brad.
+for d in FIELDS:
+    replaced={'protection.information':['protection.kinds','protection.kinds_other'],'protection.backup_help':['protection.backup_by'],'protection.signin_help':['protection.signin_by'],'platform.seen_date':[],'protection.setup':[],
+              'business.areas':['business.priority_1','business.priority_2','business.priority_3'],
+              'work.marketing_checks':['work.marketing_planned','work.marketing_checked','work.marketing_approved'],
+              'work.people_privacy':['work.people_private_kinds','work.people_private_other','work.people_private_who'],
+              'frustrations.work':['frustrations.kinds','frustrations.kinds_other','frustrations.extra']}.get(d['id'])
+    if replaced is not None: d.update(legacy_hidden=True,retired=True,replaced_by=replaced)
 # Full historical questionnaire is retained as explicit follow-up, not an automatic migration.
 def add_full_questions(path):
     source=json.loads(path.read_text())
@@ -103,7 +126,7 @@ def add_full_questions(path):
         for q in s['questions']:
             if q['id'] in [f['id'] for f in FIELDS]: continue
             field(q['id'],'followup',q['title'],q.get('hint',''),followup=True)
-            exact_reuse={'CE-Q01-01':'business.work','CE-Q01-06':'ai.personal','CE-Q01-07':'ai.tried','CE-Q01-11':'ai.help','CE-Q02-07':'protection.signin_by','CE-Q03-01':'tools.overview','CE-Q04-01':'protection.kinds','CE-Q10-01':'frustrations.work'}
+            exact_reuse={'CE-Q01-01':'business.work','CE-Q01-06':'ai.personal','CE-Q01-07':'ai.tried','CE-Q01-11':'ai.help','CE-Q02-07':'protection.signin_by','CE-Q03-01':'tools.overview','CE-Q04-01':'protection.kinds','CE-Q10-01':'frustrations.kinds'}
             if q['id'] in exact_reuse:FIELDS[-1]['reuse_of']=exact_reuse[q['id']]
             if q['id']=='CE-Q01-03':
                 FIELDS[-1].update(label='Do the work arrangement and location answers need more detail?',hint='Reopen Your business to change the work arrangements or types of locations. Do not give home addresses.')
@@ -274,6 +297,9 @@ def _validate(input,allowed_fields=None,assigned=False):
             if d['type']=='select' and value and value not in d['options']: raise ValueError('Choose a listed answer.')
         if k.startswith('consent.') and k!='consent.restrictions' and state!='answered' and value: raise ValueError('A permission choice must be explicitly answered.')
         out['answers'][k]=dict(state=state,value=value)
+    prios=[out['answers'].get('business.priority_'+str(i),{}).get('value') for i in (1,2,3)]
+    picked=[p for p in prios if p and p!=UNKNOWN]
+    if len(picked)!=len(set(picked)): raise ValueError('Choose a different part for each place in the ranking.')
     carry_platform(out['answers'],allowed)
     if assigned:
         if 'instruction_setup' in input: raise ValueError('Instruction setup is available only in the managed record.')
@@ -399,9 +425,12 @@ def shown(d,answers):
     if d.get('legacy_hidden'): return False
     when=d.get('when')
     if not when: return True
-    a=answers.get(when['id'],{});v=a.get('value');values=v if isinstance(v,list) else [v]
-    if when['id']=='business.areas' and 'The whole business' in values: values=[x for x in AREAS if x!='Something else']
-    return a.get('state')=='answered' and bool(set(values)&set(when['values']))
+    ids=when.get('ids') or [when['id']]
+    for fid in ids:
+        a=answers.get(fid,{});v=a.get('value');values=v if isinstance(v,list) else [v]
+        if fid=='business.areas' and 'The whole business' in values: values=[x for x in AREAS if x!='Something else']
+        if a.get('state')=='answered' and bool(set(values)&set(when['values'])): return True
+    return False
 
 # Brad, 10 November 2026 (D-SETUPPLAN-FORMFIRST-20261110): documents are made only from a complete form.
 OPEN_REASONS={'unanswered':'Not answered yet','unknown':UNKNOWN,'deferred':'Leave for later','conflict':'Conflicting answers'}
@@ -426,6 +455,7 @@ def completeness(record,fields=None):
     for d in FIELDS:
         if d.get('followup') or d['id'].startswith(('staff.','consent.')) or allowed is not None and d['id'] not in allowed or not shown(d,lookup): continue
         reason=open_reason(answers.get(d['id']))
+        if reason and d.get('optional') and reason==OPEN_REASONS['unanswered']: reason=None
         if reason:(review if d['section']=='summary' else owner).append(dict(id=d['id'],label=d['label'],section=d['section'],reason=reason))
     if not any(meaningful(w.get('name')) and any(meaningful(t.get('name')) for t in w.get('tasks') or []) for w in record.get('workflows') or []):
         review.append(dict(id='workflow',label='Walk through at least one piece of work: a workflow with a name and at least one task',section='work',reason='Not done yet'))
