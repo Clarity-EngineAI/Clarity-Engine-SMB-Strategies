@@ -1,6 +1,6 @@
 # Training plan: what it holds, who reads it, what comes first
 
-14 November 2026. Task CE-TRAININGPLAN-PLAN-20261114. Writer: Claude. Status: PROPOSED. A plan only. Nothing here is built, and approving it does not approve building.
+14 November 2026. Task CE-TRAININGPLAN-PLAN-20261114. Writer: Claude. Status: APPROVED path (D-TRAININGPLAN-PATH-20261114). A plan only. Nothing here is built, and approving it does not approve building.
 
 **Done:** the training plan is planned. One gap found: the teaching requirements the project rules call for were never written.
 **Next:** Brad confirms the recommended path at the end.
@@ -90,3 +90,7 @@ Confirming permits: writing the teaching requirements as a Review draft, the bui
 Still waits: building the training plan (its own confirm after the teaching requirements), client use, the staff check, the group training list, writing lessons, workflow sequences, focus pages and the button.
 
 Sources: `revisions/CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md` section 2 and build order (D-OUTPUTSPLAN-20261103); `02_Discovery/Review/CE-SETUPPLAN-PURPOSE-20261110/CHANGE_PLAN.md` on branch `claude/website-rethink-20261104` (D-SETUPPLAN-FORMFIRST-20261110); `revisions/CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md` (topics, group rule); `00_Governance/Planning/CE-S202-REVISION-20261017-d9e3/STAGE_ONE_PLAN_REVIEW.md` on the website branch (teaching requirements); `model.py` fields; `platform_cards/chatgpt.json` 1.7 and `claude.json` 0.7.
+
+## Approval record
+
+Brad confirmed the recommended path in chat on 14 November 2026 (D-TRAININGPLAN-PATH-20261114). Permits: writing the teaching requirements as a Review draft, the build order swap and the "Fed by" fix in the outputs plan. Does not permit building the training plan, which needs its own confirm after the teaching requirements are reviewed.

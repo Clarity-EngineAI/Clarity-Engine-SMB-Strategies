@@ -31,7 +31,7 @@ Note: this is the current setup pack with a fixed order and the protection answe
 
 What it holds: short lessons in order. Each one is Do this, Check this, Expected result. Each uses one feature on the client's own plan and computer. Where the owner starts depends on their AI experience. Lessons use the reply style they chose. Features still Not checked become "after we check your plan".
 
-Fed by: `ai.personal`, `ai.tried`, `ai.help`, `reply.style`, `platform.devices`, `staff.support`; card features and computers.
+Fed by: `ai.personal`, `ai.tried`, `ai.help`, `reply.style`, `platform.devices`; card features and computers. (`staff.support` removed 14 November 2026: no such field, and version 1 is owner only. D-TRAININGPLAN-PATH-20261114.)
 
 Checks: no lesson uses a feature that is not Available on the plan; every lesson has all three parts; no dates, prices or promises are invented; a beginner read-through, recorded as a read-through and not a trial.
 
@@ -82,8 +82,10 @@ Each output must work on its own first. Not yet decided: which email program hol
 ## Recommended build order
 
 1. Setup plan: the smallest step, as it extends the pack that already works.
-2. Workflow sequences: reuses `outputs.py`.
-3. Training plan: needs the teaching gate before client use.
+2. Training plan: needs the teaching requirements first, and the teaching gate before client use.
+3. Workflow sequences: reuses `outputs.py`.
+
+Steps 2 and 3 swapped on 14 November 2026 so the build follows the service order (assess, make safe, train, then workflows). D-TRAININGPLAN-PATH-20261114.
 4. Focus areas: needs the staff skills check built first.
 5. The button.
 
