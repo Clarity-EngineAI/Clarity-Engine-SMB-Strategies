@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Backup and export samples approved | 14 November 2026
+
+- Brad approved the three rebuilt samples (D-BACKUPEXPORT-SAMPLES-20261114, review samples only). Client use, Enterprise, Ultra, Free and Go folders still wait.
+- Next: the "What we found" tidy, once Brad opens it as a task.
+
 ## Backup and export steps built into the cards | 14 November 2026
 
 - Brad approved the backup and export draft (D-BACKUPEXPORT-20261114, review samples only). Claude card 0.7 and ChatGPT card 1.7 now carry the steps for Pro, Max, Team, Plus, Pro and Business. Three samples rebuilt. Tests: 228 run, the same 7 add-on failures.

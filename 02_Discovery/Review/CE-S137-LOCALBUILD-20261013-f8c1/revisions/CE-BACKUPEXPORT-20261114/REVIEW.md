@@ -94,3 +94,5 @@ Brad confirmed the recommended path on 14 November 2026 (D-BACKUPEXPORT-20261114
 5. Samples rebuilt in `sample/` here: CE-DEMO-02 (Claude Team), CE-DEMO-03 (ChatGPT Business), CE-DEMO-04 (ChatGPT Business and Claude Pro). Each has 0 "Check before setting up" and one "Backing up and exporting" section.
 6. Tests: 228 run, 7 fail or error, the same 7 as before (PNG, PDF and font add-ons missing on this Mac). One test was changed because Plus now has steps. Two were added: Enterprise still says check, and the Team owner steps appear.
 7. Not done: the samples were not opened in a browser. No account was used, so no export was run. The Library and migration lines still rest on search extracts.
+
+Brad approved the rebuilt samples on 14 November 2026 (D-BACKUPEXPORT-SAMPLES-20261114). Scope: review samples only. Client use and the other items above still wait.
