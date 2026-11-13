@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Card verdicts recorded; ChatGPT other topics recheck next | 14 November 2026
+
+- Brad approved Claude card v0.6 and ChatGPT card v1.5 for review samples only (D-CARDVERDICT-20261114). Client use, Ultra, Enterprise, backup and export steps still wait.
+- Next: recheck the ChatGPT card's other topics. Prompt `00_Governance/Sessions/Prompts/2026-11-14-CHATGPT_OTHER_TOPICS_RECHECK.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-14-CARD_VERDICTS_RECORDED.md`.
+
 ## Home first screen on a copy | 29 October 2026
 
 Manifest v4.60. CE-S307-LOGOKIT-20261028-9d2c, S336 and S337 (Claude).

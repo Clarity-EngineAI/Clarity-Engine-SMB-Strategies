@@ -1,3 +1,17 @@
+# ChatGPT card other topics recheck
+
+In plain words: Brad approved both platform cards for review samples only. Next is a recheck of the ChatGPT card's other topics.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-CARD_VERDICTS_RECORDED.md`.
+
+Main: ChatGPT card other topics recheck: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-CHATGPT_OTHER_TOPICS_RECHECK.md.
+
+Recommended next-session model: Claude Sonnet 5.5
+Reasoning level: medium
+Reason: it repeats the recheck method already used twice.
+
+Previous version of this block, kept below.
+
 # Card review verdicts
 
 In plain words: both platform cards are rechecked (Claude v0.6, ChatGPT v1.5) and wait for Brad's read. Nothing else is queued until he gives a verdict.

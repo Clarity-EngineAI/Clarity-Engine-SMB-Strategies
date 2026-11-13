@@ -1,6 +1,6 @@
 # Claude card recheck (card v0.6)
 
-14 November 2026. Task CE-CARDRECHECK-CLAUDE-20261114. Status: Review. Built on branch `claude/form-platforms-chatgpt-20261030`.
+14 November 2026. Task CE-CARDRECHECK-CLAUDE-20261114. Status: Approved for review samples only (Brad, 14 November 2026, D-CARDVERDICT-20261114). Not approved for client use. Built on branch `claude/form-platforms-chatgpt-20261030`.
 
 **Done:** every Claude topic for the Pro, Max and Team plans is now set from Anthropic's current help pages. The two Claude samples no longer say "check before setting up" for Claude.
 **Not done:** the Ultra plan (still all "Check before setting up"), a real Claude account, a real computer, and a look at the samples in a browser.

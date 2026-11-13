@@ -1,6 +1,6 @@
 # ChatGPT card recheck (card v1.5)
 
-14 November 2026. Task CE-CARDRECHECK-CHATGPT-20261114. Status: Review. Built on branch `claude/form-platforms-chatgpt-20261030`.
+14 November 2026. Task CE-CARDRECHECK-CHATGPT-20261114. Status: Approved for review samples only (Brad, 14 November 2026, D-CARDVERDICT-20261114). Not approved for client use. Built on branch `claude/form-platforms-chatgpt-20261030`.
 
 **Done:** the three open topics (Connected apps, Folders the AI can open, How much it may do without asking) are now set from OpenAI's current help pages for Plus, Pro and Business. Connected apps and How much it may do without asking are also set for Free and Go. The ChatGPT part of both samples no longer says "check before setting up" for these topics.
 **Not done:** Free and Go folders (OpenAI's pages do not say whether Free and Go can use Work on the desktop), Enterprise (all topics still Not checked), a real ChatGPT account, a real computer, and a look at the samples in a browser.
