@@ -1,6 +1,6 @@
 # Backup and export steps research (Claude and ChatGPT)
 
-14 November 2026. Task CE-BACKUPEXPORT-20261114. Status: Review. Branch `claude/form-platforms-chatgpt-20261030`. Research and draft only. No card, sample or code was changed.
+14 November 2026. Task CE-BACKUPEXPORT-20261114. Status: Approved for review samples only (Brad, 14 November 2026, D-BACKUPEXPORT-20261114). Branch `claude/form-platforms-chatgpt-20261030`.
 
 **Done:** I read the current Anthropic and OpenAI help pages on exporting and backing up chats, projects, memory and files. Below are plain draft steps for Claude (Pro, Max, Team) and ChatGPT (Plus, Pro, Business), and a list of what the pages do not say.
 **Not done:** the cards still print "Check before setting up" for backup and export. Nothing is added to them until you give a verdict. No real account was used, so no export was run.
@@ -83,4 +83,14 @@ Still waits: client use, Enterprise, Ultra, Free and Go folders, "What we found"
 
 ## Verdict
 
-Pending. Brad reads this note and gives a verdict.
+Brad confirmed the recommended path on 14 November 2026 (D-BACKUPEXPORT-20261114): approve as drafted, and show the unknowns on the cards as "write down what shows". Scope: review samples only. Client use, Enterprise, Ultra, Free and Go folders and the other items above still wait.
+
+## What was built after the verdict
+
+1. Claude card 0.6 to 0.7: Pro, Max and Team each gain a backup and export entry (steps, a note, boxes to fill in, help links). Pro and Max share one text.
+2. ChatGPT card 1.6 to 1.7: Plus, Pro and Business gain the same. Plus and Pro share one text.
+3. The "What needs protecting" page prints those steps under "Backing up and exporting". A plan with no entry (Ultra, Free, Go, Enterprise) still prints "Check before setting up". The boxes also appear on "What we found" under "Backup and export".
+4. Three help pages are now linked by their number only (no title slug was recorded): Claude 9450526, 13346720, 12123587 and ChatGPT 7260999, 8801890. Check the links open.
+5. Samples rebuilt in `sample/` here: CE-DEMO-02 (Claude Team), CE-DEMO-03 (ChatGPT Business), CE-DEMO-04 (ChatGPT Business and Claude Pro). Each has 0 "Check before setting up" and one "Backing up and exporting" section.
+6. Tests: 228 run, 7 fail or error, the same 7 as before (PNG, PDF and font add-ons missing on this Mac). One test was changed because Plus now has steps. Two were added: Enterprise still says check, and the Team owner steps appear.
+7. Not done: the samples were not opened in a browser. No account was used, so no export was run. The Library and migration lines still rest on search extracts.

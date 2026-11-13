@@ -1,3 +1,15 @@
+# Backup and export samples review
+
+In plain words: Brad approved the backup and export steps, and they are now on the Claude and ChatGPT cards. Next is looking at the three rebuilt samples.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-BACKUP_EXPORT_BUILT.md`. Review note: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-BACKUPEXPORT-20261114/REVIEW.md` on branch `claude/form-platforms-chatgpt-20261030`.
+
+Main: Backup and export samples review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-BACKUP_EXPORT_SAMPLES_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the review walkthrough.
+
+Previous version of this block, kept below.
+
 # Backup and export verdict
 
 In plain words: the backup and export steps are researched and drafted for Claude and ChatGPT. They wait for Brad's read. Nothing on the cards has changed yet.

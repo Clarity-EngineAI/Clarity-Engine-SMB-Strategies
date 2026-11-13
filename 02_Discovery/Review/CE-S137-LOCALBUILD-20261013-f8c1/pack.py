@@ -73,6 +73,14 @@ def load_card(path):
             for code in item.get('sources', []) + card['features'][name].get('sources', []):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {plan}: source {code} is not listed.')
+        backup = entry.get('backup')
+        if backup is not None:
+            if not backup.get('steps') or not backup.get('write'):
+                raise PackRefused(f'{card["card"]} {plan}: backup and export needs steps and things to write down.')
+            _check_write(card, f'{plan} backup', backup)
+            for code in backup.get('sources', []):
+                if code not in card['sources']:
+                    raise PackRefused(f'{card["card"]} {plan} backup: source {code} is not listed.')
         admin = entry.get('admin')
         if admin is not None:
             if not admin.get('name') or not admin.get('steps'):
@@ -385,9 +393,26 @@ button{font:500 1rem 'PP Neue Montreal',sans-serif;background:var(--kowhai);bord
 @media print{.page{break-before:page;margin-top:0}}"""
 
 
-def _protection(record):
+def _backup_fields(card, plan, pre=''):
+    backup = card['plans'][plan].get('backup')
+    return _fields(pre + 'backup', backup['write']) if backup else []
+
+
+def _backup(card, plan, pre, multi):
+    """The export steps for a plan, or '' when the card has none for it."""
+    backup = card['plans'][plan].get('backup')
+    if not backup:
+        return ''
+    head = f'<h3>{_e(card["provider"])}, {_e(plan)} plan</h3>' if multi else ''
+    return (head + f'<p>{_e(backup["note"])}</p><p class="label">Do this</p><ol class="steps">'
+            + ''.join(f'<li><label><input type="checkbox"> <span>{_e(s)}</span></label></li>' for s in backup['steps']) + '</ol>'
+            + _write_box(pre + 'backup', _backup_fields(card, plan, pre))
+            + f'<p class="saved">Help pages: {_links(card, backup.get("sources", []))}.</p>')
+
+
+def _protection(record, pairs=(), pre=lambda card: ''):
     """What must stay safe, from the owner's ticks and choices, then what each answer changes in the setup.
-    Prefer not to answer takes the safe default. Backup and export steps are not researched yet, so they print as Check before setting up."""
+    Prefer not to answer takes the safe default. Backup and export steps print for the plans whose card has them, and as Check before setting up for the rest."""
     answers = record['answers']
     declined = lambda k: answers.get(k, {}).get('state') == 'declined'
     said = lambda k: DECLINED if declined(k) else _value(record, k)
@@ -439,8 +464,13 @@ def _protection(record):
     out = ('<p>Read this before changing anything. It says what must stay safe, who helps, and what that changes in the setup.</p>'
            '<p class="label">What we know</p>' + _rows(know)
            + '<p class="label">What this changes in the setup</p><ul>' + ''.join(f'<li>{_e(c)}</li>' for c in change) + '</ul>')
-    if backup_step:
-        out += ('<p class="state check"><strong>Check before setting up.</strong> The backup and export steps for each AI service '
+    steps = [_backup(card, svc['plan'], pre(card), len(pairs) > 1) for card, svc in pairs]
+    if any(steps):
+        out += '<p class="label">Backing up and exporting</p>' + ''.join(steps)
+    open_ = [f'{card["provider"]} on the {svc["plan"]} plan' for (card, svc), st in zip(pairs, steps) if not st]
+    if backup_step and (open_ or not pairs):
+        which = 'each AI service' if not pairs else '; '.join(open_)
+        out += (f'<p class="state check"><strong>Check before setting up.</strong> The backup and export steps for {_e(which)} '
                 'are not yet checked against the provider\'s help pages, so none are written here.</p>')
     return out
 
@@ -521,7 +551,7 @@ def render(code, record, cards, today, out_dir):
         glance += ('<p class="label">Other AI services</p><table>'
                    + ''.join(f'<tr><th>{_e(p)}</th><td>No Clarity Engine card yet. Nothing in this plan sets it up.</td></tr>' for p in loose) + '</table>')
 
-    protect = _protection(record)
+    protect = _protection(record, pairs, pre)
     protect += ('<p class="label">Permissions the owner gave Clarity Engine</p><table>'
                 + ''.join(f'<tr><th>{_e(_label(k))}</th><td>{_e(_value(record, k) or "Not answered")}</td></tr>' for k in CONSENT_FIELDS) + '</table>'
                 '<p>A blank answer or Discuss first means that use waits.</p>')
@@ -539,7 +569,8 @@ def render(code, record, cards, today, out_dir):
             listed.update(fid for fid, _, _ in fields)
             if rows:
                 found += f'<h3>{n}. {_e(topic)}</h3><table class="found">{rows}</table>'
-    for topic, fields in [('At a glance', glance_fields), ('Business rules', [(fid, f'{t}: {l}', c) for t, (fid, l, c) in zip(titles, rule_fields)])]:
+    backup_found = [f for card, svc in pairs for f in _backup_fields(card, svc['plan'], pre(card))]
+    for topic, fields in [('At a glance', glance_fields)] + ([('Backup and export', backup_found)] if backup_found else []) + [('Business rules', [(fid, f'{t}: {l}', c) for t, (fid, l, c) in zip(titles, rule_fields)])]:
         found += f'<h3>{topic}</h3><table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields) + '</table>'
     found = ('<p>Everything written down in the steps and on the at a glance and business rules pages appears here, numbered as in the steps. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
              + found + '<p><button type="button" onclick="window.print()">Print this page</button></p>')

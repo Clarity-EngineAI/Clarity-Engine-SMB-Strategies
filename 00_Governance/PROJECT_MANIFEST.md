@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Backup and export steps built into the cards | 14 November 2026
+
+- Brad approved the backup and export draft (D-BACKUPEXPORT-20261114, review samples only). Claude card 0.7 and ChatGPT card 1.7 now carry the steps for Pro, Max, Team, Plus, Pro and Business. Three samples rebuilt. Tests: 228 run, the same 7 add-on failures.
+- Next: Brad reads the samples. Prompt `00_Governance/Sessions/Prompts/2026-11-14-BACKUP_EXPORT_SAMPLES_REVIEW.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-14-BACKUP_EXPORT_BUILT.md`.
+
 ## Backup and export steps researched | 14 November 2026
 
 - Backup and export steps drafted for Claude (Pro, Max, Team) and ChatGPT (Plus, Pro, Business) from current help pages (CE-BACKUPEXPORT-20261114). Status Review. Cards and samples unchanged; they still print "Check before setting up". Seven unknowns are listed in the note.

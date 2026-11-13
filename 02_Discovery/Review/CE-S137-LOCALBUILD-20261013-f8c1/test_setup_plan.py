@@ -63,8 +63,23 @@ class SetupPlanTests(unittest.TestCase):
         self.assertIn('Never put these into the AI: health information.', page)
         self.assertIn('Also keep this out of the AI: Plans for unreleased products.', page)
         self.assertIn('Nobody looks after backups yet.', page)
-        self.assertIn('<strong>Check before setting up.</strong> The backup and export steps', page)
+        self.assertIn('Backing up and exporting', page)
+        self.assertIn('Settings, then Data controls. Under Export data', page)
+        self.assertNotIn('Check before setting up', page)
         self.assertIn('An outside IT company helps when someone cannot sign in.', page)
+
+    def test_a_plan_without_export_steps_still_says_check_before_setting_up(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Enterprise')
+        rec['answers']['protection.backup_by'] = answer('Nobody does this yet')
+        page = self.protection(self.build('CE-PLAN-32', rec)[0])
+        self.assertNotIn('Backing up and exporting', page)
+        self.assertIn('<strong>Check before setting up.</strong> The backup and export steps for ChatGPT (OpenAI) on the Enterprise plan', page)
+
+    def test_business_owner_exports_for_members(self):
+        rec = record('Moa Joinery', 'Claude (Anthropic)', 'Team')
+        page = self.protection(self.build('CE-PLAN-33', rec)[0])
+        self.assertIn('Organization settings, then Data and privacy', page)
+        self.assertIn('Allow members to export their own data', page)
 
     def test_none_of_these_and_a_helper_add_no_backup_step(self):
         rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
