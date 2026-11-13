@@ -1,5 +1,9 @@
 # Clarity Engine | Clean handover and roles scope v0.36
 
+## Training system strategy Review | Saturday 14 November 2026, 12:51 PM NZDT
+
+CE-TRAININGSYSTEM-20261114: Brad chose per-topic lesson packs assembled from the staff check (not three whole Beginner / Intermediate / Advanced courses). Strategy note: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`. Update tool = platform card recheck + lesson impact list + refuse new training docs when card past `recheck_by`. Progress: check levels → done once / can do it alone / stuck → 6-week retest. Phased build: teaching requirements rewrite → owner packs → staff assembly → card impact rules. Specimen with Sam assembly: `revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md`. Checkpoint: `Sessions/Checkpoints/2026-11-14-TRAINING_SYSTEM_STRATEGY_WRITTEN.md`. Confirmation pending; building waits. Sources: Brad in chat; D-STAFFCHECK-20261102; D-LEARNAPPROACH-PATH-20261114.
+
 ## Learning approach path confirmed pending specimen | Saturday 14 November 2026, 11:46 AM NZDT
 
 D-LEARNAPPROACH-PATH-20261114: Brad confirmed the recommended learning path (form-based staff check; private learning project per person plus shared workflows project; breadcrumb ladder; study modes as optional practice; progress from Clarity Engine records plus product usage screens, not chat contents), pending actually seeing it. Specimen: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md`. Plan: same folder `LEARNING_APPROACH_PLAN.md`. Checkpoint: `Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PATH_CONFIRMED.md`. Teaching requirements stay ON HOLD until the specimen matches. Match permits rewriting teaching requirements and planning staff-check / outputs wording changes; building, hosting, account changes and client use still wait. Source: Brad in chat; D-LEARNAPPROACH-PLAN-20261114.

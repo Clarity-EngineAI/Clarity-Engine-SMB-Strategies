@@ -1,18 +1,75 @@
-# Learning path specimen: what a breadcrumb lesson looks like
+# Learning path specimen: ladder, assembly and currency
 
-Saturday 14 November 2026, 11:46 AM NZDT. Task CE-LEARNAPPROACH-20261114. Writer: Claude (Cursor). Status: Review specimen only. Demo content. No client used. Seeing this does not approve building, teaching requirements or client use.
+Saturday 14 November 2026, 11:46 AM NZDT. Updated Saturday 14 November 2026, 12:51 PM NZDT. Task CE-LEARNAPPROACH-20261114 / CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Review specimen only. Demo content. No client used. Seeing this does not approve building, teaching requirements or client use.
 
-**Done:** one short picture of the recommended path, plus one lesson rewritten with the breadcrumb ladder.
-**Next:** Brad looks at this and says if it matches what he meant.
-**Decision needed:** does this specimen match the learning path you confirmed?
+**Done:** path in five lines; one breadcrumb lesson; one made-up focus-page assembly (Sam); how a card change keeps lessons current.
+**Next:** Brad looks at the training-system strategy and this specimen.
+**Decision needed:** confirm the training-system strategy (see `../CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`).
 
 ## The path in five lines
 
 1. Big questionnaire with you and the owner (form).
 2. Staff skills check on their phone (form, not a chatbot quiz).
-3. Personal plan from their answers; one private learning project each; one shared "Approved workflows" project for the team.
-4. Lessons use a ladder: copy and paste → choose and edit → fill a skeleton → write their own.
+3. Personal focus from **topic packs** (not a hand-written course); one private learning project each; one shared "Approved workflows" project for the team.
+4. Lessons use a ladder: copy and paste → choose and edit → fill a skeleton → write their own. Solid topics are skipped.
 5. You watch progress in Clarity Engine records (and product usage screens on team plans), not by reading chats.
+
+## How currency works (when the vendor changes a menu)
+
+```
+Vendor changes UI
+       |
+       v
+Card recheck (help pages) --> bump card version, set recheck_by
+       |
+       v
+Impact list: which topic packs use that feature
+       |
+       +--> rebuild review samples
+       +--> refuse NEW client training docs if card past recheck_by
+       +--> rebuild a client's plan when you next issue it (old stamp stays as history)
+```
+
+Lesson packs keep the teaching shape. Menu names fill from the card at build time. You do not rewrite nine packs every time OpenAI renames a setting.
+
+## Assembly example: Sam (made up)
+
+Sam did the staff check. Demo only. No real person.
+
+| Topic | Level | What the assembler does |
+|---|---|---|
+| Privacy | Start here | Put on Sam's focus page; start at ladder step 1 |
+| Account instructions | Getting there | Put on focus page; start at ladder step 2 |
+| Projects | Solid | Skip for Sam |
+| Memory | Solid | Skip for Sam |
+| Chat habits | Getting there | Third focus topic (weakest remaining), or group list if half the team is below Solid |
+| Asking well | Solid | Skip |
+| Ongoing work | Solid | Skip |
+| Checking answers | Start here | If group session covers it, Sam still attends; else on focus page after the top two or three |
+| Files and apps | Solid | Skip |
+
+### Sketch of Sam's focus page (what you would see)
+
+> **Sam — your focus (demo)**  
+> From your skills check. ChatGPT Business card 1.7.  
+>
+> **Start with these (in order)**  
+> 1. Privacy — Start here — Lesson pack: Privacy (ladder step 1)  
+> 2. Account instructions — Getting there — Lesson pack: Account instructions (ladder step 2)  
+> 3. Chat habits — Getting there — Lesson pack: Chat habits (ladder step 2)  
+>
+> **Skipped (Solid):** Projects, Memory, Asking well, Ongoing work, Files and apps.  
+>
+> **Progress**  
+> Privacy: not started  
+> Account instructions: not started  
+> Chat habits: not started  
+>
+> **If you get stuck:** re-do the current step with the options showing → shorter Check this → write what happened and use the next check-in.  
+>
+> **Retest:** about 6 weeks. You will see before and after. The owner sees a group summary only, not your scores.
+
+Projects Solid means Sam is **not** sat through a Projects lesson. Privacy Start here means Sam **is** taught Privacy from the start of the ladder. That is the point of per-topic packs.
 
 ## Same lesson as before, fixed
 
@@ -81,10 +138,10 @@ Same topic as the held teaching-requirements example: set ChatGPT account instru
 ## What this specimen is not
 
 - Not the full teaching requirements rewrite.
-- Not a real lesson for a client.
+- Not a real lesson or focus page for a client.
 - Not a check of ChatGPT menus on screen today (names come from the held example and card 1.7).
 - Not permission to build.
 
-## If this matches
+## If the strategy matches
 
-Say yes. That clears the "pending seeing it" part of D-LEARNAPPROACH-PATH-20261114. Next session rewrites the teaching requirements to match the confirmed path. Building still waits.
+Confirm the training-system strategy. That locks per-topic packs, card currency, progress and stuck scaffolds. Next session rewrites the teaching requirements. Building still waits.

@@ -1,10 +1,10 @@
 # Learning approach: the whole cycle
 
-Saturday 14 November 2026, 10:49 AM NZDT. Updated Saturday 14 November 2026, 11:46 AM NZDT. Task CE-LEARNAPPROACH-20261114. Writer: Claude (Cursor). Status: PATH CONFIRMED pending specimen (D-LEARNAPPROACH-PATH-20261114). Plan only. Nothing is built. Confirming this does not approve building, account changes or client use.
+Saturday 14 November 2026, 10:49 AM NZDT. Updated Saturday 14 November 2026, 12:51 PM NZDT. Task CE-LEARNAPPROACH-20261114. Writer: Claude (Cursor). Status: PATH CONFIRMED pending specimen match; training-system strategy Review (CE-TRAININGSYSTEM-20261114). Plan only. Nothing is built. Confirming this does not approve building, account changes or client use.
 
-**Done:** Brad confirmed the recommended path in chat (14 November 2026), pending actually seeing it. Specimen for that look: `SPECIMEN.md` in this folder.
-**Next:** Brad looks at the specimen and says if it matches.
-**Decision needed:** does the specimen match the path you confirmed?
+**Done:** Brad confirmed per-topic packs (not three whole courses). Training-system strategy written: `../CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`. Specimen updated with Sam assembly and card-currency sketch: `SPECIMEN.md`.
+**Next:** Brad confirms the training-system strategy (or names changes).
+**Decision needed:** confirm the training-system strategy?
 
 ## In plain words
 

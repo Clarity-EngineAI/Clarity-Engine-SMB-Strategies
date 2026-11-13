@@ -1,0 +1,158 @@
+# Training system strategy: per-topic, templated, current
+
+Saturday 14 November 2026, 12:51 PM NZDT. Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Review. Strategy only. Nothing is built. Confirming this does not approve building, account changes, hosting, sending or client use.
+
+**Done:** one strategy that locks per-topic lesson packs, how they stay current when vendors change their screens, how progress is tracked, and what happens when someone is stuck.
+**Next:** Brad confirms this strategy, or names what to change.
+**Decision needed:** confirm this training-system strategy?
+
+## In plain words
+
+After the big owner questionnaire, each staff member does a short skills check on their phone. Clarity Engine scores nine topics separately. It then builds a short personal focus list from ready-made lesson packs for those topics, and a group list for things most people need. Menu names and “is this on your plan?” come from the platform card, not from typing into every lesson by hand. You watch progress in Clarity Engine’s own records. When someone is stuck, the pack already says the next smaller step. You do not invent a new course for each person.
+
+This rejects three whole Beginner / Intermediate / Advanced courses. Someone can be Solid on Projects and Start here on Privacy; one band would either re-teach Projects or skip Privacy.
+
+## Decision locked in this note
+
+| Choice | Locked to | Source |
+|---|---|---|
+| Course shape | Per-topic packs assembled from the staff check | Brad, 14 November 2026; matches D-STAFFCHECK-20261102 |
+| Three whole courses | Rejected | Same |
+| Scored check delivery | Form on phone, not an AI agent quiz | D-LEARNAPPROACH-PATH-20261114 (pending specimen match still separate) |
+| UI truth for lessons | Platform cards only | Teaching requirements check 6; setup-plan pattern in `pack.py` |
+
+## Four reusable layers
+
+Brad does not hand-write each person’s course.
+
+1. **Platform cards** — facts about each AI plan: menu names, Available / Not on this plan / Not checked, `checked_on`, `recheck_by`. Already used by the setup plan.
+2. **Topic lesson packs** — one pack per of the nine topics shared with the staff check and owner training plan. Stable teaching shape (breadcrumb ladder, Check this, Expected result, “can do it alone”). UI words fill from the card via slots.
+3. **Assembler** — reads staff-check topic levels + card → group list + personal focus page (about 2 or 3 weakest topics not already in the group) + owner training plan. Same rules for every client.
+4. **Progress record** — per person, per topic: check level → not started / done once / can do it alone / stuck → 6-week retest. Stuck flag points to the pack’s next scaffold.
+
+```
+Card recheck --> Platform cards --\
+                                  +--> Assembler --> Group list
+Topic lesson packs ---------------/          \--> Focus page --> Progress --> Stuck scaffold
+Staff skills check --> Topic levels ---------/          \--> Owner training plan
+```
+
+## The nine topics (one pack each)
+
+Same safe order as the staff check and training plan plan:
+
+1. Privacy  
+2. Account instructions and reply style  
+3. Projects  
+4. Memory  
+5. Chat habits  
+6. Asking well  
+7. Ongoing work  
+8. Checking answers  
+9. Files and apps  
+
+## Skill alignment (not one label)
+
+- The check scores each topic: **Start here** / **Getting there** / **Solid**.
+- The assembler **skips Solid** topics for that person.
+- **Start here** always begins at ladder step 1 (copy and paste).
+- **Getting there** may start at ladder step 2 or 3 (skip pure copy-paste when the check already showed they can find the place). Starting rule: Getting there begins at step 2. Tune after the first real business.
+- Group session rules stay as approved in D-STAFFCHECK-20261102: privacy in the group if anyone is below Solid; other topics when half or more of people who did the check are below Solid; group sessions only when 5 or more people did the check; otherwise every needed topic sits on the personal focus page.
+- People Solid on a group topic can skip that part.
+
+## How content stays current (the update tool)
+
+**Principle:** split “what to teach” from “what the screen says.”
+
+| Layer | Changes when | Who / how |
+|---|---|---|
+| Pedagogy in topic packs | Teaching method changes (rare) | Rewrite the pack; Brad reviews once |
+| Menu names, routes, plan availability | Vendor UI or plan changes | **Card recheck** (help pages → bump card version → rebuild samples) |
+| Issued client docs | After a card change that touches that client’s AI and plan | Rebuild from the new card; old HTML stamped with the old card version stays as history |
+
+Stage One does **not** add a separate update product. The update tool is:
+
+1. Keep using each card’s `recheck_by` (setup-plan build already warns when overdue).
+2. Add a **lesson impact list** on each card feature: which topic packs use it.
+3. After any card version bump: run one **currency check** — regenerate review samples; list packs that must be re-read against the new card; refuse to issue **new** client training docs if that client’s card is past `recheck_by` (stronger than the setup-plan warning).
+4. Do **not** keep a second copy of menu names inside lesson packs. Packs use slots filled from the card at build time.
+
+When OpenAI or Anthropic renames a menu, you recheck the card once. Every future focus page and training plan that rebuilds picks up the new words. Packs that only teach habits with no card feature (for example “asking well”) are unchanged by that recheck.
+
+## Trackable progress
+
+Stored in the client folder. Not by reading people’s chats.
+
+| When | What is recorded |
+|---|---|
+| Before | Topic levels from the skills check |
+| During | Per focus topic: not started / done once / can do it alone / stuck |
+| Stuck | Person ticks stuck, or fails Check this twice → record shows ladder step + pack’s next scaffold |
+| After about 6 weeks | Same check again; person sees before and after; owner sees group summary only (no named scores), per D-STAFFCHECK-20261102 |
+
+**Done once:** finished the Your turn (or current ladder step) with Check this showing the expected result, on the day.  
+**Can do it alone:** that, plus they answer the Come back question and do the task again at the next check-in without the lesson in front of them.
+
+## Scaffolding when stuck (templated)
+
+Each topic pack includes these fixed paths, in order:
+
+1. Re-do the current ladder step with the option list visible again.  
+2. Shorter Check this (one screen proof only).  
+3. Stop and book the next support check-in. Write what happened in the box. Check this never has “ask Brad” as its only proof (teaching rule 10).  
+4. Optional study or learning mode practice for that topic only (not the scored check).
+
+Helpers listed to the owner only if the person opted in on the check and is Solid on that topic.
+
+## Brad’s jobs versus automated jobs
+
+| Job | Who |
+|---|---|
+| Keep platform cards current (recheck sessions) | Brad (or assistant under a card-recheck task) |
+| Write or change a topic pack once | Clarity Engine build session; Brad reviews |
+| Send staff check links; check the people list | Brad |
+| Score the check; build group list and focus pages | Assembler (automated) |
+| Review auto-built pages and draft emails before send | Brad |
+| Walk first lessons on the day; later check-ins from progress summary | Brad |
+| Rewrite a unique course per person | Nobody — out of scope |
+
+## Phased build order
+
+So Stage One stays sane. Confirming this strategy does not start these builds; each phase needs its own go-ahead.
+
+1. **Teaching requirements rewrite** — breadcrumbs; options before free writing; skip rules by Start here / Getting there / Solid; stuck paths.  
+2. **Owner training plan version 1** — nine topic packs, card-fed steps; no staff yet.  
+3. **Staff check build + assembler + focus pages + progress boxes.**  
+4. **Card impact list + refuse/rebuild rules** for new training docs when a card is overdue.
+
+Owner path can run before staff assembly exists. Staff assembly waits on the check.
+
+## Explicit non-goals
+
+- Three whole Beginner / Intermediate / Advanced courses as the main model.  
+- Hand-written per-person curricula.  
+- Reading private chats for progress.  
+- Monitoring outside what staff knowingly share.  
+- A separate Stage One “update app” besides card recheck + rebuild + impact list.  
+- Building anything in this session.
+
+## What confirming permits and what still waits
+
+**Confirming permits:** treating this as the locked training-system model for later work; rewriting teaching requirements to match; updating the learning-approach plan and specimen to point here; planning staff-check / outputs wording in their own sessions.
+
+**Still waits:** building packs, check, assembler, progress UI, impact lists in cards; hosting; sending; account changes; client use; approving teaching requirements; approving owner training plan build.
+
+## Links
+
+- Specimen (lesson ladder + Sam assembly sketch): `../CE-LEARNAPPROACH-20261114/SPECIMEN.md`  
+- Learning approach plan: `../CE-LEARNAPPROACH-20261114/LEARNING_APPROACH_PLAN.md`  
+- Staff check strategy (approved): `../CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md`  
+- Training plan plan (approved path): `../CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md`  
+- Outputs plan: `../CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md`  
+- Teaching requirements (on hold): `../CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`
+
+## Recommendation
+
+Confirm this training-system strategy.  
+**Why:** one card update keeps every future lesson’s UI words honest without rewriting nine packs by hand each time; per-topic assembly skips what people already know.  
+**Trade-off:** more moving parts on paper; first build is still owner-only packs, then staff assembly — not all at once.

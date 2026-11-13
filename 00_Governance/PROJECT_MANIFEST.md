@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Training system strategy written | Saturday 14 November 2026, 12:51 PM NZDT
+
+- CE-TRAININGSYSTEM-20261114 Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`.
+- Brad locked per-topic packs assembled from the staff check (not three whole courses). Strategy covers card currency (recheck + impact list + refuse overdue new training docs), progress states, stuck scaffolds, Brad vs auto jobs, phased build order.
+- Specimen updated: Sam focus-page assembly + currency sketch (`CE-LEARNAPPROACH-20261114/SPECIMEN.md`).
+- CE-TEACHREQ-20261114 stays ON HOLD until the strategy is confirmed.
+- Approval needed: Brad confirms the training-system strategy. Permits locked model and teaching requirements rewrite. Does not permit building.
+- Next: review. Prompt `Sessions/Prompts/2026-11-14-TRAINING_SYSTEM_STRATEGY_REVIEW.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TRAINING_SYSTEM_STRATEGY_WRITTEN.md`.
+
 ## Learning path confirmed; specimen ready | Saturday 14 November 2026, 11:46 AM NZDT
 
 - D-LEARNAPPROACH-PATH-20261114: Brad confirmed the recommended learning path in chat, pending actually seeing it.

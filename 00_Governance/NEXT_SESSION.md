@@ -1,3 +1,15 @@
+# Training system strategy review
+
+In plain words: training is per-topic packs from the staff check (not three whole courses). Lessons stay current through platform card rechecks. Progress and stuck help are recorded in Clarity Engine. Look at the strategy and the Sam specimen.
+
+Saturday 14 November 2026, 12:51 PM NZDT. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAINING_SYSTEM_STRATEGY_WRITTEN.md`. Strategy: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`. Specimen: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Training system strategy review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TRAINING_SYSTEM_STRATEGY_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the strategy walkthrough.
+
+Previous version of this block, kept below.
+
 # Learning approach specimen review
 
 In plain words: you confirmed the learning path, pending seeing it. A short specimen is ready: the path in five lines, plus one lesson with ready options to copy before anyone writes their own.
