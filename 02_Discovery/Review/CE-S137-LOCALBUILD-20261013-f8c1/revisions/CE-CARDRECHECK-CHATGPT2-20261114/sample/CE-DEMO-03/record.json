@@ -1,0 +1,659 @@
+{
+ "schema": "ce-managed-1",
+ "revision": 0,
+ "answers": {
+  "consent.terms": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.terms_version": {
+   "state": "answered",
+   "value": "9c183617c9f8584688f4524824b6ebea3f967353b9f4542b7a6d5c78dcc477c7"
+  },
+  "consent.notes": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.recording": {
+   "state": "answered",
+   "value": "No"
+  },
+  "consent.ai": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.sharing": {
+   "state": "answered",
+   "value": "Discuss first"
+  },
+  "consent.restrictions": {
+   "state": "unanswered",
+   "value": ""
+  },
+  "business.name": {
+   "state": "answered",
+   "value": "Kererū Lane Framing"
+  },
+  "business.work": {
+   "state": "answered",
+   "value": "We frame pictures, mirrors and artwork for homes and small businesses, and sell art supplies from the shop."
+  },
+  "business.areas": {
+   "state": "answered",
+   "value": [
+    "Sales and customer relationships",
+    "Marketing and promotion",
+    "People and HR",
+    "Operations, jobs and service delivery"
+   ]
+  },
+  "business.arrangements": {
+   "state": "answered",
+   "value": [
+    "Office based",
+    "Varying"
+   ]
+  },
+  "business.locations": {
+   "state": "answered",
+   "value": [
+    "Business premises",
+    "Customer sites"
+   ]
+  },
+  "business.base": {
+   "state": "answered",
+   "value": "Petone, Lower Hutt"
+  },
+  "business.service_areas": {
+   "state": "answered",
+   "value": "Wellington region. Some online orders go anywhere in New Zealand."
+  },
+  "ai.personal": {
+   "state": "answered",
+   "value": "A little"
+  },
+  "ai.tried": {
+   "state": "answered",
+   "value": "I have asked ChatGPT to tidy emails to customers. It was quick, but I had to fix the prices it made up."
+  },
+  "ai.business": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "ai.business.detail": {
+   "state": "answered",
+   "value": "Our shop assistant uses the free version to write social media posts."
+  },
+  "ai.help": {
+   "state": "answered",
+   "value": "How to keep customer details out of it, and which jobs are worth handing over."
+  },
+  "reply.style": {
+   "state": "answered",
+   "value": "Plain explanation"
+  },
+  "reply.tried": {
+   "state": "answered",
+   "value": "Quick update and Plain explanation. Quick update left out too much."
+  },
+  "people.roles": {
+   "state": "answered",
+   "value": "Owner (Hana), shop assistant (part time), framer (full time), and a weekend casual."
+  },
+  "people.outside": {
+   "state": "answered",
+   "value": "Our bookkeeper, who works from her own office. An IT helper comes in when a computer breaks."
+  },
+  "tools.overview": {
+   "state": "answered",
+   "value": "Xero for accounts, a shared Google Calendar for jobs, a paper job book, Facebook and Instagram, ChatGPT (free and Business)."
+  },
+  "protection.kinds": {
+   "state": "answered",
+   "value": [
+    "Customer contact details",
+    "Bank account, card and payment details",
+    "Something else"
+   ]
+  },
+  "protection.backup_by": {
+   "state": "answered",
+   "value": "Nobody does this yet"
+  },
+  "protection.signin_by": {
+   "state": "answered",
+   "value": "Me (the owner)"
+  },
+  "work.ordinary": {
+   "state": "answered",
+   "value": "A customer brings in a picture. We talk through frame and glass choices, quote a price, take a deposit, cut and assemble the frame, check it, and phone the customer to collect it."
+  },
+  "work.sales": {
+   "state": "answered",
+   "value": "New enquiries come by phone, email or walking in. I write them in the job book and follow up within two days."
+  },
+  "work.sales_gaps": {
+   "state": "answered",
+   "value": "Email enquiries sometimes sit unread over the weekend, and quotes are not always chased."
+  },
+  "work.marketing": {
+   "state": "answered",
+   "value": "Facebook and Instagram posts, a window display, and word of mouth."
+  },
+  "work.marketing_checks": {
+   "state": "answered",
+   "value": "The shop assistant drafts the posts and I read them before they go out."
+  },
+  "work.marketing_results": {
+   "state": "answered",
+   "value": "I ask new customers how they found us. I note it in the job book. It is a rough count, not a measurement."
+  },
+  "work.people": {
+   "state": "answered",
+   "value": "Rosters, leave requests, and starting a new casual."
+  },
+  "work.people_privacy": {
+   "state": "answered",
+   "value": "Pay and performance stay with me and the bookkeeper only."
+  },
+  "exceptions.case": {
+   "state": "answered",
+   "value": "If the glass breaks or the customer changes their mind after we cut, we remake the part and tell the customer about any extra cost."
+  },
+  "frustrations.work": {
+   "state": "answered",
+   "value": "Writing quotes and replying to the same questions about timing, glass and prices."
+  },
+  "frustrations.frequency": {
+   "state": "answered",
+   "value": "About ten quotes a week, roughly fifteen minutes each. That is an estimate from my diary, not a measurement."
+  },
+  "summary.review": {
+   "state": "answered",
+   "value": "Mostly right. We also take orders by text message, and that is not here."
+  },
+  "summary.limits": {
+   "state": "answered",
+   "value": "Nobody has looked at the ChatGPT account settings yet, and we have not seen how the backups work."
+  },
+  "summary.next": {
+   "state": "answered",
+   "value": "Brad sends the setup plan, and Hana reads it by the end of next week."
+  },
+  "business.priority_1": {
+   "state": "answered",
+   "value": "Sales and customer relationships"
+  },
+  "business.priority_2": {
+   "state": "answered",
+   "value": "Marketing and promotion"
+  },
+  "business.priority_3": {
+   "state": "answered",
+   "value": "People and HR"
+  },
+  "work.marketing_planned": {
+   "state": "answered",
+   "value": "The shop assistant drafts posts when there is time."
+  },
+  "work.marketing_checked": {
+   "state": "answered",
+   "value": "I read every post before it goes out."
+  },
+  "work.marketing_approved": {
+   "state": "answered",
+   "value": "Only I approve posts that name a price or special offer."
+  },
+  "work.people_private_kinds": {
+   "state": "answered",
+   "value": [
+    "Pay and wages",
+    "Performance or warnings"
+   ]
+  },
+  "work.people_private_who": {
+   "state": "answered",
+   "value": "Pay and performance stay with me and the bookkeeper only."
+  },
+  "frustrations.kinds": {
+   "state": "answered",
+   "value": [
+    "Replying to the same questions",
+    "Writing the same kind of message again"
+   ]
+  },
+  "frustrations.extra": {
+   "state": "answered",
+   "value": "Writing quotes takes longer than it should."
+  },
+  "platform.devices": {
+   "state": "answered",
+   "value": [
+    "Web browser",
+    "iPhone or iPad app"
+   ]
+  },
+  "platform.plan_chatgpt": {
+   "state": "answered",
+   "value": "Business"
+  },
+  "platform.services": {
+   "state": "answered",
+   "value": [
+    "ChatGPT (OpenAI)"
+   ]
+  },
+  "platform.account_chatgpt": {
+   "state": "answered",
+   "value": "Business"
+  },
+  "platform.control_chatgpt": {
+   "state": "answered",
+   "value": "Someone else in the business"
+  },
+  "platform.work_apps": {
+   "state": "answered",
+   "value": [
+    "None of these"
+   ]
+  },
+  "consent.no_limits": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "protection.kinds_other": {
+   "state": "answered",
+   "value": "Insurance claim paperwork for damaged artwork"
+  }
+ },
+ "people": [
+  {
+   "id": "person-hana",
+   "name": "Hana (owner)",
+   "role": "Quotes, orders and the books"
+  },
+  {
+   "id": "person-framer",
+   "name": "Framer",
+   "role": "Cuts and assembles frames"
+  },
+  {
+   "id": "person-shop",
+   "name": "Shop assistant",
+   "role": "Serves customers and writes social posts"
+  }
+ ],
+ "tools": [
+  {
+   "id": "tool-jobbook",
+   "name": "Paper job book",
+   "business_use": "Records each order and its deposit",
+   "website": "",
+   "help_link": "",
+   "limitations": "",
+   "account_use": "",
+   "controller": "",
+   "settings": "",
+   "users": "",
+   "connected_ai": "I don't know yet",
+   "connected_ai_detail": "",
+   "automatic_ai": "No",
+   "automatic_ai_detail": "",
+   "incoming_ai": "No",
+   "incoming_ai_detail": "",
+   "accounts": []
+  },
+  {
+   "id": "tool-calendar",
+   "name": "Shared Google Calendar",
+   "business_use": "Shows job and collection dates",
+   "website": "",
+   "help_link": "",
+   "limitations": "",
+   "account_use": "",
+   "controller": "",
+   "settings": "",
+   "users": "Hana, framer, shop assistant",
+   "connected_ai": "I don't know yet",
+   "connected_ai_detail": "",
+   "automatic_ai": "No",
+   "automatic_ai_detail": "",
+   "incoming_ai": "No",
+   "incoming_ai_detail": "",
+   "accounts": []
+  },
+  {
+   "id": "tool-chatgpt",
+   "name": "ChatGPT Business",
+   "business_use": "Drafts emails and posts",
+   "website": "",
+   "help_link": "",
+   "limitations": "",
+   "account_use": "",
+   "controller": "The owner",
+   "settings": "",
+   "users": "",
+   "connected_ai": "Yes",
+   "connected_ai_detail": "It is the AI tool itself",
+   "automatic_ai": "No",
+   "automatic_ai_detail": "",
+   "incoming_ai": "No",
+   "incoming_ai_detail": "",
+   "accounts": []
+  }
+ ],
+ "materials": [
+  {
+   "id": "mat-quote",
+   "name": "Quote email wording",
+   "kind": "Email wording",
+   "version": "1",
+   "location": "Hana's email drafts"
+  }
+ ],
+ "workflows": [
+  {
+   "id": "workflow-framing",
+   "name": "Custom framing order",
+   "purpose": "Understand how an order goes from walk-in to collection",
+   "start": "A customer brings in a picture",
+   "finish": "The customer collects and pays",
+   "performer_mode": "More than one person",
+   "review": "Hana read this through and it matches how we work",
+   "areas": [
+    "Sales and customer relationships",
+    "Operations, jobs and service delivery"
+   ],
+   "tasks": [
+    {
+     "id": "t-take",
+     "name": "Take the order",
+     "parent": "",
+     "completion_rule": "",
+     "combination": "",
+     "inputs": "The picture and what the customer wants",
+     "outputs": "A job book entry",
+     "join_rule": "",
+     "contributions": [
+      {
+       "id": "c-t-take",
+       "person": "person-shop",
+       "tool": "",
+       "kind": "human",
+       "work": "Write the order and take a deposit",
+       "continues": ""
+      }
+     ],
+     "material_links": [],
+     "handovers": [],
+     "join_required": [],
+     "finished": true,
+     "checks": {
+      "who": "",
+      "other": "",
+      "what": "",
+      "when": "",
+      "wrong": "",
+      "methods": []
+     },
+     "approval": {
+      "who": "",
+      "action": "",
+      "wait": "",
+      "evidence": ""
+     }
+    },
+    {
+     "id": "t-quote",
+     "name": "Work out the quote",
+     "parent": "",
+     "completion_rule": "",
+     "combination": "",
+     "inputs": "Measurements, frame and glass choice",
+     "outputs": "A price for the customer",
+     "join_rule": "",
+     "contributions": [
+      {
+       "id": "c-t-quote",
+       "person": "person-hana",
+       "tool": "",
+       "kind": "human",
+       "work": "Price the job and send the quote",
+       "continues": ""
+      }
+     ],
+     "material_links": [
+      {
+       "id": "m1",
+       "material": "mat-quote",
+       "action": "uses",
+       "purpose": "Standard wording",
+       "version": "1"
+      }
+     ],
+     "handovers": [
+      {
+       "id": "h1",
+       "recipient": "person-framer",
+       "receives": "Approved job details",
+       "next": "Cut and assemble"
+      }
+     ],
+     "join_required": [],
+     "finished": true,
+     "checks": {
+      "who": "",
+      "other": "",
+      "what": "",
+      "when": "",
+      "wrong": "",
+      "methods": []
+     },
+     "approval": {
+      "who": "",
+      "action": "",
+      "wait": "",
+      "evidence": ""
+     }
+    },
+    {
+     "id": "t-make",
+     "name": "Cut and assemble",
+     "parent": "",
+     "completion_rule": "",
+     "combination": "",
+     "inputs": "Approved job details",
+     "outputs": "A finished frame",
+     "join_rule": "",
+     "contributions": [
+      {
+       "id": "c-t-make",
+       "person": "person-framer",
+       "tool": "",
+       "kind": "human",
+       "work": "Cut, join and fit the frame",
+       "continues": ""
+      }
+     ],
+     "material_links": [],
+     "handovers": [],
+     "join_required": [],
+     "finished": true,
+     "checks": {
+      "who": "",
+      "other": "",
+      "what": "",
+      "when": "",
+      "wrong": "",
+      "methods": []
+     },
+     "approval": {
+      "who": "",
+      "action": "",
+      "wait": "",
+      "evidence": ""
+     }
+    },
+    {
+     "id": "t-check",
+     "name": "Check and pack",
+     "parent": "",
+     "completion_rule": "",
+     "combination": "",
+     "inputs": "A finished frame",
+     "outputs": "A frame ready to collect",
+     "join_rule": "",
+     "contributions": [
+      {
+       "id": "c-t-check",
+       "person": "person-hana",
+       "tool": "",
+       "kind": "human",
+       "work": "Look for marks and measure again",
+       "continues": ""
+      }
+     ],
+     "material_links": [],
+     "handovers": [],
+     "join_required": [],
+     "finished": true,
+     "checks": {
+      "who": "Hana",
+      "other": "",
+      "what": "Size, marks and glass",
+      "when": "Before the customer is called",
+      "wrong": "Fix it or remake the part",
+      "methods": [
+       "Reading it"
+      ]
+     },
+     "approval": {
+      "who": "",
+      "action": "",
+      "wait": "",
+      "evidence": ""
+     }
+    },
+    {
+     "id": "t-collect",
+     "name": "Customer collects",
+     "parent": "",
+     "completion_rule": "",
+     "combination": "",
+     "inputs": "A ready frame",
+     "outputs": "Paid job",
+     "join_rule": "",
+     "contributions": [
+      {
+       "id": "c-t-collect",
+       "person": "person-shop",
+       "tool": "",
+       "kind": "human",
+       "work": "Phone the customer and take the balance",
+       "continues": ""
+      }
+     ],
+     "material_links": [],
+     "handovers": [],
+     "join_required": [],
+     "finished": true,
+     "checks": {
+      "who": "",
+      "other": "",
+      "what": "",
+      "when": "",
+      "wrong": "",
+      "methods": []
+     },
+     "approval": {
+      "who": "",
+      "action": "",
+      "wait": "",
+      "evidence": ""
+     }
+    }
+   ],
+   "connections": [
+    {
+     "id": "k0",
+     "from": "t-take",
+     "to": "t-quote",
+     "workflow": "",
+     "kind": "next",
+     "condition": "",
+     "required": []
+    },
+    {
+     "id": "k1",
+     "from": "t-quote",
+     "to": "t-make",
+     "workflow": "",
+     "kind": "next",
+     "condition": "",
+     "required": []
+    },
+    {
+     "id": "k2",
+     "from": "t-make",
+     "to": "t-check",
+     "workflow": "",
+     "kind": "next",
+     "condition": "",
+     "required": []
+    },
+    {
+     "id": "k3",
+     "from": "t-check",
+     "to": "t-collect",
+     "workflow": "",
+     "kind": "next",
+     "condition": "",
+     "required": []
+    },
+    {
+     "id": "k4",
+     "from": "t-collect",
+     "to": "",
+     "workflow": "",
+     "kind": "finished",
+     "condition": "",
+     "required": []
+    }
+   ]
+  }
+ ],
+ "improvements": [
+  {
+   "id": "imp-quote",
+   "title": "Draft quote emails faster",
+   "workflow": "workflow-framing",
+   "task": "t-quote",
+   "type": "process",
+   "dependency": "Agree what the AI may see first",
+   "effort": "Estimate: one afternoon",
+   "complexity": "I don't know yet",
+   "value": "Might save about two hours a week; not measured",
+   "uncertainty": "Estimate only",
+   "risk": "It could state a wrong price",
+   "exposure": "",
+   "access": "",
+   "incorrect": "",
+   "external": "",
+   "cost": "",
+   "failure": "",
+   "safeguards": "",
+   "human_checks": "Hana checks every price before it is sent",
+   "fallback": "",
+   "approvals": "",
+   "included": "",
+   "excluded": "",
+   "state": "proposed"
+  }
+ ],
+ "review": {
+  "corrections": "Mostly right. We also take orders by text message, and that is not here.",
+  "limits": "Nobody has looked at the ChatGPT account settings yet, and we have not seen how the backups work.",
+  "next": "Brad sends the setup plan, and Hana reads it by the end of next week."
+ }
+}

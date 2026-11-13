@@ -1,3 +1,17 @@
+# Card other topics verdict
+
+In plain words: the ChatGPT card's other topics are rechecked (v1.6, one Memory line reworded) and wait for Brad's read.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-CHATGPT_OTHER_TOPICS_RECHECK_DONE.md`. Review note: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARDRECHECK-CHATGPT2-20261114/REVIEW.md`.
+
+Main: Card other topics verdict: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-CARD_OTHER_TOPICS_VERDICT.md.
+
+Recommended next-session model: Claude Sonnet 5.5
+Reasoning level: low
+Reason: recording a verdict is a short edit.
+
+Previous version of this block, kept below.
+
 # ChatGPT card other topics recheck
 
 In plain words: Brad approved both platform cards for review samples only. Next is a recheck of the ChatGPT card's other topics.
