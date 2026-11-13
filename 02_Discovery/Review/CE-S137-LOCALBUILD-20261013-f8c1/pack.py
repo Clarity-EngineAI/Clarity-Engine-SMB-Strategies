@@ -392,6 +392,7 @@ def _protection(record):
     declined = lambda k: answers.get(k, {}).get('state') == 'declined'
     said = lambda k: DECLINED if declined(k) else _value(record, k)
     who = {'Me (the owner)': 'The owner', 'Someone else in the business': 'Someone in the business'}
+    low = lambda k: k if k.startswith('IRD') else k[0].lower() + k[1:]
 
     def ticked(kinds_key, other_key):
         kinds = _value(record, kinds_key) or []
@@ -416,13 +417,13 @@ def _protection(record):
         change.append(CUSTOMER_RULE)
     never = [k for k in kinds if k != 'Customer contact details']
     if never:
-        change.append('Never put these into the AI: ' + '; '.join(k[0].lower() + k[1:] if not k.startswith('IRD') else k for k in never) + '. They are on the AI policy\'s "What stays out" list.')
+        change.append('Never put these into the AI: ' + '; '.join(low(k) for k in never) + '. They are on the AI policy\'s "What stays out" list.')
     if other:
-        change.append(f'Also keep this out of the AI: {other}. Add it to this business\'s own line in the AI policy\'s "What stays out" list.')
+        change.append(f'Also keep this out of the AI: {other.rstrip(". ")}. Add it to this business\'s own line in the AI policy\'s "What stays out" list.')
     if people or people_other or declined('work.people_private_kinds'):
-        what = ', '.join(people + [people_other] if people_other else people) or 'all staff and people matters'
-        change.append(f'Keep these out of anything shared in the AI, such as a shared project: {what[0].lower() + what[1:]}.'
-                      + (f' Who may see them: {_value(record, "work.people_private_who")}.' if _value(record, 'work.people_private_who') else ''))
+        what = '; '.join([low(k) for k in people] + ([people_other] if people_other else [])) or 'all staff and people matters'
+        seen_by = (_value(record, 'work.people_private_who') or '').rstrip('. ')
+        change.append(f'Keep these out of anything shared in the AI, such as a shared project: {what}.' + (f' Who may see them: {seen_by}.' if seen_by else ''))
     backup, signin = said('protection.backup_by'), said('protection.signin_by')
     backup_step = backup in (NOBODY, DECLINED)
     if backup_step:
