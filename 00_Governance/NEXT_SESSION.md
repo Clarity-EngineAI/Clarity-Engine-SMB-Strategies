@@ -1,3 +1,15 @@
+# Backup and export verdict
+
+In plain words: the backup and export steps are researched and drafted for Claude and ChatGPT. They wait for Brad's read. Nothing on the cards has changed yet.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-BACKUP_EXPORT_RESEARCH_DONE.md`. Review note: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-BACKUPEXPORT-20261114/REVIEW.md`.
+
+Main: Backup and export verdict: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-BACKUP_EXPORT_VERDICT.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for recording a verdict and small card edits.
+
+Previous version of this block, kept below.
+
 # Backup and export steps research
 
 In plain words: ChatGPT card v1.6 is approved for review samples only. Next is finding how to back up and export chats on Claude and ChatGPT.

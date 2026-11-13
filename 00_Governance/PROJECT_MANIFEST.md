@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Backup and export steps researched | 14 November 2026
+
+- Backup and export steps drafted for Claude (Pro, Max, Team) and ChatGPT (Plus, Pro, Business) from current help pages (CE-BACKUPEXPORT-20261114). Status Review. Cards and samples unchanged; they still print "Check before setting up". Seven unknowns are listed in the note.
+- Next: Brad reads the note and gives a verdict. Prompt `00_Governance/Sessions/Prompts/2026-11-14-BACKUP_EXPORT_VERDICT.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-14-BACKUP_EXPORT_RESEARCH_DONE.md`.
+
 ## Card v1.6 approved; backup and export research next | 14 November 2026
 
 - Brad approved ChatGPT card v1.6 for review samples only (D-CARDVERDICT2-20261114). Client use, Enterprise, Free and Go folders, backup and export steps still wait.
