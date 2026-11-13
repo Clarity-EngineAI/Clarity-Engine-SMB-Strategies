@@ -252,7 +252,7 @@
   }
   function showPolicy(kind,button){
     const dialog=E('dialog',undefined,'policy-dialog');const heading=E('h2',kind==='privacy'?'Privacy policy':'Security policy');heading.id='policy-heading';dialog.setAttribute('aria-labelledby',heading.id);
-    dialog.append(E('p','Clarity Engine · Business Discovery','eyebrow'),heading);
+    dialog.append(E('p','Clarity Engine · Business assessment','eyebrow'),heading);
     for(const [title,body] of session.policies[kind])dialog.append(E('h3',title),E('p',body));
     if(kind==='privacy')appendHandling(dialog,session.terms);
     const close=action('Close policy',()=>dialog.close(),false);dialog.append(close);dialog.addEventListener('close',()=>{dialog.remove();button.focus();});document.body.append(dialog);dialog.showModal();close.focus();
@@ -284,7 +284,7 @@
       const label=E('label',undefined,'choice');const check=E('input');check.type='checkbox';check.id='accept-terms';check.checked=acceptedTerms();label.append(check,E('span','I have read and accept the privacy and security policies and the handling details above. I agree that Clarity Engine may save and use my answers for this discovery.'));acceptance.append(label);
       if(shared)shared.decorate(acceptance,['answers/consent.terms','answers/consent.terms_version','answers/consent.notes']);
       check.addEventListener('change',()=>{record.answers['consent.terms']={state:'answered',value:check.checked?'Yes':'No'};record.answers['consent.terms_version']={state:check.checked?'answered':'unanswered',value:check.checked?session.terms_version:''};record.answers['consent.notes']={state:'answered',value:check.checked?'Yes':'No'};markDirty();begin.disabled=!check.checked;});
-      const begin=action('Accept and begin discovery',async()=>{if(!check.checked)return;await save();if(!dirty&&acceptedTerms()){permittedCollection=true;go(availableSections().find(x=>x[0]!=='agreement')[0]);announce('Your agreement is saved. You can start answering the questions now.');setTimeout(()=>{if(!admin())$('notice').hidden=true;},6000);}},false);begin.disabled=!check.checked;
+      const begin=action('Accept and begin the assessment',async()=>{if(!check.checked)return;await save();if(!dirty&&acceptedTerms()){permittedCollection=true;go(availableSections().find(x=>x[0]!=='agreement')[0]);announce('Your agreement is saved. You can start answering the questions now.');setTimeout(()=>{if(!admin())$('notice').hidden=true;},6000);}},false);begin.disabled=!check.checked;
       const whyWait=E('p','Tick the agreement box above to continue.','small');whyWait.id='accept-reason';begin.setAttribute('aria-describedby','accept-reason');check.addEventListener('change',()=>{whyWait.hidden=check.checked;});whyWait.hidden=check.checked;acceptance.append(E('p','If anything is unclear, contact Brad before you begin.','small'),begin,whyWait,E('p',shared?'Answers save while you edit. Check that Saved is shown before you leave. You can also select Save answers.':'Your answers save when you select Continue. Select Save answers if you want to stop before the next section.','small'));main.append(acceptance);
     }else main.append(E('p','Clarity Engine needs to complete the handling details before you can accept and begin. Contact support.','inline-note'));
     if(admin())renderHandlingEditor(main);
@@ -308,7 +308,7 @@
   }
   function updateSaveState(){
     $('save-state').textContent=shared?shared.state:saving?'Saving':managedSaveError||(dirty?'Unsaved changes':'All changes saved');
-    $('save-state').setAttribute('aria-label','Discovery answers: '+$('save-state').textContent);
+    $('save-state').setAttribute('aria-label','Assessment answers: '+$('save-state').textContent);
     paintSetupStatus();
     $('save').disabled=saving||!dirty;
     $('record-info').textContent=session.role!=='admin'?'':shared?'Response '+shared.id+' · version '+record.revision:'Version '+record.revision+' · Clarity Engine managed record';
@@ -478,14 +478,14 @@
   }
   function setupPanel(host,d){
     const note=E('p','','setup-status');note.dataset.setupStatus=d.kind;note.setAttribute('role','status');note.setAttribute('aria-atomic','true');host.append(note);
-    host.append(E('p','Save answers saves discovery answers only. This setup stays in this tab until you save, create or discard it. Leaving after the warning loses unfinished setup.','small'));
+    host.append(E('p','Save answers saves assessment answers only. This setup stays in this tab until you save, create or discard it. Leaving after the warning loses unfinished setup.','small'));
     const discard=action(d.kind==='handling'?'Discard handling changes':'Discard new view setup',()=>{
       if(d.busy){d.message='Wait for the current request to finish.';paintSetupStatus();return;}
       if(d.retry){d.message='This creation is not confirmed. Retry the same request to check it before discarding.';paintSetupStatus();return;}
       if(!confirm(d.kind==='handling'?'Discard only the unfinished handling changes? Saved answers and the new view setup stay as they are.':'Discard only the unfinished new view setup? Saved answers and handling changes stay as they are.'))return;
       if(d.kind==='handling')handlingDraft=null;else assignmentDraft=null;render();
     });discard.disabled=d.busy;host.append(discard);
-    if(d.phase==='conflict')host.append(action('Review saved settings',async()=>{try{const latest=await api('/api/session');if(!host.isConnected)return;const review=E('section',undefined,'setup-review');review.append(E('h3','Current saved settings'),E('p','Saved answer version '+latest.record.revision+'. Your unfinished entries are kept. Compare the handling details below before retrying.','small'));appendHandling(review,latest.terms);review.append(action('Use this saved version for my setup',()=>{if(dirty||saving){d.message='Save your discovery answers before reviewing a newer version.';paintSetupStatus();return;}session=latest;reconcile(record,latest.record);session.record=record;permittedCollection=acceptedTerms();d.termsVersion=latest.terms_version;d.sourceRevision=record.revision;d.phase='unsaved';d.message='Current saved settings reviewed. Your unfinished entries are kept; check them and retry.';updateSaveState();render();}));host.append(review);}catch(e){d.message=e.message;paintSetupStatus();}}));
+    if(d.phase==='conflict')host.append(action('Review saved settings',async()=>{try{const latest=await api('/api/session');if(!host.isConnected)return;const review=E('section',undefined,'setup-review');review.append(E('h3','Current saved settings'),E('p','Saved answer version '+latest.record.revision+'. Your unfinished entries are kept. Compare the handling details below before retrying.','small'));appendHandling(review,latest.terms);review.append(action('Use this saved version for my setup',()=>{if(dirty||saving){d.message='Save your assessment answers before reviewing a newer version.';paintSetupStatus();return;}session=latest;reconcile(record,latest.record);session.record=record;permittedCollection=acceptedTerms();d.termsVersion=latest.terms_version;d.sourceRevision=record.revision;d.phase='unsaved';d.message='Current saved settings reviewed. Your unfinished entries are kept; check them and retry.';updateSaveState();render();}));host.append(review);}catch(e){d.message=e.message;paintSetupStatus();}}));
   }
   const setupError=kind=>{const err=E('p','','row-status error-text');err.dataset.setupError=kind;err.setAttribute('role','alert');err.hidden=true;return err;};
   // The error shows beside the button that caused it. A refused request (4xx) saved nothing, so say only what to fix.

@@ -35,7 +35,7 @@ field('business.location_other','business','Where else?','No private addresses.'
 field('business.location_relevant','business','Earlier location choice',type='select',options=['Yes','No',UNKNOWN],followup=True)
 FIELDS[-1]['legacy_hidden']=True
 field('business.base','business','Where is the business based?','Town, city or region is enough. Leave out private addresses.')
-field('business.service_areas','business','Which towns, regions or countries do you serve?','For example: Wellington region, all of New Zealand, or online worldwide. You can choose I don’t know yet below.')
+field('business.service_areas','business','Which towns, regions or countries do you serve?','For example: Wellington region, all of New Zealand, or online worldwide.')
 field('ai.personal','ai','Have you used AI before?','AI means artificial intelligence: software that can help with writing or summarising. It can make mistakes.',type='select',options=['Yes','A little','No',UNKNOWN])
 field('ai.tried','ai','What have you tried?',when={'id':'ai.personal','values':['Yes','A little']})
 yes('ai.business','ai','Does anyone use AI for this business?','What do staff or outside helpers use it for?')
