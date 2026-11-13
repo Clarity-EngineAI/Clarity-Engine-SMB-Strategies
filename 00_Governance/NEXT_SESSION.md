@@ -1,3 +1,15 @@
+# Training plan planning
+
+In plain words: the "What we found" tidy is approved for review samples only. Next is a short planning session on the training plan.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-WHATWEFOUND_TIDY_APPROVED.md`.
+
+Main: Training plan planning: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TRAINING_PLAN_PLANNING.md.
+
+Recommended next-session model: Claude Opus 5.5, high, for a planning session with design trade-offs.
+
+Previous version of this block, kept below.
+
 # "What we found" tidy review
 
 In plain words: the "What we found" page now shows only what was typed in, plus a count of empty boxes. Next is Brad trying it in a rebuilt sample.

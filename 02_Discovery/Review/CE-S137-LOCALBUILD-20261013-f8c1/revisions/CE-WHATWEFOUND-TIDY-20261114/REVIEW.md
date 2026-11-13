@@ -1,6 +1,6 @@
 # "What we found" tidy
 
-14 November 2026. Task CE-WHATWEFOUND-TIDY-20261114. Status: Review. Plan confirmed by Brad in chat on 14 November 2026 (show only what was typed; keep both pages). Built on branch `claude/form-platforms-chatgpt-20261030`.
+14 November 2026. Task CE-WHATWEFOUND-TIDY-20261114. Status: Approved for review samples only (D-WHATWEFOUND-TIDY-20261114, Brad, 14 November 2026). Plan confirmed by Brad in chat on 14 November 2026 (show only what was typed; keep both pages). Built on branch `claude/form-platforms-chatgpt-20261030`.
 
 **Done:** the "What we found" page now lists only the boxes someone typed into, grouped by topic as before. It ends with one line, for example "47 boxes were left empty. They are in the steps." If nothing is typed, it says "Nothing has been typed in yet. The boxes are in the steps." The plan no longer prints "Not found out yet" anywhere.
 **Not done:** a real facilitator trying it, printing it to PDF, and a look at it on a phone.

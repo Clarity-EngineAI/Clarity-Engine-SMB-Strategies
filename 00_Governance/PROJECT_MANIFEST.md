@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## "What we found" tidy approved | 14 November 2026
+
+- Brad approved the tidy (D-WHATWEFOUND-TIDY-20261114, review samples only). Client use, Enterprise, Ultra, Free and Go folders, training plan, workflow sequences, focus pages and the button still wait.
+- Next: short planning session on the training plan. Prompt `Sessions/Prompts/2026-11-14-TRAINING_PLAN_PLANNING.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-WHATWEFOUND_TIDY_APPROVED.md`.
+
 ## "What we found" tidy built | 14 November 2026
 
 - Done: the "What we found" page lists only typed answers and ends with a count of empty boxes. Three samples rebuilt; browser-checked in Chrome. Suite 228 run, the same 7 add-on failures. Status Review.
