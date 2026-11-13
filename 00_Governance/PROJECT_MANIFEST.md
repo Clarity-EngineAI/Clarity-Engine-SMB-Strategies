@@ -1,5 +1,22 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Learning path confirmed; specimen ready | Saturday 14 November 2026, 11:46 AM NZDT
+
+- D-LEARNAPPROACH-PATH-20261114: Brad confirmed the recommended learning path in chat, pending actually seeing it.
+- Specimen: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md` (five-line path + breadcrumb rewrite of the held example lesson).
+- CE-TEACHREQ-20261114 stays ON HOLD until the specimen matches.
+- Approval needed: Brad says the specimen matches. That clears "pending seeing it", then teaching requirements rewrite. Still does not permit building.
+- Next: specimen review. Prompt `Sessions/Prompts/2026-11-14-LEARNING_APPROACH_SPECIMEN_REVIEW.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PATH_CONFIRMED.md`.
+
+## Learning approach planned | Saturday 14 November 2026, 10:49 AM NZDT
+
+- CE-LEARNAPPROACH-20261114 PROPOSED: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-LEARNAPPROACH-20261114/LEARNING_APPROACH_PLAN.md`.
+- Recommended path: keep the staff check as a form (not an AI agent quiz); one private learning project per person plus one shared workflows project; breadcrumb ladder; study/learning modes as optional practice only; Brad's progress from Clarity Engine records plus product usage screens on team plans (not chat contents).
+- Product claims checked the same day against OpenAI and Anthropic help pages. Not checked in a live business account.
+- CE-TEACHREQ-20261114 stays ON HOLD until the path is confirmed.
+- Approval needed: Brad confirms the recommended path. Permits rewriting teaching requirements and planning staff-check / outputs wording changes. Does not permit building.
+- Next: review. Prompt `Sessions/Prompts/2026-11-14-LEARNING_APPROACH_REVIEW.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PLANNED.md`.
+
 ## Learning approach plan first | 14 November 2026
 
 - Brad found the example lesson asked the owner to write from scratch. His rule: offer options, show what they are, copy and paste, harder only as they show they know. Lessons must come from each person's own answers.

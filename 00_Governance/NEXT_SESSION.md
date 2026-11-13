@@ -1,3 +1,27 @@
+# Learning approach specimen review
+
+In plain words: you confirmed the learning path, pending seeing it. A short specimen is ready: the path in five lines, plus one lesson with ready options to copy before anyone writes their own.
+
+Saturday 14 November 2026, 11:46 AM NZDT. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PATH_CONFIRMED.md`. Specimen: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Learning approach specimen review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-LEARNING_APPROACH_SPECIMEN_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the specimen walkthrough.
+
+Previous version of this block, kept below.
+
+# Learning approach review
+
+In plain words: the learning approach is planned. Next is Brad confirming one path (form-based staff check, personal projects, shared workflows, breadcrumb lessons). Teaching requirements stay on hold until that yes.
+
+Saturday 14 November 2026, 10:49 AM NZDT. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-LEARNING_APPROACH_PLANNED.md`. Plan: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-LEARNAPPROACH-20261114/LEARNING_APPROACH_PLAN.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Learning approach review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-LEARNING_APPROACH_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the review walkthrough.
+
+Previous version of this block, kept below.
+
 # Learning approach plan
 
 In plain words: the teaching requirements are on hold. Next is one planning session that maps the whole learning cycle, from the big questionnaire to shared workflows and Brad's reporting, before anything more is built.
