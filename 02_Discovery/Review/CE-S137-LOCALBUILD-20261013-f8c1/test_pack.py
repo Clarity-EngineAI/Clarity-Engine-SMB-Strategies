@@ -9,6 +9,7 @@ from pathlib import Path
 
 import model
 import pack
+from test_completeness import complete_record
 
 TODAY = datetime.date(2026, 10, 30)
 CHATGPT = pack.CARDS / 'chatgpt.json'
@@ -19,10 +20,17 @@ def answer(value, state='answered'):
     return dict(state=state, value=value)
 
 
+CONSENT = {'consent.terms': answer('Yes'), 'consent.notes': answer('Yes'), 'consent.no_limits': answer('Yes')}
+
+
 def record(name, provider, plan, account='Personal'):
-    r = model.new_record()
-    r['answers'] = {'business.name': answer(name), 'platform.provider': answer(provider), 'platform.account_type': answer(account)}
+    """A finished form with permission given (part 2: the builder refuses anything less), for one AI service."""
+    r = complete_record()
+    k = model.SERVICE_KEYS.get(provider)
+    r['answers'].update({'business.name': answer(name), 'platform.services': answer([provider]), **CONSENT})
     r['answers'][pack.PLAN_FIELDS.get(provider, 'platform.plan_other')] = answer(plan)
+    if k:
+        r['answers'][f'platform.account_{k}'] = answer(account)
     return r
 
 
@@ -180,11 +188,12 @@ class PackTests(unittest.TestCase):
         self.assertNotIn('On a Mac', block)
         self.assertNotIn('Option key', block)
 
-    def test_9_unknown_or_unanswered_computers_get_both(self):
-        for code, devices in [('CE-TEST-19', [model.UNKNOWN]), ('CE-TEST-20', None)]:
-            block = self.desktop(code, 'ChatGPT (OpenAI)', 'Plus', devices)
-            self.assertIn('On a Mac', block)
-            self.assertIn('On a Windows', block)
+    def test_9_computers_not_given_get_both(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        rec['answers']['platform.devices'] = answer([], 'declined')
+        block = self.text(pack.build(self.client('CE-TEST-19', rec), None, TODAY)[0]).split('<h3>Desktop app</h3>')[1].split('</section>')[0]
+        self.assertIn('On a Mac', block)
+        self.assertIn('On a Windows', block)
 
     def test_10_web_and_phone_only_get_neither_and_no_menu_warning(self):
         rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')

@@ -13,10 +13,28 @@ from test_pack import CHATGPT, CLAUDE, TODAY, answer, record
 NEW = ['connected_apps', 'folders', 'permission_mode']
 
 
+def bare(r):
+    """A finished, permitted record with every per-service answer taken out, ready to be given its own services."""
+    r['answers'] = {k: v for k, v in r['answers'].items() if not k.startswith(('platform.services', 'platform.plan_', 'platform.account_', 'platform.control_'))}
+    return r
+
+
+def old_record(name, provider, plan, account, control=None):
+    """A finished record saved before services could be ticked: one service, in the old one-service answers."""
+    r = bare(record(name, provider, plan))
+    r['answers'].update({'platform.provider': answer(provider), 'platform.account_type': answer(account), pack.PLAN_FIELDS[provider]: answer(plan)})
+    if control:
+        r['answers']['platform.settings_control'] = answer(control)
+    return r
+
+
 def services_record(name, services, plans, accounts=None, controls=None):
-    """A record saved after services could be ticked. plans, accounts and controls are keyed by service."""
-    r = model.new_record()
-    r['answers'] = {'business.name': answer(name), 'platform.services': answer(services)}
+    """A finished record saved after services could be ticked. plans, accounts and controls are keyed by service.
+    Accounts and controls not given keep the finished record's first choice."""
+    r = record(name, services[0] if services and services[0] in pack.PLAN_FIELDS else 'ChatGPT (OpenAI)', 'Plus')
+    keep = {k: v for k, v in r['answers'].items() if k.startswith(('platform.account_', 'platform.control_'))}
+    r = bare(r)
+    r['answers'].update({**keep, 'business.name': answer(name), 'platform.services': answer(services)})
     for provider, plan in plans.items():
         k = model.SERVICE_KEYS.get(provider)
         r['answers'][f'platform.plan_{k}' if k else 'platform.plan_other'] = answer(plan)
@@ -42,8 +60,7 @@ class CoverageTests(unittest.TestCase):
         return d
 
     def test_8_old_record_builds_the_same_plan_and_keeps_its_answers(self):
-        old = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus', 'Personal')
-        old['answers']['platform.settings_control'] = answer('An outside IT helper')
+        old = old_record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus', 'Personal', 'An outside IT helper')
         checked = model.validate(old)
         for key in ['platform.provider', 'platform.account_type', 'platform.settings_control']:
             self.assertEqual(checked['answers'][key], old['answers'][key])
@@ -66,7 +83,7 @@ class CoverageTests(unittest.TestCase):
             self.assertEqual(out['platform.account_type'], answer('Business'))
 
     def test_8c_new_answers_are_never_overwritten_by_old_ones(self):
-        r = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus', 'Personal')
+        r = old_record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus', 'Personal')
         r['answers']['platform.services'] = answer(['Claude (Anthropic)'])
         out = model.validate(r)['answers']
         self.assertEqual(out['platform.services'], answer(['Claude (Anthropic)']))
@@ -142,12 +159,13 @@ class CoverageTests(unittest.TestCase):
 
     def test_3_at_a_glance_shows_the_service_who_uses_it_and_each_app(self):
         rec = services_record('Moa Joinery', ['Claude (Anthropic)'], {'Claude (Anthropic)': 'Pro'}, {'Claude (Anthropic)': 'Personal'})
+        rec['answers']['platform.work_apps'] = answer([], 'declined')
         page = self.glance(self.build('CE-GLANCE-01', rec))
         self.assertIn('<td>Claude (Anthropic)</td>', page)
         self.assertIn('<td>Pro</td>', page)
         self.assertIn('data-f="glance-0"', page)
         self.assertIn('Who uses it, and on which computer', page)
-        self.assertEqual(page.count('Not known yet. Find out before setting up.'), 2)
+        self.assertEqual(page.count('The owner chose not to answer. Ask about it before setting up.'), 2)
         self.assertNotIn('ChatGPT', page)
         rec['answers']['platform.work_apps'] = answer(['Claude Cowork (Claude doing tasks)'])
         page = self.glance(self.build('CE-GLANCE-02', rec))
@@ -237,7 +255,7 @@ class CoverageTests(unittest.TestCase):
     def test_6_two_service_refusals_save_nothing(self):
         cases = [(self.two(), CHATGPT, 'The record also uses Claude, but its card was not given'),
                  (services_record('Moa Joinery', ['ChatGPT (OpenAI)'], {'ChatGPT (OpenAI)': 'Plus'}), [CHATGPT, CLAUDE], 'but the card is for Claude'),
-                 (self.two({'ChatGPT (OpenAI)': 'Plus', 'Claude (Anthropic)': model.UNKNOWN}), None, 'is not on the Claude'),
+                 (self.two({'ChatGPT (OpenAI)': 'Plus', 'Claude (Anthropic)': model.UNKNOWN}), None, r'Which Claude plan is it\? \(I don'),
                  (self.two(), [CHATGPT, CHATGPT], 'given twice')]
         for n, (rec, cards, message) in enumerate(cases, 1):
             d = self.client(f'CE-REFUSE-{n:02d}', rec)

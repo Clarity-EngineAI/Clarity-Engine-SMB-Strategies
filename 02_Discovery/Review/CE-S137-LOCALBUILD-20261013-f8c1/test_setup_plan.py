@@ -1,6 +1,7 @@
 """CE-FORM-SETUPPLAN: checks for output 1 of the outputs plan (D-OUTPUTSPLAN-20261103), on top of test_pack.py.
-Protection items always come before files, every blank protection answer is listed as still to find out, and each item says who must agree."""
+Protection items always come before files, the plan is made only from a finished, permitted form (part 2, D-SETUPPLAN-FORMFIRST-20261110), and each item says who must agree."""
 import datetime
+import html
 import json
 import re
 import tempfile
@@ -48,36 +49,100 @@ class SetupPlanTests(unittest.TestCase):
                 self.assertLess(steps.index('1. Protect first'), steps.index('2. Then set up how it works'))
                 self.assertLess(steps.index('2. Then set up how it works'), steps.index('3. Apps last'))
 
-    def test_blank_protection_answers_are_listed_as_still_to_find_out(self):
-        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
-        rec['answers']['protection.information'] = answer('Customer job sheets and invoices')
-        rec['answers']['protection.signin_help'] = answer(model.UNKNOWN)
-        doc, _, _ = self.build('CE-PLAN-30', rec)
-        page = doc.split('<h2>What needs protecting</h2>')[1].split('<section class="page">')[0]
-        self.assertIn('Customer job sheets and invoices', page)
-        todo = page.split('Still to find out')[1].split('</ul>')[0]
-        for key in ['protection.backup_help', 'protection.setup', 'people.outside']:
-            self.assertIn(pack._label(key), todo)
-        self.assertNotIn(pack._label('protection.information'), todo)
-        self.assertIn(model.UNKNOWN, page)
+    def protection(self, doc):
+        return doc.split('<h2>What needs protecting</h2>')[1].split('<section class="page">')[0]
 
-    def test_all_protection_answered_has_no_gap_list(self):
+    def test_ticks_and_choices_say_what_changes_in_the_setup(self):
         rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
-        for key in pack.PROTECTION_FIELDS:
-            rec['answers'][key] = answer('Answered for ' + key)
-        doc, _, _ = self.build('CE-PLAN-31', rec)
-        page = doc.split('<h2>What needs protecting</h2>')[1].split('<section class="page">')[0]
-        self.assertNotIn('Still to find out', page)
+        rec['answers'].update({'protection.kinds': answer(['Customer contact details', 'Health information', 'Something else']),
+                               'protection.kinds_other': answer('Plans for unreleased products'),
+                               'protection.backup_by': answer('Nobody does this yet'), 'protection.signin_by': answer('An outside IT company')})
+        page = self.protection(self.build('CE-PLAN-30', rec)[0])
+        self.assertIn('Customer contact details, Health information, Plans for unreleased products', page)
+        self.assertIn(html.escape(pack.CUSTOMER_RULE), page)
+        self.assertIn('Never put these into the AI: health information.', page)
+        self.assertIn('Also keep this out of the AI: Plans for unreleased products.', page)
+        self.assertIn('Nobody looks after backups yet.', page)
+        self.assertIn('<strong>Check before setting up.</strong> The backup and export steps', page)
+        self.assertIn('An outside IT company helps when someone cannot sign in.', page)
+
+    def test_none_of_these_and_a_helper_add_no_backup_step(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        rec['answers'].update({'protection.kinds': answer(['None of these']), 'protection.backup_by': answer('Me (the owner)')})
+        page = self.protection(self.build('CE-PLAN-31', rec)[0])
+        self.assertIn('keeps none of these kinds', page)
+        self.assertIn('The owner looks after backups.', page)
+        self.assertNotIn('Check before setting up', page)
         self.assertIn('Outside helpers change settings only when the owner agrees.', page)
+
+    def test_prefer_not_to_answer_takes_the_safe_default(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        rec['answers']['protection.kinds'] = answer([], 'declined')
+        for key in ['protection.backup_by', 'protection.signin_by']:
+            rec['answers'][key] = answer('', 'declined')
+        page = self.protection(self.build('CE-PLAN-32', rec)[0])
+        self.assertIn('Treat every kind on the AI policy', page)
+        self.assertIn('Nobody looks after backups yet.', page)
+        self.assertIn('Nobody helps with signing in yet.', page)
+        self.assertEqual(page.count(pack.DECLINED), 3)
+
+    def test_a_finished_plan_holds_no_unanswered_questions(self):
+        doc, _, _ = self.build('CE-PLAN-33', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus'))
+        for gone in ['Still to find out', model.UNKNOWN, html.escape(model.UNKNOWN), 'Plan last seen', 'still to find out']:
+            self.assertNotIn(gone, doc)
+        glance = doc.split('<h2>Your AI at a glance</h2>')[1].split('<section class="page">')[0]
+        self.assertIn('check the plan name matches', glance)
+        self.assertIn('data-f="glance-1"', glance)
+        found = doc.split('<h2>What we found</h2>')[1]
+        self.assertIn('data-for="glance-1"', found)
+
+    def test_unfinished_form_is_refused_with_its_open_questions(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        rec['answers']['protection.backup_by'] = answer(model.UNKNOWN)
+        rec['answers']['business.work'] = answer('', 'deferred')
+        d = self.root / 'CE-PLAN-34'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
+        with self.assertRaises(pack.PackRefused) as e:
+            pack.build(d, None, TODAY)
+        msg = str(e.exception)
+        self.assertIn('The owner has not finished the form', msg)
+        self.assertIn('2 still open', msg)
+        self.assertIn(f"- {pack._label('protection.backup_by')} ({model.UNKNOWN})", msg)
+        self.assertIn(f"- {pack._label('business.work')} (Leave for later)", msg)
+        self.assertFalse((d / pack.OUT).exists())
+
+    def test_owner_finished_but_brad_has_not_reviewed_is_refused(self):
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        rec['workflows'] = []
+        with self.assertRaises(pack.PackRefused) as e:
+            self.build('CE-PLAN-35', rec)
+        self.assertIn("Brad's review is not", str(e.exception))
+        self.assertIn('Walk through at least one piece of work', str(e.exception))
+
+    def test_same_permission_check_as_the_discovery_report(self):
+        cases = [('CE-PLAN-36', {'consent.terms': answer('No')}), ('CE-PLAN-37', {'consent.notes': answer('Discuss first')}),
+                 ('CE-PLAN-38', {'consent.no_limits': answer('', 'unanswered')}), ('CE-PLAN-39', {'consent.restrictions': answer('Only the owner')})]
+        for code, change in cases:
+            rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+            rec['answers'].update(change)
+            with self.assertRaises(PermissionError):
+                model.permitted(model.validate(rec))
+            with self.assertRaises(pack.PackRefused) as e:
+                self.build(code, rec)
+            self.assertIn('Nothing was built.', str(e.exception))
+            self.assertFalse((self.root / code / pack.OUT).exists())
 
     def test_each_item_says_who_must_agree(self):
         rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Go')
-        rec['answers']['platform.settings_control'] = answer('An outside IT helper')
-        doc, _, _ = self.build('CE-PLAN-32', rec)
+        rec['answers']['platform.control_chatgpt'] = answer('An outside IT helper')
+        doc, _, _ = self.build('CE-PLAN-40', rec)
         self.assertEqual(doc.count('The owner, and an outside IT helper, who can change the settings.'), len(pack.FEATURES))
-        unknown = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
-        doc, _, _ = self.build('CE-PLAN-33', unknown)
-        self.assertIn('Who else can change the settings is still to find out.', doc)
+        quiet = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
+        quiet['answers']['platform.control_chatgpt'] = answer('', 'declined')
+        doc, _, _ = self.build('CE-PLAN-41', quiet)
+        self.assertIn('Who must agree', doc)
+        self.assertNotIn('who can change the settings.', doc)
         self.assertEqual(pack.who_agrees(dict(settings_control='The owner')), 'The owner.')
 
     def test_not_on_plan_item_asks_nobody_to_agree(self):
@@ -89,22 +154,18 @@ class SetupPlanTests(unittest.TestCase):
         block = doc.split('<h3>Memory</h3>')[1].split('</section>')[0]
         self.assertNotIn('Who must agree', block)
 
-    def test_permissions_are_shown_and_missing_ones_warn(self):
+    def test_permissions_are_shown(self):
         rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
-        doc, warnings, _ = self.build('CE-PLAN-35', rec)
-        self.assertTrue(any('privacy terms' in w for w in warnings))
+        rec['answers']['consent.ai'] = answer('Discuss first')
+        doc, warnings, _ = self.build('CE-PLAN-42', rec)
         self.assertIn('Permissions the owner gave Clarity Engine', doc)
-        self.assertIn('Not answered', doc)
-        agreed = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus')
-        agreed['answers'].update({'consent.terms': answer('Yes'), 'consent.notes': answer('Yes'), 'consent.ai': answer('Discuss first')})
-        doc, warnings, _ = self.build('CE-PLAN-36', agreed)
-        self.assertFalse(any('privacy terms' in w for w in warnings))
         self.assertIn('<td>Discuss first</td>', doc)
+        self.assertIn('<td>Not answered</td>', doc)
+        self.assertFalse(any('privacy terms' in w for w in warnings))
 
     def test_claude_team_puts_workspace_admin_first(self):
-        rec = record('Moa Joinery', 'Claude (Anthropic)', 'Team')
-        rec['answers']['platform.account_type'] = answer('Business')
-        rec['answers']['platform.settings_control'] = answer('A workplace administrator')
+        rec = record('Moa Joinery', 'Claude (Anthropic)', 'Team', 'Business')
+        rec['answers']['platform.control_claude'] = answer('A workplace administrator')
         doc, warnings, _ = self.build('CE-PLAN-38', rec)
         steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
         self.assertLess(steps.index('1. Protect first'), steps.index('<h3>Workspace admin</h3>'))
@@ -119,8 +180,7 @@ class SetupPlanTests(unittest.TestCase):
             self.assertNotIn('Workspace admin', doc)
 
     def test_chatgpt_business_puts_workspace_admin_first(self):
-        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business')
-        rec['answers']['platform.account_type'] = answer('Business')
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business', 'Business')
         doc, warnings, _ = self.build('CE-PLAN-41', rec)
         steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
         self.assertLess(steps.index('1. Protect first'), steps.index('<h3>Workspace admin</h3>'))
@@ -134,8 +194,7 @@ class SetupPlanTests(unittest.TestCase):
             self.assertNotIn('Workspace admin', doc)
 
     def test_admin_findings_have_boxes_and_a_summary_page(self):
-        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business')
-        rec['answers']['platform.account_type'] = answer('Business')
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business', 'Business')
         doc, _, _ = self.build('CE-PLAN-45', rec)
         admin = doc.split('<h3>Workspace admin</h3>')[1].split('</section>')[0]
         self.assertIn('<textarea id="admin-0"', admin)
@@ -178,8 +237,7 @@ class SetupPlanTests(unittest.TestCase):
         self.assertIn('What you found in the account and on the help page', block)
 
     def test_same_finding_in_two_topics_is_typed_once_and_listed_once(self):
-        rec = record('Moa Joinery', 'Claude (Anthropic)', 'Team')
-        rec['answers']['platform.account_type'] = answer('Business')
+        rec = record('Moa Joinery', 'Claude (Anthropic)', 'Team', 'Business')
         doc, _, _ = self.build('CE-PLAN-71', rec)
         sharing = doc.split('<h3>Sharing</h3>')[1].split('</section>')[0]
         self.assertIn('name="sharing-0" value="on" data-f="admin-2"', sharing)
@@ -189,8 +247,7 @@ class SetupPlanTests(unittest.TestCase):
         self.assertEqual(found.count('data-for="admin-2"'), 1)
 
     def test_business_training_asks_for_the_workspace_and_date_not_a_switch(self):
-        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business')
-        rec['answers']['platform.account_type'] = answer('Business')
+        rec = record('Moa Joinery', 'ChatGPT (OpenAI)', 'Business', 'Business')
         doc, _, _ = self.build('CE-PLAN-72', rec)
         block = doc.split('<h3>Training on your chats</h3>')[1].split('</section>')[0]
         self.assertIn('The account is a Business workspace', block)

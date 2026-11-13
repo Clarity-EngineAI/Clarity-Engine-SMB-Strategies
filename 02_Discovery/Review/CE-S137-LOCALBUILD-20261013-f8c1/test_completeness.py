@@ -231,10 +231,10 @@ class QuestionRewrites(unittest.TestCase):
                 if key in raw.get('answers', {}):
                     self.assertEqual(saved['answers'][key], raw['answers'][key], f'{path.parent.name} {key}')
 
-    def test_the_setup_plan_still_reads_the_old_answers_safely_until_part_2(self):
+    def test_the_setup_plan_reads_only_the_new_answers(self):
         import pack
-        self.assertEqual(pack.PROTECTION_FIELDS[:4], ['protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup'])
-        self.assertEqual(pack._label('platform.seen_date'), 'When was the plan last seen in the account?')
+        self.assertFalse(set(pack.PROTECTION_FIELDS) & set(RETIRED))
+        self.assertTrue({'protection.kinds', 'protection.backup_by', 'protection.signin_by'} <= set(pack.PROTECTION_FIELDS))
 
 
 class ServerSendsTheOpenList(unittest.TestCase):

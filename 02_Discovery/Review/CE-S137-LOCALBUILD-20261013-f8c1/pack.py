@@ -23,7 +23,8 @@ CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 COMPUTERS = ['Mac app', 'Windows app']
 APPS = {'ChatGPT (OpenAI)': model.WORK_APPS[:2], 'Claude (Anthropic)': model.WORK_APPS[2:]}
-GLANCE = [('glance-0', 'Who uses it, and on which computer', [])]
+GLANCE = [('glance-0', 'Who uses it, and on which computer', []), ('glance-1', 'Plan name shown in Settings, and the date you checked', [])]
+PLAN_CHECK = '<p>First, open Settings in the account and check the plan name matches the plan above. If it does not match, stop: these steps are for that plan only.</p>'
 RULES = [('AI policy (staff agreement)', "This business's own copy of the Clarity Engine AI policy. Section 1 lists the work accounts below.",
           ['Version and date signed:', 'Signed by the team: yes / no']),
          ('Writing voice', 'How the business sounds in writing. Its own document, tested with the owner.',
@@ -35,7 +36,14 @@ SETUP_ORDER = [('Protect first', ['data_use', 'sharing', 'memory', 'connected_ap
                ('Apps last', ['desktop_app', 'phone_app'])]
 ORDER = [f for _, group in SETUP_ORDER for f in group]
 assert sorted(ORDER) == sorted(FEATURES), 'SETUP_ORDER must list every feature once.'
-PROTECTION_FIELDS = ['protection.information', 'protection.backup_help', 'protection.signin_help', 'protection.setup', 'people.outside']
+# Part 2 (D-SETUPPLAN-FORMFIRST-20261110): the protection page reads the rewritten tick and choice answers, never the retired typed ones.
+PROTECTION_FIELDS = ['protection.kinds', 'protection.kinds_other', 'protection.backup_by', 'protection.signin_by', 'work.people_private_kinds',
+                     'work.people_private_other', 'work.people_private_who', 'people.outside']
+# Wording from the AI policy template, section 3 "What stays out" (CE-AIPOLICY-20261106-b1e4).
+CUSTOMER_RULE = ('Customer details: use only what the task needs. A first name, or "the customer", is often enough. '
+                 'Leave out addresses, phone numbers and emails unless the task cannot be done without them. This is the rule for what goes into a project or an uploaded file.')
+NOBODY = 'Nobody does this yet'
+DECLINED = 'The owner chose not to answer'
 CONSENT_FIELDS = ['consent.terms', 'consent.notes', 'consent.recording', 'consent.ai', 'consent.sharing']
 OUT = 'outputs'
 
@@ -112,16 +120,13 @@ def _label(key):
 
 def profile(record):
     """Business-level answers, and one entry in services for each AI service ticked in the form."""
-    services, keys = [], ['platform.services']
+    services = []
     for provider in [s for s in _value(record, 'platform.services') or [] if s not in ('None yet', model.UNKNOWN)]:
         k = model.SERVICE_KEYS.get(provider)
         fields = dict(plan=PLAN_FIELDS.get(provider, 'platform.plan_other'),
                       account_type=f'platform.account_{k}' if k else None, settings_control=f'platform.control_{k}' if k else None)
         services.append(dict(provider=provider, plan_field=fields['plan'], **{n: _value(record, f) if f else None for n, f in fields.items()}))
-        keys += filter(None, fields.values())
-    keys += ['platform.devices', 'platform.seen_date']
-    return dict(services=services, devices=_value(record, 'platform.devices'), seen_date=_value(record, 'platform.seen_date'),
-                work_apps=_value(record, 'platform.work_apps'), gaps=[_label(k) for k in dict.fromkeys(keys) if _value(record, k) is None])
+    return dict(services=services, devices=_value(record, 'platform.devices'), work_apps=_value(record, 'platform.work_apps'))
 
 
 def cards_for(providers):
@@ -135,7 +140,7 @@ def app_lines(prof, providers):
     out = []
     for app in [a for p in providers for a in APPS.get(p, [])]:
         if not known:
-            line = 'Not known yet. Find out before setting up.'
+            line = f'{DECLINED}. Ask about it before setting up.'
         elif app not in prof['work_apps']:
             line = 'Not used. Ask before anyone starts using it.'
         elif '(writes code)' in app:
@@ -189,10 +194,8 @@ def computers_for(prof, card):
 
 def who_agrees(prof):
     control = prof['settings_control']
-    if control == 'The owner':
+    if control in ('The owner', None, model.UNKNOWN):
         return 'The owner.'
-    if control in (None, model.UNKNOWN):
-        return 'The owner. Who else can change the settings is still to find out.'
     return f'The owner, and {control[0].lower() + control[1:]}, who can change the settings.'
 
 
@@ -382,8 +385,68 @@ button{font:500 1rem 'PP Neue Montreal',sans-serif;background:var(--kowhai);bord
 @media print{.page{break-before:page;margin-top:0}}"""
 
 
+def _protection(record):
+    """What must stay safe, from the owner's ticks and choices, then what each answer changes in the setup.
+    Prefer not to answer takes the safe default. Backup and export steps are not researched yet, so they print as Check before setting up."""
+    answers = record['answers']
+    declined = lambda k: answers.get(k, {}).get('state') == 'declined'
+    said = lambda k: DECLINED if declined(k) else _value(record, k)
+    who = {'Me (the owner)': 'The owner', 'Someone else in the business': 'Someone in the business'}
+
+    def ticked(kinds_key, other_key):
+        kinds = _value(record, kinds_key) or []
+        return [k for k in kinds if k not in ('Something else', 'None of these')], _value(record, other_key), kinds == ['None of these']
+
+    kinds, other, none = ticked('protection.kinds', 'protection.kinds_other')
+    people, people_other, people_none = ticked('work.people_private_kinds', 'work.people_private_other')
+    know = [('Kinds of information the business keeps', 'None of these' if none else ', '.join(kinds + [other] if other else kinds) or said('protection.kinds')),
+            ('Who looks after backups', said('protection.backup_by')), ('Who helps when someone cannot sign in', said('protection.signin_by'))]
+    if 'work.people_private_kinds' in answers:
+        know.append(('People matters kept private', 'None of these' if people_none else ', '.join(people + [people_other] if people_other else people) or said('work.people_private_kinds')))
+    if 'work.people_private_who' in answers:
+        know.append(('Who may see them', said('work.people_private_who')))
+    know.append(('Outside helpers', said('people.outside')))
+
+    change = []
+    if declined('protection.kinds'):
+        change.append('The owner chose not to say which kinds of information the business keeps. Treat every kind on the AI policy\'s "What stays out" list as kept here.')
+    elif none:
+        change.append('The owner says the business keeps none of these kinds. The AI policy\'s "What stays out" list still applies to everyone.')
+    if 'Customer contact details' in kinds:
+        change.append(CUSTOMER_RULE)
+    never = [k for k in kinds if k != 'Customer contact details']
+    if never:
+        change.append('Never put these into the AI: ' + '; '.join(k[0].lower() + k[1:] if not k.startswith('IRD') else k for k in never) + '. They are on the AI policy\'s "What stays out" list.')
+    if other:
+        change.append(f'Also keep this out of the AI: {other}. Add it to this business\'s own line in the AI policy\'s "What stays out" list.')
+    if people or people_other or declined('work.people_private_kinds'):
+        what = ', '.join(people + [people_other] if people_other else people) or 'all staff and people matters'
+        change.append(f'Keep these out of anything shared in the AI, such as a shared project: {what[0].lower() + what[1:]}.'
+                      + (f' Who may see them: {_value(record, "work.people_private_who")}.' if _value(record, 'work.people_private_who') else ''))
+    backup, signin = said('protection.backup_by'), said('protection.signin_by')
+    backup_step = backup in (NOBODY, DECLINED)
+    if backup_step:
+        change.append('Nobody looks after backups yet. Agree who will, and add a backup step, before the business keeps files or chats in the AI.')
+    elif backup:
+        change.append(f'{who.get(backup, backup)} looks after backups. Ask them before chats or files are exported, moved or deleted.')
+    if signin in (NOBODY, DECLINED):
+        change.append('Nobody helps with signing in yet. Agree who will before the setup day, in case someone is locked out.')
+    elif signin:
+        change.append(f'{who.get(signin, signin)} helps when someone cannot sign in. Make sure they can be reached on the setup day.')
+    if _value(record, 'people.outside'):
+        change.append('Outside helpers change settings only when the owner agrees.')
+    out = ('<p>Read this before changing anything. It says what must stay safe, who helps, and what that changes in the setup.</p>'
+           '<p class="label">What we know</p>' + _rows(know)
+           + '<p class="label">What this changes in the setup</p><ul>' + ''.join(f'<li>{_e(c)}</li>' for c in change) + '</ul>')
+    if backup_step:
+        out += ('<p class="state check"><strong>Check before setting up.</strong> The backup and export steps for each AI service '
+                'are not yet checked against the provider\'s help pages, so none are written here.</p>')
+    return out
+
+
 def _rows(rows):
-    return '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in rows) + '</table>'
+    """Only a finished form reaches here, so an empty value means the owner chose not to answer."""
+    return '<table>' + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else DECLINED}</td></tr>' for k, v in rows) + '</table>'
 
 
 def _apps(prof, provider):
@@ -433,41 +496,31 @@ def render(code, record, cards, today, out_dir):
             warnings.append(f'{lead}The record says the account is {svc["account_type"]}, but the {plan} plan is for {" or ".join(entry["account_types"])} accounts. Check the account before setting anything up.')
         if not entry.get('account_types'):
             warnings.append(f'{lead}Which account types the {plan} plan covers has not been checked.')
-    if _value(record, 'consent.terms') != 'Yes' or _value(record, 'consent.notes') != 'Yes':
-        warnings.append('The owner has not yet agreed the privacy terms and saved notes. Do not act on these answers until they have.')
     warn = ''.join(f'<p class="warn">{_e(w)}</p>' for w in warnings)
 
     shown = lambda v: ', '.join(v) if isinstance(v, list) else v
     loose = [s['provider'] for s in prof['services'] if s['provider'] not in [c['provider'] for c in cards]]
     if multi:
-        glance = _rows([('AI services', ', '.join(s['provider'] for s in prof['services'])), ('Where it is used', shown(prof['devices'])),
-                        ('Plan last seen in the account', prof['seen_date'])])
+        glance = _rows([('AI services', ', '.join(s['provider'] for s in prof['services'])), ('Where it is used', shown(prof['devices']))])
         glance_fields = []
         for card, svc in pairs:
-            box = [(f'{pre(card)}glance-0', f'Who uses {short(card)}, and on which computer', [])]
+            box = [(f'{pre(card)}glance-0', f'Who uses {short(card)}, and on which computer', []),
+                   (f'{pre(card)}glance-1', f'{short(card)} plan name shown in Settings, and the date you checked', [])]
             glance_fields += box
             glance += (f'<h3>{_e(card["provider"])}</h3>'
                        + _rows([('Plan', svc['plan']), ('Whose account', svc['account_type']), ('Who can change settings', svc['settings_control'])])
-                       + _write_box(f'{pre(card)}glance', box) + _apps(prof, card['provider']))
+                       + PLAN_CHECK + _write_box(f'{pre(card)}glance', box) + _apps(prof, card['provider']))
     else:
         card, svc = pairs[0]
         glance = _rows([('AI service', card['provider']), ('Plan', svc['plan']), ('Whose account', svc['account_type']), ('Where it is used', shown(prof['devices'])),
-                        ('Who can change settings', svc['settings_control']), ('Plan last seen in the account', prof['seen_date'])])
-        glance += _write_box('glance', GLANCE) + _apps(prof, card['provider'])
+                        ('Who can change settings', svc['settings_control'])])
+        glance += PLAN_CHECK + _write_box('glance', GLANCE) + _apps(prof, card['provider'])
         glance_fields = GLANCE
     if loose:
         glance += ('<p class="label">Other AI services</p><table>'
                    + ''.join(f'<tr><th>{_e(p)}</th><td>No Clarity Engine card yet. Nothing in this plan sets it up.</td></tr>' for p in loose) + '</table>')
-    if prof['gaps']:
-        glance += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(g)}</li>' for g in prof['gaps']) + '</ul>'
 
-    protect_rows = [(_label(k), _value(record, k)) for k in PROTECTION_FIELDS]
-    protect = ('<p>Read this before changing anything. It says what must stay safe and who can help.</p><table>'
-               + ''.join(f'<tr><th>{_e(k)}</th><td>{_e(v) if v else "I don\'t know yet"}</td></tr>' for k, v in protect_rows) + '</table>')
-    if any(v is None for _, v in protect_rows):
-        protect += '<p class="label">Still to find out</p><ul>' + ''.join(f'<li>{_e(k)}</li>' for k, v in protect_rows if v is None) + '</ul>'
-    if _value(record, 'people.outside'):
-        protect += '<p>Outside helpers change settings only when the owner agrees.</p>'
+    protect = _protection(record)
     protect += ('<p class="label">Permissions the owner gave Clarity Engine</p><table>'
                 + ''.join(f'<tr><th>{_e(_label(k))}</th><td>{_e(_value(record, k) or "Not answered")}</td></tr>' for k in CONSENT_FIELDS) + '</table>'
                 '<p>A blank answer or Discuss first means that use waits.</p>')
@@ -542,6 +595,17 @@ def render(code, record, cards, today, out_dir):
     return doc, warnings
 
 
+def completeness_refusal(record):
+    """The refusal text for an unfinished form, listing every open question, or None when documents may be made."""
+    c = model.completeness(record)
+    if c['stage'] == 'ready':
+        return None
+    items = c['owner_open'] + c['review_open']
+    head = ('The owner has not finished the form' if c['stage'] == 'owner' else "The owner's part is finished but Brad's review is not")
+    return (f'{head}, so no setup plan was made. {len(items)} still open:\n'
+            + '\n'.join(f'- {i["label"]} ({i["reason"]})' for i in items))
+
+
 def build(client_dir, card_path=None, today=None, other_clients=()):
     """Build one client's setup plan into client_dir/outputs/. client_dir is named by the client code and holds record.json.
     other_clients: business names of every other client, which must not appear anywhere in this plan."""
@@ -550,6 +614,14 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
     if not CODE.match(code):
         raise PackRefused(f'"{code}" is not a client code like CE-DEMO-01. Nothing was built.')
     record = model.validate(json.loads((client_dir / 'record.json').read_text(encoding='utf-8')))
+    # Part 2 (D-SETUPPLAN-FORMFIRST-20261110): the discovery report's permission check, then the one completeness rule.
+    try:
+        record = model.permitted(record)
+    except PermissionError as e:
+        raise PackRefused(f'{e} Nothing was built.') from None
+    still = completeness_refusal(record)
+    if still:
+        raise PackRefused(still)
     prof = profile(record)
     if card_path is None:
         paths = cards_for([s['provider'] for s in prof['services']])
