@@ -216,7 +216,7 @@ class CoverageTests(unittest.TestCase):
         rec = self.two(controls={'ChatGPT (OpenAI)': 'The owner', 'Claude (Anthropic)': 'An outside IT helper'})
         d = self.client('CE-TWO-01', rec)
         path, _ = pack.build(d, None, TODAY)
-        self.assertEqual(path.name, f'CE-TWO-01_chatgpt-1.4_claude-{pack.load_card(CLAUDE)["version"]}_setup-plan.html')
+        self.assertEqual(path.name, f'CE-TWO-01_chatgpt-{pack.load_card(CHATGPT)["version"]}_claude-{pack.load_card(CLAUDE)["version"]}_setup-plan.html')
         self.assertEqual(len(list((d / pack.OUT).iterdir())), 1)
         doc = path.read_text(encoding='utf-8')
         self.assertEqual(pack.build(self.client('CE-TWO-02', rec), [CLAUDE, CHATGPT], TODAY)[0].read_text(encoding='utf-8').replace('CE-TWO-02', 'CE-TWO-01'), doc)
@@ -269,7 +269,7 @@ class CoverageTests(unittest.TestCase):
     def test_7_a_service_without_a_card_gets_one_line_and_no_steps(self):
         rec = services_record('Moa Joinery', ['ChatGPT (OpenAI)', 'Gemini (Google)'], {'ChatGPT (OpenAI)': 'Plus', 'Gemini (Google)': 'Gemini Pro'})
         path, _ = pack.build(self.client('CE-GEMINI-01', rec), None, TODAY)
-        self.assertEqual(path.name, 'CE-GEMINI-01_chatgpt-1.4_setup-plan.html')
+        self.assertEqual(path.name, f'CE-GEMINI-01_chatgpt-{pack.load_card(CHATGPT)["version"]}_setup-plan.html')
         doc = path.read_text(encoding='utf-8')
         self.assertIn('<th>Gemini (Google)</th><td>No Clarity Engine card yet. Nothing in this plan sets it up.</td>', self.glance(doc))
         self.assertEqual(doc.count('Gemini (Google)'), 1)

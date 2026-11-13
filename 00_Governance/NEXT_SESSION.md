@@ -1,3 +1,15 @@
+# Card review verdicts
+
+In plain words: both platform cards are rechecked (Claude v0.6, ChatGPT v1.5) and wait for Brad's read. Nothing else is queued until he gives a verdict.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-CHATGPT_CARD_RECHECK_DONE.md`. Review note: `.claude/worktrees/chatgpt-business/02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARDRECHECK-CHATGPT-20261114/REVIEW.md`.
+
+Main: Card review verdicts: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-CARD_REVIEW_VERDICTS.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for recording a verdict.
+
+Previous version of this block, kept below.
+
 # Current task: Brad reviews the home page copy
 
 In plain words: the approved first-screen words are on a copy of the home page, beside today's unchanged page. Brad looks and says yes or what to change.

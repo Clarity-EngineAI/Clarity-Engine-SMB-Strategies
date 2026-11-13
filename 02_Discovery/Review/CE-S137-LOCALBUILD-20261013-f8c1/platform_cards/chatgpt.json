@@ -1,11 +1,11 @@
 {
   "card": "chatgpt",
   "provider": "ChatGPT (OpenAI)",
-  "version": "1.4",
+  "version": "1.5",
   "status": "Review",
-  "checked_on": "2026-11-04",
-  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. On 4 November 2026 Claude read OpenAI's Business roles and memory help pages and added the Business workspace admin steps. Other plans were not rechecked, so the recheck date stays. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added three topics, Connected apps, Folders the AI can open and How much it may do without asking, as Not checked on every plan with things to write down; no help pages were reread. Not yet checked in a real account or on a real computer.",
-  "recheck_by": "2027-01-28",
+  "checked_on": "2026-11-14",
+  "checked_by": "Claude, desk research on OpenAI's own pages. Mac and Windows differences added the same day. On 4 November 2026 Claude read OpenAI's Business roles and memory help pages and added the Business workspace admin steps. Other plans were not rechecked, so the recheck date stays. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added three topics, Connected apps, Folders the AI can open and How much it may do without asking, as Not checked on every plan with things to write down; no help pages were reread. Not yet checked in a real account or on a real computer. On 14 November 2026 Claude reread OpenAI's help pages for Connected apps, Managing app permissions, Admin controls for plugins and apps, ChatGPT Work and Codex, Permissions, Roles and workspace permissions, and plugin troubleshooting, and set Connected apps, Folders the AI can open and How much it may do without asking on Free, Go, Plus, Pro and Business (Free and Go folders stay Not checked). Enterprise was not rechecked. Several pages were read through search extracts only, so the card claims only what they showed. The other topics were not reread, and OpenAI now says Plugins where this card says Apps, so they may be due. Not yet checked in a real account or on a real computer.",
+  "recheck_by": "2027-02-14",
   "research_note": "revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/RESEARCH_CHATGPT.md",
   "sources": {
     "O1": {"title": "Plans and pricing", "url": "https://chatgpt.com/pricing"},
@@ -26,7 +26,15 @@
     "O16": {"title": "Moving to the new ChatGPT desktop app", "url": "https://help.openai.com/en/articles/20001276-moving-to-the-new-chatgpt-desktop-app"},
     "O17": {"title": "ChatGPT desktop app for Windows", "url": "https://learn.chatgpt.com/docs/windows/windows-app"},
     "O18": {"title": "Managing members, seat types, and roles in ChatGPT Business", "url": "https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business"},
-    "O19": {"title": "Memory FAQ (Business Version)", "url": "https://help.openai.com/en/articles/9295112-memory-faq-business-version"}
+    "O19": {"title": "Memory FAQ (Business Version)", "url": "https://help.openai.com/en/articles/9295112-memory-faq-business-version"},
+    "O20": {"title": "Connected apps in ChatGPT", "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt"},
+    "O21": {"title": "Managing app permissions in ChatGPT", "url": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt"},
+    "O22": {"title": "Admin controls, security, and compliance for plugins and apps", "url": "https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps"},
+    "O23": {"title": "ChatGPT Work and Codex", "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex"},
+    "O24": {"title": "Permissions (ChatGPT Learn)", "url": "https://learn.chatgpt.com/docs/permission-modes"},
+    "O25": {"title": "Roles and workspace permissions (ChatGPT Learn)", "url": "https://learn.chatgpt.com/docs/enterprise/roles-and-workspace-permissions"},
+    "O26": {"title": "Troubleshooting plugins and apps in ChatGPT", "url": "https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt"},
+    "O27": {"title": "What is ChatGPT Go?", "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go"}
   },
   "features": {
     "custom_instructions": {
@@ -189,9 +197,9 @@
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
-        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
-        "folders": {"state": "Not checked", "note": "", "sources": []},
-        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
+        "connected_apps": {"state": "Available", "note": "Which apps show depends on the plan, region and app. OpenAI says plugin extensions are not available on Free and Go, and some capabilities need Plus or higher.", "steps": ["Open Settings, then Plugins. Very old phone apps may show Apps instead.", "Write down every app already connected. Open each one to see who it signs in as.", "Connect nothing yet. Connecting is done later, once the owner agrees."], "write": ["Apps connected now (their names):", "Which account each one signs in as:", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"], "sources": ["O20", "O26", "O27"]},
+        "folders": {"state": "Not checked", "note": "OpenAI says Work can use local files in the desktop app when the plan and workspace allow it. Its pages checked did not say whether Free and Go do. Look at the desktop app and write down what shows.", "sources": ["O23"]},
+        "permission_mode": {"state": "Available", "note": "Two separate settings. The app permission says when ChatGPT asks before reading from or changing a connected app. Choices include Always ask, Allow read actions, Allow low-risk actions and Allow all actions. The desktop app has its own mode for actions on the computer, such as Ask for approval or Approve for me. OpenAI recommends starting with Ask for approval. Which choices show depends on the account and app version.", "steps": ["Open Settings, then Plugins, then Permissions. Write down the default shown.", "In the desktop app, find the permissions control below the message box. Write down which mode is selected.", "Change nothing yet."], "write": ["Apps permission shows now (such as Always ask or Allow low-risk actions):", "Desktop app mode shows now (such as Ask for approval):", "The owner wants it to ask before each step: yes / no"], "sources": ["O21", "O24"]}
       }
     },
     "Go": {
@@ -205,9 +213,9 @@
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
-        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
-        "folders": {"state": "Not checked", "note": "", "sources": []},
-        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
+        "connected_apps": {"state": "Available", "note": "Which apps show depends on the plan, region and app. OpenAI says plugin extensions are not available on Free and Go, and some capabilities need Plus or higher.", "steps": ["Open Settings, then Plugins. Very old phone apps may show Apps instead.", "Write down every app already connected. Open each one to see who it signs in as.", "Connect nothing yet. Connecting is done later, once the owner agrees."], "write": ["Apps connected now (their names):", "Which account each one signs in as:", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"], "sources": ["O20", "O26", "O27"]},
+        "folders": {"state": "Not checked", "note": "OpenAI says Work can use local files in the desktop app when the plan and workspace allow it. Its pages checked did not say whether Free and Go do. Look at the desktop app and write down what shows.", "sources": ["O23"]},
+        "permission_mode": {"state": "Available", "note": "Two separate settings. The app permission says when ChatGPT asks before reading from or changing a connected app. Choices include Always ask, Allow read actions, Allow low-risk actions and Allow all actions. The desktop app has its own mode for actions on the computer, such as Ask for approval or Approve for me. OpenAI recommends starting with Ask for approval. Which choices show depends on the account and app version.", "steps": ["Open Settings, then Plugins, then Permissions. Write down the default shown.", "In the desktop app, find the permissions control below the message box. Write down which mode is selected.", "Change nothing yet."], "write": ["Apps permission shows now (such as Always ask or Allow low-risk actions):", "Desktop app mode shows now (such as Ask for approval):", "The owner wants it to ask before each step: yes / no"], "sources": ["O21", "O24"]}
       }
     },
     "Plus": {
@@ -221,9 +229,9 @@
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
-        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
-        "folders": {"state": "Not checked", "note": "", "sources": []},
-        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
+        "connected_apps": {"state": "Available", "note": "Which apps show depends on the plan, region and app.", "steps": ["Open Settings, then Plugins. Very old phone apps may show Apps instead.", "Write down every app already connected. Open each one to see who it signs in as.", "Connect nothing yet. Connecting is done later, once the owner agrees."], "write": ["Apps connected now (their names):", "Which account each one signs in as:", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"], "sources": ["O20", "O26"]},
+        "folders": {"state": "Available", "note": "Folders work through Work in the ChatGPT desktop app, when your plan includes it. Work on web and phone cannot open files on the computer. Messages and task context may be stored in the cloud even when the work runs on the computer.", "steps": ["Install the ChatGPT desktop app first. See Desktop app.", "In the app, select ChatGPT from the menu, then Work from the toggle. If Work does not show, write that down and stop.", "Open a local folder. Give access to one working folder only, never the whole computer.", "Keep a backup of anything important in the folder."], "write": ["Work shows in the desktop app: yes / no", "Folders it can open (folder name and which computer):", "Only what the AI policy allows is in the folder: yes / no", "Who agreed, and the date:"], "sources": ["O23", "O24"]},
+        "permission_mode": {"state": "Available", "note": "Two separate settings. The app permission says when ChatGPT asks before reading from or changing a connected app. Choices include Always ask, Allow read actions, Allow low-risk actions and Allow all actions. The desktop app has its own mode for actions on the computer, such as Ask for approval or Approve for me. OpenAI recommends starting with Ask for approval. Which choices show depends on the account and app version.", "steps": ["Open Settings, then Plugins, then Permissions. Write down the default shown.", "In the desktop app, find the permissions control below the message box. Write down which mode is selected.", "Change nothing yet."], "write": ["Apps permission shows now (such as Always ask or Allow low-risk actions):", "Desktop app mode shows now (such as Ask for approval):", "The owner wants it to ask before each step: yes / no"], "sources": ["O21", "O24"]}
       }
     },
     "Pro": {
@@ -237,9 +245,9 @@
         "sharing": {"state": "Available", "note": "", "sources": ["O9", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O2"]},
-        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
-        "folders": {"state": "Not checked", "note": "", "sources": []},
-        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
+        "connected_apps": {"state": "Available", "note": "Which apps show depends on the plan, region and app.", "steps": ["Open Settings, then Plugins. Very old phone apps may show Apps instead.", "Write down every app already connected. Open each one to see who it signs in as.", "Connect nothing yet. Connecting is done later, once the owner agrees."], "write": ["Apps connected now (their names):", "Which account each one signs in as:", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"], "sources": ["O20", "O26"]},
+        "folders": {"state": "Available", "note": "Folders work through Work in the ChatGPT desktop app, when your plan includes it. Work on web and phone cannot open files on the computer. Messages and task context may be stored in the cloud even when the work runs on the computer.", "steps": ["Install the ChatGPT desktop app first. See Desktop app.", "In the app, select ChatGPT from the menu, then Work from the toggle. If Work does not show, write that down and stop.", "Open a local folder. Give access to one working folder only, never the whole computer.", "Keep a backup of anything important in the folder."], "write": ["Work shows in the desktop app: yes / no", "Folders it can open (folder name and which computer):", "Only what the AI policy allows is in the folder: yes / no", "Who agreed, and the date:"], "sources": ["O23", "O24"]},
+        "permission_mode": {"state": "Available", "note": "Two separate settings. The app permission says when ChatGPT asks before reading from or changing a connected app. Choices include Always ask, Allow read actions, Allow low-risk actions and Allow all actions. The desktop app has its own mode for actions on the computer, such as Ask for approval or Approve for me. OpenAI recommends starting with Ask for approval. Which choices show depends on the account and app version.", "steps": ["Open Settings, then Plugins, then Permissions. Write down the default shown.", "In the desktop app, find the permissions control below the message box. Write down which mode is selected.", "Change nothing yet."], "write": ["Apps permission shows now (such as Always ask or Allow low-risk actions):", "Desktop app mode shows now (such as Ask for approval):", "The owner wants it to ask before each step: yes / no"], "sources": ["O21", "O24"]}
       }
     },
     "Business": {
@@ -254,9 +262,9 @@
         "sharing": {"state": "Available", "note": "Shared links open only for people in the same workspace. Business has no switch to turn shared links off for everyone; each person deletes their own links.", "sources": ["O10", "O3"]},
         "desktop_app": {"state": "Available", "note": "", "sources": ["O13", "O14"]},
         "phone_app": {"state": "Available", "note": "", "sources": ["O15"]},
-        "connected_apps": {"state": "Not checked", "note": "", "sources": []},
-        "folders": {"state": "Not checked", "note": "", "sources": []},
-        "permission_mode": {"state": "Not checked", "note": "", "sources": []}
+        "connected_apps": {"state": "Available", "note": "In Business, apps are on for the workspace until an admin or owner turns one off. Each person then connects their own account where the app asks for one. Plugin installation, app access and the sign-in to the other service are separate controls.", "steps": ["An admin or owner opens Admin Console, picks the workspace, then Plugins.", "Write down which apps are enabled for the workspace.", "Each person opens Settings, then Plugins, and writes down the apps they have connected.", "Connect, turn on or turn off nothing yet."], "write": ["Apps enabled for the workspace (their names):", "Apps each person has connected (their names):", "Any of them can make changes, not just read: yes / no", "The owner agrees to each one: yes / no"], "sources": ["O20", "O22"]},
+        "folders": {"state": "Available", "note": "Folders work through Work in the ChatGPT desktop app, when the plan and workspace allow it. An owner or admin sets who can use Work locally in Workspace settings, then Permissions & roles. The exact label differs between workspaces.", "steps": ["An owner or admin opens Workspace settings, then Permissions & roles.", "Write down whether the default workspace role can use Work locally, and any custom roles that differ.", "Install the ChatGPT desktop app. See Desktop app.", "Each person selects ChatGPT, then Work, then opens one working folder only, never the whole computer.", "Change nothing yet."], "write": ["Who can use Work locally (the default role and any custom roles):", "Folders it can open (folder name and which computer):", "Only what the AI policy allows is in the folder: yes / no", "Who agreed, and the date:"], "sources": ["O23", "O24", "O25"]},
+        "permission_mode": {"state": "Available", "note": "Two separate settings. Members of a managed workspace may see approval prompts set by workspace policy instead of a personal Permissions setting. Admins also choose which actions each app may take: read, write or both. The desktop app has its own mode for actions on the computer, such as Ask for approval. Managed requirements can restrict that mode. OpenAI pages checked do not say whether a Business owner can set a workspace-wide ask-first default.", "steps": ["Each person opens Settings, then Plugins, and writes down whether a Permissions setting shows or only approval prompts.", "In the desktop app, each person finds the permissions control below the message box and writes down which mode is selected.", "An admin or owner opens Admin Console, then Plugins, picks an app, and writes down its Actions: read, write or both.", "Change nothing yet."], "write": ["Permissions setting shows in Settings, then Plugins: yes / no", "Desktop app mode shows now (such as Ask for approval):", "Actions allowed for each enabled app (read, write or both):", "The owner wants it to ask before each step: yes / no"], "sources": ["O21", "O22", "O24"]}
       }
     },
     "Enterprise": {

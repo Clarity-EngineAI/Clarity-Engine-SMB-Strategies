@@ -120,8 +120,8 @@ class PackTests(unittest.TestCase):
         d = self.client('CE-TEST-09', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Plus'))
         _, fresh = pack.build(d, CHATGPT, TODAY)
         self.assertFalse(any('recheck' in w for w in fresh))
-        out, late = pack.build(d, CHATGPT, datetime.date(2027, 2, 1))
-        self.assertTrue(any('due for a recheck on 28 January 2027' in w for w in late))
+        out, late = pack.build(d, CHATGPT, datetime.date(2027, 3, 1))
+        self.assertTrue(any('due for a recheck on 14 February 2027' in w for w in late))
         self.assertIn('due for a recheck', self.text(out))
 
     def test_5_changed_plan_saved_and_reopened_changes_the_pack(self):
