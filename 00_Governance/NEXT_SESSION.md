@@ -1,3 +1,115 @@
+# Setup plan part 2 built; Brad reviews the samples
+
+In plain words: the form is now called "Business assessment". The setup plan is only made from a finished form with permission given, and it no longer lists unanswered questions. Look at the three rebuilt samples.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-FORM_NAME_AND_PART2_BUILT.md`. Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-SETUPPLAN-PART2-20261114/REVIEW.md` on branch `claude/form-platforms-chatgpt-20261030`.
+
+Main: Setup plan part 2 review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-SETUP_PLAN_PART2_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the review walkthrough.
+
+Previous version of this block, kept below.
+
+
+# Form name match, then setup plan part 2
+
+In plain words: the four question changes are accepted. One fix first: the form still says "Business Discovery" while the website says "Business assessment". Make those match, then build setup plan part 2 (refuse an unfinished form, fix the permission check, tidy "still to find out", rebuild the samples).
+
+13 November 2026, 11:58 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-13-FORM_QUESTIONS_ACCEPTED_PART2_QUEUED.md`. Part 2 plan: `02_Discovery/Review/CE-SETUPPLAN-PURPOSE-20261110/CHANGE_PLAN.md`.
+
+Main: Form name match and setup plan part 2: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_NAME_AND_SETUP_PLAN_PART2.md.
+
+Recommended next-session model: Claude Opus 5.5, high (name fix first, then part 2 builder work).
+
+Previous version of this block, kept below.
+
+
+# Four form question changes built; Brad reviews screenshots
+
+In plain words: the four bigger question changes are in the form: rank the top three business parts, three short marketing questions, a private-areas tick list, and a frustrations tick list with a free box. Old answers stay for you to see. Look at the four screenshots.
+
+13 November 2026, 11:54 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-13-FORM_QUESTION_CHANGES_BUILT.md`. Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORMQUESTIONS-20261113/REVIEW.md` on branch `claude/form-platforms-chatgpt-20261030`.
+
+Main: Form question changes built review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES_BUILT_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the screenshot review.
+
+Previous version of this block, kept below.
+
+
+# Form wording approved; review the four question-change plan
+
+In plain words: you approved the wording and screenshots. The short plan for the four bigger question changes is ready: rank business areas, split planned/checked/approved into three questions, a private-areas tick list, and a frustrations tick list with a free box. Nothing is built until you approve the plan.
+
+13 November 2026, 11:40 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-13-FORM_WORDING_APPROVED_AND_QUESTION_PLAN.md`. Plan: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORMQUESTIONS-20261113/CHANGE_PLAN.md` on branch `claude/form-platforms-chatgpt-20261030`.
+
+Main: Form question-changes plan review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES_PLAN_REVIEW.md.
+
+Recommended next-session model: Claude Opus 5.5, high, for the plan review and (only if you approve) the build.
+
+Previous version of this block, kept below.
+
+
+# Form wording applied; Brad reviews screenshots
+
+In plain words: the wording and hints you chose are in the form, with Ask / Check / Write down notes for you on each main section. Look at the screenshots. The four bigger question changes still wait for a short plan and your go-ahead.
+
+13 November 2026, 11:10 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-13-FORM_WORDING_FIXES_APPLIED.md`. Screenshots: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORMCONTEXT-20261113/screenshots/` (05 to 10) on branch `claude/form-platforms-chatgpt-20261030`.
+
+Main: Form wording review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_WORDING_REVIEW.md.
+
+Then: Form question changes (ranking, split and tick lists): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the wording review. Then Claude Opus 5.5, high, for the question-change plan and build after you approve the plan.
+
+Previous version of this block, kept below.
+
+
+# Form wording fixes, then question changes
+
+In plain words: you chose the wording for the unclear questions. The simple wording fixes are applied in one session. The four bigger changes (ranking the business areas, splitting one question into three, and two tick lists) are planned in a second session so you see before and after first.
+
+13 November 2026, 10:55 PM. Choices: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORMCONTEXT-20261113/READ_THROUGH.md`.
+
+Main: Form wording fixes: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_WORDING_FIXES_APPLY.md.
+
+Then: Form question changes (ranking, split and tick lists): resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the wording fixes (wording and hints in the existing form). Then Claude Opus 5.5, high, for the question changes (ranking changes which questions show; old answers must carry over exactly).
+
+Previous version of this block, kept below.
+
+
+# Form review with full mock answers
+
+In plain words: the form's heading and Summary section wording are changed as you approved. There is a full set of invented answers (a picture framing shop) so you can judge the form as a realistic version, and a list of questions that lack context. Nothing on that list is fixed until you approve it.
+
+13 November 2026, 10:55 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-13-FORM_CONTEXT_EDITS_DONE.md`. Files: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORMCONTEXT-20261113/` on branch `claude/form-platforms-chatgpt-20261030` (worktree `.claude/worktrees/chatgpt-business`).
+
+Main: Form review with full mock answers: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_FULL_ANSWERS_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: a review walkthrough with small wording fixes in the existing form.
+
+Previous version of this block, kept below.
+
+
+# Form context edits and full mocked answers
+
+In plain words: Brad approved two small wording edits (the form's top heading, and the context for the section 10 Summary questions) on 13 November 2026. They will be done in a new session with the other edits. Brad also wants the form filled with a complete set of mocked-up answers so he can judge it as a realistic version. The whole form is also read section by section as a beginner, and the questions that lack context are listed for Brad.
+
+13 November 2026, 10:25 PM. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-13-FORM_CONTEXT_EDITS_APPROVED.md`.
+
+Main: Form context edits and full mocked answers: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-13-FORM_CONTEXT_EDITS_AND_FULL_MOCK_ANSWERS.md.
+
+Recommended next-session model: Claude Sonnet 5.5.
+Reasoning level: medium.
+Reason: wording edits, a read-through and sample answer writing in the existing form.
+
+Previous version of this block, kept below.
+
+
 # Finish the form first, part 1 review in the new look
 
 In plain words: the form now looks like the documents. Coloured areas show where you are and what is still open, there is one gold main button, and there is no teal anywhere in forms or documents (Brad approved, 10 November 2026). Part 1's screenshots were taken before this and must be retaken. Then Brad reviews part 1 as planned below.

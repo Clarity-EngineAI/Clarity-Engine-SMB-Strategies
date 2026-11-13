@@ -1,5 +1,59 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Form renamed and setup plan part 2 built; Brad reviews | 14 November 2026 | CE-FORMNAME-PART2-20261113
+
+- Done: form named "Business assessment" to match T01 (Brad confirmed 14 Nov). Part 2 built: refuse unfinished or unpermitted form, open-question lines removed, plan-name check, protection page from the new ticks. Three samples rebuilt. Branch `claude/form-platforms-chatgpt-20261030` pushed at 903bc42f.
+- Changed: `pack.py`, `web/index.html`, `web/app.js`, `START_HERE.html`, `model.py` (towns hint), four test files, `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-SETUPPLAN-PART2-20261114/REVIEW.md` with samples and screenshots; checkpoint `Sessions/Checkpoints/2026-11-14-FORM_NAME_AND_PART2_BUILT.md`; prompt `Sessions/Prompts/2026-11-14-SETUP_PLAN_PART2_REVIEW.md`.
+- Checks: 226 tests, the same 7 local add-on failures as before. Samples at 375 px and 1000 px, no sideways scrolling.
+- Status: part 2 Review. Open for Brad: privacy terms still say "this discovery".
+- Next: setup plan part 2 review, Brad with Claude (Sonnet 5.5, medium).
+
+## Form questions accepted; name match and part 2 next session | 13 November 2026, 11:58 PM | CE-FORMQUESTIONS-20261113, D-FORMQUESTIONS-BUILD-20261113, CE-FORMNAME-PART2-20261113
+
+- Done: Brad accepted the four question shapes (D-FORMQUESTIONS-BUILD-20261113). Open: form title "Business Discovery" vs website "Business assessment" (T01). Brad: fix the match and do setup plan part 2 in a new session.
+- Changed: REVIEW.md approval note; checkpoint `Sessions/Checkpoints/2026-11-13-FORM_QUESTIONS_ACCEPTED_PART2_QUEUED.md`; prompt `Sessions/Prompts/2026-11-13-FORM_NAME_AND_SETUP_PLAN_PART2.md`.
+- Status: question-change build Accepted (name fix open). Part 2 not started.
+- Approval needed: which shared name (recommend Business assessment), then Brad reviews part 2 samples after build.
+- Next: form name match and setup plan part 2, Claude (Opus 5.5, high).
+
+## Four form question changes built; waiting on Brad | 13 November 2026, 11:54 PM | CE-FORMQUESTIONS-20261113, D-FORMQUESTIONS-20261113
+
+- Done: plan approved (D-FORMQUESTIONS-20261113). Ranking, marketing split, privacy ticks and frustrations ticks built; old answers kept for Brad; mock updated; screenshots 01 to 04 taken.
+- Changed (form branch `claude/form-platforms-chatgpt-20261030`, not committed this step): `model.py`, `web/app.js`, `test_completeness.py`, `test_first_corrections.py`, `test_app.py`, `test_privacy.py`, `test_four_corrections.py`; `revisions/CE-FORMQUESTIONS-20261113/` (CHANGE_PLAN, REVIEW, screenshots); mock and READ_THROUGH under CE-FORMCONTEXT. Checkpoint `Sessions/Checkpoints/2026-11-13-FORM_QUESTION_CHANGES_BUILT.md`.
+- Status: build Review. Checks: 79 related tests pass. Not in this session: setup plan part 2, release, publication.
+- Approval needed: Brad reviews the four screenshots.
+- Next: build review with Brad, Claude (Sonnet 5.5, medium). Prompt `Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES_BUILT_REVIEW.md`.
+
+## Form wording approved; question-change plan ready | 13 November 2026, 11:40 PM | CE-FORMWORDING-20261113, CE-FORMQUESTIONS-20261113, D-FORMWORDING-20261113
+
+- Done: Brad approved wording and screenshots 05 to 10 (D-FORMWORDING-20261113). Short plan written for ranking, three-way split and two tick lists.
+- Changed: `revisions/CE-FORMCONTEXT-20261113/READ_THROUGH.md` (Approved); new `revisions/CE-FORMQUESTIONS-20261113/CHANGE_PLAN.md` on form branch `claude/form-platforms-chatgpt-20261030`. Checkpoint `Sessions/Checkpoints/2026-11-13-FORM_WORDING_APPROVED_AND_QUESTION_PLAN.md`.
+- Status: wording Approved; question-change plan Review. No code built for the four changes.
+- Approval needed: Brad approves the change plan before build.
+- Next: plan review with Brad, then build if approved, Claude (Opus 5.5, high). Prompt `Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES_PLAN_REVIEW.md`.
+
+## Form wording applied; waiting on Brad's review | 13 November 2026, 11:10 PM | CE-FORMWORDING-20261113
+
+- Done: wording and hints from Brad's walkthrough choices are in the form; facilitator notes on every main section for Brad only; workflow builder field hints; screenshots 05 to 10 retaken with the mock framing shop.
+- Changed (form branch `claude/form-platforms-chatgpt-20261030`, not committed this step): `model.py`, `outputs.py`, `web/app.js`, `browser_check.mjs`, `test_collaboration_browser.cjs`; `revisions/CE-FORMCONTEXT-20261113/` (READ_THROUGH, mock, screenshots). Checkpoint `Sessions/Checkpoints/2026-11-13-FORM_WORDING_FIXES_APPLIED.md`.
+- Status: wording Review. Checks: 83 related tests pass; two known local-file failures elsewhere. Not in this session: ranking, three-way split, two tick lists.
+- Approval needed: Brad reviews the wording screenshots.
+- Next: wording review with Brad, Claude (Sonnet 5.5, medium). Prompt `Sessions/Prompts/2026-11-13-FORM_WORDING_REVIEW.md`.
+
+## Form wording chosen, two build sessions prepared | 13 November 2026, 10:55 PM | CE-FORMWORDING-20261113, CE-FORMQUESTIONS-20261113
+
+- Done: Brad chose wording for 14 unclear questions in chat (table in `READ_THROUGH.md`). Not applied to the form yet.
+- Next: session 1 applies the wording fixes (`Sessions/Prompts/2026-11-13-FORM_WORDING_FIXES_APPLY.md`, Sonnet 5.5, medium). Session 2 plans and builds the ranking, the three-way split and two tick lists (`Sessions/Prompts/2026-11-13-FORM_QUESTION_CHANGES.md`, Opus 5.5, high).
+- Approval needed: Brad approves the plan for session 2 before it is built.
+
+## Form context edits done, mock answers ready | 13 November 2026, 10:55 PM | CE-FORMCONTEXT-20261113, D-FORMCONTEXT-20261113
+
+- Done: heading is "Your response" for clients and "Brad's view" for Brad (with a small explanation); Summary section has a lead-in, plain questions with examples, and a Brad-only Ask / Check / Write down note; full mock answers for an invented framing shop; read-through list written.
+- Changed (form branch `claude/form-platforms-chatgpt-20261030`, not committed): `model.py`, `outputs.py`, `web/app.js`, `browser_check.mjs`, `test_collaboration_browser.cjs`; new `revisions/CE-FORMCONTEXT-20261113/` (READ_THROUGH.md, mock/, screenshots/). Checkpoint `Sessions/Checkpoints/2026-11-13-FORM_CONTEXT_EDITS_DONE.md`.
+- Status: edits Review; read-through list Review (nothing fixed yet). Checks: 84 related tests pass; 7 other tests fail only because PNG/PDF libraries and local files are missing here. Not run: two-person browser test, phone width.
+- Approval needed: Brad reviews the form with full answers and approves which read-through items to fix.
+- Next: review with Brad, Claude (Sonnet 5.5, medium). Prompt `Sessions/Prompts/2026-11-13-FORM_FULL_ANSWERS_REVIEW.md`.
+
 ## Form moved to the document style, no teal | 10 November 2026, 7:20 PM | CE-FORMSTYLE-NOTEAL-20261110, D-NOTEAL-DOCS-20261110
 
 - Done: form fonts restored in the worktree (font files were missing); 6 November colour change merged into the form branch; part 1 boxes made quiet; form restyled to the guide and document style (lilac record band, mint current section and chosen answers, pale grey still open, yellow must-know, one gold main button); teal removed from links in the form, setup plan builder and style guide; three setup plan samples rebuilt (link colour only).
