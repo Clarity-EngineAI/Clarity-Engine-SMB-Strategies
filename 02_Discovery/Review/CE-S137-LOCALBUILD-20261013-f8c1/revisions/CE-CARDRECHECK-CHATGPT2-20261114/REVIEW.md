@@ -1,6 +1,6 @@
 # ChatGPT card recheck, other topics (card v1.6)
 
-14 November 2026. Task CE-CARDRECHECK-CHATGPT2-20261114. Status: Review. Not approved. Built on branch `claude/form-platforms-chatgpt-20261030`.
+14 November 2026. Task CE-CARDRECHECK-CHATGPT2-20261114. Status: Approved for review samples only (D-CARDVERDICT2-20261114, Brad, 14 November 2026). Built on branch `claude/form-platforms-chatgpt-20261030`.
 
 **Done:** I reread OpenAI's help pages for the eight topics not rechecked last time. The menu names on the card still match, so almost nothing changed. OpenAI has not renamed these menus. The "Apps" to "Plugins" rename only touched Connected apps, which v1.5 already fixed.
 **Changed:** one line. The Memory step now says the control names can differ by account (Memory, Memory summary or Saved memories may show), and to write down what shows. Card version 1.5 to 1.6.
@@ -33,3 +33,7 @@
 ## What approval permits and what still waits
 
 Approving permits: using card v1.6 for review samples. Still waits: client use, Enterprise, Free and Go folders, backup and export steps, "What we found" tidy, training plan, workflow sequences, focus pages and the button.
+
+## Verdict
+
+Brad approved card v1.6 on 14 November 2026 (D-CARDVERDICT2-20261114). Scope: review samples only. Client use, Enterprise, Free and Go folders, backup and export steps and the other items above still wait.

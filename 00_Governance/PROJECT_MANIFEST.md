@@ -1,5 +1,10 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Card v1.6 approved; backup and export research next | 14 November 2026
+
+- Brad approved ChatGPT card v1.6 for review samples only (D-CARDVERDICT2-20261114). Client use, Enterprise, Free and Go folders, backup and export steps still wait.
+- Next: research backup and export steps per provider. Prompt `00_Governance/Sessions/Prompts/2026-11-14-BACKUP_EXPORT_STEPS_RESEARCH.md`. Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-14-CARD_V16_VERDICT_RECORDED.md`.
+
 ## Card verdicts recorded; ChatGPT other topics recheck next | 14 November 2026
 
 - Brad approved Claude card v0.6 and ChatGPT card v1.5 for review samples only (D-CARDVERDICT-20261114). Client use, Ultra, Enterprise, backup and export steps still wait.

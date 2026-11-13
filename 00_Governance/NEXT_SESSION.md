@@ -1,3 +1,15 @@
+# Backup and export steps research
+
+In plain words: ChatGPT card v1.6 is approved for review samples only. Next is finding how to back up and export chats on Claude and ChatGPT.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-CARD_V16_VERDICT_RECORDED.md`.
+
+Main: Backup and export steps research: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-BACKUP_EXPORT_STEPS_RESEARCH.md.
+
+Recommended next-session model: Claude Sonnet 5.5, high, for careful reading of current help pages.
+
+Previous version of this block, kept below.
+
 # Card other topics verdict
 
 In plain words: the ChatGPT card's other topics are rechecked (v1.6, one Memory line reworded) and wait for Brad's read.
