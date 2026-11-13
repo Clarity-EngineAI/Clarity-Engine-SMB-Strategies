@@ -320,7 +320,12 @@ def _page(code, cards, title, body):
 SCRIPT = """<script>
 (function(){var key='ce-plan-CODE',data={};
 try{data=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
-function show(){document.querySelectorAll('[data-for]').forEach(function(td){td.textContent=data[td.dataset.for]||'Not found out yet'})}
+function show(){var all=document.querySelectorAll('[data-for]'),typed=0;
+all.forEach(function(td){var v=data[td.dataset.for]||'';td.textContent=v;td.parentNode.hidden=!v;if(v)typed++});
+document.querySelectorAll('table.found').forEach(function(t){var any=t.querySelector('tr:not([hidden])')!==null;t.hidden=!any;if(t.previousElementSibling&&t.previousElementSibling.tagName==='H3')t.previousElementSibling.hidden=!any});
+var none=document.querySelector('[data-none]'),left=document.querySelector('[data-left]'),n=all.length-typed;
+if(none)none.hidden=typed>0;
+if(left){left.hidden=typed===0||n===0;left.textContent=n+(n===1?' box was':' boxes were')+' left empty. They are in the steps.'}}
 document.querySelectorAll('[data-f]').forEach(function(el){var id=el.dataset.f;
 if(el.type==='radio'){el.checked=data[id]===el.value}else if(data[id]){el.value=data[id]}
 el.addEventListener('input',function(){if(el.type==='radio'){if(!el.checked)return;data[id]=el.value}else{data[id]=el.value.trim()}
@@ -386,7 +391,7 @@ textarea:focus{outline:3px solid var(--ink);border-color:var(--ink)}
 .pick:has(input:checked){background:#c5e5cb;border-color:var(--ink)}
 .pick input{width:1.2rem;height:1.2rem;accent-color:var(--ink)}
 .saved{font-size:.85rem;color:var(--slate)}
-.found th{width:45%;background:#cec8f4;color:var(--ink)}.found td:empty,.found td{min-height:2rem}
+.page [hidden]{display:none!important}.found th{width:45%;background:#cec8f4;color:var(--ink)}.found td:empty,.found td{min-height:2rem}
 button{font:500 1rem 'PP Neue Montreal',sans-serif;background:var(--kowhai);border:0;padding:.7rem 1.4rem;min-height:44px;cursor:pointer}
 @media print{button{display:none}}
 @media print{.steps li{break-inside:avoid}.feature{break-inside:auto}}
@@ -565,14 +570,15 @@ def render(code, record, cards, today, out_dir):
         if multi:
             found += f'<p class="group">{_e(card["provider"])}</p>'
         for n, (topic, fields) in enumerate(_topics(card, svc['plan'], pre(card)), 1):
-            rows = ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields if fid not in listed)
+            rows = ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}"></td></tr>' for fid, l, _ in fields if fid not in listed)
             listed.update(fid for fid, _, _ in fields)
             if rows:
                 found += f'<h3>{n}. {_e(topic)}</h3><table class="found">{rows}</table>'
     backup_found = [f for card, svc in pairs for f in _backup_fields(card, svc['plan'], pre(card))]
     for topic, fields in [('At a glance', glance_fields)] + ([('Backup and export', backup_found)] if backup_found else []) + [('Business rules', [(fid, f'{t}: {l}', c) for t, (fid, l, c) in zip(titles, rule_fields)])]:
-        found += f'<h3>{topic}</h3><table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}">Not found out yet</td></tr>' for fid, l, _ in fields) + '</table>'
-    found = ('<p>Everything written down in the steps and on the at a glance and business rules pages appears here, numbered as in the steps. Print or save this page as a PDF for the owner. A line that says Not found out yet still needs an answer.</p>'
+        found += f'<h3>{topic}</h3><table class="found">' + ''.join(f'<tr><th>{_e(l)}</th><td data-for="{fid}"></td></tr>' for fid, l, _ in fields) + '</table>'
+    found = ('<p>Only what was typed in is listed here, numbered as in the steps. Print or save this page as a PDF for the owner.</p>'
+             '<p data-none>Nothing has been typed in yet. The boxes are in the steps.</p><p data-left hidden></p>'
              + found + '<p><button type="button" onclick="window.print()">Print this page</button></p>')
 
     rules, start = '', 0

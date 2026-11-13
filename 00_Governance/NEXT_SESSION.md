@@ -1,3 +1,15 @@
+# "What we found" tidy review
+
+In plain words: the "What we found" page now shows only what was typed in, plus a count of empty boxes. Next is Brad trying it in a rebuilt sample.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-WHATWEFOUND_TIDY_BUILT.md`. Review note: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-WHATWEFOUND-TIDY-20261114/REVIEW.md` on branch `claude/form-platforms-chatgpt-20261030`.
+
+Main: "What we found" tidy review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-WHATWEFOUND_TIDY_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the review walkthrough.
+
+Previous version of this block, kept below.
+
 # Backup and export samples review
 
 In plain words: Brad approved the backup and export steps, and they are now on the Claude and ChatGPT cards. Next is looking at the three rebuilt samples.

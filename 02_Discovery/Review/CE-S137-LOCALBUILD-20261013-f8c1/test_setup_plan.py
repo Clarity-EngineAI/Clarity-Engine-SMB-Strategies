@@ -216,7 +216,9 @@ class SetupPlanTests(unittest.TestCase):
         self.assertIn('type="radio" name="admin-3" value="on"', admin)
         found = doc.split('<h2>What we found</h2>')[1].split('<section class="page">')[0]
         self.assertEqual(found.count('data-for="admin-'), 5)
-        self.assertIn('Not found out yet', found)
+        self.assertNotIn('Not found out yet', found)
+        self.assertIn('data-none', found)
+        self.assertIn('data-left hidden', found)
         free, _, _ = self.build('CE-PLAN-46', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Free'))
         self.assertNotIn('data-for="admin-', free)
 
