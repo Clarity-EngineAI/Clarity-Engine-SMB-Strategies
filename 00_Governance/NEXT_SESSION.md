@@ -1,3 +1,15 @@
+# Teaching requirements review
+
+In plain words: the teaching requirements are written and wait for Brad's review. Building the training plan comes after, with its own yes.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TEACHING_REQUIREMENTS_WRITTEN.md`. File: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`.
+
+Main: Teaching requirements review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for a review walkthrough.
+
+Previous version of this block, kept below.
+
 # Teaching requirements
 
 In plain words: the training plan is planned and waits for Brad to confirm one path. The next job is writing the teaching requirements, once he confirms.

@@ -1,8 +1,16 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Teaching requirements written | 14 November 2026
+
+- Brad confirmed the training plan path (D-TRAININGPLAN-PATH-20261114): teaching requirements next, then training plan version 1, training plan ahead of workflow sequences. Outputs plan build order swapped and `staff.support` removed from its "Fed by" line.
+- CE-TEACHREQ-20261114 Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`. 15 yes or no checks, "can do it alone", one example lesson, 8 sources.
+- Not tested: no beginner trial; sources checked against abstracts and summaries only.
+- Approval needed: Brad reviews the teaching requirements. Building the training plan needs its own confirm after that.
+- Next: review. Prompt `Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_REVIEW.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TEACHING_REQUIREMENTS_WRITTEN.md`.
+
 ## Training plan planned | 14 November 2026
 
-- CE-TRAININGPLAN-PLAN-20261114 PROPOSED: plan at `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md`. Owner-only version 1, 9 topics in safe order.
+- CE-TRAININGPLAN-PLAN-20261114 path APPROVED 14 November 2026 (D-TRAININGPLAN-PATH-20261114): plan at `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md`. Owner-only version 1, 9 topics in safe order.
 - Found: teaching requirements never written; outputs plan names a field `staff.support` that does not exist.
 - Approval needed: Brad confirms the recommended path (teaching requirements next, then training plan version 1, training plan ahead of workflow sequences in the build order).
 - Next: teaching requirements. Prompt `Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TRAINING_PLAN_PLANNED.md`.
