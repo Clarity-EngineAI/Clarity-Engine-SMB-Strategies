@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Training plan planned | 14 November 2026
+
+- CE-TRAININGPLAN-PLAN-20261114 PROPOSED: plan at `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md`. Owner-only version 1, 9 topics in safe order.
+- Found: teaching requirements never written; outputs plan names a field `staff.support` that does not exist.
+- Approval needed: Brad confirms the recommended path (teaching requirements next, then training plan version 1, training plan ahead of workflow sequences in the build order).
+- Next: teaching requirements. Prompt `Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TRAINING_PLAN_PLANNED.md`.
+
 ## "What we found" tidy approved | 14 November 2026
 
 - Brad approved the tidy (D-WHATWEFOUND-TIDY-20261114, review samples only). Client use, Enterprise, Ultra, Free and Go folders, training plan, workflow sequences, focus pages and the button still wait.

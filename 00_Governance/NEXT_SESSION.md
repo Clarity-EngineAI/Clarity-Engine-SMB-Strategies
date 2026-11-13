@@ -1,3 +1,15 @@
+# Teaching requirements
+
+In plain words: the training plan is planned and waits for Brad to confirm one path. The next job is writing the teaching requirements, once he confirms.
+
+14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAINING_PLAN_PLANNED.md`. Plan: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md`.
+
+Main: Teaching requirements: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS.md.
+
+Recommended next-session model: Claude Opus 5.5, high, for research and judgement on how adults learn.
+
+Previous version of this block, kept below.
+
 # Training plan planning
 
 In plain words: the "What we found" tidy is approved for review samples only. Next is a short planning session on the training plan.
