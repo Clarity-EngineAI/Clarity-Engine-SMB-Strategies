@@ -1,6 +1,6 @@
-# Where things stand: next is a beginner read of the nine training lessons
+# Where things stand: next is a beginner read of the training plan (starter page and nine lessons)
 
-In plain words: the owner training plan v1 is built and confirmed, and all 258 tests pass. The next job is a fresh beginner-style read of the nine lessons.
+In plain words: the owner training plan v1 is built and confirmed, and all 258 tests pass. The next job is a fresh beginner-style read of the starter page, the nine lessons and the "Not in your plan yet" section.
 
 Saturday 14 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here. Older handoff blocks are in `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
 
@@ -14,8 +14,8 @@ Older prompts not checked: four October prompts in `00_Governance/Sessions/Promp
 
 Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`. A new worktree needs `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/SET_UP_PYTHON.command` once, plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder.
 
-Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; ChatGPT Free and Go Folders and the Enterprise storage figure are unconfirmed; client use, staff check, group lists, focus pages and setup builder changes still wait.
+Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; sample pages not opened in a browser; ChatGPT Free and Go Folders and the Enterprise storage figure are unconfirmed; client use, staff check, group lists, focus pages and setup builder changes still wait.
 
-Main: Beginner read of the nine lessons.
+Main: Beginner read of the training plan (starter, nine lessons, last section).
 
 Recommended next-session model: Claude Sonnet 5.5, medium effort, on Mac.

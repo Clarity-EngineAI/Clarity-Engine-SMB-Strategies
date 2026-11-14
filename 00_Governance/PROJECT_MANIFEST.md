@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Handoff and prompts reconciled | Saturday 14 November 2026, late evening
+
+- Current state: owner training plan v1 built and confirmed (D-TRAININGPLAN-V1-20261114). ChatGPT card v1.9, Claude card v0.7. Training samples rebuilt on those cards. Suite passes, 258 of 258.
+- The "Next:" lines in the 14 November entries below are history. Their prompts are marked done. The one live prompt is `Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`, and the live handoff is `NEXT_SESSION.md`. Older handoff blocks are in `Archive/2026-11-14_NEXT_SESSION_history.md`.
+- Next: beginner read of the starter page, the nine lessons and the "Not in your plan yet" section.
+- Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; client use, staff check, group lists, focus pages and setup builder changes still wait.
+
 ## Training scope confirmed | Saturday 14 November 2026
 
 - D-TRAINSCOPE-20261114: Brad confirmed the training scope plan in chat. Training teaches best-practice use of AI; Clarity Engine setup does settings, voice, projects, memory, app connection and Admin handoff.

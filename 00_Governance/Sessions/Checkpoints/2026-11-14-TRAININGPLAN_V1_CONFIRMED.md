@@ -12,3 +12,6 @@ Saturday 14 November 2026. Task CE-TRAININGPLAN-CONFIRM-20261114. Writer: Claude
 
 ## Git
 Committed and pushed with this note.
+
+## Update, 14 Nov 2026 (later)
+The seven failing tests were not real faults: five needed the private Python (.venv), two needed local files only in the main folder. The suite now passes, 258 of 258. Samples were rebuilt on ChatGPT card v1.9. The live handoff is 00_Governance/NEXT_SESSION.md.
