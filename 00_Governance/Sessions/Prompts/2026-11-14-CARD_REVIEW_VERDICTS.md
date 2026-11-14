@@ -1,6 +1,6 @@
 # Card review verdicts: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`.**
+**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md`.**
 
 14 November 2026 (NZDT). Task ID: CE-CARDREVIEW-VERDICTS-20261114. Status: queued, waits on Brad.
 

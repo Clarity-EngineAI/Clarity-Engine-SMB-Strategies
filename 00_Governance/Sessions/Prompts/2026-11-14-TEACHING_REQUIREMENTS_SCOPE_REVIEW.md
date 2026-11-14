@@ -1,6 +1,6 @@
 # Teaching requirements review after the training scope change: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`.**
+**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md`.**
 
 Saturday 14 November 2026. Task ID: CE-TEACHREQ-SCOPEREVIEW-20261114. Status: queued, starts after Brad confirms the setup steps plan (CE-SETUPSTEPS-TRAINSCOPE-20261114). Replaces `2026-11-14-TEACHING_REQUIREMENTS_REWRITE_REVIEW.md`, which predates check 21 and the new worked lesson. Work in the worktree `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
 

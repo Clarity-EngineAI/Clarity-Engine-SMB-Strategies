@@ -4,7 +4,7 @@ In plain words: the owner training plan v1 is built and confirmed, and all 258 t
 
 Saturday 14 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here. Older handoff blocks are in `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
 
-Prompt for the next session: `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`. Every other prompt dated 2026-11-14 is marked done and must not be used.
+Prompt for the next session: `00_Governance/Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md` (a deep audit, Opus high, because Brad does not trust earlier checks found everything). The beginner read prompt `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md` waits until the audit fixes are done. Every other prompt dated 2026-11-14 is marked done and must not be used.
 
 Already done: An earlier session ran a first beginner-style read of the lessons that evening (commits e34c952e, 13193477, c34801c0, 6859e34f, 0c4dcfd2) and fixed the gaps it found. The next read must not repeat those fixes.
 
@@ -16,6 +16,6 @@ Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Disco
 
 Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; sample pages not opened in a browser; ChatGPT Free and Go Folders and the Enterprise storage figure are unconfirmed; client use, staff check, group lists, focus pages and setup builder changes still wait.
 
-Main: Beginner read of the training plan (starter, nine lessons, last section).
+Main: Forensic audit first, then the beginner read of the training plan (starter, nine lessons, last section).
 
-Recommended next-session model: Claude Sonnet 5.5, medium effort, on Mac.
+Recommended next-session model: Claude Opus 5.5, high effort, on Mac (audit). The beginner read after it: Sonnet 5.5, medium.

@@ -1,6 +1,6 @@
 # Teaching requirements rewrite: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`.**
+**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md`.**
 
 Saturday 14 November 2026, 1:00 PM NZDT. Task ID: CE-TEACHREQ-20261114. Status: rewrite authorised by D-TRAININGSYSTEM-20261114. Manifest version: see PROJECT_MANIFEST.md header. Work in the worktree `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
 

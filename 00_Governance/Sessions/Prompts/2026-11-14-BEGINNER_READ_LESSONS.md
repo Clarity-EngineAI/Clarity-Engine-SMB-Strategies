@@ -1,6 +1,8 @@
 # Beginner read of the nine training lessons: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-In plain words: the nine training lessons are built and tested (258 of 258 tests pass). A first beginner-style pass by Claude already fixed the gaps it found. This session is the next pass: a fresh read as a person new to AI.
+**Waits for `2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md` and Brad's confirmation of its fix list. Do not start this until then.**
+
+In plain words: the nine training lessons are built and tested (258 of 258 tests pass). A first beginner-style pass by an earlier session already fixed the gaps it found. This session is the next pass: a fresh read as a person new to AI.
 
 Model: Sonnet 5.5, medium effort, on Mac.
 Folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business` (branch `claude/form-platforms-chatgpt-20261030`).
