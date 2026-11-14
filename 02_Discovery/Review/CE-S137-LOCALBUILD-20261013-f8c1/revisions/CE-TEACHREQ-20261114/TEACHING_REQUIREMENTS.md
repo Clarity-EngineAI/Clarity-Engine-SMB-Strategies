@@ -1,12 +1,12 @@
 # Teaching requirements: what every lesson must have
 
-Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Review draft (rewrite). Authorised by D-TRAININGSYSTEM-20261114. Changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114; Brad confirmed these changes in chat, Saturday 14 November 2026): new topic list, check 21, new worked lesson. Not approved. No lessons are built. Approving this draft permits a separate confirm to build owner training plan version 1, not the build itself.
+Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Approved by Brad, Saturday 14 November 2026 (D-TEACHREQ-20261114), after the scope review fixes (task CE-TEACHREQ-SCOPEREVIEW-20261114). Previously: Review draft (rewrite). Authorised by D-TRAININGSYSTEM-20261114. Changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114; Brad confirmed these changes in chat, Saturday 14 November 2026): new topic list, check 21, new worked lesson. No lessons are built. Approving this draft permits a separate confirm to build owner training plan version 1, not the build itself.
 
 **Superseded:** the pre-rewrite draft (15 checks, commit aa91594a) is replaced by this rewrite under D-TRAININGSYSTEM-20261114. Its check 12 ("Your turn" with no example) asked people to write from scratch and is removed.
 
 **Done:** 21 checks that every lesson must pass, matched to the locked training system and the training scope plan. One worked lesson using the breadcrumb ladder, marked against the checks.
-**Next:** Brad reviews this draft.
-**Decision needed:** confirm this rewrite as the teaching requirements.
+**Next:** a separate confirm from Brad to build owner training plan version 1.
+**Decision needed:** none on this file.
 
 ## In plain words
 
@@ -63,7 +63,7 @@ Each one is a yes or no on a single filled lesson. A lesson passes only with 21 
 **Example and options first**
 10. A short finished example comes before any practice. It is marked "Skip this if you have done it before". [Rosenshine, Kalyuga]
 11. Step 1 gives 2 to 4 ready lines to copy. Each has one line saying what it is for. The lesson says what every line must include (for example NZ English; no customer, staff, money or health details). The person writes none of their own words in step 1. [Rosenshine, Renkl and Atkinson]
-12. If the person's form or check answers bear on the lesson (for example the kinds of information their business keeps), the matching option comes first and says "your choice". If they answered "I don't know", the option the form already calls a good start is marked "a good start".
+12. If the person's form or check answers bear on the lesson (for example the kinds of information their business keeps), the matching option comes first and says "your business" (or "your choice" where the person picked it). If they answered "I don't know", the option the form already calls a good start is marked "a good start".
 
 **Climbing the ladder**
 13. After step 1, each step says "only after step N worked", and adds only one new thing to do. [Rosenshine, Renkl and Atkinson]
@@ -82,7 +82,7 @@ Each one is a yes or no on a single filled lesson. A lesson passes only with 21 
 20. It ends with one "Come back to this" question to answer at the next check-in without looking, states the "done once" and "can do it alone" tests below, and has a box for what happened and a Stuck tick. [Dunlosky, Rosenshine]
 
 **Use, not setup**
-21. Teaches use, not setup: no step repeats a setup plan step. (D-TRAINSCOPE-20261114)
+21. Teaches use, not setup: no step repeats a setup plan step. If the lesson relies on a setup step (for example the work account), it names that step, and the lesson is left out until the change record shows that step Checked. (D-TRAINSCOPE-20261114)
 
 ## What "done once" and "can do it alone" mean
 
@@ -111,6 +111,8 @@ Made from the AI policy template (CE-AIPOLICY-20261106-b1e4, sections 2 and 3, o
 > **First lesson.** Nothing to look back on yet.
 >
 > **Your AI policy** is the short agreement everyone in the business signed about using AI at work. This lesson uses its list "What stays out".
+>
+> **A chat** is one conversation with the AI. A new chat starts with a clean page.
 >
 > **Where you start:** step 1.
 >
@@ -165,8 +167,9 @@ Made from the AI policy template (CE-AIPOLICY-20261106-b1e4, sections 2 and 3, o
 > ### Step 3: fill a skeleton (only after step 2 worked)
 > **Do this**
 > 1. Open a new chat in your work account.
-> 2. Copy this and fill the blanks: "Write a [kind of message] to the customer about [the job, in general words]. NZ English. Under [number] words."
-> 3. Send it.
+> 2. Copy this: "Write a [kind of message] to the customer about [the job, in general words]. NZ English. Under [number] words."
+> 3. Fill in the blanks.
+> 4. Send it.
 >
 > **Check this** and **Expected result:** the same as step 2.
 >
@@ -176,7 +179,8 @@ Made from the AI policy template (CE-AIPOLICY-20261106-b1e4, sections 2 and 3, o
 > **Do this**
 > 1. Open a new chat in your work account.
 > 2. Write your own request for a real job, using the must-include list.
-> 3. Read it against the "What stays out" list, then send it.
+> 3. Read it against the "What stays out" list.
+> 4. Send it.
 >
 > **Check this** and **Expected result:** the same as step 2.
 >
@@ -194,13 +198,13 @@ Made from the AI policy template (CE-AIPOLICY-20261106-b1e4, sections 2 and 3, o
 >
 > What happened: [box]  Stuck: [tick]
 
-**Marked:** 1 to 21 yes. Notes: 2, lesson 1 says "First lesson". 3, one habit: keeping out what the policy lists. 6, the lesson names no screen, menu or button, so it has no card lines; "Open a new chat" is plain words, as in the old worked lesson. 7, no card feature is used; the "if" cases do not arise. 9, no picture needed. 12, the business's own kind of information (`protection.kinds`) prints first in the list, marked "your business". 16, starts at step 1; step 2 has its before-you-start line. 21, no setting is opened or changed; the work account and the training-on-chats setting were done in setup, and the lesson does not touch them.
+**Marked:** 1 to 21 yes. Notes: 2, lesson 1 says "First lesson". 3, one habit: keeping out what the policy lists. 6, the lesson names no screen, menu or button, so it has no card lines; "Open a new chat" is plain words, as in the old worked lesson. 7, no card feature is used; the "if" cases do not arise. 9, no picture needed. 4, steps 3 and 4 were split on 14 November 2026 after a re-read found two actions in one line. 8, "chat" is explained in the lesson. 12, the business's own kind of information (`protection.kinds`) prints first in the list, marked "your business". 16, starts at step 1; step 2 has its before-you-start line. 21, no setting is opened or changed; the work account and the training-on-chats setting were done in setup, and the lesson does not touch them. It relies on the work account, so it names that setup step in the pack.
 
 **Limits.**
 - This is a read-through by the writer, not a trial with a real beginner.
 - If "Open a new chat" counts as a button name under check 6, it needs a card line. No card holds a new-chat step today.
 - The AI policy template is Approved as a master standard (D-AIPOLICY-B1-20261107) but not cleared for a first paying client. It sits on the website branch, not this one. Its wording was read on 14 November 2026.
-- A business with no signed AI policy cannot have this lesson. The assembler would need to leave it out with one line saying why, the same as Not on this plan. That rule is not written yet.
+- **Leave-out rule (recommended 14 November 2026, awaiting Brad's approval):** a business with no signed AI policy does not get this lesson. The assembler leaves it out with one line: "after your AI policy is signed". It never swaps in a default list, because that would invent policy. Con: the business with no policy misses the privacy lesson, so setup should get the policy signed first.
 - The plumbing business, Mere and the example request are made up.
 
 ## What changed from the superseded draft
