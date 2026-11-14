@@ -6,11 +6,13 @@ Saturday 14 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch
 
 Prompt for the next session: `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`. Every other prompt dated 2026-11-14 is marked done and must not be used.
 
-Already done: Claude ran a first beginner-style read of the lessons that evening (commits e34c952e, 13193477, c34801c0, 6859e34f, 0c4dcfd2) and fixed the gaps it found. The next read must not repeat those fixes.
+Already done: An earlier session ran a first beginner-style read of the lessons that evening (commits e34c952e, 13193477, c34801c0, 6859e34f, 0c4dcfd2) and fixed the gaps it found. The next read must not repeat those fixes.
 
-Cards: Claude card v0.7, ChatGPT card v1.9 (read from `platform_cards/*.json`, line 4).
+Cards: Claude card v0.7, ChatGPT card v1.9 (read from `platform_cards/*.json`, line 4). The three training samples were rebuilt on 14 Nov from these cards (ChatGPT samples were one version behind, named 1.8). If a card changes again, rebuild before anyone reads the samples.
 
-Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`. A new worktree needs `SET_UP_PYTHON.command` once, plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder.
+Older prompts not checked: four October prompts in `00_Governance/Sessions/Prompts/` (2026-10-29 WEBSITE_AUDIT, FIRST_SCREEN_COPY, PALETTE STEP1_COLOUR_RECORD, and 2026-10-30 CHATGPT_FORM_TO_GUIDE) still say "ready". They belong to the website and form work, not this task. Do not use them without checking them first.
+
+Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`. A new worktree needs `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/SET_UP_PYTHON.command` once, plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder.
 
 Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; ChatGPT Free and Go Folders and the Enterprise storage figure are unconfirmed; client use, staff check, group lists, focus pages and setup builder changes still wait.
 
