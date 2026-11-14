@@ -23,7 +23,7 @@ CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 COMPUTERS = ['Mac app', 'Windows app']
 APPS = {'ChatGPT (OpenAI)': model.WORK_APPS[:2], 'Claude (Anthropic)': model.WORK_APPS[2:]}
-GLANCE = [('glance-0', 'Who uses it, and on which computer', []), ('glance-1', 'Plan name shown in your AI Settings', []), ('glance-2', 'Date you checked', 'date')]
+GLANCE = [('glance-0', 'Who uses it, and on which computer (for example a Mac laptop or a Windows PC)', []), ('glance-1', 'Plan name shown in your AI Settings', []), ('glance-2', 'Date you checked', 'date')]
 PLAN_CHECK = '<p>First, open Settings in your chosen AI account and check the plan name matches the plan above. If it does not match, stop: these steps are for that plan only.</p>'
 RULES = [('AI policy (staff agreement)', "This business's own copy of the Clarity Engine AI policy. Section 1 lists the work accounts below.",
           ['Version and date signed:', 'Signed by the team: yes / no']),
@@ -548,7 +548,7 @@ def render(code, record, cards, today, out_dir):
         glance = _rows([('AI services', ', '.join(s['provider'] for s in prof['services'])), ('Where it is used', shown(prof['devices']))])
         glance_fields = []
         for card, svc in pairs:
-            box = [(f'{pre(card)}glance-0', f'Who uses {short(card)}, and on which computer', []),
+            box = [(f'{pre(card)}glance-0', f'Who uses {short(card)}, and on which computer (for example a Mac laptop or a Windows PC)', []),
                    (f'{pre(card)}glance-1', f'{short(card)} plan name shown in your AI Settings', []),
                    (f'{pre(card)}glance-2', f'{short(card)} date you checked', 'date')]
             glance_fields += box
