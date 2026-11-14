@@ -177,7 +177,7 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     html.append('<p><strong>Check this</strong> and <strong>Expected result:</strong> the same as step 2.</p>')
     html.append('<h3>Step 4: write your own (only after step 3 worked)</h3>')
     html.append(f'<p><strong>Must include:</strong> {_e(lesson["must_include"])}. <strong>Leave out:</strong> {_e(leave_out)}.'
-                + (f' Not sure about something? Leave it out and ask {_e(contact)}.' if lesson.get('leave_out_policy') else '') + '</p>')
+                + (f' Not sure about something? Leave it out and ask {_e(contact)}' + ('' if contact == POLICY_FALLBACK_CONTACT else ', the person named in your AI policy') + '.' if lesson.get('leave_out_policy') else '') + '</p>')
     s4 = [_e(lesson.get('open_line', lessons.NEW_CHAT))] + card_rows + [
         'Write your own request for a real job, using the must-include list.',
         'Read it against the leave-out list.' if not lesson.get('leave_out_policy') else 'Read it against the "What stays out" list.', 'Send it.']
