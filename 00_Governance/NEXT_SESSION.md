@@ -8,7 +8,7 @@ Findings: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FOR
 
 Fixed this session (CE-FORENSIC-FIXES-20261114): all except F9 (main-folder file, needs a session there), F11 (manifest backfill) and F20 (fonts, client use). Rows marked in the audit REVIEW.md. Old fault list, now fixed: memory lesson check can fail in a good account (F3); lesson 3 relies on a shared folder no setup step makes (F4); Claude clients get no memory or files lesson (F5); cover says setup is done when it is not (F6); card v1.8 has no record (F7); 20 tests run twice, so 258 runs are 238 tests (F2).
 
-Prompt for the next session: `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`. Every other prompt dated 2026-11-14 is marked done.
+Brad asked for a second, harder audit first: `00_Governance/Sessions/Prompts/2026-11-14-ADVERSARIAL_AUDIT_2.md` (Opus 5.5, high). Then `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`. Every other prompt dated 2026-11-14 is marked done.
 
 Cards: Claude card v0.8 (now has Memory and Files steps), ChatGPT card v1.9 (`platform_cards/*.json`, line 4). Both are status Review; v1.8 and v1.9 have no approval on record (F8). The three training samples match a fresh rebuild.
 
