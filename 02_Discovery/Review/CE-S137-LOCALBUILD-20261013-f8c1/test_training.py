@@ -94,7 +94,7 @@ class TrainingTests(unittest.TestCase):
             page = self.lesson_html(html, l['title'])
             text = strip_html(page)
             for a, b in [('Look back', 'Words in this lesson'), ('Where you start: step 1.', 'Finished example'), ('Step 1: copy and paste', 'Step 2: choose and edit'),
-                         ('Step 2: choose and edit', 'Step 3: fill a skeleton'), ('Step 3: fill a skeleton', 'Step 4: write your own'),
+                         ('Step 2: choose and edit', 'Step 3: fill in the blanks'), ('Step 3: fill in the blanks', 'Step 4: write your own'),
                          ('Step 4: write your own', 'If you get stuck'), ('If you get stuck', 'Come back to this'), ('Come back to this', 'Done once:')]:
                 self.assertLess(text.index(a), text.index(b), f'{key}: {a} before {b}')
             for n in (2, 3, 4):

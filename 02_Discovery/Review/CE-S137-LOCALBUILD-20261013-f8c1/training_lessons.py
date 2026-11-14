@@ -292,6 +292,12 @@ LESSONS = [
     ),
 ]
 
+# Words every lesson uses (NEW_CHAT, the stuck path). Added last so each lesson explains them the first time they appear (check 8).
+WORK_TERM = ('Your work account', 'the {ai} login your setup made for work. Use it, not a personal login. Not sure which one you are in? Ask at the next check-in.')
+CHECKIN_TERM = ('A check-in', 'a short catch-up with Clarity Engine. You show what you did and get help with anything you were stuck on.')
+for _l in [STARTER] + LESSONS:
+    _l['terms'] = list(_l['terms']) + [WORK_TERM, CHECKIN_TERM]
+
 # A shorter Check this for the stuck path (check 19): one thing to look for on screen.
 SHORT = {
     'starter': 'read the answer once and look for the word "check" or "wrong". Seeing one means it passes.',

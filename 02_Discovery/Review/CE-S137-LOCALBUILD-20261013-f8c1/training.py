@@ -170,7 +170,7 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     html.append(_check(lesson['s2']['check'], lesson['s2']['expect'], lesson['s2']['fix'], ctx, card_html))
     # Steps 3 and 4 repeat only the last card line (adding the file), so each step stays at five Do this lines or fewer. Steps 1 and 2 carry the owner-agreed rule line.
     card_rows = [_card_line(feature['steps'][i], use['feature'], i) for i in use['indexes'][-1:]] if use and use['use'] == 'lines' else []
-    html.append('<h3>Step 3: fill a skeleton (only after step 2 worked)</h3>')
+    html.append('<h3>Step 3: fill in the blanks (only after step 2 worked)</h3>')
     s3 = [_e(lesson.get('open_line', lessons.NEW_CHAT))] + card_rows + [
         f'Copy this: “{_e(lesson["skeleton"])}”', 'Fill in the blanks.', 'Send it.']
     html.append(_do(s3))
