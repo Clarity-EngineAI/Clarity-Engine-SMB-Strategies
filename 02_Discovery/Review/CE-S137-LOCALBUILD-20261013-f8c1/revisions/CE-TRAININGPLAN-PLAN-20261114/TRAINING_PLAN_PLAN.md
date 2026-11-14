@@ -1,6 +1,6 @@
 # Training plan: what it holds, who reads it, what comes first
 
-14 November 2026. Task CE-TRAININGPLAN-PLAN-20261114. Writer: Claude. Status: APPROVED path (D-TRAININGPLAN-PATH-20261114). Topic list, voice row and voice dependency changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114). A plan only. Nothing here is built, and approving it does not approve building.
+14 November 2026. Task CE-TRAININGPLAN-PLAN-20261114. Writer: Claude. Status: APPROVED path (D-TRAININGPLAN-PATH-20261114). Topic list, voice row and voice dependency changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114; Brad confirmed these changes in chat, Saturday 14 November 2026). A plan only. Nothing here is built, and approving it does not approve building.
 
 **Done:** the training plan is planned. One gap found: the teaching requirements the project rules call for were never written.
 **Next:** Brad confirms the recommended path at the end.

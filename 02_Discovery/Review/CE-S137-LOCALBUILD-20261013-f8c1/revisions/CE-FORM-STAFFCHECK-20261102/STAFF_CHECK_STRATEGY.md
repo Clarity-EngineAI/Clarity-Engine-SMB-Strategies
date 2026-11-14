@@ -1,6 +1,6 @@
 # Staff skills check: strategy
 
-CE-FORM-STAFFCHECK. 2 November 2026, Pacific/Auckland. Status: APPROVED as a strategy (see Approval record at the end). Topics, questions and setup checks re-cut Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114). A strategy only. Nothing is built. Approving it does not approve building the check, sending anything to staff, hosting or email.
+CE-FORM-STAFFCHECK. 2 November 2026, Pacific/Auckland. Status: APPROVED as a strategy (see Approval record at the end). Topics, questions and setup checks re-cut Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114; Brad confirmed these changes in chat, Saturday 14 November 2026). A strategy only. Nothing is built. Approving it does not approve building the check, sending anything to staff, hosting or email.
 
 Follows Brad's brief of 30 October 2026, recorded in `00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md`. Feeds output 4 (and part of output 2) in the [outputs plan](../CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md).
 

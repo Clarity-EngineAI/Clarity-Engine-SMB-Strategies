@@ -1,6 +1,6 @@
 # Teaching requirements: what every lesson must have
 
-Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Review draft (rewrite). Authorised by D-TRAININGSYSTEM-20261114. Changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114): new topic list, check 21, new worked lesson. Not approved. No lessons are built. Approving this draft permits a separate confirm to build owner training plan version 1, not the build itself.
+Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Review draft (rewrite). Authorised by D-TRAININGSYSTEM-20261114. Changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114; Brad confirmed these changes in chat, Saturday 14 November 2026): new topic list, check 21, new worked lesson. Not approved. No lessons are built. Approving this draft permits a separate confirm to build owner training plan version 1, not the build itself.
 
 **Superseded:** the pre-rewrite draft (15 checks, commit aa91594a) is replaced by this rewrite under D-TRAININGSYSTEM-20261114. Its check 12 ("Your turn" with no example) asked people to write from scratch and is removed.
 

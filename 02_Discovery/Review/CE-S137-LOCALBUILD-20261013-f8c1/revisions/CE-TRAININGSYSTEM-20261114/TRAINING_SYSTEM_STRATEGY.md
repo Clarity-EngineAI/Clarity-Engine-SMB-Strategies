@@ -1,6 +1,6 @@
 # Training system strategy: per-topic, templated, current
 
-Saturday 14 November 2026, 12:51 PM NZDT. Updated Saturday 14 November 2026, 1:00 PM NZDT. Topic list replaced Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114). Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Approved (D-TRAININGSYSTEM-20261114; topic list and the setup rule by D-TRAINSCOPE-20261114). Strategy only. Nothing is built. This approval does not permit building, account changes, hosting, sending or client use.
+Saturday 14 November 2026, 12:51 PM NZDT. Updated Saturday 14 November 2026, 1:00 PM NZDT. Topic list replaced Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114; Brad confirmed these changes in chat, Saturday 14 November 2026). Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Approved (D-TRAININGSYSTEM-20261114; topic list and the setup rule by D-TRAINSCOPE-20261114). Strategy only. Nothing is built. This approval does not permit building, account changes, hosting, sending or client use.
 
 **Done:** Brad confirmed this training-system strategy in chat (D-TRAININGSYSTEM-20261114). Locks per-topic lesson packs, card currency, progress tracking and stuck scaffolds.
 **Next:** rewrite teaching requirements to match (CE-TEACHREQ-20261114).
