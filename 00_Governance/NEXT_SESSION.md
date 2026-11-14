@@ -1,6 +1,6 @@
 # Where things stand: Brad's six calls built (R-03, R-04, R-05, R-17, R-18, R-20)
 
-In plain words: Brad confirmed all six calls on 15 Nov 2026 and each now follows its recommended path in the roadmap. Client copies carry their fonts, a shared-place setup step holds the "keep it in" lines, the two approved-text notes are written, and the training builder refuses real client codes and unsigned policies. 265 tests pass.
+In plain words: Brad confirmed all six calls on 15 Nov 2026 and each now follows its recommended path in the roadmap. Client copies carry their fonts, a shared-place setup step holds the "keep it in" lines, the two approved-text notes are written, and the training builder refuses real client codes and unsigned policies. 267 tests pass.
 
 Sunday 15 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here. Older blocks are in `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
 
