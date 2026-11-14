@@ -1,5 +1,7 @@
 # Second adversarial and forensic audit: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**PART 1 DONE (14 Nov 2026, CE-AUDIT2-20261114). Do not resume from this file. Part 2: `2026-11-14-ADVERSARIAL_AUDIT_2_PART2.md`. This file stays the rulebook part 2 reads.**
+
 Task ID: CE-AUDIT2-20261114. Status: ready. Paste into Claude. Start a new session.
 
 In plain words: the first audit and its fixes missed things. This session tries to break the owner training plan, the builder, the cards, the tests and the records, from the outside, and fixes or roadmaps every fault. Brad does not trust that the first pass covered everything.

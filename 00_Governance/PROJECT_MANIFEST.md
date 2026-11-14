@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Second adversarial audit, part 1 | Saturday 14 November 2026, night
+
+- CE-AUDIT2-20261114 part 1 Review, verdict DEFECTIVE: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md`. 20 findings; no foundation check failed.
+- Fixed: page save across two tabs and a no-save warning, repeat lesson steps 3 and 4, empty memory list, builder refuses badly shaped inputs, eight new tests (mutation run 34 of 34 caught). Suite: 251 pass. Samples rebuilt (ChatGPT 1.9, Claude 0.8).
+- Roadmap created: `00_Governance/ROADMAP_TRAINING_PLAN.md` (R-01 to R-15): card fixes, fonts, one place to keep things, checks 7 and 12, F9, F11.
+- Corrects the entry below: the Claude card is v0.8, not v0.7, and the suite is 251 tests (243 before this session), not 258.
+- Next: `Sessions/Prompts/2026-11-14-ADVERSARIAL_AUDIT_2_PART2.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-AUDIT2_PART1_DONE.md`.
+
 ## Forensic audit of handoff, prompts and training plan | Saturday 14 November 2026, late evening
 
 - CE-FORENSIC-AUDIT-20261114 Review, verdict DEFECTIVE: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`. 22 findings; none stops the builder. Samples match a fresh rebuild. 258 test runs pass, 238 different tests (20 run twice).

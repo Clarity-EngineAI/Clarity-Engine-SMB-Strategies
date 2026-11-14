@@ -1,23 +1,23 @@
-# Where things stand: forensic audit fixes applied; the beginner read is next
+# Where things stand: second audit part 1 done; part 2 is next
 
-In plain words: the audit fixes are done (tests: 243 pass), the three samples are rebuilt, and the beginner read can run.
+In plain words: part 1 of the second audit fixed the page, builder and test faults it found (tests: 251 pass), and put the card faults and three decisions for Brad on a new roadmap; part 2 is next, then the beginner read.
 
-Saturday 14 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here; its "Next" line is out of date (audit F9). Older handoff blocks are in `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
+Saturday 14 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here; its line 5 is out of date (roadmap R-06). Older handoff blocks are in `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
 
-Findings: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md` (verdict DEFECTIVE; 22 rows with evidence and a fix each). Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-14-FORENSIC_AUDIT_DONE.md`.
+Next: `00_Governance/Sessions/Prompts/2026-11-14-ADVERSARIAL_AUDIT_2_PART2.md` (Opus 5.5, high). Then `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md` (Sonnet 5.5, medium).
 
-Fixed this session (CE-FORENSIC-FIXES-20261114): all except F9 (main-folder file, needs a session there), F11 (manifest backfill) and F20 (fonts, client use). Rows marked in the audit REVIEW.md. Old fault list, now fixed: memory lesson check can fail in a good account (F3); lesson 3 relies on a shared folder no setup step makes (F4); Claude clients get no memory or files lesson (F5); cover says setup is done when it is not (F6); card v1.8 has no record (F7); 20 tests run twice, so 258 runs are 238 tests (F2).
+Findings: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md` (verdict DEFECTIVE, A2-01 to A2-20). Checkpoint `00_Governance/Sessions/Checkpoints/2026-11-14-AUDIT2_PART1_DONE.md`.
 
-Brad asked for a second, harder audit first: `00_Governance/Sessions/Prompts/2026-11-14-ADVERSARIAL_AUDIT_2.md` (Opus 5.5, high). Then `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`. Every other prompt dated 2026-11-14 is marked done.
+Roadmap: `00_Governance/ROADMAP_TRAINING_PLAN.md`. Every open item lives there (R-01 to R-15), including the first audit's F9 (R-06), F11 (R-07) and F20 (R-03).
 
-Cards: Claude card v0.8 (now has Memory and Files steps), ChatGPT card v1.9 (`platform_cards/*.json`, line 4). Both are status Review; v1.8 and v1.9 have no approval on record (F8). The three training samples match a fresh rebuild.
+Fixed in part 1: two tabs wiped each other's notes; no warning when the browser will not save; repeat lesson steps 3 and 4 asked about a request in a fresh chat; an empty memory list looked like a fail; badly shaped inputs crashed the builder; 10 of 30 deliberate breaks passed the tests (now 34 of 34 caught).
 
-Older prompts: the four October prompts that said "ready" are done or replaced and now marked so, with three more (audit F13). About 50 other old prompts still say REVIEW with no done marker; do not use them without checking.
+Cards: Claude card v0.8, ChatGPT card v1.9 (`platform_cards/*.json`, line 4), both status Review, no approval on record for v1.8, v1.9 or Claude v0.8 (R-09). Checked against every source page on 14 Nov: the lines lessons use match; 13 other facts do not (R-01, R-02).
 
-Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`: 243 tests pass. A new worktree needs `SET_UP_PYTHON.command` once, plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder.
+Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`: 251 tests pass. A new worktree needs `SET_UP_PYTHON.command` once, plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder (part 2 proves this on a clean worktree).
 
-Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; sample pages not opened in a browser; brand fonts only show on this Mac (F20); ChatGPT Free and Go Folders and the Enterprise storage figure are unconfirmed; client use, staff check, group lists, focus pages and setup builder changes still wait.
+Not safe to build on: card facts above; no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; brand fonts only show on this Mac (R-03); client use, staff check, group lists, focus pages and setup builder changes still wait.
 
-Main: run the beginner read. Brad still needs to approve cards v1.8, v1.9 and Claude v0.8 for review samples (F8), or not.
+Brad's calls waiting (one recommended path each, in the roadmap): R-03 embed fonts in client copies; R-04 add a "shared place" setup step and reword the memory lesson; R-05 record checks 7 and 12 as not in v1.
 
-Recommended next-session model: Sonnet 5.5, medium effort, on Mac (beginner read).
+Recommended next-session model: Opus 5.5, high effort, on Mac (audit part 2).
