@@ -1,5 +1,7 @@
 Website audit with impeccable: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE or replaced (marked 14 Nov 2026 by the forensic audit; evidence: commit b5bea31f and checkpoint 2026-10-29-333-9d2c_WEBSITE_AUDIT_DONE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Model: Claude Opus 5.5, reasoning high. Reason: whole-site design review with judgement calls across many pages.
 
 - Manifest: `00_Governance/PROJECT_MANIFEST.md`, S332 entry.

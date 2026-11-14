@@ -1,5 +1,7 @@
 Palette step 1, colour record: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE or replaced (marked 14 Nov 2026 by the forensic audit; evidence: replaced by the approved palette rewrite, commit 65a56bad (D-PALETTE-338-5e1b)). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Paste into Claude (a new session). Brad approved the redo list on 29 October 2026.
 
 Model: Claude Sonnet 5.5. Reasoning level: medium. Reason: rewriting known colour roles from an agreed rule, then re-running an existing check.

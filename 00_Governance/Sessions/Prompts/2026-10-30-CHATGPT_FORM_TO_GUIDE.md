@@ -1,5 +1,7 @@
 ChatGPT form-to-guide example: resume Clarity Engine from 00_Governance/Reviews/CE-FORM-PLATFORMS-20261030/REVIEW.md, section 8.
 
+**DONE or replaced (marked 14 Nov 2026 by the forensic audit; evidence: checkpoint 2026-10-30-CHATGPT_FORM_TO_GUIDE_BUILT.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: Brad confirmed one form for every client, plus a dated platform card for each provider and plan (D-PLATFORMCARDS-20261030). ChatGPT is the first full example. Nothing is built yet.
 
 Model: Claude Opus 5.5, reasoning high. Reason: designing the profile, card and pack builder so clients never get the wrong platform's steps or each other's details.

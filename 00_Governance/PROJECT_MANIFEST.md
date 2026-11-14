@@ -1,9 +1,16 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Forensic audit of handoff, prompts and training plan | Saturday 14 November 2026, late evening
+
+- CE-FORENSIC-AUDIT-20261114 Review, verdict DEFECTIVE: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`. 22 findings; none stops the builder. Samples match a fresh rebuild. 258 test runs pass, 238 different tests (20 run twice).
+- Fixed in records only: beginner-read prompt (starter named wrongly, card status), handoff top block, this file's typo, seven old prompts marked done, done prompts repointed to the handoff. No lesson, card, code or test changed.
+- Not recorded here before: teaching requirements Approved (D-TEACHREQ-20261114, 21 checks), setup steps plan (Review, not confirmed), training plan built and confirmed (D-TRAININGPLAN-V1-20261114), ChatGPT cards v1.8 and v1.9 (Review, no approval). Backfill is fix F12.
+- Next: Brad confirms the fix list. Prompt `Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_FIXES.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-FORENSIC_AUDIT_DONE.md`.
+
 ## Handoff and prompts reconciled | Saturday 14 November 2026, late evening
 
 - Current state: owner training plan v1 built and confirmed (D-TRAININGPLAN-V1-20261114). ChatGPT card v1.9, Claude card v0.7. Training samples rebuilt on those cards. Suite passes, 258 of 258.
-- The "Next:" lines in the 14 November entries below are history. Their prompts are marked done. The live prompt is `Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md` (audit first); `Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md` waits for it. The live the live handoff is `NEXT_SESSION.md`. Older handoff blocks are in `Archive/2026-11-14_NEXT_SESSION_history.md`.
+- The "Next:" lines in the 14 November entries below are history. Their prompts are marked done. The live prompt is `Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md` (audit first); `Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md` waits for it. The live handoff is `NEXT_SESSION.md`. Older handoff blocks are in `Archive/2026-11-14_NEXT_SESSION_history.md`.
 - Next: forensic audit, then the beginner read of the starter page, the nine lessons and the "Not in your plan yet" section.
 - Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; client use, staff check, group lists, focus pages and setup builder changes still wait.
 

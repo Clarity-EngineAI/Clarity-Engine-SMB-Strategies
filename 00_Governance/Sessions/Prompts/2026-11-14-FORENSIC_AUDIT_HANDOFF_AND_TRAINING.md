@@ -1,6 +1,6 @@
 # Forensic audit of the handoff, prompts and training plan: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-Saturday 14 November 2026. Task ID: CE-FORENSIC-AUDIT-20261114. Status: ready. Runs BEFORE the beginner read (`2026-11-14-BEGINNER_READ_LESSONS.md`), which waits until this audit is finished.
+Saturday 14 November 2026. Task ID: CE-FORENSIC-AUDIT-20261114. Status: DONE (14 Nov 2026; findings in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`; do not resume from this file). Ran BEFORE the beginner read (`2026-11-14-BEGINNER_READ_LESSONS.md`), which waits until this audit is finished.
 
 Model: Claude Opus 5.5, high effort, on Mac. Reason: a wide check across many files where a miss is costly.
 Folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business` (branch `claude/form-platforms-chatgpt-20261030`). Run all commands from here, never from the main folder.

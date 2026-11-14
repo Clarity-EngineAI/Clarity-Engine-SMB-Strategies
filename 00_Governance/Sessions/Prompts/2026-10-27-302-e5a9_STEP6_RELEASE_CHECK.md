@@ -1,5 +1,7 @@
 Release check, step 6 of 6: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE or replaced (marked 14 Nov 2026 by the forensic audit; evidence: commit 4168877b (step 6 release check)). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest version: v4.27. Task: step 6, release check. Status: not started. Follows CE-S302-CONNECT-20261027-e5a9 (step 5 APPROVED, D-STEP5-APPROVED-302-e5a9).
 
 Objective: find out what must be true before anything goes to a client, and check each item. Plan the list first and show it to Brad before running it.

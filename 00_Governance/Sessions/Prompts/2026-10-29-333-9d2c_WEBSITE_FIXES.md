@@ -1,5 +1,7 @@
 Website audit fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE or replaced (marked 14 Nov 2026 by the forensic audit; evidence: commit ed0fa458 (S334 website audit fixes 1 to 8)). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Model: Claude Sonnet 5.5, reasoning high. Reason: bounded fixes from a measured list in known stylesheets and pages.
 
 - Manifest: `00_Governance/PROJECT_MANIFEST.md`, S333 entry.

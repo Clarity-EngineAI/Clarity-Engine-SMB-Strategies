@@ -1,5 +1,7 @@
 Home first screen on a copy: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE or replaced (marked 14 Nov 2026 by the forensic audit; evidence: commit 9bb2bc8b and checkpoint 2026-10-29-337-9d2c_FIRST_SCREEN_COPY_BUILT.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 - Manifest version: check the header in `00_Governance/PROJECT_MANIFEST.md`. The S336 entry may be missing (see the checkpoint). Add it first if Codex's image-series changes are saved.
 - Task: S337, show the approved first-screen words on a copy of the home page. Status: ready.
 - Objective: a copy of `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html` with the approved first screen, screen 2 heading, cheat sheet screen near the end and one intro ask last. Brad sees it beside today's page.

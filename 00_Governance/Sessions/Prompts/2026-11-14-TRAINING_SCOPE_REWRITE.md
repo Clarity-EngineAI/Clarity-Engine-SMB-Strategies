@@ -1,6 +1,6 @@
 # Training scope rewrite: resume Clarity Engine from this file.
 
-**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-FORENSIC_AUDIT_HANDOFF_AND_TRAINING.md`.**
+**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md` (updated 14 Nov 2026 after the forensic audit).**
 
 In plain words: the replan report is written and waits for Brad's confirm; once he confirms, this session rewrites four training documents to the new topic list.
 
