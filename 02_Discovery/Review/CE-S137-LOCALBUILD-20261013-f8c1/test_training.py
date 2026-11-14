@@ -103,7 +103,7 @@ class TrainingTests(unittest.TestCase):
             self.assertIn('Leave out customer, staff, money and health details.', text)  # 15
             self.assertEqual(page.count('<p class="label">Check this</p>'), 4, key)        # 17: every step has its own
             self.assertEqual(page.count('<strong>Check this</strong> and'), 0, key)       # steps 3 and 4 print their own check, no flip back to step 2
-            self.assertEqual(text.count('If you do not see this:'), 2, key)               # 18
+            self.assertEqual(text.count('If you do not see this:'), 4, key)               # 18: one fix per step
             self.assertIn('Finished example (skip this if you have done it before)', text)  # 10
             self.assertIn('Ticking Stuck, or Check this not working twice, both count as stuck.', text)  # 19
             self.assertIn('Can do it alone:', text)                                       # 20
