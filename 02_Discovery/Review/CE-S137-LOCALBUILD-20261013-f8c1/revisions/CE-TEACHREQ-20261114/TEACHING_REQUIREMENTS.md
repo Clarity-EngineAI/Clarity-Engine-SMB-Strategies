@@ -1,10 +1,10 @@
 # Teaching requirements: what every lesson must have
 
-Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Review draft (rewrite). Authorised by D-TRAININGSYSTEM-20261114. Not approved. No lessons are built. Approving this draft permits a separate confirm to build owner training plan version 1, not the build itself.
+Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Review draft (rewrite). Authorised by D-TRAININGSYSTEM-20261114. Changed Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114): new topic list, check 21, new worked lesson. Not approved. No lessons are built. Approving this draft permits a separate confirm to build owner training plan version 1, not the build itself.
 
 **Superseded:** the pre-rewrite draft (15 checks, commit aa91594a) is replaced by this rewrite under D-TRAININGSYSTEM-20261114. Its check 12 ("Your turn" with no example) asked people to write from scratch and is removed.
 
-**Done:** 20 checks that every lesson must pass, matched to the locked training system. One worked lesson using the breadcrumb ladder, marked against the checks.
+**Done:** 21 checks that every lesson must pass, matched to the locked training system and the training scope plan. One worked lesson using the breadcrumb ladder, marked against the checks.
 **Next:** Brad reviews this draft.
 **Decision needed:** confirm this rewrite as the teaching requirements.
 
@@ -16,7 +16,7 @@ The lesson shape does not change: **Do this, Check this, Expected result.** Thes
 
 ## Where lessons fit
 
-- **One lesson pack per topic.** The same nine topics as the staff skills check and the owner training plan: Privacy; Account instructions and reply style; Projects; Memory; Chat habits; Asking well; Ongoing work; Checking answers; Files and apps.
+- **One lesson pack per topic.** The same nine topics as the staff skills check and the owner training plan (D-TRAINSCOPE-20261114): Privacy and the AI policy; Your voice: test and refine it; Working in projects; Memory habits; Asking well; Ongoing work; Repeat jobs: commands, skills and artifacts; Checking answers; Using files and apps safely.
 - **The pack is written once.** At build time it is filled for one person: their AI, plan and computers from the platform card, their answers from the form or staff check, and their starting step from their topic level.
 - **These checks are marked on one filled lesson,** not on an empty pack, because the card lines and starting step only exist once it is filled.
 - **The same packs serve** the owner training plan (version 1, owner only), staff focus pages and group sessions.
@@ -41,11 +41,11 @@ The lesson shape does not change: **Do this, Check this, Expected result.** Thes
 | 3. Fill a skeleton | Copies a short template and fills the blanks | Check this shows the expected result |
 | 4. Write their own | Writes it themselves, with the must-include list beside them | Check this shows the expected result |
 
-A lesson that only finds or changes a setting (for example turning off training on chats) has step 1 only, because nothing is written.
+No lesson is a settings change. Clarity Engine setup does the settings, voice, projects, memory and app connections (D-TRAINSCOPE-20261114). A lesson teaches people to use what setup gave them.
 
-## The 20 checks
+## The 21 checks
 
-Each one is a yes or no on a single filled lesson. A lesson passes only with 20 yes answers. A check that starts with "if" counts as yes when that case does not arise in the lesson.
+Each one is a yes or no on a single filled lesson. A lesson passes only with 21 yes answers. A check that starts with "if" counts as yes when that case does not arise in the lesson.
 
 **Start**
 1. It opens with one line saying what the person will be able to do, and how that helps their work. [Merrill, Knowles]
@@ -63,7 +63,7 @@ Each one is a yes or no on a single filled lesson. A lesson passes only with 20 
 **Example and options first**
 10. A short finished example comes before any practice. It is marked "Skip this if you have done it before". [Rosenshine, Kalyuga]
 11. Step 1 gives 2 to 4 ready lines to copy. Each has one line saying what it is for. The lesson says what every line must include (for example NZ English; no customer, staff, money or health details). The person writes none of their own words in step 1. [Rosenshine, Renkl and Atkinson]
-12. If the person's form or check answers bear on the lesson (for example their reply style), the matching option comes first and says "your choice". If they answered "I don't know", the option the form already calls a good start is marked "a good start".
+12. If the person's form or check answers bear on the lesson (for example the kinds of information their business keeps), the matching option comes first and says "your choice". If they answered "I don't know", the option the form already calls a good start is marked "a good start".
 
 **Climbing the ladder**
 13. After step 1, each step says "only after step N worked", and adds only one new thing to do. [Rosenshine, Renkl and Atkinson]
@@ -81,6 +81,9 @@ Each one is a yes or no on a single filled lesson. A lesson passes only with 20 
 **Remembering and recording**
 20. It ends with one "Come back to this" question to answer at the next check-in without looking, states the "done once" and "can do it alone" tests below, and has a box for what happened and a Stuck tick. [Dunlosky, Rosenshine]
 
+**Use, not setup**
+21. Teaches use, not setup: no step repeats a setup plan step. (D-TRAINSCOPE-20261114)
+
 ## What "done once" and "can do it alone" mean
 
 These match the training-system strategy word for word in meaning.
@@ -93,102 +96,112 @@ Until the check-in, the lesson stays "done once". If the person is stuck, the re
 ## What these checks do not cover
 
 - Dates, prices and promises. The training plan's own build checks cover those (outputs plan, section 2).
-- Writing lessons, such as drafting a customer reply. Those wait for an accepted task and voice from a real client.
+- Writing lessons, such as drafting a customer reply. Those wait for an accepted task from a real client. The voice comes from the guided voice setup, not a lesson.
 - How group sessions run, how the assembler picks topics, and how the staff check scores. The strategy and staff check strategy set those.
-- Staff reply style. Until the staff check asks it (planned in its own session), staff lessons show all four styles with Plain explanation marked "a good start".
 
 ## Worked lesson, marked against the checks
 
-Made from ChatGPT card 1.7, Plus plan, web app on a Mac, for a made-up plumbing owner who picked "Plain explanation". Owner version 1, so no check result: starts at step 1. The owner did not tick a phone, so the card's phone line is left out. Lines marked (card) are copied word for word from the card. Demo only. No client used.
+Replaced Saturday 14 November 2026 under D-TRAINSCOPE-20261114. The old worked lesson taught pasting text into account settings, which is now a setup plan step. This one teaches a habit.
 
-> **Lesson 2: Tell ChatGPT how you like replies**
-> You will set ChatGPT to answer the way you chose, so you stop fixing long replies by hand.
+Made from the AI policy template (CE-AIPOLICY-20261106-b1e4, sections 2 and 3, on the website branch), filled for a made-up plumbing business. ChatGPT (card 1.8), Plus plan, web app on a Mac. Owner version 1, so no check result: starts at step 1. The owner named Mere, the office manager, as the policy contact. Their form ticked customers' alarm and gate codes as a kind of information the business keeps (`protection.kinds`). Policy lines are copied word for word from the business's own policy, the same way card lines come from the card. Demo only. No client used.
+
+> **Lesson 1: What can go into the AI**
+> You will ask ChatGPT for help with a real job without putting in anything your AI policy keeps out, so the work gets done and stays safe.
 >
-> **Quick look back.** Where do you check whether ChatGPT trains on your chats?
-> Answer: "Open Settings, then Data controls." (card) "Find Improve the model for everyone." (card)
+> **First lesson.** Nothing to look back on yet.
 >
-> **Account instructions** are standing notes ChatGPT reads before every chat.
+> **Your AI policy** is the short agreement everyone in the business signed about using AI at work. This lesson uses its list "What stays out".
 >
 > **Where you start:** step 1.
 >
-> **Finished example** (skip this if you have done it before). One owner wrote:
-> "I run a plumbing business in Tauranga. Use NZ English. Keep replies short. Explain things plainly: what happened and why, in a few sentences."
+> **Finished example** (skip this if you have done it before). One owner first wrote:
+> "Write to John Smith at 12 Rose Street, 021 555 0123. His card payment failed. Ask him to pay again."
+> Then changed it to:
+> "Write a short, friendly note to a customer whose payment did not go through. Ask them to try again. NZ English. Under 80 words."
+> The second one leaves out the name, address, phone number and card details, and still gets a useful draft.
+>
+> **What stays out** (your AI policy, section 3):
+> - Alarm and gate codes for customers' homes (your business)
+> - Passwords, login codes and security answers.
+> - Bank account, card and payment details.
+> - IRD, driver licence and passport numbers.
+> - Anyone's health information.
+> - Staff pay, performance or personal matters.
+> - Anything a customer asked us to keep private, or a contract says stays confidential.
+>
+> Customer details: use only what the task needs. A first name, or "the customer", is often enough.
 >
 > ### Step 1: copy and paste
-> Every line below is safe to use: none has customer, staff, money or health details.
+> Every line below is safe to use: none has customer, staff, money or health details. All use NZ English.
 >
 > **Do this**
-> 1. On the web or desktop app, open Settings, then Personalization. (card)
-> 2. Check Enable customization is on. (card)
-> 3. Copy one line:
->    - A. Plain explanation (your choice): "Explain things plainly: what happened and why, in a few sentences."
->    - B. Quick update: "Keep replies to one or two short lines. Lead with what happened."
->    - C. Step by step: "Answer in short numbered steps. One action per step."
->    - D. Help me decide: "Give two options, one clear reason for each, then ask which I prefer."
-> 4. Paste the agreed text into the Custom Instructions box and save. (card)
+> 1. Open a new chat in your work account.
+> 2. Copy one line:
+>    - A. Running late: "Write a short, friendly text to a customer saying I will be 30 minutes late today. NZ English. Under 40 words."
+>    - B. Quote follow-up: "Write a polite follow-up to a customer who has not replied to a quote from last week. NZ English. Under 80 words."
+>    - C. Job finished: "Write a short thank-you note to a customer after a finished job, asking for a review. NZ English."
+> 3. Paste it into the chat and send it.
 >
-> **Check this.** Open a new chat and ask: "Why might a supplier quote be late?"
+> **Check this.** Read the line you sent. Look for a name, address, phone number, code or money detail.
 >
-> **Expected result.** The answer matches the line you pasted. For A: a few plain sentences, no headings.
-> If you do not see this: go back to line 2 and check it is on.
+> **Expected result.** You find none, and ChatGPT gives you a draft you could use with one or two changes.
+> If you do not see this: copy the line again exactly as shown, and send it in a new chat.
 >
 > ### Step 2: choose and edit (only after step 1 worked)
-> Before you start: your style line from step 1 should already be saved. If it is not, go back to step 1.
-> Leave out customer names, staff details and money.
+> Before you start: step 1 should have left a safe request and a usable draft in your chat. If it did not, go back to step 1.
+> Use a real job from this week. Leave out customer, staff, money and health details.
 >
 > **Do this**
-> 1. On the web or desktop app, open Settings, then Personalization. (card)
-> 2. Copy one business line and change the trade and town to yours:
->    - "I run a plumbing business in Tauranga."
->    - "I run a framing shop in Hamilton."
->    - "I run a garden maintenance business in Nelson."
-> 3. Paste the agreed text into the Custom Instructions box and save. (card)
+> 1. Open a new chat in your work account.
+> 2. Copy one line from step 1.
+> 3. Change one or two details to fit the real job. Write "the customer", not their name.
+> 4. Send it.
 >
-> **Check this.** Open a new chat and ask a question you would really ask this week.
+> **Check this.** Read what you sent against the "What stays out" list above.
 >
-> **Expected result.** A short answer in your chosen style that fits your business.
-> If you do not see this: check both lines are in the box.
+> **Expected result.** Nothing from the list is in it, and the draft still fits the job.
+> If you do not see this: swap the detail for a general word, like "the customer" or "their house", and send it again.
 >
 > ### Step 3: fill a skeleton (only after step 2 worked)
 > **Do this**
-> 1. On the web or desktop app, open Settings, then Personalization. (card)
-> 2. Copy this and fill the blanks: "I run a [trade] business in [town]. Use NZ English. [your style line from step 1]"
-> 3. Paste the agreed text into the Custom Instructions box and save. (card)
+> 1. Open a new chat in your work account.
+> 2. Copy this and fill the blanks: "Write a [kind of message] to the customer about [the job, in general words]. NZ English. Under [number] words."
+> 3. Send it.
 >
 > **Check this** and **Expected result:** the same as step 2.
 >
 > ### Step 4: write your own (only after step 3 worked)
-> **Must include:** NZ English; your trade and town; how you like replies. **Leave out:** customer, staff, money and health details.
+> **Must include:** what you want written; who it is for, in general words; NZ English. **Leave out:** everything on the "What stays out" list above. Not sure about something? Leave it out and ask Mere.
 >
 > **Do this**
-> 1. On the web or desktop app, open Settings, then Personalization. (card)
-> 2. Write your own instructions using the must-include list.
-> 3. Paste the agreed text into the Custom Instructions box and save. (card)
+> 1. Open a new chat in your work account.
+> 2. Write your own request for a real job, using the must-include list.
+> 3. Read it against the "What stays out" list, then send it.
 >
 > **Check this** and **Expected result:** the same as step 2.
 >
 > **If you get stuck**
-> 1. Re-do the step you are on, with the ready lines showing.
-> 2. Shorter check: "On the web or desktop app, open Settings, then Personalization." (card) Look for your line in the box.
+> 1. Re-do the step you are on, with the ready lines and the "What stays out" list showing.
+> 2. Shorter check: read your request once and look for any name or number. None means it passes.
 > 3. Still not right? Write what happened below, tick Stuck, and bring it to the next check-in.
 > Ticking Stuck, or Check this not working twice, both count as stuck.
-> Optional practice: ChatGPT's study mode, in a normal chat. Practice only, not the check.
+> Optional practice: ask ChatGPT to quiz you on the "What stays out" list with made-up examples. Practice only, not the check.
 >
-> **Come back to this.** Where do account instructions live, and what is one line in yours?
+> **Come back to this.** Name three things your AI policy keeps out of the AI, and say what you do when you are not sure.
 >
 > **Done once:** the step you were on worked today, and Check this showed the expected result.
-> **Can do it alone:** at the next check-in, you answer the question above and change your instructions again without this lesson in front of you.
+> **Can do it alone:** at the next check-in, you answer the question above and write a safe request for a real job without this lesson in front of you.
 >
 > What happened: [box]  Stuck: [tick]
 
-**Marked:** 1 to 20 yes. Notes: 6, every screen name is a (card) line, including the look-back answer and the shorter check. 7, the feature is Available on Plus on the card, and the phone line is left out because no phone was ticked. 9, no picture needed. 12, "Plain explanation" is the owner's choice, so it is first. 16, starts at step 1; step 2 has its before-you-start line.
+**Marked:** 1 to 21 yes. Notes: 2, lesson 1 says "First lesson". 3, one habit: keeping out what the policy lists. 6, the lesson names no screen, menu or button, so it has no card lines; "Open a new chat" is plain words, as in the old worked lesson. 7, no card feature is used; the "if" cases do not arise. 9, no picture needed. 12, the business's own kind of information (`protection.kinds`) prints first in the list, marked "your business". 16, starts at step 1; step 2 has its before-you-start line. 21, no setting is opened or changed; the work account and the training-on-chats setting were done in setup, and the lesson does not touch them.
 
 **Limits.**
 - This is a read-through by the writer, not a trial with a real beginner.
-- The card's step "Paste the agreed text into the Custom Instructions box and save" was written for the setup plan. "The agreed text" reads oddly in a lesson. A lesson-friendly line would need a change to the card, which is card recheck work, not done here.
-- The card has no separate menu-name field, so packs can only use whole card step lines. That works for this lesson. A later pack may need a short place name (for example just "the Custom Instructions box") on its own; that would be a card change too.
-- Menu names come from card 1.7, checked against its own sources. They were not re-checked on screen today.
-- The plumbing business is made up.
+- If "Open a new chat" counts as a button name under check 6, it needs a card line. No card holds a new-chat step today.
+- The AI policy template is Approved as a master standard (D-AIPOLICY-B1-20261107) but not cleared for a first paying client. It sits on the website branch, not this one. Its wording was read on 14 November 2026.
+- A business with no signed AI policy cannot have this lesson. The assembler would need to leave it out with one line saying why, the same as Not on this plan. That rule is not written yet.
+- The plumbing business, Mere and the example request are made up.
 
 ## What changed from the superseded draft
 
@@ -196,6 +209,15 @@ Made from ChatGPT card 1.7, Plus plan, web app on a Mac, for a made-up plumbing 
 - New: ready lines before free writing (11), answers driving option order (12), starting step by level (16), the fixed stuck path (19), card lines for every screen name (6, widened), and plan availability (7, moved in from "not covered").
 - "Done once" now records the ladder step, matching the strategy.
 - Old checks 1 to 4, 7 to 11 and 14 are kept, renumbered.
+
+## What changed under D-TRAINSCOPE-20261114
+
+- The topic list is the new nine.
+- The rule that a lesson may only find or change a setting is gone. No lesson is a settings change.
+- New check 21: teaches use, not setup.
+- The worked lesson now teaches "What can go into the AI" from the AI policy. The old one taught pasting text into account settings.
+- Check 12's example now names the kinds of information the business keeps. The rule itself is unchanged.
+- The staff reply style line under "What these checks do not cover" is gone. The voice comes from setup.
 
 ## Sources
 
@@ -211,4 +233,4 @@ Made from ChatGPT card 1.7, Plus plan, web app on a Mac, for a made-up plumbing 
 
 Checked on 14 November 2026 by web search against publisher pages, abstracts and summaries. Renkl and Atkinson was added in this rewrite and checked the same day against a university repository record and a citation listing. The full texts were not read.
 
-Project sources: `revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md` (Approved, D-TRAININGSYSTEM-20261114: skill alignment, done once, stuck scaffolds, card slots); `revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md` (ladder lesson); `revisions/CE-LEARNAPPROACH-20261114/LEARNING_APPROACH_PLAN.md` (breadcrumb ladder table); `revisions/CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md` (levels and "I don't know", lines 43 to 52; group rules, lines 204 to 210; Not on this plan, line 232); `revisions/CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md` (nine topics, Not on this plan and Not checked handling); `platform_cards/chatgpt.json` 1.7 (`custom_instructions` steps 1 to 3, `data_use` steps 1 and 2); `model.py` lines 43 and 44 (reply styles and "Plain explanation is a good start").
+Project sources: `revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md` (Approved, D-TRAININGSYSTEM-20261114: skill alignment, done once, stuck scaffolds, card slots); `revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md` (ladder lesson); `revisions/CE-LEARNAPPROACH-20261114/LEARNING_APPROACH_PLAN.md` (breadcrumb ladder table); `revisions/CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md` (levels and "I don't know", lines 43 to 52; group rules, lines 228 to 234; Not on this plan, line 256); `revisions/CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md` (nine topics, Not on this plan and Not checked handling); `revisions/CE-TRAINSCOPE-REPLAN-20261114/TRAINING_SCOPE_REPLAN.md` (Approved, D-TRAINSCOPE-20261114: new topics, setup versus training, check 21); `09_Document_Templates/Review/CE-AIPOLICY-20261106-b1e4/AI_POLICY_TEMPLATE_v0.1_Review.md` on the website branch (sections 2 and 3, worked lesson); `pack.py` line 40 (`protection.kinds`).

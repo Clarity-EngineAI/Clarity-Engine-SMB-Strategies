@@ -1,6 +1,6 @@
 # Staff skills check: strategy
 
-CE-FORM-STAFFCHECK. 2 November 2026, Pacific/Auckland. Status: APPROVED as a strategy (see Approval record at the end). A strategy only. Nothing is built. Approving it does not approve building the check, sending anything to staff, hosting or email.
+CE-FORM-STAFFCHECK. 2 November 2026, Pacific/Auckland. Status: APPROVED as a strategy (see Approval record at the end). Topics, questions and setup checks re-cut Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114). A strategy only. Nothing is built. Approving it does not approve building the check, sending anything to staff, hosting or email.
 
 Follows Brad's brief of 30 October 2026, recorded in `00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md`. Feeds output 4 (and part of output 2) in the [outputs plan](../CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md).
 
@@ -12,7 +12,7 @@ Each staff member gets a short check on their phone, about 5 minutes. It shows w
 
 Brad sees the same gaps again and again in real businesses:
 
-- AI not set up: no account instructions, memory never looked at.
+- AI not set up: no account instructions, memory never looked at. (Clarity Engine setup now does this. The check only reports it to the setup plan.)
 - No projects, so every job starts from scratch.
 - Chats that run far too long, and a huge chat list nobody can search.
 - Weak requests, and replies that are long and unhelpful.
@@ -34,11 +34,11 @@ The check replaces the single question "How comfortable are you using AI?" propo
 
 ## How the check works
 
-- About 23 short questions. One question a screen, made for a phone.
+- About 29 short questions. One question a screen, made for a phone.
 - Three opening questions: which AI they use for work, whose account it is, and which computer they use.
-- Then 2 questions for each of 9 topics (3 for privacy), and one last opt-in question.
+- Then 5 setup checks (not scored), 2 questions for each of 9 topics (4 for privacy and the AI policy), and one last opt-in question.
 - Two kinds of question:
-  - **Look and check.** "Open ChatGPT, go to Settings, then Personalization. Is anything written there?" This checks what is actually set up.
+  - **Look and check (setup checks).** "Open ChatGPT, go to Settings, then Personalization. Is anything written there?" This checks what is actually set up. Since D-TRAINSCOPE-20261114 these are never scored. They go to the setup plan only.
   - **What would you do.** A short everyday situation with 3 or 4 answers. People rate themselves too high, so this checks what they know without asking them to rate themselves.
 - Every question has "I don't know". That answer is never wrong. It means "start here".
 - Someone who answers "I don't use AI yet" to the first question skips the rest. Their plan starts at the beginning.
@@ -51,14 +51,14 @@ The check replaces the single question "How comfortable are you using AI?" propo
   - **Getting there:** 40% to 79%.
   - **Solid:** 80% or more.
 - The person sees their levels as "Solid on 5 of 9 topics". No percentages, no pass or fail.
-- Some answers also flag a **setup problem**, separate from the person's skill. Examples: training on chats is on, or they use a personal account for work. These go to the setup plan, not the person's score.
+- Some answers also flag a **setup problem**, separate from the person's skill. Examples: training on chats is on, or they use a personal account for work. These go to the setup plan, not the person's score. Every setup check uses this route.
 - The cut points are a starting guess. Tune them after the first real business.
 
 ## The 9 topics and sample questions
 
-Topics follow the same safe order as the setup plan: protection first.
+Re-cut to the new topic list on Saturday 14 November 2026 (D-TRAINSCOPE-20261114). Topics follow the same safe order as the setup plan: protection first.
 
-Words in [square brackets] come from the platform card. For ChatGPT, [AI] is "ChatGPT" and [instructions route] is "Settings, then Personalization".
+Words in [square brackets] come from the platform card. For ChatGPT, [AI] is "ChatGPT" and [instructions route] is "Settings, then Personalization". Words in {curly brackets} come from the business's own AI policy (template CE-AIPOLICY-20261106-b1e4): {policy contact} is `policy.contact_name`.
 
 ### Opening questions (not scored)
 
@@ -67,84 +67,94 @@ Words in [square brackets] come from the platform card. For ChatGPT, [AI] is "Ch
   - "My own" flags a setup problem: work chats sit outside the business's control.
 - What computer do you use for work? Mac / Windows / I mostly use my phone / I don't know
 
-### 1. Privacy
+### Setup checks (not scored)
 
-What to keep out, and how the account is protected. Card: `data_use`, `sharing`.
+These look at settings Clarity Engine owns. They are never scored and never count against the person. Every answer goes to the setup plan only, through the setup problem route under Scoring. Before setup, they show the starting point. After setup, they confirm setup reached this person.
+
+- Look: open [AI], go to [data use route]. Is [training setting name] on or off?
+  - Off / On (setup problem) / I couldn't find it (setup problem) / I don't know (setup problem)
+- Look: open [AI], go to [instructions route]. Is anything written there?
+  - Yes / It's empty (setup problem) / I couldn't find it (setup problem) / I don't know (setup problem)
+- Look: open [AI]. Can you see the projects set up for your work?
+  - Yes / I can see a projects area but no projects for my work (setup problem) / I can't see it (setup problem) / I don't know (setup problem)
+- Look: open [AI], go to [memory route]. Is memory on?
+  - On / Off (setup item: check it matches the setup plan) / I couldn't find it (setup problem) / I don't know (setup problem)
+- Look: is [AI] on your work computer or phone, signed in to the work account?
+  - Yes, the work account / Yes, but I'm not sure which account (setup problem) / No (setup item) / I don't know (setup problem)
+
+### 1. Privacy and the AI policy
+
+What goes in, what stays out, and what to do if something goes wrong. From the business's AI policy, sections 2, 3 and 6. No card feature: the privacy settings are set in setup.
 
 - Which of these is fine to paste into your work AI?
   - A customer's bank details (0)
   - A newsletter draft with no names in it (2)
   - A note about a staff member's health (0)
   - I don't know (0)
-- Look: open [AI], go to [data use route]. Is [training setting name] on or off?
-  - Off (2) / On (0, setup problem) / I couldn't find it (0) / I don't know (0)
 - You want a colleague to see a useful chat. What's safest?
   - Send them a share link straight away (0)
   - Read it through first, then share it with just them, or copy the useful part (2)
   - Screenshot the whole chat to the team group chat (0)
   - I don't know (0)
+- You're not sure if a customer's note is OK to put into the AI. What does our AI policy say?
+  - Put it in. The work account is private (0)
+  - Paste it into my own free account instead (0)
+  - Leave it out and ask {policy contact} (2)
+  - I don't know (0)
+- You realise you pasted a customer's card number into the AI. What do you do first?
+  - Delete the chat and say nothing (0)
+  - Stop, don't share it any further, and tell {policy contact} the same day (2)
+  - Wait and see if anything happens (0)
+  - I don't know (0)
 
-### 2. Account instructions and reply style
+### 2. Your voice: test and refine it
 
-Card: `custom_instructions`.
+Clarity Engine sets up each person's writing voice in setup. This topic checks they test it and make it better. How the voice learns from edits is set by the guided voice setup step, which is not planned yet. Recheck this wording when it is.
 
-- Look: open [AI], go to [instructions route]. Is anything written there?
-  - Yes, about me and how I like replies (2)
-  - Yes, but I'm not sure what (1)
-  - It's empty (0)
-  - I couldn't find it (0)
-- Replies are always long and full of headings. What's the best fix?
-  - Ask for shorter replies each time (1)
-  - Add "keep replies short and plain" to the account instructions (2)
+- Your AI drafts are always long and full of headings. What's the best fix?
+  - Ask for shorter replies every time (1)
+  - Edit the draft to how you'd send it, and let the voice learn from it (2)
   - Put up with it (0)
   - I don't know (0)
-
-### 3. Projects
-
-Card: `projects`.
-
-- Look: open [AI]. Can you see a Projects area?
-  - Yes, and I use at least one project (2)
-  - I can see it but haven't used it (1)
-  - I can't see it (0)
+- How do you check the voice set up for you really sounds like you?
+  - Trust it. It was set up for me (0)
+  - Send the first draft to a customer and see (0)
+  - Ask it to draft a reply you sent last week, and compare the two (2)
   - I don't know (0)
-- You write the newsletter every month. Where's the best place for that work?
+
+### 3. Working in projects
+
+Using the projects Clarity Engine built in setup.
+
+- You write the newsletter every month. Where should that work happen?
   - A new chat each month, starting from scratch (0)
   - One very long chat that I keep adding to (0)
-  - A "Newsletter" project with the instructions and past issues in it (2)
+  - In the Newsletter project, adding each finished issue as an example (2)
+  - I don't know (0)
+- A project produces something the whole business could use, like a good customer FAQ. What do you do?
+  - Leave it in the chat (0)
+  - Save it to the shared company folder so others can use it (2)
+  - Ask the AI to remember it (0)
   - I don't know (0)
 
-### 4. Memory
+### 4. Memory habits
 
-Card: `memory`.
+Memory is for you, not the business. Business facts live in files.
 
-- Look: open [AI], go to [memory route]. Have you checked what it remembers about you?
-  - Yes, and I've removed things that were wrong (2)
-  - Yes, I've had a look (1)
-  - No (0)
-  - I couldn't find it (0)
 - Where should your current price list live?
   - In the AI's memory (0)
   - In our business system, with a copy added to the project when needed (2)
   - In a chat I can scroll back to (0)
   - I don't know (0)
-
-### 5. Chat habits
-
-Starting new chats, naming them and finding them again. No card feature yet (see open items).
-
-- You've used one chat all morning for lots of different things. Replies are getting muddled. Best move?
-  - Keep going (0)
-  - Start a new chat (1)
-  - Ask for a short summary, then start a new chat with it (2)
-  - I don't know (0)
-- How do you find a chat from last week?
-  - Scroll until I see it (0)
-  - Search, or look in its project (2)
-  - I give up and start again (0)
+- The AI says something about you that's wrong or out of date. What do you do?
+  - Ignore it (0)
+  - Correct it in that chat (1)
+  - Open [memory route], find it, and fix or remove it (2)
   - I don't know (0)
 
-### 6. Asking well
+### 5. Asking well
+
+The old "Chat habits" and "Asking well" topics, merged. The lesson adds the standard commands table. No card feature.
 
 - Which request will get the more useful reply?
   - "Write an email to a customer." (0)
@@ -156,19 +166,34 @@ Starting new chats, naming them and finding them again. No card feature yet (see
   - Give up and write it myself (0)
   - I don't know (0)
 
-### 7. Ongoing work
+### 6. Ongoing work
 
-Picking up a job across several days.
+Picking up a job across several days: plan first, watch the chat length, save a next-session note.
 
+- You've used one chat all morning for lots of different things. Replies are getting muddled. Best move?
+  - Keep going (0)
+  - Start a new chat (1)
+  - Ask for a short summary, then start a new chat with it (2)
+  - I don't know (0)
 - You're halfway through a big job and need to stop for the day. What helps most tomorrow?
   - Leave the chat open (0)
   - Ask the AI for a short "where we got to and what's next" note, and save it in the project (2)
   - Keep it in my head (0)
   - I don't know (0)
-- When you come back to ongoing work, how do you start?
-  - I explain everything again (0)
-  - I scroll up the old chat (1)
-  - I paste my saved note, or open the project (2)
+
+### 7. Repeat jobs: commands, skills and artifacts
+
+Everyone learns these exist. Intermediate and advanced people learn to make them. Any menu name comes from the card.
+
+- You write the same weekly report every Friday, with the same long request. Best move?
+  - Type the request fresh each week (0)
+  - Copy it from an old chat (1)
+  - Save it as a repeat job (a command or skill) so it runs the same way each time (2)
+  - I don't know (0)
+- A workmate shares a saved command that writes quote follow-ups. Before you use it for customers, what do you do?
+  - Use it straight away. It works for them (0)
+  - Try it on one real quote and check the result (2)
+  - I don't know (0)
 
 ### 8. Checking answers
 
@@ -180,19 +205,18 @@ Picking up a job across several days.
 - "If the AI sounds confident, it's usually right."
   - Agree (0) / Disagree (2) / I don't know (0)
 
-### 9. Files and apps
+### 9. Using files and apps safely
 
-Card: `files`, `desktop_app`, `phone_app`.
+Card: `files`, `desktop_app`, `phone_app`, for menu names only. App connections are made in setup.
 
 - You need a summary of a 20-page supplier contract. Best way?
   - Retype the important bits (0)
   - Attach the file (1)
   - Check the owner is fine with this file going in, then attach it (2)
   - I don't know (0)
-- Look: is [AI] on your work computer or phone, signed in to the work account?
-  - Yes, the work account (2)
-  - Yes, but I'm not sure which account (1, setup problem)
-  - No (0, setup item, not a skill gap)
+- Your AI is connected to your work email. You ask it to answer a customer. What should happen?
+  - It sends the reply for me (0)
+  - It writes a draft, and I read and fix it before I send it (2)
   - I don't know (0)
 
 ### Last question (opt in)
@@ -228,14 +252,14 @@ Recommended:
 
 ## How tailoring uses the platform cards
 
-- **Look and check questions** fill their menu route from the card's steps. One question bank serves every AI. Adding a new AI means adding a card, not new questions.
-- If a feature is **Not on this plan**, its look question is skipped and the topic says "not on your plan". It never scores as weak.
-- If a feature is **Not checked**, or the card has no steps for it, the look question is skipped and only the "what would you do" questions count. The plan says "after we check your plan".
+- **Setup checks** fill their menu route from the card's steps. So do the few scored questions that name a menu (for example [memory route]). One question bank serves every AI. Adding a new AI means adding a card, not new questions.
+- If a feature is **Not on this plan**, its setup check is skipped and the setup plan says "not on your plan". Setup checks never score, so nothing scores as weak.
+- If a feature is **Not checked**, or the card has no steps for it, its setup check is skipped and the setup plan says "after we check your plan". A scored question that names a menu falls back to plain words with no menu name.
 - The training plan lessons use the card's steps for that plan and computer, the same way the setup plan does.
-- **An AI with no card** (Copilot, Gemini, others today): only the "what would you do" questions run. The owner's summary says a card is needed before look questions and tailored lessons.
+- **An AI with no card** (Copilot, Gemini, others today): the setup checks are skipped and only the "what would you do" questions run. The owner's summary says a card is needed before look questions and tailored lessons.
 - **A person using a different AI from the business**: flagged as a setup problem, then treated as above.
 
-Card coverage today:
+Card coverage when this strategy was written (2 November 2026). The cards have moved on since: ChatGPT is now 1.8 and Claude 0.7. Recheck before building:
 
 - ChatGPT 1.1: every feature has steps. All plans Available, except a few Not checked on Go and Enterprise.
 - Claude 0.2: only account instructions, projects and the desktop app have steps. Memory, files, training on chats, sharing and the phone app have none. Every plan state except the desktop app is Not checked. So a Claude business today gets mostly "what would you do" questions.
@@ -259,7 +283,7 @@ Recommended path first in each.
 
 ## Open items, not decisions
 
-- **Chat list on the cards.** Neither card has a feature for searching, renaming or archiving chats. Topic 5 cannot be tailored until a `chat_list` feature is added. Recommended: add it in the next card update.
+- **Chat list on the cards.** The chat search question was dropped when Chat habits merged into Asking well (D-TRAINSCOPE-20261114), so the check no longer needs a `chat_list` card feature. A lesson that names the chat search menu still would.
 - **Claude card gaps** above. Tailoring for Claude stays thin until those are filled.
 - **Link to the `people` list.** The existing assigned link was found, not tested for this use.
 
@@ -281,5 +305,7 @@ Approved, as recommended:
 3. Group rule: half or more, 5 or more people, privacy always in the group.
 4. Build the check inside the existing form. Hosting and sending stay undecided.
 5. Answers kept for the support period, then deleted, with the owner told at the start. The exact period is set per client in the support agreement.
+
+**Amended** Saturday 14 November 2026 under D-TRAINSCOPE-20261114: the 9 topics re-cut to the new list, Look questions turned into setup checks (not scored, sent to the setup plan only), the voice best answer rewritten, and 2 AI policy questions added. The group rule, privacy rules and who sees what are unchanged. The new questions were read, not tested with staff.
 
 Scope: the strategy only. Still waits for its own approval: the outputs plan as a whole, building the check, the full question bank, sending to staff, hosting, email and any client use.

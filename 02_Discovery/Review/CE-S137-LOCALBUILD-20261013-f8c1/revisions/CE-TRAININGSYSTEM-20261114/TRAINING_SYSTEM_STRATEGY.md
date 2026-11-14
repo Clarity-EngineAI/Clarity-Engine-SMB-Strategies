@@ -1,6 +1,6 @@
 # Training system strategy: per-topic, templated, current
 
-Saturday 14 November 2026, 12:51 PM NZDT. Updated Saturday 14 November 2026, 1:00 PM NZDT. Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Approved (D-TRAININGSYSTEM-20261114). Strategy only. Nothing is built. This approval does not permit building, account changes, hosting, sending or client use.
+Saturday 14 November 2026, 12:51 PM NZDT. Updated Saturday 14 November 2026, 1:00 PM NZDT. Topic list replaced Saturday 14 November 2026 under D-TRAINSCOPE-20261114 (task CE-TRAINSCOPE-DOCS-20261114). Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Approved (D-TRAININGSYSTEM-20261114; topic list and the setup rule by D-TRAINSCOPE-20261114). Strategy only. Nothing is built. This approval does not permit building, account changes, hosting, sending or client use.
 
 **Done:** Brad confirmed this training-system strategy in chat (D-TRAININGSYSTEM-20261114). Locks per-topic lesson packs, card currency, progress tracking and stuck scaffolds.
 **Next:** rewrite teaching requirements to match (CE-TEACHREQ-20261114).
@@ -12,7 +12,7 @@ Saturday 14 November 2026, 12:51 PM NZDT. Updated Saturday 14 November 2026, 1:0
 
 After the big owner questionnaire, each staff member does a short skills check on their phone. Clarity Engine scores nine topics separately. It then builds a short personal focus list from ready-made lesson packs for those topics, and a group list for things most people need. Menu names and “is this on your plan?” come from the platform card, not from typing into every lesson by hand. You watch progress in Clarity Engine’s own records. When someone is stuck, the pack already says the next smaller step. You do not invent a new course for each person.
 
-This rejects three whole Beginner / Intermediate / Advanced courses. Someone can be Solid on Projects and Start here on Privacy; one band would either re-teach Projects or skip Privacy.
+This rejects three whole Beginner / Intermediate / Advanced courses. Someone can be Solid on Working in projects and Start here on Privacy; one band would either re-teach projects or skip Privacy.
 
 ## Decision locked in this note
 
@@ -41,17 +41,19 @@ Staff skills check --> Topic levels ---------/          \--> Owner training plan
 
 ## The nine topics (one pack each)
 
-Same safe order as the staff check and training plan plan:
+Same safe order as the staff check and training plan plan. Replaced on Saturday 14 November 2026 by D-TRAINSCOPE-20261114 (source: `../CE-TRAINSCOPE-REPLAN-20261114/TRAINING_SCOPE_REPLAN.md`, "Recommended plan"):
 
-1. Privacy  
-2. Account instructions and reply style  
-3. Projects  
-4. Memory  
-5. Chat habits  
-6. Asking well  
-7. Ongoing work  
+1. Privacy and the AI policy  
+2. Your voice: test and refine it  
+3. Working in projects  
+4. Memory habits  
+5. Asking well (the old "Chat habits" and "Asking well" merged, with the commands table)  
+6. Ongoing work (plan mode, context limits, next-session prompt)  
+7. Repeat jobs: commands, skills and artifacts  
 8. Checking answers  
-9. Files and apps  
+9. Using files and apps safely  
+
+**Setup rule (D-TRAINSCOPE-20261114):** a lesson never teaches a step the setup plan already did. Clarity Engine setup does the settings, voice setup, project build, memory setup, app connection and the Admin handoff. Training teaches people to use what setup gave them. A topic pack that needs a setting points to the setup plan record; it does not walk the person through changing it.
 
 ## Skill alignment (not one label)
 

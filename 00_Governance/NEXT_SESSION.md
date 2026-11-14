@@ -1,3 +1,17 @@
+# Training scope documents: Brad confirms
+
+In plain words: the four training documents are rewritten so training teaches use of AI and setup does the settings work. Brad reads them and confirms.
+
+Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAINING_SCOPE_DOCUMENTS_REWRITTEN.md`. Decision: D-TRAINSCOPE-20261114. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Gate: Brad confirms the four changed documents (listed in the checkpoint) in chat.
+
+Main, after that confirmation: Setup steps plan for the training scope: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-SETUP_STEPS_PLAN_TRAINSCOPE.md.
+
+Recommended next-session model: Claude Opus 5.5, reasoning level high, for planning new service steps with privacy and trust risks.
+
+Previous version of this block, kept below.
+
 # Training scope documents rewrite
 
 In plain words: Brad confirmed the training scope plan. Next is rewriting four documents so training teaches use of AI and setup does the settings work.
