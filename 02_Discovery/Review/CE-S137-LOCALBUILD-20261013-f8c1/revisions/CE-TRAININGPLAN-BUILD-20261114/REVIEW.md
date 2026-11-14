@@ -1,6 +1,6 @@
 # Owner training plan, version 1: build review
 
-Saturday 14 November 2026. Task CE-TRAININGPLAN-BUILD-20261114. Writer: Claude. Status: Review. Authorised by Brad's confirm in chat on 14 November 2026, after the teaching requirements were approved (D-TEACHREQ-20261114). Demo only. No client used, no account changed, nothing sent.
+Saturday 14 November 2026. Task CE-TRAININGPLAN-BUILD-20261114. Writer: Claude. Status: Approved by Brad, Saturday 14 November 2026 (D-TRAININGPLAN-V1-20261114), task CE-TRAININGPLAN-CONFIRM-20261114. Previously: Review. Authorised by Brad's confirm in chat on 14 November 2026, after the teaching requirements were approved (D-TEACHREQ-20261114). Demo only. No client used, no account changed, nothing sent.
 
 **Done:** the owner training plan builder works. It makes a training plan from a finished form, the platform card and nine lesson packs, plus a starter for people who have never used AI. Three demo samples are built.
 **Next:** Brad reads the samples and confirms or sends back the plan. A client cannot use it yet (see "Not safe to build on").
