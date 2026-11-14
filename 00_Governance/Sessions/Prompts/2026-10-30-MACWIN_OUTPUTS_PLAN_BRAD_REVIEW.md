@@ -1,5 +1,7 @@
 Staff skills check strategy, then outputs plan review: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-MACWIN-20261030/REVIEW.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 703e7ae2, 27f81cae). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: both platform cards now hold Mac and Windows steps, and the four one-button outputs are planned. Brad's review of the plan is open. Nothing is built.
 
 Model: Claude Opus 5.5, reasoning high. Reason: the first output (setup plan) changes the pack builder and its tests.

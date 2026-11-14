@@ -1,5 +1,7 @@
 Remaining release checks: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: Checkpoints/2026-10-27-303-f1a3_RELEASE_CHECKS_DONE.md (added 0938a06f); Reviews/CE-S303-RELEASE-20261027-f1a3/RELEASE_CHECK.md:85). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest v4.30. Task CE-S303-RELEASE-20261027-f1a3, status REVIEW. Model: Claude Sonnet 5.5, medium.
 
 Objective: close the checks not yet run on the Mac-only form, then give Brad one recommendation on client release.

@@ -1,5 +1,13 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Second adversarial audit, part 2 | Saturday 14 November 2026, late night
+
+- CE-AUDIT2-20261114 part 2 Review, verdict DEFECTIVE: part 2 section of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md`. 20 findings (P2-01 to P2-20); no foundation check failed.
+- Fixed: eight lesson lines that could not work as written (starter steps 1 and 2, privacy shorter check, repeat steps 3 and 4 fix, asking line C, voice line A, ongoing step 1 fix, Claude help-page full stop). Two new tests; suite 253. Samples rebuilt.
+- Records: 52 prompt files marked done or replaced (two live before this session, now none besides the next prompt); 18 task-history entries added to `NEXT_SESSION_MANIFEST.md` (R-07 Done). Fresh-machine run proven on a clean worktree.
+- Roadmap `00_Governance/ROADMAP_TRAINING_PLAN.md` now R-01 to R-22. Brad's calls waiting: R-03, R-04, R-05, R-17, R-18, R-20.
+- Next: `Sessions/Prompts/2026-11-15-CARD_FIXES_R01_R02.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-AUDIT2_PART2_DONE.md`.
+
 ## Second adversarial audit, part 1 | Saturday 14 November 2026, night
 
 - CE-AUDIT2-20261114 part 1 Review, verdict DEFECTIVE: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md`. 20 findings; no foundation check failed.

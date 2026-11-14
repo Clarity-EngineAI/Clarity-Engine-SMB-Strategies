@@ -1,5 +1,7 @@
 Home page plan and palette check: Brad's notes from the side session. Read this before any more website build.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 4cc2a0f3, c67c4687; Reviews/CE-S307-LOGOKIT-20261028-9d2c/F4_HOME_PLAN_AND_PALETTE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Model: Claude Opus 5.5, reasoning high. Reason: strategy and design judgement, plus an honest call on how much earlier work still holds.
 
 ## What Brad decided (29 October 2026, side session S335)

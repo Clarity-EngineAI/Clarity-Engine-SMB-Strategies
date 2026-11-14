@@ -1,5 +1,7 @@
 Website review and P3 choice: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**REPLACED (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 4fc67de7; NEXT_SESSION_MANIFEST.md:2210 ("Brad found the site flat; proof and journey strategy requested")). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Model: Claude Sonnet 5.5, reasoning high. Reason: Brad's review, then bounded P3 fixes from a measured list.
 
 - Manifest: `00_Governance/PROJECT_MANIFEST.md`, S334 entry.

@@ -1,5 +1,7 @@
 Website design proof and visitor journey: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 32de68bb; Checkpoints/2026-10-29-335-9d2c_WEBSITE_PROOF_BUILT.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Model: Claude Opus 5.5, reasoning high. Reason: a design and strategy judgement across the palette, journey and movement; the last two sessions followed rules and missed the design.
 
 ## What Brad said on 29 October 2026 (chat, S334), in his words where it matters

@@ -121,3 +121,89 @@ Not done in part 1. Part 2 re-scores every lesson from the built pages.
 1. Part 2 of this audit (lessons, records, prompts, fresh machine): `00_Governance/Sessions/Prompts/2026-11-14-ADVERSARIAL_AUDIT_2_PART2.md`. Opus 5.5, high.
 2. Card fix session from R-01 and R-02 (quoted page text above), cards to ChatGPT 1.10 and Claude 0.9, rebuild setup and training samples. Sonnet 5.5, medium.
 3. Brad's three calls (R-03, R-04, R-05) in `00_Governance/ROADMAP_TRAINING_PLAN.md`.
+
+---
+
+# Part 2: lessons, records, prompts, fresh machine
+
+Saturday 14 November 2026, late night. Task CE-AUDIT2-20261114 (part 2 of 2). Writer: Claude (Opus 5.5, high). Prompt: `00_Governance/Sessions/Prompts/2026-11-14-ADVERSARIAL_AUDIT_2_PART2.md`. Brad said "go" to the shape in chat.
+
+**Verdict: DEFECTIVE.** No foundation check failed: every path, commit and count in the records resolves, the look-back chain holds with lessons left out, and a clean copy passes every test once the setup script has run and two local files are copied. But eight lesson lines told a beginner to do something that could not work as written (fixed here, two new tests, 253 pass), nothing stops a real client getting the uncleared policy wording, and one client sample teaches eight lessons before the AI policy exists (both Brad's calls).
+
+## Not checked (say this first)
+
+- Ready lines were not run on a real model (R-14, needs Brad's yes).
+- No real beginner, account or computer. Policy wording is still template v0.1.
+- The fresh-machine run was on this Mac, from a clean worktree. Not on a Mac with no Codex app (see P2-17), not on Windows.
+- The "Open a new chat" card-line question from `TEACHING_REQUIREMENTS.md` line 205 is still open (folded into R-18).
+- The rebuilt samples were checked by script and text read, not reopened in a browser.
+
+## Findings (part 2)
+
+| # | Severity | What | Evidence | Outcome |
+|---|---|---|---|---|
+| P2-01 | wrong | Starter, step 1: Check this asks for "a line that says the AI can be wrong". Ready line A ("what a small business can use an AI chat for") will not give one, so the first check in the first lesson fails. | Old `training_lessons.py` STARTER s1 check, quoted above. | **Fixed.** Check now "Look for one thing in it you would check before using it", as steps 2 to 4. Shorter check matched. Test `test_each_check_and_fix_fits_what_the_step_sends`. |
+| P2-02 | wrong | Starter, step 2: "Copy one line from step 1. Swap "a small business"...". Only line A says "a small business". | DEMO-02 text, step 2 Do lines. | **Fixed.** "Copy line A from step 1." Same test (errored before: no `s2_do`). |
+| P2-03 | wrong | Privacy shorter check: "look for any name or number. None means it passes." Every ready line holds a number ("30 minutes", "Under 40 words"), so it always fails. | DEMO-02 lines 153 to 155 and 219 of the page text. | **Fixed.** "any name, address, phone number or money amount". Same test. |
+| P2-04 | wrong | Repeat jobs, steps 3 and 4: fix line says "send line B again". Those steps send no line B (step 2's check is shared with 3 and 4). | DEMO-02 page text lines 508 and 524. | **Fixed.** "in the same chat, send "Put [brackets] in place of every detail that changes."" Same test. |
+| P2-05 | untidy | Asking well, line C asks the AI to ask questions first, so Check this (kind, length, tone) cannot pass on the first answer. | Ready line C, step 1 check. | **Fixed.** Check adds "If you sent line C, answer its questions first." Same test. |
+| P2-06 | wrong | Voice, line A asks for a reply about "what time we open tomorrow". The AI does not know the hours and will make one up, the fault lesson 1 warns about. | Ready line A, voice lesson. | **Fixed.** Line A is now a call-back reply with no facts to invent. Same test. |
+| P2-07 | untidy | Ongoing work, step 1 fix: "add "Use exactly that number."" The line asks for 3 to 5, not one number. | Step 1 fix. | **Fixed.** "Use no more than 5 steps." Steps 2 to 4 keep "that number of steps" (step 3 gives a number). |
+| P2-08 | untidy | Claude page: "How can I create and manage projects?. Or ask". | DEMO-03 page text. | **Fixed.** `training.py` adds no full stop after a title ending "?". Test `test_a_help_page_title_ending_in_a_question_mark_gets_no_full_stop` failed before, passes now. |
+| P2-09 | untidy | Policy list: the business's own line ("Alarm and gate codes... (your business)") has no full stop; the template lines do. | DEMO-01 and 02 "What stays out" list. | Roadmap R-16. |
+| P2-10 | wrong (Class 5) | The policy wording is template v0.1, not cleared for a paying client. That is said only in a code comment (`training.py` line 19). The page says "your AI policy, section 3" and the builder accepts any client code shaped like CE-XXX-01 (`pack.py` line 22). "Client use waits" is prose, not enforced. | `grep -i 'template\|v0.1\|not cleared'` on the three pages: no match. | Brad's call R-17. |
+| P2-11 | untidy | Check 4 (one action per Do line): "Copy line A, paste it and send it" is three. In ongoing, repeat and files lessons. The approved worked lesson pairs only paste and send. | Do-line scan, 7 multi-action lines listed in part 2 notes. | Brad's call R-18. |
+| P2-12 | wrong | Files lesson, step 1: "Use a made-up file... saved as its own file." Nothing shows how to make or save a file (check 14). | Files lesson, DEMO-01 and 03. | Roadmap R-19. |
+| P2-13 | untidy | "bullets" is never explained (check 8): projects line A, memory lines A and B, ongoing extra line, files line B. | Page text. | Roadmap R-16. |
+| P2-14 | untidy | Voice, step 1 check cannot fail: "You find one or two phrases to change, or none at all." | Voice lesson step 1. | Roadmap R-16 (improvement). |
+| P2-15 | wrong (check 21) | Still true: voice, projects and repeat lessons, and two come-back answers, rely on "the one place your business keeps things it reuses". No setup step makes it. | `training_lessons.py` line 11 `KEEP`, used in 4 lessons. | Already Brad's call R-04. |
+| P2-16 | wrong | DEMO-03 has no signed AI policy, so the privacy lesson waits, but eight other lessons go ahead and put work into the AI first. That breaks the saved service order (make safe, then train). | DEMO-03 "Not in your plan yet": "What can go into the AI: after your AI policy is signed." Lessons 1 to 8 still print. | Brad's call R-20. |
+| P2-17 | untidy | Fresh machine: `SET_UP_PYTHON.command` finds no brand fonts in a new worktree (git-ignored), then copies a fallback font from a Codex app cache. A Mac without Codex stops there with exit 1. It also does not fetch the logo or the design sqlite file. | Clean worktree run: "Brand fonts were not found. Reports fall back to Liberation Sans"; `.venv/fonts` holds `LiberationSans-*.ttf` from `~/.cache/codex-runtimes/...`. | Roadmap R-21. |
+| P2-18 | untidy | Four loose ends with no owner, found reading the 85 prompts: go-to-market plan never run; cheat sheet PDFs still in the old brand (F4b shelved, 2d828708); setup plan "Output 2, workflow sequences" moved behind training (a4baeebb); form fixes F21 to F24 and T7 named in prompts not in this folder. | Prompt helper table, spot-checked. | Roadmap R-22 (tracking only). |
+| P2-19 | untidy | `2026-11-14-BEGINNER_READ_LESSONS.md` line 5 said "243 tests pass". | grep. | **Fixed** (now 253). |
+| P2-20 | untidy | Do lines show numbered squares with a pointer cursor but no tick box; the saved guide-layout rule asks for a tick box per line. | `pack.py` lines 377 to 384; `training.py` line 255 drops the box space. | Roadmap R-16 (improvement). |
+
+## Checked and held (each tried to break)
+
+- **Look-back chain with gaps.** Script compared each lesson's look-back to the previous shown lesson's come-back, on all three pages (DEMO-02 leaves out 4 lessons, DEMO-03 leaves out 1): 23 of 23 match, each lesson 1 says "First lesson". Re-run on rebuilt pages: 23 of 23.
+- **Structure (checks 1, 2, 5, 10, 11, 13, 14 must-include, 15, 16, 17, 18, 19, 20).** Script over 23 lesson copies: no fail. Most Do lines per step: 5.
+- **Every "If you do not see this" fix** read: none sends the person to anything private or outside their work account. Faulty ones are P2-01, P2-04, P2-07.
+- **Reading level.** textstat 0.7.13, Flesch Reading Ease and Flesch-Kincaid grade per lesson: lowest ease 85.6 (Repeat jobs, grade 3.7), highest 94.9 (Ongoing work, DEMO-03, grade 2.3). All "very easy". Average sentence 9.0 to 10.8 words.
+- **NZ English, dashes, emoji.** 0 em or en dashes, 0 emoji in the three pages' full source; the only US spelling is "Personalization", a ChatGPT menu name.
+- **No teal, no Arial.** Tide (#005860) is declared in `pack.py` line 341 but never used (`var(--tide)`: 0). Fonts are PP Frama and PP Neue Montreal; Arial shows only as the system fallback (R-03).
+- **Records.** Every backticked path in `NEXT_SESSION.md`, `PROJECT_MANIFEST.md`, `NEXT_SESSION_MANIFEST.md`, the roadmap and all 14 Nov prompts and checkpoints: 675 resolve here, the rest on another branch or in the main folder, none nowhere. 36 commit hashes: 0 missing (27 sit on other branches, all in the task history). Counts re-run: 251 tests (before fixes), 15 roadmap rows, A2-01 to A2-20, cards Claude 0.8 and ChatGPT 1.9.
+- **Git state.** `revisions/CE-FORMCONTEXT-20261113/screenshots/debug-start.png` is untracked and not ignored (`git check-ignore`: exit 1). It is a debug leftover from 13 Nov; not committed and not deleted here (deleting is Brad's call; tracked in R-22).
+- **Decision IDs.** 47 referenced in 13 and 14 Nov records; every one traced to the commit that first recorded it; 5 of those commits are only on other branches (confirms A2-20: no decision log here).
+- **Prompt files.** 85 read by a helper: 72 done, 11 replaced, 2 live, 0 wrong; 4 verdicts re-checked against git and checkpoints, all held. 52 unmarked files now carry the done or replaced line; only the two live prompts are unmarked.
+- **Task history (R-07, F11).** 18 entries added to `NEXT_SESSION_MANIFEST.md`, each naming its commit; every hash re-checked as on this branch.
+- **Fresh machine ("seven failures", 3706b314).** Clean worktree from HEAD: no `.venv`, no brand fonts, no logo, no design sqlite. After `SET_UP_PYTHON.command` (needs internet for 4 pinned packages): 251 tests, 2 errors, exactly the logo and the sqlite file. After copying those two from the main folder: 251 pass. The story holds, with P2-17's font caveat.
+
+## 21 checks by lesson (rebuilt pages)
+
+Y = yes, N = no (finding named). Lessons: St starter, Pr privacy, Vo voice, Pj projects, Me memory, As asking, On ongoing, Re repeat, Ch checking, Fi files. Checks 1, 2, 5, 10, 11, 13, 15 to 20 were scripted; the rest read.
+
+| Check | St | Pr | Vo | Pj | Me | As | On | Re | Ch | Fi |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 goal line | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 2 look back | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 3 one habit | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 4 one action per line | Y | Y | Y | Y | Y | Y | N P2-11 | N P2-11 | Y | N P2-11 |
+| 5 five lines or fewer | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 6 card lines | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 7 plan states, devices | Y | Y | Y | Y | Y | Y | Y | Y | Y | N R-05 |
+| 8 words explained | Y | Y | Y | N P2-13 | N P2-13 | Y | N P2-13 | Y | Y | N P2-13 |
+| 9 pictures | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 10 example first | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 11 ready lines | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 12 your business, I don't know | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 13 only after step N | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 14 nothing not shown | Y | Y | Y | Y | Y | Y | Y | Y | Y | N P2-12 |
+| 15 real job, leave out | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 16 where you start | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 17 own check | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 18 expected and one fix | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 19 stuck path | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 20 come back, done once, box | Y | Y | Y | Y | Y | Y | Y | Y | Y | Y |
+| 21 no unmade setup | Y | Y | N P2-15 | N P2-15 | Y | Y | Y | N P2-15 | Y | Y |
+
+Notes: check 7 "N" on files is R-05 (no device lines are printed; only the files lesson names a screen that differs by device). Check 12 "Y" holds only for the "your business" half; the "I don't know" half is not built (R-05) and no lesson here meets that case. Before this session's fixes three cells were "N": St check 17 (step 1 check could not pass on line A), Pr check 19 (shorter check always failed) and Re check 18 (fix named a line B the step never sent).

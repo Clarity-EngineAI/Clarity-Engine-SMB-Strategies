@@ -1,5 +1,7 @@
 Form delivery decision, release blockers: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: a3b20653; Checkpoints/2026-10-27-303-f1a3_BLOCKERS_FIXED.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest version: v4.28. Task: settle release blockers B1 to B3 from step 6. Status: REVIEW. Follows CE-S303-RELEASE-20261027-f1a3.
 
 Objective: record Brad's decision on where the discovery form runs and how an owner reaches it, then fix the admin view (B1) and the folder dependency (B2) to match, then rerun the failed release checks.

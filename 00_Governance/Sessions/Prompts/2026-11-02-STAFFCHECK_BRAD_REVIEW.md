@@ -1,5 +1,7 @@
 Staff check and outputs plan review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-02-STAFFCHECK_BRAD_REVIEW.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: dd5a0066). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: Brad reviews the staff skills check strategy, then the outputs plan, and confirms or corrects the recommended path. Nothing gets built in this session unless Brad approves a bounded build.
 
 Model: Claude Sonnet 5.5, reasoning medium. Reason: a review and record session with small edits, no new design.

@@ -1,5 +1,7 @@
 Palette test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 2b775249, 25faa662; Checkpoints/2026-10-29-PALETTE-5e1b_PALETTE_TEST_READY.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Paste into Claude (a new session).
 
 Model: Opus. Machine: Mac. Reason: choosing a palette is a design judgement call. Recolouring later is simple and can go to Sonnet.

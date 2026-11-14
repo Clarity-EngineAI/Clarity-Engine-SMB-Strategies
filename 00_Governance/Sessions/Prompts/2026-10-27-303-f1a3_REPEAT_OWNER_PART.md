@@ -1,5 +1,7 @@
 Repeat owner part after fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 5dd8a4eb; Checkpoints/2026-10-28-303-f1a3_REPEAT_TRIAL_STOPPED.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest v4.33. Task CE-S303-RELEASE-20261027-f1a3, status REVIEW. Model: Claude Sonnet 5.5, medium.
 
 Objective: guide Brad through the owner part again on his Mac and note what happens. Steps: 1. Brad double-clicks OPEN_FORM.command. 2. Brad saves his own record part-way, then creates an owner view (checks F3). 3. In the owner link: accept terms, type a limit to see the warning, then clear the box and tick No extra limits (checks F1). 4. Answer a question, go to the last section, press "I have finished" (checks F2). 5. Back in Brad's view, press "Review permitted returned answers" and read the answers.

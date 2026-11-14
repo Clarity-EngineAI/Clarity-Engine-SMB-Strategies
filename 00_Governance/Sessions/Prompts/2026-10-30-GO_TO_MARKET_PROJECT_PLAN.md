@@ -1,5 +1,7 @@
 Go-to-market project plan: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-30-GO_TO_MARKET_PROJECT_PLAN.md.
 
+**REPLACED (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: f9e49dc3 (branch claude/save-and-join-20261030 only): Reviews/CE-MINDMAP-20261030-7b3e/index.html "Your roadmap" phases). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: turn the checked mind map into one plan, in the right order, that gets Clarity Engine to its first paying clients. Run this only after Brad has checked the mind map.
 
 Model: Claude Opus 5.5, reasoning high. Reason: sequencing many pieces of work and their dependencies.

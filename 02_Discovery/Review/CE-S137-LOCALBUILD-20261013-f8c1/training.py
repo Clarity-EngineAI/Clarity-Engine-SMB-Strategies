@@ -121,7 +121,8 @@ def _help_note(card, feature):
     if not ids:
         return '<p>Not sure where to find it? Ask at the next check-in and we will show you.</p>'
     src = card['sources'][ids[0]]
-    return f'<p>Not sure where to find it? The help page shows where: <a href="{_e(src["url"])}">{_e(src["title"])}</a>. Or ask at the next check-in.</p>'
+    stop = '' if src['title'].endswith('?') else '.'
+    return f'<p>Not sure where to find it? The help page shows where: <a href="{_e(src["url"])}">{_e(src["title"])}</a>{stop} Or ask at the next check-in.</p>'
 
 
 def _lines(lesson, key, default, ctx):

@@ -410,6 +410,24 @@ class TrainingTests(unittest.TestCase):
         page = strip_html(self.lesson_html(html, 'Memory habits'))
         self.assertEqual(page.count('It may also say it remembers nothing yet. That passes too.'), 4)  # step 1, and steps 2 to 4 share one check
 
+    def test_each_check_and_fix_fits_what_the_step_sends(self):                           # audit 2 part 2
+        by = {l['key']: l for l in [lessons.STARTER] + lessons.LESSONS}
+        st = by['starter']
+        self.assertEqual(st['s1']['check'], st['s2']['check'])      # step 1 line A says nothing about checking, so look for a thing to check
+        self.assertEqual(st['s2_do'][1], 'Copy line A from step 1.')  # only line A says "a small business"
+        privacy_lines = ' '.join(r[2] for r in by['privacy']['ready'])
+        self.assertRegex(privacy_lines, r'\d')                       # every ready line holds a number, so the shorter check cannot fail on numbers
+        self.assertNotIn('name or number', lessons.SHORT['privacy'])
+        self.assertNotIn('line B', by['repeat']['s2']['fix'])        # steps 3 and 4 share this fix and send no line B
+        self.assertIn('line C', by['asking']['s1']['check'])         # line C answers with questions first
+        self.assertNotIn('open tomorrow', by['voice']['ready'][0][2])  # the AI would make up opening hours
+        self.assertNotIn('that number', by['ongoing']['s1']['fix'])  # "3 to 5" is not one number
+
+    def test_a_help_page_title_ending_in_a_question_mark_gets_no_full_stop(self):        # audit 2 part 2
+        rec = record('Kiwi Builders', 'Claude (Anthropic)', 'Team')
+        html, _, _, _ = self.build(rec, card=CLAUDE)
+        self.assertNotIn('?</a>.', html)
+
     def test_an_overdue_card_warns_and_prints_the_warning(self):
         card = json.loads(CHATGPT.read_text(encoding='utf-8'))
         card['recheck_by'] = '2026-01-01'

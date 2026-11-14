@@ -1,5 +1,7 @@
 Fix owner trial findings: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 1f457385; Checkpoints/2026-10-27-303-f1a3_OWNER_FIXES_MADE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest v4.32. Task CE-S303-RELEASE-20261027-f1a3, status REVIEW. Model: Claude Sonnet 5.5, medium.
 
 Objective: fix F1, F2 and F3 in the discovery form, then ask Brad to repeat the owner part on his Mac. F4 to F14 are small wording and layout fixes; make them only if Brad agrees.

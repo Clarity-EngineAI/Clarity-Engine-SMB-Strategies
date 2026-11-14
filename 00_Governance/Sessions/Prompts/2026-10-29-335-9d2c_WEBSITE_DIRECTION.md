@@ -1,5 +1,7 @@
 Website direction after the proof: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**REPLACED (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 6423ef26 ("record Brad's rejection of the website proof"); c885f61c). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest: `00_Governance/PROJECT_MANIFEST.md`, S335 entry. Task: CE-S307-LOGOKIT-20261028-9d2c, F4 website direction. Status: Review, waiting on Brad.
 Model: Claude Opus 5.5, reasoning high. Reason: design direction across the whole site and kit rule changes.
 

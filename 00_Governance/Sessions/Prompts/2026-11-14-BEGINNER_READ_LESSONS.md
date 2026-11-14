@@ -1,8 +1,10 @@
 # Beginner read of the nine training lessons: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**REPLACED (14 Nov 2026 by CE-AUDIT2-20261114 part 2, which read every lesson line by line as a beginner and marked all 21 checks per lesson; see the part 2 section of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md`). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 **Ready. The fix session is done (`2026-11-14-FORENSIC_AUDIT_FIXES.md`); results are in the "Fix session result" part of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`. Read the rebuilt samples: ChatGPT 1.9 and Claude 0.8. Lesson 6 now has one habit, and the files lesson starts with a made-up file.**
 
-In plain words: the nine training lessons are built and tested (243 tests pass after the audit fixes). A first beginner-style pass by an earlier session already fixed the gaps it found. This session is the next pass: a fresh read as a person new to AI.
+In plain words: the nine training lessons are built and tested (253 tests pass after audit 2). A first beginner-style pass by an earlier session already fixed the gaps it found. This session is the next pass: a fresh read as a person new to AI.
 
 Model: Sonnet 5.5, medium effort, on Mac.
 Folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business` (branch `claude/form-platforms-chatgpt-20261030`).

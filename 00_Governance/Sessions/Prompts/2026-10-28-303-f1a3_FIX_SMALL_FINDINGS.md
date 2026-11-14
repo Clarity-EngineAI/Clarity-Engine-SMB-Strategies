@@ -1,5 +1,7 @@
 Fix small owner trial findings F4 to F17: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 4e5adaf6, 7a9151e1; Checkpoints/2026-10-28-303-f1a3_SMALL_FIXES_MADE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest v4.34. Task CE-S303-RELEASE-20261027-f1a3, status REVIEW. Model: Claude Sonnet 5.5, medium.
 
 Objective: fix F4 to F17 in the discovery form, F6 first, so Brad can repeat the owner part from step 2 without hitting known problems.

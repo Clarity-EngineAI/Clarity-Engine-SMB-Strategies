@@ -1,5 +1,7 @@
 Simulated client trial of the discovery form: resume Clarity Engine from 00_Governance/NEXT_SESSION.md, then read this file.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: d2e851a3; RELEASE_CHECK.md:114 and :145). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: Brad asked (in chat, 27 October 2026) for a helper agent to fill in the whole form as a pretend client and hunt for holes. That is the recorded authority for the helper. It may take more than one session. Nothing from it is approved or saved to the repository yet.
 
 Model: Claude Sonnet 5.5, medium.

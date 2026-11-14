@@ -1,5 +1,7 @@
 Home first screen review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**REPLACED (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 2b775249 (palette test); PALETTE-5e1b_PALETTE_TEST_OPUS.md:13). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 - Manifest version: v4.60 (check the header in `00_Governance/PROJECT_MANIFEST.md`).
 - Task: S338, act on Brad's review of the home page copy. Status: waiting on Brad.
 - Objective: record Brad's verdict on `01_Brand_System/Website_v8_2_First_Screen_Copy/index.html`. Make his corrections on the copy. If he approves, move the changes into `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html` (plus `first-screen.css`) and nothing else.

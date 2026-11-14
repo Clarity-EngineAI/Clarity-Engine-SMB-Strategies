@@ -1,5 +1,7 @@
 Audit fix review and safety fixes: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: c9eaf9d5, 2f3cae89; Checkpoints/2026-10-29-325-9d2c_F1_SAFETY_DONE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 close. Written 29 October 2026 (S324). Manifest: see the S324 entry in `00_Governance/PROJECT_MANIFEST.md`. Status: audit closed, nothing approved. Model: Claude Sonnet 5.5, reasoning high, on the Mac. Plain NZ English, no em dashes, no emojis. Open every report with Done, Next, Decision needed.
 
 ## Objective

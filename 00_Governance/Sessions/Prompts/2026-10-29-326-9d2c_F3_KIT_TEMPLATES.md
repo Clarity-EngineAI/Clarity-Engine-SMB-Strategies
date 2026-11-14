@@ -1,5 +1,7 @@
 Kit and templates fix (F3): resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 0c8c4e24; Checkpoints/2026-10-29-327-9d2c_F3A_KIT_DONE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 fixes, F3. Written 29 October 2026 (S326). Manifest: S326 entry in `00_Governance/PROJECT_MANIFEST.md`. Status: F2 done, waiting on Brad's review. Model: Claude Sonnet 5.5, reasoning high, on the Mac. Plain NZ English, no em dashes, no emojis. Open every report with Done, Next, Decision needed.
 
 ## Objective

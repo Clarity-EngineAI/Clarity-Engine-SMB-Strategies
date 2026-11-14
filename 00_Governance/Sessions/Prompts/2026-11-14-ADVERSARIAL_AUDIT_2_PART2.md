@@ -1,5 +1,7 @@
 # Second adversarial audit, part 2: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (14 Nov 2026, CE-AUDIT2-20261114 part 2; findings P2-01 to P2-20 in the part 2 section of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md`). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Task ID: CE-AUDIT2-20261114 (part 2). Status: ready. Paste into Claude. Start a new session.
 
 In plain words: part 1 tested the builder, tests, cards and pages in a browser and fixed what it could. Part 2 reads every lesson as a beginner, checks every record and prompt, and proves the fresh-machine setup.

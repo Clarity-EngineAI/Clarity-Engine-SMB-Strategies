@@ -1,5 +1,7 @@
 Brand fonts in documents: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-29-316-9d2c_BRAND_FONTS_IN_DOCUMENTS.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 1658cc8d). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 rework. Model: Claude Sonnet 5.5, reasoning high, Mac. Plain NZ English, no em dashes, no emojis. Open every report with Done, Next, Decision needed.
 
 ## Objective

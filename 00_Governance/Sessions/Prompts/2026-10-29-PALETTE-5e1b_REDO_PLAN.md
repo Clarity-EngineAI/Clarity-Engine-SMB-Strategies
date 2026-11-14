@@ -1,5 +1,7 @@
 Palette redo plan: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: fff98fbb, 7a8f69d5; Checkpoints/2026-10-29-PALETTE-5e1b_REDO_LIST_READY.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Paste into Claude (a new session), only after Brad has confirmed a palette from the palette test.
 
 Model: Claude Sonnet 5.5. Reasoning level: medium. Reason: turning an agreed palette into an ordered redo list is planning from known records, not a design call.

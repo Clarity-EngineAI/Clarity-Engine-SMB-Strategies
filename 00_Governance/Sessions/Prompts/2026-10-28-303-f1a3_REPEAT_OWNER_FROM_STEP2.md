@@ -1,5 +1,7 @@
 Repeat owner part from step 2: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 301417fc; Checkpoints/2026-10-28-303-f1a3_SECOND_REPEAT_TRIAL_DONE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest v4.35. Task CE-S303-RELEASE-20261027-f1a3, status REVIEW. Model: Claude Sonnet 5.5, medium.
 
 Objective: guide Brad through the owner part again from step 2 on his Mac with made-up details, note what works and any new stumbles.

@@ -1,5 +1,7 @@
 Brand kit Part B4 animated mark: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: cdc4f919; Checkpoints/2026-10-29-314-9d2c_ANIMATED_MARK_BUILT.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 Part B. Manifest v4.53. Status: Part A, Word templates, B1 icons and B3 movement REVIEW, not approved. Model: Claude Opus 5.5, reasoning high, Mac. Plain NZ English, no em dashes, no emojis. Open every report with Done, Next, Decision needed.
 
 ## Objective

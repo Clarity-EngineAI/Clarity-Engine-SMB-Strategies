@@ -1,5 +1,7 @@
 Impeccable full audit: resume Clarity Engine from 00_Governance/NEXT_SESSION.md and run the audit in this file.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 6d38c35e; Checkpoints/2026-10-29-324-9d2c_AUDIT_S7_DONE.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Task CE-S307-LOGOKIT-20261028-9d2c, Stage 5 independent audit. Written 29 October 2026 (S317). Status: audit only, nothing approved. Model: Claude Sonnet 5.5, reasoning high, on the Mac (Opus 5.5 for session 7 only). Plain NZ English, no em dashes, no emojis. Open every report with Done, Next, Decision needed. This audit runs over several sessions: do one session's scope (below), then stop and hand off.
 
 ## Objective

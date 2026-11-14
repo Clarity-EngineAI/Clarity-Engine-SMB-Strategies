@@ -1,5 +1,7 @@
 Staff skills check strategy: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-10-30-STAFF_SKILLS_CHECK_STRATEGY.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 703e7ae2; Checkpoints/2026-11-02-STAFFCHECK_STRATEGY_WRITTEN.md). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: Brad wants a short skills check for each staff member, linked to the main form, that feeds a group training plan and a plan for each person, tailored to the AI service they use. This session writes the strategy and sample questions only. Nothing is built.
 
 Model: Claude Opus 5.5, reasoning high. Reason: design work that joins the form, platform cards and training outputs.

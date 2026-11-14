@@ -1,5 +1,7 @@
 Fix view confusion F18 to F20: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 34d38bf1 (adds showAdminBand, web/app.js:150); PROJECT_MANIFEST.md:260). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 Manifest v4.36. Task CE-S303-RELEASE-20261027-f1a3, status REVIEW. Model: Claude Sonnet 5.5, medium.
 
 Objective: make it obvious which view Brad is in, and stop the silent sign-out, then test F1.

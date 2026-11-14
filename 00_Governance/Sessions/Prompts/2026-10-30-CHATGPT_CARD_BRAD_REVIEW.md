@@ -1,5 +1,7 @@
 Mac and Windows card differences and one-button outputs plan: resume Clarity Engine from 02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORM-PLATFORMS-CHATGPT-20261030/REVIEW.md.
 
+**DONE (marked 14 Nov 2026 by audit 2 part 2, CE-AUDIT2-20261114; evidence: 2db1b629). Do not resume from this file. The live handoff is `00_Governance/NEXT_SESSION.md`.**
+
 In plain words: the ChatGPT example is built and tested. Next, add Mac and Windows differences to the platform cards, then plan the one-button outputs a finished form should produce.
 
 Model: Claude Opus 5.5, reasoning high. Reason: designing how one template per output joins with the cards is architecture work across several files.
