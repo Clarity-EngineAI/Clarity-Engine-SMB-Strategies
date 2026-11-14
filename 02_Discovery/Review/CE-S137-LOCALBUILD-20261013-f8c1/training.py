@@ -127,7 +127,7 @@ def _help_note(card, feature):
         return '<p>Not sure where to find it? Ask at the next check-in and we will show you.</p>'
     src = card['sources'][ids[0]]
     stop = '' if src['title'].endswith('?') else '.'
-    return f'<p>Not sure where to find it? The help page shows where: <a href="{_e(src["url"])}">{_e(src["title"])}</a>{stop} Or ask at the next check-in.</p>'
+    return f'<p>Help page: <a href="{_e(src["url"])}">{_e(src["title"])}</a>{stop} Cannot find it? Ask at the next check-in.</p>'
 
 
 def _lines(lesson, key, default, ctx):
@@ -284,7 +284,7 @@ var now=load();now[id]=v;try{localStorage.setItem(key,JSON.stringify(now))}catch
 </script>"""
 
 EXTRA_STYLE = """.cardline{border-left:4px solid #ffd64e;padding-left:.4rem}.lessonno{font-weight:600;margin:0;color:var(--slate)}
-.steps li label span{display:block}.page h3{margin-top:1.5rem}@media print{textarea{border:1px solid var(--ink)}}"""
+.label+ol:not(.steps){padding-left:2.25rem}.label+ol:not(.steps) li{padding-left:.25rem}.steps li label span{display:block}.page h3{margin-top:1.5rem}@media print{textarea{border:1px solid var(--ink)}}"""
 
 
 def _head(name):
@@ -317,9 +317,14 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
                + (f'<p class="label ask">You said you would like help with</p><p>{_e(wish)}</p><p>We will match this to a lesson at your next check-in.</p>' if wish else '')
                + ('<p class="label know">Where you start</p><p>You said you have not used AI before, so the first lesson is a short starter.</p>' if starter_needed(record) else '')
                + '<p class="label do">Your lessons, in order</p><ol>' + ''.join(f'<li>{_e(l["title"])}</li>' for l in shown) + '</ol>'
-               + ('<p>Each lesson shows an example, then ready lines to copy. Each step after that is a little harder. Move up only when Check this showed the expected result.</p>'
-                  '<p>Do one lesson at a time. Finish it before you start the next. There is no deadline.</p>'
-                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in. What you write is saved on this page, in this web browser on this device only. In a private window, notes are lost when you close it.</p>'
+               + ('<p class="label do">How to use this plan</p><ol>'
+                  '<li>Do one lesson at a time. Finish it before you start the next.</li>'
+                  '<li>Start each lesson with its example and its ready lines.</li>'
+                  '<li>Work through Step 1, 2, 3 and 4 in order.</li>'
+                  '<li>Move to the next step only when Check this shows the expected result.</li>'
+                  '<li>At the end of the lesson, write what happened in the box.</li>'
+                  '<li>If you cannot finish a step, tick Stuck and bring it to the next check-in.</li></ol>'
+                  '<p class="label know">Where your notes are saved</p><p>Your notes save in this web browser, on this device only. In a private window, notes are lost when you close it. There is no deadline.</p>'
                   '<p class="warn" id="nosave" hidden>This web browser is not saving what you write. Write it on paper instead, and bring it to the next check-in.</p>' if shown else
                   '<p>No lesson is ready for you yet. See the last page for what each one waits on.</p>'))
     if no_card:
