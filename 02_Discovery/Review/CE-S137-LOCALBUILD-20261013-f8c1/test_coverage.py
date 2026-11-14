@@ -118,7 +118,14 @@ class CoverageTests(unittest.TestCase):
     def test_9c_claude_ultra_is_a_plan_choice_and_builds_a_check_first_plan(self):
         self.assertIn('Ultra', next(f for f in model.FIELDS if f['id'] == 'platform.plan_claude')['options'])
         d = self.client('CE-ULTRA-01', services_record('Moa Joinery', ['Claude (Anthropic)'], {'Claude (Anthropic)': 'Ultra'}))
-        doc = pack.build(d, None, TODAY)[0].read_text(encoding='utf-8')
+        # Ultra on the real card is checked now (0.9), so test the check-first behaviour on a copy with every Ultra topic Not checked.
+        card = json.loads(CLAUDE.read_text(encoding='utf-8'))
+        for feature in card['plans']['Ultra']['features'].values():
+            feature.clear()
+            feature.update({'state': 'Not checked', 'note': '', 'sources': []})
+        card_path = self.root / 'card-ultra-unchecked.json'
+        card_path.write_text(json.dumps(card), encoding='utf-8')
+        doc = pack.build(d, card_path, TODAY)[0].read_text(encoding='utf-8')
         steps = doc.split('<h2>Setup steps for the facilitator</h2>')[1].split('<section class="page">')[0]
         self.assertNotIn('<ol class="steps">', steps)
         self.assertEqual(steps.count('Check before setting up.'), len(pack.FEATURES))

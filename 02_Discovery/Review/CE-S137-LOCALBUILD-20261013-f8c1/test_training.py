@@ -198,7 +198,14 @@ class TrainingTests(unittest.TestCase):
         self.assertIn('Working in projects: left out, because the Business plan does not include Projects.', out)
 
     def test_an_unchecked_plan_leaves_the_lesson_out_and_says_so(self):
-        _, shown, out, _ = self.build(record('Moa Plumbing', 'Claude (Anthropic)', 'Ultra'))
+        # Ultra on the real card is checked now (0.9), so use a copy with every Ultra topic Not checked.
+        card = json.loads(CLAUDE.read_text(encoding='utf-8'))
+        for feature in card['plans']['Ultra']['features'].values():
+            feature.clear()
+            feature.update({'state': 'Not checked', 'note': '', 'sources': []})
+        card_path = self.root / 'card-ultra-unchecked.json'
+        card_path.write_text(json.dumps(card), encoding='utf-8')
+        _, shown, out, _ = self.build(record('Moa Plumbing', 'Claude (Anthropic)', 'Ultra'), card=card_path)
         self.assertNotIn('projects', shown)
         self.assertIn('Working in projects: after we check your plan.', out)
 

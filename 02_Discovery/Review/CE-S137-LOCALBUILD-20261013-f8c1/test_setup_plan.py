@@ -247,7 +247,14 @@ class SetupPlanTests(unittest.TestCase):
                         self.assertEqual(found.count(f'data-for="{fid}"'), 1, f'{card["card"]} {plan} {fid}')
 
     def test_topic_not_checked_on_the_plan_asks_what_was_found(self):
-        doc, _, _ = self.build('CE-PLAN-70', record('Moa Joinery', 'Claude (Anthropic)', 'Ultra'))
+        # Ultra on the real card is checked now (0.9), so use a copy with every Ultra topic Not checked.
+        card = json.loads(CLAUDE.read_text(encoding='utf-8'))
+        for feature in card['plans']['Ultra']['features'].values():
+            feature.clear()
+            feature.update({'state': 'Not checked', 'note': '', 'sources': []})
+        card_path = self.root / 'card-ultra-unchecked.json'
+        card_path.write_text(json.dumps(card), encoding='utf-8')
+        doc, _, _ = self.build('CE-PLAN-70', record('Moa Joinery', 'Claude (Anthropic)', 'Ultra'), card_path)
         block = doc.split('<h3>Memory</h3>')[1].split('</section>')[0]
         self.assertIn('Check before setting up.', block)
         self.assertIn('<textarea id="memory-0" rows="2" data-f="memory-0"', block)
