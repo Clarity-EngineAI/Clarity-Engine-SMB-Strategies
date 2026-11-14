@@ -14,6 +14,13 @@
 - Next: forensic audit, then the beginner read of the starter page, the nine lessons and the "Not in your plan yet" section.
 - Not safe to build on: no real beginner has tried any lesson; policy wording is template v0.1; nothing tried in a real account or on a real computer; client use, staff check, group lists, focus pages and setup builder changes still wait.
 
+## Forensic audit fixes applied | Saturday 14 November 2026
+
+- CE-FORENSIC-FIXES-20261114: fixed F2 to F7, F12, F14 to F19, F21 and F22 from the forensic audit. Skipped F9 (main folder), F11 (not confirmed) and F20 (client use). Rows marked in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`.
+- Tests: 243 pass (238 different tests plus 5 new). Claude card is now v0.8 with Memory and Files steps; still Review.
+- Backfill for entries missing before: D-TEACHREQ-20261114 approved the 21 teaching checks; the setup steps plan (`CE-SETUPSTEPS-TRAINSCOPE-20261114`) is still in Review; the training plan was built and confirmed (CE-TRAININGPLAN-BUILD and CONFIRM-20261114); ChatGPT cards v1.8 (note `CE-CARDRECHECK-CHATGPT3-20261114`) and v1.9 (`CE-CARDRECHECK-CHATGPT4-20261114`) are Review, not approved.
+- Not safe to build on: no beginner has tried a lesson; nothing tried in a real account; pages not opened in a browser.
+
 ## Training scope confirmed | Saturday 14 November 2026
 
 - D-TRAINSCOPE-20261114: Brad confirmed the training scope plan in chat. Training teaches best-practice use of AI; Clarity Engine setup does settings, voice, projects, memory, app connection and Admin handoff.

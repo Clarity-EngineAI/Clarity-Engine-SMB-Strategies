@@ -2,13 +2,14 @@
 import copy
 import unittest
 import model, policies
-from test_app import HTTPChecks, answer, TERMS, fixture
+import test_app
+from test_app import answer, TERMS, fixture
 
 class PrivacyChecks(unittest.TestCase):
-    setUp=HTTPChecks.setUp
-    tearDown=HTTPChecks.tearDown
-    terms=HTTPChecks.terms
-    seed=HTTPChecks.seed
+    setUp=test_app.HTTPChecks.setUp
+    tearDown=test_app.HTTPChecks.tearDown
+    terms=test_app.HTTPChecks.terms
+    seed=test_app.HTTPChecks.seed
     def accept(self, record):
         record['answers'].update({'consent.terms':answer('Yes'),'consent.terms_version':answer(policies.fingerprint(self.http.app.terms())), 'consent.notes':answer('Yes'),'consent.no_limits':answer('Yes')})
         return self.admin.save(record)

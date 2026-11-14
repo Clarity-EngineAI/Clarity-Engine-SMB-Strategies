@@ -1,10 +1,10 @@
 {
   "card": "claude",
   "provider": "Claude (Anthropic)",
-  "version": "0.7",
+  "version": "0.8",
   "status": "Review",
   "checked_on": "2026-11-14",
-  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added the Ultra plan with every topic Not checked, so an Ultra business gets a plan that says check before setting up, and added three topics, Connected apps, Folders the AI can open and How much it may do without asking, as Not checked on every plan with things to write down; no help pages were reread. On 14 November 2026 Claude reread Anthropic's help pages for the Pro, Max and Team plans, set every Pro, Max and Team topic from them, and recorded the Pro and Max account type as Personal. Ultra was not reread and stays Not checked on every topic. Not yet checked in a real account or on a real computer.",
+  "checked_by": "Pulled on 30 October 2026 from the Claude guide pair v0.2, whose help-page routes were checked on 26 October 2026. On 30 October 2026 Claude read Anthropic's desktop app pages and added Mac and Windows differences. On 3 November 2026 Claude read Anthropic's Team plan and admin help pages and added the Team plan with its workspace admin steps. Pro and Max were not rechecked, so the recheck date stays at theirs. On 9 November 2026 Claude added what to write down for each topic; no help pages were reread. On 10 November 2026 Claude added the Ultra plan with every topic Not checked, so an Ultra business gets a plan that says check before setting up, and added three topics, Connected apps, Folders the AI can open and How much it may do without asking, as Not checked on every plan with things to write down; no help pages were reread. On 14 November 2026 Claude reread Anthropic's help pages for the Pro, Max and Team plans, set every Pro, Max and Team topic from them, and recorded the Pro and Max account type as Personal. Ultra was not reread and stays Not checked on every topic. Not yet checked in a real account or on a real computer. On 14 November 2026 (forensic fix F5) Claude read Anthropic's memory page (T7) and upload page (U1) as search extracts and wrote the Memory and Files steps for the training lessons from them and from the plan-level steps already on the card. Pages not opened in a real account.",
   "recheck_by": "2027-02-08",
   "research_note": "09_Document_Templates/Review/CE-S258-CHECKLIST-PREP-20261025-d3f8/continuations/2026-10-26-c7d2-full-guide-content/full-pair-v0.2/Brad_Claude_setup_v0.2_Review.html",
   "sources": {
@@ -66,14 +66,30 @@
     "memory": {
       "name": "Memory",
       "plain": "Details Claude carries between conversations. It is context, not a record of the business.",
-      "steps": [],
-      "sources": []
+      "steps": [
+        "Open Settings, then Your Claude, and select Manage next to Your memory. On an older layout it is Settings, then Memory.",
+        "Everything Claude remembers is listed under Topics. Select a topic to read it.",
+        "Change or delete a topic only after the owner agrees."
+      ],
+      "write": [
+        "Topics listed under Your memory (their names):",
+        "Anything about a customer, a price or a staff matter is listed: yes / no"
+      ],
+      "sources": ["T7"]
     },
     "files": {
       "name": "Files",
       "plain": "Documents added to a chat or a project.",
-      "steps": [],
-      "sources": []
+      "steps": [
+        "Add only files the owner has agreed can go into Claude.",
+        "In a chat, select the + button at the lower left of the chat box, then Add files or photos.",
+        "To keep a file for a piece of work, add it in the project's Files section."
+      ],
+      "write": [
+        "Files the owner agreed can go into Claude:",
+        "Claude's answer got the file name and the known fact right: yes / no"
+      ],
+      "sources": ["U1"]
     },
     "data_use": {
       "name": "Training on your chats",

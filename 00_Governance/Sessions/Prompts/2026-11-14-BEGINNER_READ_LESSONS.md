@@ -1,8 +1,8 @@
 # Beginner read of the nine training lessons: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
-**Waits for the fix session (`2026-11-14-FORENSIC_AUDIT_FIXES.md`), which waits for Brad to confirm the audit's fix list (`02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`). Do not start this until then.**
+**Ready. The fix session is done (`2026-11-14-FORENSIC_AUDIT_FIXES.md`); results are in the "Fix session result" part of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-FORENSIC-AUDIT-20261114/REVIEW.md`. Read the rebuilt samples: ChatGPT 1.9 and Claude 0.8. Lesson 6 now has one habit, and the files lesson starts with a made-up file.**
 
-In plain words: the nine training lessons are built and tested (258 test runs pass; 238 different tests, because 20 run twice, audit F2). A first beginner-style pass by an earlier session already fixed the gaps it found. This session is the next pass: a fresh read as a person new to AI.
+In plain words: the nine training lessons are built and tested (243 tests pass after the audit fixes). A first beginner-style pass by an earlier session already fixed the gaps it found. This session is the next pass: a fresh read as a person new to AI.
 
 Model: Sonnet 5.5, medium effort, on Mac.
 Folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business` (branch `claude/form-platforms-chatgpt-20261030`).
@@ -16,7 +16,7 @@ Folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktr
 
 ## Already done. Do not redo
 - Commits e34c952e, 13193477, c34801c0, 6859e34f, 0c4dcfd2 (14 Nov, 8.59 to 9.04 pm) were a first beginner-style read by an earlier session. They fixed: shared folder for reusable results, check order, policy contact person, where to keep requests, voice "no phrase to change" case, memory delete route (leave it for the check-in), "work account" and "check-in" explained in every lesson, "fill a skeleton" renamed "fill in the blanks", project named, card help page pointed to, "trusted source" and "the owner" explained, each step prints its own check, pace line and "Done once" box added, client page no longer names Brad.
-- Card versions: the Claude card is v0.7 and the ChatGPT card is v1.9, both status Review (v1.8 and v1.9 have no approval on record, audit F8) (`02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/platform_cards/claude.json` line 4 and `chatgpt.json` line 4). Do not change the cards in this task. The test suite passed at the last run (258 runs, 238 different tests); rerun it before relying on that.
+- Card versions: the Claude card is v0.8 and the ChatGPT card is v1.9, both status Review (v1.8 and v1.9 have no approval on record, audit F8) (`02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/platform_cards/claude.json` line 4 and `chatgpt.json` line 4). Do not change the cards in this task. The test suite passed at the last run (258 runs, 238 different tests); rerun it before relying on that.
 
 ## The task (one task only)
 Read "Start here" (the cover), the starter lesson in DEMO-02, then the nine lessons, then "Not in your plan yet", start to finish as someone who has never used AI at work. Do not assume the earlier pass caught everything: it was run by Claude, not by a real beginner.

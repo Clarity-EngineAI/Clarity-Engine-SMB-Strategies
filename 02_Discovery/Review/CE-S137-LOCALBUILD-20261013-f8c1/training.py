@@ -52,7 +52,8 @@ def load_inputs(client_dir):
 def policy_items(record, policy):
     """The "What stays out" lines in print order, each marked True when it is the business's own kind (form tick or policy line)."""
     ticked = pack._value(record, 'protection.kinds') or []
-    mine = [(n, True) for n in policy['business_never']]
+    other = pack._value(record, 'protection.kinds_other') if 'Something else' in ticked else ''
+    mine = [(n, True) for n in policy['business_never']] + ([(str(other).strip(), True)] if other and str(other).strip() else [])
     keeps = [(line, True) for line, kind in POLICY_LINES if kind in ticked]
     rest = [(line, False) for line, kind in POLICY_LINES if kind not in ticked]
     return mine + keeps + rest
@@ -78,8 +79,10 @@ def decide(lesson, card, plan, inputs):
             return 'out', f'{lesson["title"]}: left out, because the {plan} plan does not include {name}.'
         steps = card['features'][use['feature']]['steps']
         wanted = [use['index']] if use['use'] == 'line' else use.get('indexes', [])
-        if state == 'Not checked' or any(i >= len(steps) for i in wanted):
+        if state == 'Not checked':
             return 'out', f'{lesson["title"]}: after we check your plan.'
+        if any(i >= len(steps) for i in wanted):
+            return 'out', f'{lesson["title"]}: after we add the steps for your AI.'
     return 'show', None
 
 
@@ -174,6 +177,8 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     html.append('<p class="label">Ready lines</p><ul>'
                 + ''.join(f'<li><strong>{_e(a)}. {_e(name)}:</strong> “{_e(text)}”</li>' for a, name, text in lesson['ready']) + '</ul>'
                 f'<p>Every line above {_e(lesson["must"])}. {lessons.SAFE}</p>')
+    if lesson.get('s1_note'):
+        html.append(f'<p>{_e(lesson["s1_note"])}</p>')
     if use:
         html.append(_help_note(card, use['feature']))
     s1 = lesson.get('s1_do', ['{open}', 'Copy one line from the list above.', 'Paste it into the chat and send it.'])
@@ -265,7 +270,7 @@ def render(code, record, card, svc, inputs, today, out_dir):
     warn = ''.join(f'<p class="warn">{_e(w)}</p>' for w in warnings)
     ai = card['provider'].split()[0]
     wish = pack._value(record, OPEN)
-    opening = ('<p>This plan teaches you to use ' + _e(ai) + ' on your own plan, one small lesson at a time. Clarity Engine setup has already done the settings. Each lesson teaches a habit.</p>'
+    opening = ('<p>This plan teaches you to use ' + _e(ai) + ' on your own plan, one small lesson at a time. ' + ('Clarity Engine setup has already done the settings.' if set(lessons.SETUP) <= set(inputs['setup_checked']) else 'Some settings are still being set up. Lessons that need them are listed at the end.') + ' Each lesson teaches a habit.</p>'
                + (f'<p class="label ask">You said you would like help with</p><p>{_e(wish)}</p><p>We will match this to a lesson at your next check-in.</p>' if wish else '')
                + ('<p class="label know">Where you start</p><p>You said you have not used AI before, so the first lesson is a short starter.</p>' if starter_needed(record) else '')
                + '<p class="label do">Your lessons, in order</p><ol>' + ''.join(f'<li>{_e(l["title"])}</li>' for l in shown) + '</ol>'

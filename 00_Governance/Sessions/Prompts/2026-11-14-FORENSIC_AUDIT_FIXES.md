@@ -1,5 +1,7 @@
 # Apply the forensic audit fix list: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE (14 Nov 2026, CE-FORENSIC-FIXES-20261114). Do not resume from this file. The next job is `2026-11-14-BEGINNER_READ_LESSONS.md`.**
+
 Task ID: CE-FORENSIC-FIXES-20261114. Status: waits for Brad to confirm the fix list in chat. Do not start until he has.
 
 In plain words: the audit found 22 faults (none stops the builder working). This session fixes the ones Brad confirms, rebuilds the three training samples and reruns the tests. Then the beginner read can run.

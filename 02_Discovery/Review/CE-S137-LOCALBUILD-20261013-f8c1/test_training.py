@@ -74,9 +74,11 @@ class TrainingTests(unittest.TestCase):
                     self.assertTrue(all(l[step].get(k) for k in ['check', 'expect', 'fix']))  # 17, 18
                 self.assertEqual(len(l['skeleton'].split('[')) - 1, len(l['skeleton'].split(']')) - 1)
 
-    def test_no_pack_says_ask_brad_as_the_only_proof(self):                              # 17
+    def test_no_pack_or_built_page_says_ask_brad_as_the_only_proof(self):                # 17
         for l in [lessons.STARTER] + lessons.LESSONS:
             self.assertNotIn('brad', json.dumps(l).lower())
+        html, _, _, _ = self.build(self.chatgpt('Business', 'No'))
+        self.assertNotIn('brad', strip_html(html).lower())
 
     def test_ready_lines_and_skeletons_hold_no_private_details(self):                    # 11, 15
         pattern = re.compile(r'@|\b\d{3}[ -]?\d{3,4}\b|\b(john|mere|smith)\b', re.I)
@@ -107,10 +109,11 @@ class TrainingTests(unittest.TestCase):
             self.assertIn('Finished example (skip this if you have done it before)', text)  # 10
             self.assertIn('Ticking Stuck, or Check this not working twice, both count as stuck.', text)  # 19
             self.assertIn('Can do it alone:', text)                                       # 20
-            self.assertIn('Stuck', text)
             self.assertIn('<textarea', page)
             self.assertIn('type="checkbox"', page)
-            for ol in re.findall(r'<ol class="steps">(.*?)</ol>', page, flags=re.S):      # 4, 5
+            ols = re.findall(r'<ol class="steps">(.*?)</ol>', page, flags=re.S)
+            self.assertTrue(ols, key)
+            for ol in ols:                                                                # 4, 5
                 rows = re.findall(r'<li>', ol)
                 self.assertLessEqual(len(rows), 5, f'{key}: five Do this lines or fewer')
                 self.assertNotIn(';', strip_html(ol))
@@ -177,10 +180,15 @@ class TrainingTests(unittest.TestCase):
         self.assertNotIn('Memory habits</h2>', html)
         self.assertNotIn('Personalization', html)
 
-    def test_a_card_with_no_steps_for_a_lesson_is_treated_as_not_checked(self):
-        html, shown, out, _ = self.build(record('Moa Plumbing', 'Claude (Anthropic)', 'Team'))
-        self.assertIn('Memory habits: after we check your plan.', out)
-        self.assertIn('Using files and apps safely: after we check your plan.', out)
+    def test_a_card_with_no_steps_for_a_lesson_says_the_steps_are_missing(self):         # F5
+        card = json.loads(CLAUDE.read_text(encoding='utf-8'))
+        card['features']['memory']['steps'] = []
+        card['features']['files']['steps'] = []
+        path = self.root / 'claude-nosteps.json'
+        path.write_text(json.dumps(card), encoding='utf-8')
+        html, shown, out, _ = self.build(record('Moa Plumbing', 'Claude (Anthropic)', 'Team'), card=path)
+        self.assertIn('Memory habits: after we add the steps for your AI.', out)
+        self.assertIn('Using files and apps safely: after we add the steps for your AI.', out)
         self.assertIn('projects', shown)
         self.assertIn('Claude', strip_html(self.lesson_html(html, 'Working in projects')))
 
@@ -246,6 +254,43 @@ class TrainingTests(unittest.TestCase):
         html, _, _, _ = self.build(rec, policy=dict(POLICY, business_never=[]))
         page = self.lesson_html(html, 'What can go into the AI')
         self.assertNotIn('(your business)', page)
+
+    def test_the_cover_says_setup_is_done_only_when_every_step_is_checked(self):          # F6
+        done, _, _, _ = self.build(self.chatgpt('Business'))
+        self.assertIn('Clarity Engine setup has already done the settings.', strip_html(done))
+        part, _, _, _ = self.build(self.chatgpt('Business'), setup=['work_account'])
+        text = strip_html(part)
+        self.assertNotIn('has already done the settings', text)
+        self.assertIn('Some settings are still being set up.', text)
+
+    def test_something_else_in_the_form_reaches_the_stays_out_list(self):                # F21
+        rec = self.chatgpt('Business')
+        rec['answers']['protection.kinds'] = answer(['Something else'])
+        rec['answers']['protection.kinds_other'] = answer('Supplier price lists')
+        html, _, _, _ = self.build(rec)
+        page = self.lesson_html(html, 'What can go into the AI')
+        self.assertIn('Supplier price lists (your business)', strip_html(page))
+
+    def test_memory_check_passes_in_a_good_account_and_lessons_name_one_place_to_keep(self):  # F3, F15
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        page = strip_html(self.lesson_html(html, 'Memory habits'))
+        self.assertNotIn('Both lists say the same things', page)
+        self.assertIn('Look in the list there for a customer name, a price or a staff matter.', page)
+        self.assertNotIn('shared folder', strip_html(html))
+        self.assertNotIn('phone or computer', strip_html(html))
+
+    def test_the_files_lesson_starts_with_a_made_up_file(self):                           # F17
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        page = strip_html(self.lesson_html(html, 'Using files and apps safely'))
+        self.assertIn('Use a made-up file for this step', page)
+        self.assertIn('Use a real file from this week.', page)
+
+    def test_the_ongoing_lesson_teaches_one_habit(self):                                   # F14
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        page = strip_html(self.lesson_html(html, 'Ongoing work'))
+        self.assertEqual(lessons.LESSONS[5]['come_back'], 'Why ask for a plan first?')
+        self.assertEqual(len(lessons.LESSONS[5]['ready']), 2)
+        self.assertIn('Optional, for a long chat', page)
 
     # Starter and opening
     def test_never_used_ai_gets_the_starter_first_and_others_do_not(self):
@@ -327,7 +372,8 @@ class TrainingTests(unittest.TestCase):
         (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
         results = training.build(d, None, TODAY)
         version = json.loads(CHATGPT.read_text(encoding='utf-8'))['version']
-        self.assertEqual(sorted(r[0].name for r in results), [f'CE-TWO-01_chatgpt-{version}_owner-training-plan.html', 'CE-TWO-01_claude-0.7_owner-training-plan.html'])
+        claude_version = json.loads(CLAUDE.read_text(encoding='utf-8'))['version']
+        self.assertEqual(sorted(r[0].name for r in results), [f'CE-TWO-01_chatgpt-{version}_owner-training-plan.html', f'CE-TWO-01_claude-{claude_version}_owner-training-plan.html'])
 
 
 if __name__ == '__main__':
