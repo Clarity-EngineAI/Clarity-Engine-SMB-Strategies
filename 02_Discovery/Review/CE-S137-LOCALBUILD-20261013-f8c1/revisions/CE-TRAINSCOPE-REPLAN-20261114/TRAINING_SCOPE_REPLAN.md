@@ -1,10 +1,10 @@
 # Training scope replan: what is setup, what is training
 
-Saturday 14 November 2026. Task CE-TRAINSCOPE-REPLAN-20261114. Writer: Claude. Status: Review. A report and a recommendation only. No Approved or Review document was changed. Nothing is built.
+Saturday 14 November 2026. Task CE-TRAINSCOPE-REPLAN-20261114. Writer: Claude. Status: Approved (D-TRAINSCOPE-20261114, Brad confirmed in chat on Saturday 14 November 2026). The report itself changed no document. The four documents are rewritten in the next session. Nothing is built.
 
 **Done:** all ten topics sorted into setup, training or both; the faults in four documents listed by line; Brad's three research questions answered from current OpenAI and Anthropic help pages.
-**Next:** Brad confirms the recommended plan at the end.
-**Decision needed:** confirm the recommended plan. It changes the topic list in an Approved strategy (D-TRAININGSYSTEM-20261114), so it needs a new decision ID: D-TRAINSCOPE-20261114.
+**Next:** rewrite the four documents (prompt `00_Governance/Sessions/Prompts/2026-11-14-TRAINING_SCOPE_DOCUMENTS_REWRITE.md`), then plan the four setup steps.
+**Decision:** D-TRAINSCOPE-20261114 confirmed. It replaces the topic list in the Approved strategy (D-TRAININGSYSTEM-20261114, lines 46 to 54) and nothing else in it.
 
 ## In plain words
 

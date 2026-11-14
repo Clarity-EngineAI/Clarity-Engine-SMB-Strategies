@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Training scope confirmed | Saturday 14 November 2026
+
+- D-TRAINSCOPE-20261114: Brad confirmed the training scope plan in chat. Training teaches best-practice use of AI; Clarity Engine setup does settings, voice, projects, memory, app connection and Admin handoff.
+- CE-TRAINSCOPE-REPLAN-20261114 Approved: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAINSCOPE-REPLAN-20261114/TRAINING_SCOPE_REPLAN.md`.
+- Replaces the nine-topic list in the training system strategy (D-TRAININGSYSTEM-20261114, lines 46 to 54). Nothing else in that strategy changes. No document edited yet.
+- Next: rewrite the four documents. Prompt `Sessions/Prompts/2026-11-14-TRAINING_SCOPE_DOCUMENTS_REWRITE.md`. Then plan four new setup steps: `Sessions/Prompts/2026-11-14-SETUP_STEPS_PLAN_TRAINSCOPE.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TRAINING_SCOPE_CONFIRMED.md`.
+
 ## Teaching requirements rewritten | Saturday 14 November 2026
 
 - CE-TEACHREQ-20261114 Review (rewrite, under D-TRAININGSYSTEM-20261114): `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`. 20 yes or no checks; breadcrumb ladder; ready lines before free writing; starting step by level; fixed stuck path; card lines for every screen name; one worked lesson. Old check 12 removed; pre-rewrite draft (aa91594a) superseded.

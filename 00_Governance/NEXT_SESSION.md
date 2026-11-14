@@ -1,3 +1,17 @@
+# Training scope documents rewrite
+
+In plain words: Brad confirmed the training scope plan. Next is rewriting four documents so training teaches use of AI and setup does the settings work.
+
+Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAINING_SCOPE_CONFIRMED.md`. Decision: D-TRAINSCOPE-20261114. Report: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAINSCOPE-REPLAN-20261114/TRAINING_SCOPE_REPLAN.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Training scope documents rewrite: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TRAINING_SCOPE_DOCUMENTS_REWRITE.md.
+
+Queued after it: `00_Governance/Sessions/Prompts/2026-11-14-SETUP_STEPS_PLAN_TRAINSCOPE.md` (plan four new setup steps).
+
+Recommended next-session model: Claude Opus 5.5, reasoning level high, for editing four linked documents.
+
+Previous version of this block, kept below.
+
 # Teaching requirements review
 
 In plain words: the teaching requirements are rewritten to match the locked training system (20 checks, breadcrumb ladder, skip Solid topics, stuck path, card-fed menu names). Brad reads them and confirms or asks for changes.

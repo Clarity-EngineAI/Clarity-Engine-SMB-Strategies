@@ -1,5 +1,9 @@
 # Clarity Engine | Clean handover and roles scope v0.36
 
+## Training scope confirmed | Saturday 14 November 2026
+
+D-TRAINSCOPE-20261114: Brad confirmed the training scope plan. Four of the old nine topics taught setup work (settings, account instructions, project building, memory). They move to the setup service. Training keeps the habits of using AI well, in a new nine-topic list. Report: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAINSCOPE-REPLAN-20261114/TRAINING_SCOPE_REPLAN.md`. Four documents are rewritten next, then four setup steps are planned. Teaching requirements stay at Review until both are done.
+
 ## Training system strategy Approved | Saturday 14 November 2026, 1:00 PM NZDT
 
 D-TRAININGSYSTEM-20261114: Brad confirmed the training-system strategy in chat. Per-topic lesson packs assembled from the staff check (not three whole Beginner / Intermediate / Advanced courses). Strategy: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`. Update tool = platform card recheck + lesson impact list + refuse new training docs when card past `recheck_by`. Progress: check levels → done once / can do it alone / stuck → 6-week retest. Phased build: teaching requirements rewrite → owner packs → staff assembly → card impact rules. Specimen matched: `revisions/CE-LEARNAPPROACH-20261114/SPECIMEN.md`. Checkpoint: `Sessions/Checkpoints/2026-11-14-TRAINING_SYSTEM_STRATEGY_CONFIRMED.md`. Permits teaching requirements rewrite and later planning of staff-check / outputs wording; building, hosting, sending, account changes and client use still wait. Sources: Brad in chat; D-STAFFCHECK-20261102; D-LEARNAPPROACH-PATH-20261114.
