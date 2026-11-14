@@ -1,3 +1,15 @@
+# Teaching requirements rewrite
+
+In plain words: the training-system strategy is locked. Next is rewriting the teaching requirements so every lesson matches it (breadcrumb ladder, options first, skip Solid topics, stuck help, card-fed menu names).
+
+Saturday 14 November 2026, 1:00 PM NZDT. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAINING_SYSTEM_STRATEGY_CONFIRMED.md`. Decision: D-TRAININGSYSTEM-20261114. Strategy: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Teaching requirements rewrite: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_REWRITE.md.
+
+Recommended next-session model: Claude Opus 5.5, high, for rewriting teaching rules against the locked system.
+
+Previous version of this block, kept below.
+
 # Training system strategy review
 
 In plain words: training is per-topic packs from the staff check (not three whole courses). Lessons stay current through platform card rechecks. Progress and stuck help are recorded in Clarity Engine. Look at the strategy and the Sam specimen.

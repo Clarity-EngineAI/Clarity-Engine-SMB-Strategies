@@ -1,5 +1,14 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Training system strategy confirmed | Saturday 14 November 2026, 1:00 PM NZDT
+
+- D-TRAININGSYSTEM-20261114: Brad confirmed the training-system strategy in chat ("I Confirm the training-system strategy").
+- CE-TRAININGSYSTEM-20261114 Approved: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`.
+- Specimen accepted as the matched example (`CE-LEARNAPPROACH-20261114/SPECIMEN.md`). Learning approach plan updated.
+- CE-TEACHREQ-20261114 hold lifted for rewrite only; old draft marked superseded for rewrite (not approved).
+- Permits: locked model; teaching requirements rewrite; planning staff-check / outputs wording in their own sessions. Does not permit building, hosting, sending, account changes or client use.
+- Next: teaching requirements rewrite. Prompt `Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_REWRITE.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TRAINING_SYSTEM_STRATEGY_CONFIRMED.md`.
+
 ## Training system strategy written | Saturday 14 November 2026, 12:51 PM NZDT
 
 - CE-TRAININGSYSTEM-20261114 Review: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`.

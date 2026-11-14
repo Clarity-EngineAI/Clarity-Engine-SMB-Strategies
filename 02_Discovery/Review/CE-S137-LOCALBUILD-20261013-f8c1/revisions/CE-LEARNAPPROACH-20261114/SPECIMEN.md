@@ -1,10 +1,10 @@
 # Learning path specimen: ladder, assembly and currency
 
-Saturday 14 November 2026, 11:46 AM NZDT. Updated Saturday 14 November 2026, 12:51 PM NZDT. Task CE-LEARNAPPROACH-20261114 / CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Review specimen only. Demo content. No client used. Seeing this does not approve building, teaching requirements or client use.
+Saturday 14 November 2026, 11:46 AM NZDT. Updated Saturday 14 November 2026, 1:00 PM NZDT. Task CE-LEARNAPPROACH-20261114 / CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Specimen accepted with D-TRAININGSYSTEM-20261114. Demo content. No client used. This does not approve building or client use.
 
-**Done:** path in five lines; one breadcrumb lesson; one made-up focus-page assembly (Sam); how a card change keeps lessons current.
-**Next:** Brad looks at the training-system strategy and this specimen.
-**Decision needed:** confirm the training-system strategy (see `../CE-TRAININGSYSTEM-20261114/TRAINING_SYSTEM_STRATEGY.md`).
+**Done:** Brad confirmed the training-system strategy (D-TRAININGSYSTEM-20261114). This specimen (path, Sam assembly, breadcrumb lesson, currency sketch) is the matched example for that lock.
+**Next:** rewrite teaching requirements to match.
+**Decision needed:** None for this specimen.
 
 ## The path in five lines
 
@@ -142,6 +142,6 @@ Same topic as the held teaching-requirements example: set ChatGPT account instru
 - Not a check of ChatGPT menus on screen today (names come from the held example and card 1.7).
 - Not permission to build.
 
-## If the strategy matches
+## Strategy match (recorded)
 
-Confirm the training-system strategy. That locks per-topic packs, card currency, progress and stuck scaffolds. Next session rewrites the teaching requirements. Building still waits.
+D-TRAININGSYSTEM-20261114 confirmed Saturday 14 November 2026, 1:00 PM NZDT. Per-topic packs, card currency, progress and stuck scaffolds are locked. Next: rewrite teaching requirements. Building still waits.

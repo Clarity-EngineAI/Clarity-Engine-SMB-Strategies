@@ -1,10 +1,12 @@
 # Training system strategy: per-topic, templated, current
 
-Saturday 14 November 2026, 12:51 PM NZDT. Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Review. Strategy only. Nothing is built. Confirming this does not approve building, account changes, hosting, sending or client use.
+Saturday 14 November 2026, 12:51 PM NZDT. Updated Saturday 14 November 2026, 1:00 PM NZDT. Task CE-TRAININGSYSTEM-20261114. Writer: Claude (Cursor). Status: Approved (D-TRAININGSYSTEM-20261114). Strategy only. Nothing is built. This approval does not permit building, account changes, hosting, sending or client use.
 
-**Done:** one strategy that locks per-topic lesson packs, how they stay current when vendors change their screens, how progress is tracked, and what happens when someone is stuck.
-**Next:** Brad confirms this strategy, or names what to change.
-**Decision needed:** confirm this training-system strategy?
+**Done:** Brad confirmed this training-system strategy in chat (D-TRAININGSYSTEM-20261114). Locks per-topic lesson packs, card currency, progress tracking and stuck scaffolds.
+**Next:** rewrite teaching requirements to match (CE-TEACHREQ-20261114).
+**Decision needed:** None for this strategy.
+
+**Approval evidence:** Brad in chat, Saturday 14 November 2026, 1:00 PM NZDT: "I Confirm the training-system strategy". Decision ID: D-TRAININGSYSTEM-20261114.
 
 ## In plain words
 
@@ -136,11 +138,11 @@ Owner path can run before staff assembly exists. Staff assembly waits on the che
 - A separate Stage One “update app” besides card recheck + rebuild + impact list.  
 - Building anything in this session.
 
-## What confirming permits and what still waits
+## What this approval permits and what still waits
 
-**Confirming permits:** treating this as the locked training-system model for later work; rewriting teaching requirements to match; updating the learning-approach plan and specimen to point here; planning staff-check / outputs wording in their own sessions.
+**Permitted now:** treating this as the locked training-system model; rewriting teaching requirements to match; updating the learning-approach plan and specimen to point here; planning staff-check / outputs wording in their own sessions.
 
-**Still waits:** building packs, check, assembler, progress UI, impact lists in cards; hosting; sending; account changes; client use; approving teaching requirements; approving owner training plan build.
+**Still waits:** building packs, check, assembler, progress UI, impact lists in cards; hosting; sending; account changes; client use; approving the rewritten teaching requirements; approving owner training plan build.
 
 ## Links
 
@@ -149,10 +151,11 @@ Owner path can run before staff assembly exists. Staff assembly waits on the che
 - Staff check strategy (approved): `../CE-FORM-STAFFCHECK-20261102/STAFF_CHECK_STRATEGY.md`  
 - Training plan plan (approved path): `../CE-TRAININGPLAN-PLAN-20261114/TRAINING_PLAN_PLAN.md`  
 - Outputs plan: `../CE-FORM-PLATFORMS-MACWIN-20261030/OUTPUTS_PLAN.md`  
-- Teaching requirements (on hold): `../CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`
+- Teaching requirements (rewrite next): `../CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`
 
-## Recommendation
+## Recommendation (kept for history)
 
 Confirm this training-system strategy.  
 **Why:** one card update keeps every future lesson’s UI words honest without rewriting nine packs by hand each time; per-topic assembly skips what people already know.  
-**Trade-off:** more moving parts on paper; first build is still owner-only packs, then staff assembly — not all at once.
+**Trade-off:** more moving parts on paper; first build is still owner-only packs, then staff assembly — not all at once.  
+**Outcome:** confirmed Saturday 14 November 2026, 1:00 PM NZDT (D-TRAININGSYSTEM-20261114).
