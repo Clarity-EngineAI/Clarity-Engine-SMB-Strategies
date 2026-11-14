@@ -111,8 +111,8 @@ class PackTests(unittest.TestCase):
         self.assertNotIn('Project settings', block)
 
     def test_3_not_checked_feature_says_check_first(self):
-        out, _ = pack.build(self.client('CE-TEST-08', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Go')), CHATGPT, TODAY)
-        block = self.text(out).split('<h3>Training on your chats</h3>')[1].split('</section>')[0]
+        out, _ = pack.build(self.client('CE-TEST-08', record('Moa Joinery', 'ChatGPT (OpenAI)', 'Free')), CHATGPT, TODAY)
+        block = self.text(out).split('<h3>Folders the AI can open</h3>')[1].split('</section>')[0]
         self.assertIn('Check before setting up', block)
         self.assertNotIn('<ol>', block)
 

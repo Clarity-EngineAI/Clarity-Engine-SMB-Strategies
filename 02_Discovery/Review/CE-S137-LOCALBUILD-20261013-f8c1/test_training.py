@@ -314,7 +314,8 @@ class TrainingTests(unittest.TestCase):
         d.mkdir()
         (d / 'record.json').write_text(json.dumps(model.validate(self.chatgpt('Business'))), encoding='utf-8')
         path = training.build(d, None, TODAY)[0][0]
-        self.assertEqual(path.name, 'CE-NAME-01_chatgpt-1.8_owner-training-plan.html')
+        version = json.loads(CHATGPT.read_text(encoding='utf-8'))['version']
+        self.assertEqual(path.name, f'CE-NAME-01_chatgpt-{version}_owner-training-plan.html')
 
     def test_a_two_service_client_gets_one_plan_for_each_card(self):
         rec = record('Moa Plumbing', 'ChatGPT (OpenAI)', 'Business')
@@ -325,7 +326,8 @@ class TrainingTests(unittest.TestCase):
         d.mkdir()
         (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
         results = training.build(d, None, TODAY)
-        self.assertEqual(sorted(r[0].name for r in results), ['CE-TWO-01_chatgpt-1.8_owner-training-plan.html', 'CE-TWO-01_claude-0.7_owner-training-plan.html'])
+        version = json.loads(CHATGPT.read_text(encoding='utf-8'))['version']
+        self.assertEqual(sorted(r[0].name for r in results), [f'CE-TWO-01_chatgpt-{version}_owner-training-plan.html', 'CE-TWO-01_claude-0.7_owner-training-plan.html'])
 
 
 if __name__ == '__main__':
