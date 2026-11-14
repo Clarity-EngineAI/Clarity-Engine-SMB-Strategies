@@ -1,3 +1,15 @@
+# Teaching requirements review
+
+In plain words: the teaching requirements are rewritten to match the locked training system (20 checks, breadcrumb ladder, skip Solid topics, stuck path, card-fed menu names). Brad reads them and confirms or asks for changes.
+
+Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TEACHING_REQUIREMENTS_REWRITTEN.md`. Draft: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Main: Teaching requirements rewrite review: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_REWRITE_REVIEW.md.
+
+Recommended next-session model: Claude Sonnet 5.5, medium, for the review walkthrough.
+
+Previous version of this block, kept below.
+
 # Teaching requirements rewrite
 
 In plain words: the training-system strategy is locked. Next is rewriting the teaching requirements so every lesson matches it (breadcrumb ladder, options first, skip Solid topics, stuck help, card-fed menu names).

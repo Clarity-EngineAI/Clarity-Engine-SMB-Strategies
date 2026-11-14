@@ -1,5 +1,11 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Teaching requirements rewritten | Saturday 14 November 2026
+
+- CE-TEACHREQ-20261114 Review (rewrite, under D-TRAININGSYSTEM-20261114): `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`. 20 yes or no checks; breadcrumb ladder; ready lines before free writing; starting step by level; fixed stuck path; card lines for every screen name; one worked lesson. Old check 12 removed; pre-rewrite draft (aa91594a) superseded.
+- Not approved. Approval permits a separate confirm to build owner training plan version 1, not the build.
+- Next: Brad's review. Prompt `Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_REWRITE_REVIEW.md`. Checkpoint `Sessions/Checkpoints/2026-11-14-TEACHING_REQUIREMENTS_REWRITTEN.md`.
+
 ## Training system strategy confirmed | Saturday 14 November 2026, 1:00 PM NZDT
 
 - D-TRAININGSYSTEM-20261114: Brad confirmed the training-system strategy in chat ("I Confirm the training-system strategy").
