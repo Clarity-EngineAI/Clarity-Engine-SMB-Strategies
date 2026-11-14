@@ -8,8 +8,8 @@ Done: R-03 (`pack.page_style`, fonts embedded for any code that is not CE-DEMO-x
 
 Not safe to build on: the "shared place" step is only in the plan (Review); no setup builder makes it. Held lines were tested in code, not read on a page by a person. Client-copy fonts were counted in the file, not opened on a Windows computer. R-20 uses the existing "policy signed" flag, not a separate Checked step in a change record. The setup plan builder (`pack.build`) is not gated by R-17, because it prints no policy wording. Still open: ChatGPT Free and Go, ChatGPT Enterprise files and Claude Ultra rows not checked; no real beginner; ready lines not run on a real model (R-14).
 
-Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`: 265 pass. A new worktree needs `SET_UP_PYTHON.command` once.
+Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`: 267 pass (two are the new handoff guard). A new worktree needs `SET_UP_PYTHON.command` once.
 
-Next: the beginner read-through of the nine lessons (`00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`), or any open roadmap row. Your part: nothing now.
+Next: the Claude-run beginner read is already done (CE-AUDIT2-20261114 part 2, 14 Nov), so it is not the next task. Next task: Brad names one real person new to AI to try the DEMO-01 page (roadmap R-15), or picks an open row in `00_Governance/ROADMAP_TRAINING_PLAN.md`. Guard: `test_handoff_current.py` fails if this block names a prompt marked REPLACED. Your part: name a beginner, or say "no beginner".
 
 Model: Sonnet 5.5, medium effort, on Mac.
