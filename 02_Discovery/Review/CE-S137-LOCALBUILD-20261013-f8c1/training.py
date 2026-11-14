@@ -159,6 +159,26 @@ def _terms(lesson, ctx):
     return '<p>' + '<br>'.join(rows) + '</p>'
 
 
+def _practice_file(lesson, card):
+    """The three made-up lines to copy into a new note, and the card's steps for saving it on a Mac and on Windows."""
+    html = ['<p class="label">Your made-up file: copy these three lines</p><ul>' + ''.join(f'<li>{_e(x)}</li>' for x in lesson['made_up']) + '</ul>']
+    sets = card.get('practice_file', {})
+    if not sets:
+        return html[0] + '<p>Not sure how to save them as a file? Ask at the next check-in and we will show you.</p>'
+    for key, heading in (('Mac', 'On a Mac'), ('Windows', 'On a Windows computer')):
+        item = sets.get(key)
+        if not item:
+            continue
+        rows = [_card_line(s, f'practice_file.{key}', i) for i, s in enumerate(item['steps'])]
+        paste = 'Paste the three lines into the note.'
+        rows.insert(1 if key == 'Windows' else 2, paste)
+        src = card['sources'][item['sources'][0]]
+        html.append(f'<p class="label">{heading}</p>' + _do(rows) + f'<p class="source">Source: <a href="{_e(src["url"])}">{_e(src["title"])}</a></p>')
+        if item.get('not_checked'):
+            html.append(f'<p class="state check">{_e(item["not_checked"])}</p>')
+    return ''.join(html)
+
+
 def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, inputs):
     """One filled lesson: every one of the 21 teaching checks is marked on this, not on an empty pack."""
     use = lesson.get('card')
@@ -186,6 +206,8 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
                 f'<p>Every line above {_e(lesson["must"])}. {lessons.SAFE}</p>')
     if lesson.get('s1_note'):
         html.append(f'<p>{_e(lesson["s1_note"])}</p>')
+    if lesson.get('made_up'):
+        html.append(_practice_file(lesson, card))
     if use:
         html.append(_help_note(card, use['feature']))
     s1 = lesson.get('s1_do', ['{open}', 'Copy one line from the list above.', 'Paste it into the chat and send it.'])

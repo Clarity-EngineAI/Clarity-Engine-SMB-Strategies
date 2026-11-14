@@ -38,6 +38,7 @@ def stand_in(provider, plan, folder):
     card = json.loads(CHATGPT.read_text(encoding='utf-8'))
     card.update(card='standin-' + provider.split()[0].lower(), provider=provider, version='0.0', sources={})
     card.pop('computers')
+    card.pop('practice_file', None)
     for f in card['features'].values():
         f.update(steps=[], sources=[], plain='Not described yet.')
     card['plans'] = {plan: dict(account_types=[], features={f: dict(state='Not checked', note='', sources=[]) for f in pack.FEATURES})}

@@ -98,6 +98,12 @@ def load_card(path):
             for code in item.get('sources', []):
                 if code not in card['sources']:
                     raise PackRefused(f'{card["card"]} {computer}: source {code} is not listed.')
+    for computer, item in card.get('practice_file', {}).items():
+        if not item.get('steps'):
+            raise PackRefused(f'{card["card"]} practice file, {computer}: needs steps.')
+        for code in item.get('sources', []):
+            if code not in card['sources']:
+                raise PackRefused(f'{card["card"]} practice file, {computer}: source {code} is not listed.')
     return card
 
 

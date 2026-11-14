@@ -1,7 +1,7 @@
 {
   "card": "claude",
   "provider": "Claude (Anthropic)",
-  "version": "0.9",
+  "version": "0.10",
   "status": "Review",
   "checked_on": "2026-11-14",
   "checked_by": "Claude, desk research on Anthropic's own pages, last reread on 14 November 2026 after the second audit. Ultra data use stays Not checked. Not yet checked in a real account or on a real computer. History: claude_CHANGELOG.md.",
@@ -39,7 +39,9 @@
     "D2": {"title": "How do I change my model improvement privacy settings?", "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings"},
     "B1": {"title": "Export your Claude data", "url": "https://support.claude.com/en/articles/9450526"},
     "B2": {"title": "Export your organization's data", "url": "https://support.claude.com/en/articles/13346720"},
-    "B3": {"title": "Import and export your memory from Claude", "url": "https://support.claude.com/en/articles/12123587"}
+    "B3": {"title": "Import and export your memory from Claude", "url": "https://support.claude.com/en/articles/12123587"},
+    "N1": {"title": "Create, open, and convert documents in TextEdit on Mac", "url": "https://support.apple.com/guide/textedit/create-open-and-convert-documents-txtee6663a0e/mac"},
+    "N2": {"title": "Help in Notepad", "url": "https://support.microsoft.com/en-us/windows/apps/help-in-notepad"}
   },
   "features": {
     "custom_instructions": {
@@ -141,6 +143,10 @@
       "record": ["This setting shows in the account yet: yes / no", "What the setting shows now (such as Auto or Ask):", "The owner wants it to ask before each step: yes / no", "Who can change this setting:"],
       "sources": []
     }
+  },
+  "practice_file": {
+    "Mac": {"name": "Mac", "steps": ["Open the TextEdit app.", "Choose Format > Make Plain Text.", "Choose File > Save.", "Name the document, choose a location, then click Save."], "sources": ["N1"]},
+    "Windows": {"name": "Windows computer", "steps": ["To open Notepad, select the Start button, type Notepad, then select Notepad from the results.", "On the File menu, select Save As.", "Type a name for your file in the File name box, then save it."], "sources": ["N2"], "not_checked": "Microsoft's Notepad page gives Save As only inside its log-file steps and ends them with OK, so the last step was not checked in Notepad itself."}
   },
   "computers": {
     "Mac app": {

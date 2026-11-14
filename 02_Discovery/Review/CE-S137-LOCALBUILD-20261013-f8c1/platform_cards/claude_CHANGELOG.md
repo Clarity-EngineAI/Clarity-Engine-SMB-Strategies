@@ -2,6 +2,10 @@
 
 The card's `checked_by` holds one current line. Older passes are kept here.
 
+## Version 0.10 (15 November 2026, roadmap R-19)
+
+New top-level `practice_file` entry, used only by the files lesson. It holds the steps for making and saving a made-up note on a Mac and on a Windows computer, from Apple's TextEdit page (N1) and Microsoft's Notepad page (N2). The Windows save steps come from the log-file steps on Microsoft's page, which is thin: it does not say how to start a new blank file. No plan row changed. This is a change to an approved card (D-CARDS-APPROVED-20261115 approved version 0.9), so Brad needs to approve version 0.10.
+
 ## Version 0.9 (14 November 2026, after the second audit)
 
 Claude reread each cited Anthropic page (through search extracts) and changed these rows.

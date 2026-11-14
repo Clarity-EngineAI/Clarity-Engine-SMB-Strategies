@@ -13,6 +13,7 @@ from pathlib import Path
 import model
 import pack
 import training
+from html import escape as html_escape
 import training_lessons as lessons
 from test_pack import CHATGPT, CLAUDE, TODAY, answer, record
 
@@ -381,6 +382,34 @@ class TrainingTests(unittest.TestCase):
         for ol in re.findall(r'<ol class="steps">(.*?)</ol>', html, flags=re.S):
             lis = re.findall(r'<li>(.*?)</li>', ol, flags=re.S)
             self.assertTrue(lis and all('type="checkbox"' in li for li in lis))
+
+    # R-19 (15 Nov 2026): the files lesson shows how to make its made-up file
+    def test_r19_files_lesson_prints_the_three_lines_and_the_card_save_steps(self):
+        for card_path, svc in ((CHATGPT, self.chatgpt('Business')), (CLAUDE, None)):
+            rec = svc or record('Moa Plumbing', 'Claude (Anthropic)', 'Team')
+            html, shown, _, _ = self.build(rec)
+            page = self.lesson_html(html, 'Using files and apps safely')
+            for line in lessons.LESSONS[-1]['made_up']:
+                self.assertIn(line, strip_html(page))
+            self.assertEqual(len(lessons.LESSONS[-1]['made_up']), 3)
+            card = pack.load_card(card_path)
+            for key in ('Mac', 'Windows'):
+                for i, step in enumerate(card['practice_file'][key]['steps']):
+                    self.assertIn(f'data-card="practice_file.{key}.steps.{i}">{html_escape(step)}</span>', page)
+            self.assertIn('Paste the three lines into the note.', page)
+            self.assertEqual(page.count('On a Mac'), 1)
+            self.assertEqual(page.count('On a Windows computer'), 1)
+
+    def test_r19_save_step_sources_are_listed_and_the_lesson_does_not_break_without_them(self):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        for item in card['practice_file'].values():
+            self.assertTrue(all(code in card['sources'] for code in item['sources']))
+        del card['practice_file']
+        path = self.root / 'card-no-practice-file.json'
+        path.write_text(json.dumps(card), encoding='utf-8')
+        html, _, _, _ = self.build(self.chatgpt('Business'), card=path)
+        text = strip_html(self.lesson_html(html, 'Using files and apps safely'))
+        self.assertIn('Not sure how to save them as a file? Ask at the next check-in', text)
 
     def test_a_bad_inputs_file_is_refused(self):
         for raw in ['not json', json.dumps({'setup_checked': ['nonsense']}), json.dumps({'ai_policy': {'business_never': 'x'}})]:

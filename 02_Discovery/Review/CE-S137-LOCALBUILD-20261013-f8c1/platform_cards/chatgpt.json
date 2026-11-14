@@ -1,7 +1,7 @@
 {
   "card": "chatgpt",
   "provider": "ChatGPT (OpenAI)",
-  "version": "1.10",
+  "version": "1.11",
   "status": "Review",
   "checked_on": "2026-11-14",
   "checked_by": "Claude, desk research on OpenAI's own pages, last reread on 14 November 2026 after the second audit. Not yet checked in a real account or on a real computer. Free and Go Folders and Enterprise Files storage stay Not checked. History: chatgpt_CHANGELOG.md.",
@@ -38,7 +38,9 @@
     "O28": {"title": "Exporting your ChatGPT history and data", "url": "https://help.openai.com/en/articles/7260999"},
     "O30": {"title": "Migrating your personal workspace to ChatGPT Business or Enterprise", "url": "https://help.openai.com/en/articles/8801890"},
     "O31": {"title": "ChatGPT Enterprise and Edu release notes", "url": "https://help.openai.com/en/articles/10128477-chatgpt-enterprise-and-edu-release-notes"},
-    "O31": {"title": "Managing workspace settings in ChatGPT Enterprise", "url": "https://help.openai.com/en/articles/8411955-managing-workspace-settings-in-chatgpt-enterprise"}
+    "O31": {"title": "Managing workspace settings in ChatGPT Enterprise", "url": "https://help.openai.com/en/articles/8411955-managing-workspace-settings-in-chatgpt-enterprise"},
+    "N1": {"title": "Create, open, and convert documents in TextEdit on Mac", "url": "https://support.apple.com/guide/textedit/create-open-and-convert-documents-txtee6663a0e/mac"},
+    "N2": {"title": "Help in Notepad", "url": "https://support.microsoft.com/en-us/windows/apps/help-in-notepad"}
   },
   "features": {
     "custom_instructions": {
@@ -149,6 +151,10 @@
       "record": ["This setting shows in the account yet: yes / no", "What the setting shows now (such as Auto or Ask):", "The owner wants it to ask before each step: yes / no", "Who can change this setting:"],
       "sources": []
     }
+  },
+  "practice_file": {
+    "Mac": {"name": "Mac", "steps": ["Open the TextEdit app.", "Choose Format > Make Plain Text.", "Choose File > Save.", "Name the document, choose a location, then click Save."], "sources": ["N1"]},
+    "Windows": {"name": "Windows computer", "steps": ["To open Notepad, select the Start button, type Notepad, then select Notepad from the results.", "On the File menu, select Save As.", "Type a name for your file in the File name box, then save it."], "sources": ["N2"], "not_checked": "Microsoft's Notepad page gives Save As only inside its log-file steps and ends them with OK, so the last step was not checked in Notepad itself."}
   },
   "computers": {
     "Mac app": {

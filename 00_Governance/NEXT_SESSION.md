@@ -1,14 +1,14 @@
-# Where things stand: cards approved; small roadmap rows R-10, R-11, R-13, R-16 done
+# Where things stand: roadmap row R-19 (files lesson) done; the two cards need re-approval
 
-In plain words: both platform cards are approved, and the four small roadmap rows (R-10, R-11, R-13, R-16) are built and tested.
+In plain words: the files lesson now shows how to make its made-up file, but that changed both approved cards, so Brad must approve Claude 0.10 and ChatGPT 1.11.
 
 Sunday 15 November 2026. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here; its line 5 is out of date. Older handoff blocks are in `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
 
 Done this session: card approval recorded (R-09, D-CARDS-APPROVED-20261115). Setup plan plan-name box now says "Plan name shown in your AI Settings" with a date picker for the date checked (commit f1293bad). Readable card pages built in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-CARDVIEW-20261115/`. Plan tailoring (R-23) closed as not an issue: Brad only saw every plan on the card review pages.
 
-Done this session too: R-10, R-11, R-13, R-16 (labels 15.2 px, name check reads visible text only, no-card line, private-window line, lesson wording, tick boxes); training and setup samples rebuilt. Next: R-19 (files lesson) or Brad's calls below. No session prompt is waiting.
+Done this session too: R-10, R-11, R-13, R-16 (labels 15.2 px, name check reads visible text only, no-card line, private-window line, lesson wording, tick boxes); training and setup samples rebuilt. R-19 done 15 Nov: three made-up lines and Mac and Windows save steps now print in the files lesson (new `practice_file` on both cards, sources Apple TextEdit and Microsoft Notepad pages); 261 tests pass; samples rebuilt with new names. Windows save steps are thin (Microsoft page covers Save As only inside log-file steps) and not tried in Notepad. Next: Brad approves the two card versions, then his calls below. No session prompt is waiting.
 
-Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`: 259 pass (15 Nov, after R-10/11/13/16). A new worktree needs `SET_UP_PYTHON.command` once (internet), plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder. On a Mac without the Codex app the setup stops at the font step (R-21).
+Tests: run `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`: 261 pass (15 Nov, after R-19). A new worktree needs `SET_UP_PYTHON.command` once (internet), plus `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3` copied from the main folder. On a Mac without the Codex app the setup stops at the font step (R-21).
 
 Not safe to build on: the date picker was not looked at in a browser; the new tests were not run against the old code to see them fail; the private-window line was not tried in a real private window; three rows stay Not checked (ChatGPT Free and Go Folders, ChatGPT Enterprise Files storage, Claude Ultra data use); the pages were read through search extracts, not in a real account; nothing stops a real client getting the uncleared template v0.1 policy wording (R-17); lessons run before the AI policy is signed (R-20); no real beginner, account or computer; ready lines never run on a real model (R-14); brand fonts only show on this Mac (R-03).
 
