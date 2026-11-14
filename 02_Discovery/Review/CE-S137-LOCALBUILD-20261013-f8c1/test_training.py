@@ -248,7 +248,7 @@ class TrainingTests(unittest.TestCase):
         html, _, _, _ = self.build(rec)
         page = self.lesson_html(html, 'What can go into the AI')
         items = re.findall(r'<li>(.*?)</li>', page.split('What stays out (your AI policy, section 3)')[1].split('</ul>')[0])
-        self.assertEqual(items[0], "Alarm and gate codes for customers' homes (your business)".replace("'", '&#x27;'))
+        self.assertEqual(items[0], "Alarm and gate codes for customers' homes. (your business)".replace("'", '&#x27;'))
         self.assertTrue(items[1].startswith('Bank account') and items[1].endswith('(your business)'))
         self.assertTrue(items[2].startswith("Anyone&#x27;s health") and items[2].endswith('(your business)'))
         self.assertEqual(len(items), 7)
@@ -276,7 +276,7 @@ class TrainingTests(unittest.TestCase):
         rec['answers']['protection.kinds_other'] = answer('Supplier price lists')
         html, _, _, _ = self.build(rec)
         page = self.lesson_html(html, 'What can go into the AI')
-        self.assertIn('Supplier price lists (your business)', strip_html(page))
+        self.assertIn('Supplier price lists. (your business)', strip_html(page))
 
     def test_memory_check_passes_in_a_good_account_and_lessons_name_one_place_to_keep(self):  # F3, F15
         html, _, _, _ = self.build(self.chatgpt('Business'))
@@ -345,6 +345,42 @@ class TrainingTests(unittest.TestCase):
     def test_another_clients_name_in_the_plan_stops_the_build(self):
         with self.assertRaises(pack.PackRefused):
             self.build(self.chatgpt('Business'), others=['Moa Plumbing'])
+
+    # Small roadmap rows R-10, R-11, R-13, R-16 (15 Nov 2026)
+    def test_r10_labels_are_at_least_15_px(self):
+        m = re.search(r'\.label\{[^}]*font-size:([\d.]+)rem', pack.STYLE)
+        self.assertGreaterEqual(float(m.group(1)) * 16, 15)
+
+    def test_r11_a_client_named_engine_does_not_block_the_build(self):
+        html, _, _, _ = self.build(self.chatgpt('Business'), others=['Engine', 'clarity engine'])
+        self.assertIn('Clarity Engine', html)
+        with self.assertRaises(pack.PackRefused):
+            self.build(self.chatgpt('Business'), others=['Moa Plumbing'])
+        self.assertNotIn('Engine', pack.visible_text('<style>.x{}</style><p title="Engine">Clarity  Engine and ChatGPT</p>'))
+
+    def test_r11_a_service_without_a_card_gets_one_line(self):
+        rec = self.chatgpt('Business')
+        rec['answers']['platform.services'] = answer(['ChatGPT (OpenAI)', 'Gemini (Google)'])
+        html, _, _, _ = self.build(rec)
+        self.assertIn('Gemini (Google): no training plan yet.', strip_html(html))
+        self.assertNotIn('no training plan yet', strip_html(self.build(self.chatgpt('Business'))[0]))
+
+    def test_r13_the_cover_warns_about_private_windows(self):
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        self.assertEqual(strip_html(html.split('<section class="page">')[1]).count('In a private window, notes are lost when you close it.'), 1)
+
+    def test_r16_business_line_ends_with_a_full_stop_and_bullets_are_gone(self):
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        self.assertNotIn('bullet', strip_html(html).lower())
+        self.assertIn("customers' homes. (your business)", strip_html(html))
+
+    def test_r16_voice_check_can_fail_and_every_do_line_has_a_tick_box(self):
+        self.assertNotIn('or none at all', ''.join(str(l) for l in lessons.LESSONS))
+        self.assertIn('at least one phrase to change', ''.join(str(l) for l in lessons.LESSONS))
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        for ol in re.findall(r'<ol class="steps">(.*?)</ol>', html, flags=re.S):
+            lis = re.findall(r'<li>(.*?)</li>', ol, flags=re.S)
+            self.assertTrue(lis and all('type="checkbox"' in li for li in lis))
 
     def test_a_bad_inputs_file_is_refused(self):
         for raw in ['not json', json.dumps({'setup_checked': ['nonsense']}), json.dumps({'ai_policy': {'business_never': 'x'}})]:

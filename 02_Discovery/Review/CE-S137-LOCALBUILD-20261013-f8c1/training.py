@@ -141,7 +141,7 @@ def _lines(lesson, key, default, ctx):
 
 
 def _do(rows):
-    return '<p class="label do">Do this</p><ol class="steps">' + ''.join(f'<li><label><span>{r}</span></label></li>' for r in rows) + '</ol>'
+    return '<p class="label do">Do this</p><ol class="steps">' + ''.join(f'<li><label><input type="checkbox"> <span>{r}</span></label></li>' for r in rows) + '</ol>'
 
 
 def _check(check, expect, fix, ctx, card_html=''):
@@ -176,7 +176,7 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     if lesson.get('leave_out_policy'):
         items = policy_items(record, inputs['policy'])
         html.append('<p class="label know">What stays out (your AI policy, section 3)</p><ul>'
-                    + ''.join(f'<li>{_e(text)}{" (your business)" if mine else ""}</li>' for text, mine in items) + f'</ul><p>{_e(CUSTOMER_LINE)}</p>')
+                    + ''.join(f'<li>{_e(text if not mine or text.endswith((".", "!", "?")) else text + ".")}{" (your business)" if mine else ""}</li>' for text, mine in items) + f'</ul><p>{_e(CUSTOMER_LINE)}</p>')
     leave_out = ('everything on the "What stays out" list above' if lesson.get('leave_out_policy')
                  else 'customer, staff, money and health details')
     # Step 1
@@ -253,7 +253,7 @@ var now=load();now[id]=v;try{localStorage.setItem(key,JSON.stringify(now))}catch
 </script>"""
 
 EXTRA_STYLE = """.cardline{border-left:4px solid #ffd64e;padding-left:.4rem}.lessonno{font-weight:600;margin:0;color:var(--slate)}
-.steps li{padding-left:3.4rem}.steps li label span{display:block}.page h3{margin-top:1.5rem}@media print{textarea{border:1px solid var(--ink)}}"""
+.steps li label span{display:block}.page h3{margin-top:1.5rem}@media print{textarea{border:1px solid var(--ink)}}"""
 
 
 def _head(name):
@@ -273,7 +273,7 @@ def plan_for(record, card, svc, inputs, today):
     return shown, out
 
 
-def render(code, record, card, svc, inputs, today, out_dir):
+def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
     name = pack._value(record, 'business.name') or 'Business name not recorded'
     shown, out = plan_for(record, card, svc, inputs, today)
     warnings = []
@@ -288,9 +288,11 @@ def render(code, record, card, svc, inputs, today, out_dir):
                + '<p class="label do">Your lessons, in order</p><ol>' + ''.join(f'<li>{_e(l["title"])}</li>' for l in shown) + '</ol>'
                + ('<p>Each lesson shows an example, then ready lines to copy. Each step after that is a little harder. Move up only when Check this showed the expected result.</p>'
                   '<p>Do one lesson at a time. Finish it before you start the next. There is no deadline.</p>'
-                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in. What you write is saved on this page, in this web browser on this device only.</p>'
+                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in. What you write is saved on this page, in this web browser on this device only. In a private window, notes are lost when you close it.</p>'
                   '<p class="warn" id="nosave" hidden>This web browser is not saving what you write. Write it on paper instead, and bring it to the next check-in.</p>' if shown else
                   '<p>No lesson is ready for you yet. See the last page for what each one waits on.</p>'))
+    if no_card:
+        opening += '<p class="label know">Not in this plan</p><p>' + _e(', '.join(no_card)) + ': no training plan yet. Clarity Engine has no checked card for ' + ('it' if len(no_card) == 1 else 'them') + '.</p>'
     pages = [pack._page(code, [card], 'Start here', opening)]
     previous = None
     for number, lesson in enumerate(shown, 1):
@@ -329,13 +331,15 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
         raise pack.PackRefused(f'There is no platform card for {first or "an unanswered AI service"} yet. Nothing was built.')
     cards = sorted((pack.load_card(p) for p in paths), key=lambda c: model.PROVIDERS.index(c['provider']) if c['provider'] in model.PROVIDERS else len(model.PROVIDERS))
     pairs = pack.check_match(prof, cards)
+    no_card = [s['provider'] for s in prof['services'] if s['provider'] not in [c['provider'] for c in cards]]
     out_dir = client_dir / OUT
     results = []
     docs = []
     for card, svc in pairs:
-        doc, warnings, shown, out = render(code, record, card, svc, inputs, today or datetime.date.today(), out_dir)
+        doc, warnings, shown, out = render(code, record, card, svc, inputs, today or datetime.date.today(), out_dir, no_card)
+        seen = pack.visible_text(doc).casefold()
         for other in other_clients:
-            if other and other.casefold() in doc.casefold():
+            if other and other.casefold() in seen:
                 raise pack.PackRefused('Another client\'s name was found in this training plan. Nothing was saved.')
         docs.append((card, doc, warnings, shown, out))
     out_dir.mkdir(exist_ok=True)

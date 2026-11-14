@@ -362,7 +362,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid
 .feature:nth-of-type(even)>h3::before{background:#cec8f4}
 .feature>*:not(h3){margin-left:1rem;margin-right:1rem}
 .feature>h3+p{margin-top:.75rem;color:var(--slate)}
-.label{font-weight:600;font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1.25rem 0 0;background:#cec8f4;color:var(--ink)}
+.label{font-weight:600;font-size:.95rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1.25rem 0 0;background:#cec8f4;color:var(--ink)}
 .label.do{background:#c5e5cb}.label.agree,.label.gap{background:#ebe9ef}.label.know{background:#ffd64e}.label.write{background:#cec8f4}
 .label+p,.label+ol,.label+ul,.label+table{border:1px solid var(--rule);border-top:0;padding:.75rem;margin-top:0;margin-bottom:0}
 .label+ul{padding-left:2rem}
@@ -647,6 +647,13 @@ def completeness_refusal(record):
             + '\n'.join(f'- {i["label"]} ({i["reason"]})' for i in items))
 
 
+def visible_text(doc):
+    """What a reader sees: no style or script blocks, no tags, no attribute text, and Clarity Engine's own name taken out. Used to look for another client's name."""
+    text = re.sub(r'(?is)<(style|script)\b.*?</\1>', ' ', doc)
+    text = re.sub(r'(?s)<[^>]*>', ' ', text)
+    return re.sub(r'(?i)clarity\s+engine', ' ', html.unescape(text))
+
+
 def build(client_dir, card_path=None, today=None, other_clients=()):
     """Build one client's setup plan into client_dir/outputs/. client_dir is named by the client code and holds record.json.
     other_clients: business names of every other client, which must not appear anywhere in this plan."""
@@ -675,8 +682,9 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
     cards = sorted((load_card(p) for p in paths), key=rank)
     out_dir = client_dir / OUT
     doc, warnings = render(code, record, cards, today or datetime.date.today(), out_dir)
+    seen = visible_text(doc).casefold()
     for other in other_clients:
-        if other and other.casefold() in doc.casefold():
+        if other and other.casefold() in seen:
             raise PackRefused('Another client\'s name was found in this setup plan. Nothing was saved.')
     out_dir.mkdir(exist_ok=True)
     path = out_dir / (f'{code}_' + '_'.join(f'{c["card"]}-{c["version"]}' for c in cards) + '_setup-plan.html')
