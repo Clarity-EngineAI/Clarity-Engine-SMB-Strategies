@@ -118,6 +118,20 @@ Fit with the wider plans: the service plan names "brand voice" and "Knowledge ca
 
 **Who must agree:** the owner signs the agreement and names the Admin.
 
+## Step 5. Shared place (added Sunday 15 November 2026, D-R04-SHAREDPLACE-20261115)
+
+Brad confirmed this in chat. The plan stays in Review and is still only a plan: no setup builder makes this step yet.
+
+**What happens:** Clarity Engine and the owner choose the one place the business keeps things it reuses (best drafts, good results, reusable requests, quoting notes, house rules). The owner names it. It is written down in the setup plan like any other step.
+
+**Where it sits:** in the group "Then set up how it works", after Projects, because the place is often the project's shared folder.
+
+**Who must agree:** the owner names the place and who may change it.
+
+**Checked means:** the owner opens the place as a member and finds the first file in it.
+
+**What training does with it:** the training builder knows this step as `shared_place`. Until it is Checked, the voice, projects and repeat lessons leave out their "keep it in" lines, and the memory lesson's pointer to it. The lessons still show. The memory lesson now says business facts go in that same place, not in "files inside your projects".
+
 ## Where each step is written down
 
 Every step uses the setup plan's existing record: the step's "Write down this" box, gathered under What we found, and one line in the change record at the end (columns: Change, Proposed, Approved by and date, Done, Checked; `pack.py` line 605). A change is only done once someone has checked it worked.
@@ -133,6 +147,7 @@ New change record lines:
 | 1 | Each person's voice in their account instructions | Test draft passed the colleague check |
 | 3 | Each app the owner approved: read only or may draft | Off for everyone else in the admin list |
 | 3 | Each person's app connected | One read request answered correctly |
+| 5 | The shared place: its name, who may change it | The owner opens it and finds the first file |
 | 4, part two | Clarity Engine access removed, date, removed by | Owner and Brad both see it gone from Members |
 
 The voice "Where it is kept in the AI" box already exists under the Writing voice rule (`pack.py` line 31). It now lists every shared project.

@@ -18,7 +18,10 @@ SETUP = {
     'projects': 'your projects are set up and checked',
     'memory': 'your memory setup is checked',
     'apps': 'your app connections are checked',
+    'shared_place': 'your shared place is set up and checked',
 }
+# R-04: lines that point at the shared place are held until 'shared_place' is Checked. Lessons do not need it, so they still show.
+HOLD_UNTIL = 'shared_place'
 
 STARTER = dict(
     key='starter', title='What AI is, and where it goes wrong', needs=['work_account'],
@@ -138,7 +141,8 @@ LESSONS = [
         terms=[('Memory', 'things the AI keeps from your chats, so it can help you better next time.'),
                CHAT_TERM],
         example=['Good in memory: "Prefers short replies."',
-                 'Not for memory: prices, customer names and house rules. Keep those in files inside your projects.'],
+                 'Not for memory: prices, customer names and house rules.',
+                 'Those belong in ' + KEEP + '.'],
         ready=[('A', 'What it remembers', 'What do you remember about me? List it as a short list, nothing else.'),
                ('B', 'Customers', 'Do you remember anything about a customer? Answer yes or no, then list it.'),
                ('C', 'You or the business', 'Which of your memories are about how I like to work, and which are about the business?')],
@@ -155,7 +159,7 @@ LESSONS = [
         must_include='what you want to know; a kind of job, in everyday words; a short list',
         practice='ask {ai} to quiz you on what belongs in memory and what belongs in files.',
         come_back='What should memory hold, and where do business facts live?',
-        answer='Memory holds how you like to work. Business facts live in files in your projects.',
+        answer='Memory holds how you like to work. Business facts live in ' + KEEP + '.',
     ),
     dict(
         key='asking', title='Asking well', needs=['work_account'],

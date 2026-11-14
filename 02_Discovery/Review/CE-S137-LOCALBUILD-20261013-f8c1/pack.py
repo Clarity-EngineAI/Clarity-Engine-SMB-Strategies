@@ -1,6 +1,7 @@
 """Setup plan builder, output 1 of the outputs plan (CE-FORM-SETUPPLAN, D-OUTPUTSPLAN-20261103). Replaces the CE-FORM-PLATFORMS-CHATGPT pack.
 Joins one client record with the platform card for each AI service it uses (CE-SETUPPLAN-STEP1), and lists the setup items in a fixed safe order: protection first, apps last.
 No model calls, no network, no account changes. A feature marked Not on this plan or Not checked never prints as steps."""
+import base64
 import datetime
 import html
 import json
@@ -20,6 +21,9 @@ FEATURES = ['custom_instructions', 'projects', 'memory', 'files', 'data_use', 's
             'connected_apps', 'folders', 'permission_mode']
 STATES = ['Available', 'Not on this plan', 'Not checked']
 CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
+DEMO_CODE = re.compile(r'^CE-DEMO-[0-9]{2}$')
+# R-17 (D-R17-20261115): the AI policy template is v0.1 and not cleared for a paying client. Set True only when Brad clears it.
+POLICY_TEMPLATE_CLEARED = False
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 COMPUTERS = ['Mac app', 'Windows app']
 APPS = {'ChatGPT (OpenAI)': model.WORK_APPS[:2], 'Claude (Anthropic)': model.WORK_APPS[2:]}
@@ -46,6 +50,19 @@ NOBODY = 'Nobody does this yet'
 DECLINED = 'The owner chose not to answer'
 CONSENT_FIELDS = ['consent.terms', 'consent.notes', 'consent.recording', 'consent.ai', 'consent.sharing']
 OUT = 'outputs'
+
+
+def page_style(code, out_dir, extra=''):
+    """R-03: a demo or review page links the brand fonts. A client copy (any code that is not CE-DEMO-xx) carries the three fonts inside the page, so it looks right on any computer."""
+    if not DEMO_CODE.match(code):
+        def inline(m):
+            try:
+                data = base64.b64encode((FONTS / m.group(1)).read_bytes()).decode('ascii')
+            except OSError:
+                raise PackRefused(f'The brand font {m.group(1)} was not found, so it cannot go into a client copy. Nothing was built.') from None
+            return f"url('data:font/woff2;base64,{data}')"
+        return re.sub(r"url\('FONTS/([^']+)'\)", inline, STYLE) + extra
+    return STYLE.replace('FONTS', os.path.relpath(FONTS, out_dir)) + extra
 
 
 class PackRefused(Exception):
@@ -626,7 +643,7 @@ def render(code, record, cards, today, out_dir):
     client += '<p>Never type passwords, sign-in codes or bank details into the AI.</p>'
     changes += '</table>'
 
-    fonts = os.path.relpath(FONTS, out_dir)
+    style = page_style(code, out_dir)
     body = (_doc_head(name) + warn
             + _page(code, cards, 'Your AI at a glance', glance)
             + _page(code, cards, 'What needs protecting', protect)
@@ -638,7 +655,7 @@ def render(code, record, cards, today, out_dir):
     doc = re.sub(r'<p class="label">([^<]*)</p>', lambda m: f'<p class="label {_kind(m.group(1))}">{m.group(1)}</p>', f'{body}')
     body = doc
     doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>{_e(code)} AI setup plan</title><style>{STYLE.replace("FONTS", fonts)}</style></head><body><main>{body}</main>{SCRIPT.replace("CODE", code)}</body></html>')
+           f'<title>{_e(code)} AI setup plan</title><style>{style}</style></head><body><main>{body}</main>{SCRIPT.replace("CODE", code)}</body></html>')
     return doc, warnings
 
 

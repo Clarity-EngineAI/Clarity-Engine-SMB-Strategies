@@ -4,10 +4,11 @@
   "voice",
   "projects",
   "memory",
-  "apps"
+  "apps",
+  "shared_place"
  ],
  "ai_policy": {
-  "signed": false,
+  "signed": true,
   "contact": "Mere",
   "business_never": [
    "Alarm and gate codes for customers' homes"

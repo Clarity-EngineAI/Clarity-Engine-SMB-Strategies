@@ -207,6 +207,13 @@ Made from the AI policy template (CE-AIPOLICY-20261106-b1e4, sections 2 and 3, o
 - **Leave-out rule (recommended 14 November 2026, awaiting Brad's approval):** a business with no signed AI policy does not get this lesson. The assembler leaves it out with one line: "after your AI policy is signed". It never swaps in a default list, because that would invent policy. Con: the business with no policy misses the privacy lesson, so setup should get the policy signed first.
 - The plumbing business, Mere and the example request are made up.
 
+## Version 1 exceptions (Brad confirmed in chat, Sunday 15 November 2026)
+
+- **Checks 7 and 12 (D-R05-V1EXCEPT-20261115).** Two parts of the approved text are not built: the phone or computer lines in check 7, and the "I don't know" path in check 12. Both wait until the form's device answer and the staff check answers reach the builder. Owner training plan v1 is not judged against them.
+- **Check 4 (D-R18-ONEACTION-20261115).** Copy, paste and send one ready line counts as one action. "Open a new chat" is an everyday phrase, not a card line under check 6.
+- **Leave-out rule above (D-R20-NOPLANUNSIGNED-20261115).** Stronger than the leave-out line: the builder (`training.py`) now builds no training plan at all until the AI policy is signed, and refuses with one plain line.
+- **Real clients (D-R17-DEMOONLY-20261115).** The builder builds only demo codes (CE-DEMO-xx) until the AI policy template is cleared. The switch is `POLICY_TEMPLATE_CLEARED` in `pack.py`.
+
 ## What changed from the superseded draft
 
 - Old check 12 ("Your turn" with no example) is removed. Checks 11 and 13 to 16 replace it with the ladder.

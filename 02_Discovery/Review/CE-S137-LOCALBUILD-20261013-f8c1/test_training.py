@@ -38,7 +38,7 @@ class TrainingTests(unittest.TestCase):
 
     def build(self, rec, setup=ALL_SETUP, policy=POLICY, card=None, raw_inputs=None, others=()):
         self.n += 1
-        d = self.root / f'CE-TRAIN-{self.n:02d}'
+        d = self.root / f'CE-DEMO-{self.n:02d}'
         d.mkdir()
         (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
         if raw_inputs is not None:
@@ -222,8 +222,13 @@ class TrainingTests(unittest.TestCase):
                     elif 'ai_policy' not in l['needs'] or POLICY['signed']:
                         self.assertIn(l['key'], shown, l['key'])
 
-    def test_no_record_file_means_nothing_is_checked_and_no_policy_is_signed(self):
-        html, shown, out, _ = self.build(self.chatgpt('Business', 'Yes'), setup=None)
+    def test_no_inputs_file_means_no_policy_is_signed_so_nothing_is_built(self):          # R-20
+        with self.assertRaises(pack.PackRefused) as e:
+            self.build(self.chatgpt('Business', 'Yes'), setup=None)
+        self.assertIn('AI policy is not signed', str(e.exception))
+
+    def test_a_signed_policy_with_no_setup_steps_checked_shows_no_lessons(self):
+        html, shown, out, _ = self.build(self.chatgpt('Business', 'Yes'), setup=[])
         self.assertEqual(shown, [])
         self.assertEqual(len(out), 9)  # nine lessons; the starter is not asked for here
         self.assertIn('No lesson is ready for you yet.', strip_html(html))
@@ -234,14 +239,40 @@ class TrainingTests(unittest.TestCase):
             for n in l['needs']:
                 self.assertTrue(n in lessons.SETUP or n == 'ai_policy')
 
-    def test_without_a_signed_policy_lesson_one_is_out_and_no_default_list_prints(self):
-        html, shown, out, _ = self.build(self.chatgpt('Business'), policy=dict(POLICY, signed=False))
-        self.assertNotIn('privacy', shown)
-        self.assertIn('What can go into the AI: after your AI policy is signed.', out)
-        text = strip_html(html)
-        self.assertNotIn('What stays out', text)
-        self.assertNotIn('Passwords, login codes', text)
-        self.assertIn('voice', shown)                                                       # the other lessons still print
+    def test_lines_pointing_at_the_shared_place_are_held_until_that_step_is_checked(self):     # R-04
+        self.assertIn('shared_place', lessons.SETUP)
+        with_it = [l['key'] for l in lessons.LESSONS if any(lessons.KEEP in str(v) for v in l.values())]
+        self.assertEqual(sorted(with_it), ['memory', 'projects', 'repeat', 'voice'])
+        held, shown, _, _ = self.build(self.chatgpt('Business'), setup=[s for s in ALL_SETUP if s != 'shared_place'])
+        full, shown_full, _, _ = self.build(self.chatgpt('Business'))
+        self.assertNotIn('one place your business keeps', strip_html(held))
+        self.assertIn('one place your business keeps', strip_html(full))
+        self.assertEqual(shown, shown_full)                                                   # held lines, not held lessons
+        self.assertNotIn('files inside your projects', strip_html(full))
+        self.assertNotIn('files in your projects', strip_html(full))
+        self.assertIn('Not for memory: prices, customer names and house rules.', strip_html(held))   # the teaching stays
+
+    def test_without_a_signed_policy_no_training_plan_is_built_and_no_file_is_written(self):   # R-20
+        with self.assertRaises(pack.PackRefused) as e:
+            self.build(self.chatgpt('Business'), policy=dict(POLICY, signed=False))
+        self.assertIn('Make it safe first, then train', str(e.exception))
+        self.assertEqual(list(self.root.glob('CE-DEMO-*/outputs/*')), [])
+
+    def test_a_real_client_code_is_refused_until_the_policy_template_is_cleared(self):        # R-17
+        d = self.root / 'CE-MOA-01'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(self.chatgpt('Business'))), encoding='utf-8')
+        (d / training.INPUTS).write_text(json.dumps({'setup_checked': ALL_SETUP, 'ai_policy': POLICY}), encoding='utf-8')
+        with self.assertRaises(pack.PackRefused) as e:
+            training.build(d, None, TODAY)
+        self.assertIn('not cleared for a real client', str(e.exception))
+        self.assertFalse((d / 'outputs').exists())
+        pack.POLICY_TEMPLATE_CLEARED = True
+        try:
+            path = training.build(d, None, TODAY)[0][0]
+            self.assertIn('data:font/woff2;base64,', path.read_text(encoding='utf-8'))   # R-03: a client copy carries its fonts
+        finally:
+            pack.POLICY_TEMPLATE_CLEARED = False
 
     def test_policy_lines_come_from_the_form_and_the_policy_with_your_business_marks(self):  # 12
         rec = self.chatgpt('Business')
@@ -422,7 +453,7 @@ class TrainingTests(unittest.TestCase):
             with self.subTest(raw), self.assertRaises(pack.PackRefused):
                 self.build(self.chatgpt('Business'), raw_inputs=raw)
         self.n += 1
-        d = self.root / f'CE-TRAIN-{self.n:02d}'
+        d = self.root / f'CE-DEMO-{self.n:02d}'
         d.mkdir()
         (d / 'record.json').write_text(json.dumps(model.validate(self.chatgpt('Business'))), encoding='utf-8')
         (d / training.INPUTS).write_bytes(b'\xff\xfe{')
@@ -439,7 +470,7 @@ class TrainingTests(unittest.TestCase):
             self.assertEqual(set(re.findall(r'name="([^"]+)"', page)), {f'{key}-step'})
             self.assertIn('> Stuck</label>', page)
         self.assertEqual(len(fields), len(set(fields)) + 3 * len(shown))  # four radios share one name per lesson
-        self.assertIn("key='ce-training-CE-TRAIN-01-chatgpt'", html)
+        self.assertIn("key='ce-training-CE-DEMO-01-chatgpt'", html)
 
     def test_the_page_saves_without_losing_another_tabs_notes_and_says_when_it_cannot(self):
         html, _, _, _ = self.build(self.chatgpt('Business'))
@@ -511,25 +542,27 @@ class TrainingTests(unittest.TestCase):
 
     def test_output_file_is_named_for_the_client_card_and_version(self):
         self.n += 1
-        d = self.root / 'CE-NAME-01'
+        d = self.root / 'CE-DEMO-81'
         d.mkdir()
         (d / 'record.json').write_text(json.dumps(model.validate(self.chatgpt('Business'))), encoding='utf-8')
+        (d / training.INPUTS).write_text(json.dumps({'setup_checked': ALL_SETUP, 'ai_policy': POLICY}), encoding='utf-8')
         path = training.build(d, None, TODAY)[0][0]
         version = json.loads(CHATGPT.read_text(encoding='utf-8'))['version']
-        self.assertEqual(path.name, f'CE-NAME-01_chatgpt-{version}_owner-training-plan.html')
+        self.assertEqual(path.name, f'CE-DEMO-81_chatgpt-{version}_owner-training-plan.html')
 
     def test_a_two_service_client_gets_one_plan_for_each_card(self):
         rec = record('Moa Plumbing', 'ChatGPT (OpenAI)', 'Business')
         rec['answers']['platform.services'] = answer(['ChatGPT (OpenAI)', 'Claude (Anthropic)'])
         rec['answers']['platform.plan_claude'] = answer('Team')
         rec['answers']['platform.account_claude'] = answer('Personal')
-        d = self.root / 'CE-TWO-01'
+        d = self.root / 'CE-DEMO-82'
         d.mkdir()
         (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
+        (d / training.INPUTS).write_text(json.dumps({'setup_checked': ALL_SETUP, 'ai_policy': POLICY}), encoding='utf-8')
         results = training.build(d, None, TODAY)
         version = json.loads(CHATGPT.read_text(encoding='utf-8'))['version']
         claude_version = json.loads(CLAUDE.read_text(encoding='utf-8'))['version']
-        self.assertEqual(sorted(r[0].name for r in results), [f'CE-TWO-01_chatgpt-{version}_owner-training-plan.html', f'CE-TWO-01_claude-{claude_version}_owner-training-plan.html'])
+        self.assertEqual(sorted(r[0].name for r in results), [f'CE-DEMO-82_chatgpt-{version}_owner-training-plan.html', f'CE-DEMO-82_claude-{claude_version}_owner-training-plan.html'])
 
 
 if __name__ == '__main__':

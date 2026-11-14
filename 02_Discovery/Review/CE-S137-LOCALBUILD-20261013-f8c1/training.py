@@ -100,6 +100,11 @@ def _e(value):
     return pack._e(value)
 
 
+def _held(text, ctx):
+    """R-04: a line that points at the shared place is held until that setup step is Checked."""
+    return lessons.KEEP in text and not ctx['shared']
+
+
 def _fill(text, ctx):
     return text.replace('{ai}', ctx['ai'])
 
@@ -135,6 +140,8 @@ def _lines(lesson, key, default, ctx):
             idx = int(item[5])
             use = lesson['card']
             rows.append(_card_line(ctx['card'].get('steps', [])[use['indexes'][idx]], use['feature'], use['indexes'][idx]))
+        elif lessons.KEEP in item and not ctx['shared']:
+            continue
         else:
             rows.append(_e(_fill(item, ctx)))
     return rows
@@ -183,16 +190,17 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     """One filled lesson: every one of the 21 teaching checks is marked on this, not on an empty pack."""
     use = lesson.get('card')
     feature = card['features'][use['feature']] if use else {}
-    ctx = dict(ai=card['provider'].split()[0], card=feature, project_name=inputs.get('project_name', ''))
+    ctx = dict(ai=card['provider'].split()[0], card=feature, project_name=inputs.get('project_name', ''), shared=lessons.HOLD_UNTIL in inputs['setup_checked'])
     key = lesson['key']
     contact = inputs['policy']['contact'] or POLICY_FALLBACK_CONTACT
     html = [f'<p class="lessonno">Lesson {number}</p><p>{_e(_fill(lesson["goal"], ctx))}</p>']
     html.append('<p class="label ask">Look back</p><p>' + ('First lesson. Nothing to look back on yet.' if previous is None else
+                'Nothing to look back on yet.' if _held(previous['answer'], ctx) else
                 f'{_e(previous["come_back"])}<br><span class="source">Answer: {_e(previous["answer"])}</span>') + '</p>')
     html.append('<p class="label know">Words in this lesson</p>' + _terms(lesson, ctx))
     html.append(f'<p><strong>Where you start:</strong> step {START_STEP}.</p>')
     html.append('<p class="label">Finished example (skip this if you have done it before)</p>'
-                + '<p>' + '<br>'.join(_e(_fill(line, ctx)) for line in lesson['example']) + '</p>')
+                + '<p>' + '<br>'.join(_e(_fill(line, ctx)) for line in lesson['example'] if not _held(line, ctx)) + '</p>')
     if lesson.get('leave_out_policy'):
         items = policy_items(record, inputs['policy'])
         html.append('<p class="label know">What stays out (your AI policy, section 3)</p><ul>'
@@ -245,11 +253,12 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
                 '<li>Still not right? Write what happened below, tick Stuck, and bring it to the next check-in.</li></ol>'
                 '<p>Ticking Stuck, or Check this not working twice, both count as stuck.</p>'
                 f'<p>Optional practice: {_e(_fill(lesson["practice"], ctx))} Practice only, not the check.</p>')
-    if lesson.get('extra_note'):
+    if lesson.get('extra_note') and not _held(lesson['extra_note'], ctx):
         html.append(f'<p>{_e(lesson["extra_note"])}</p>')
-    html.append(f'<p class="label ask">Come back to this</p><p>{_e(lesson["come_back"])}</p>'
-                '<p><strong>Done once:</strong> the step you were on worked today, and Check this showed the expected result.<br>'
-                '<strong>Can do it alone:</strong> at the next check-in, you answer the question above and do the task again without this lesson in front of you. We record that with you there.</p>')
+    if not _held(lesson['answer'], ctx):
+        html.append(f'<p class="label ask">Come back to this</p><p>{_e(lesson["come_back"])}</p>')
+    html.append('<p><strong>Done once:</strong> the step you were on worked today, and Check this showed the expected result.<br>'
+                f'<strong>Can do it alone:</strong> at the next check-in, you {"answer the question above and " if not _held(lesson["answer"], ctx) else ""}do the task again without this lesson in front of you. We record that with you there.</p>')
     record_box = ('<p class="label write">What happened</p>'
                   '<p>Step you finished today: ' + ''.join(f'<label class="pick"><input type="radio" name="{key}-step" data-f="{key}-step" value="{n}"> {n}</label>' for n in range(1, 5)) + '</p>'
                   f'<p><textarea rows="3" data-f="{key}-box" aria-label="What happened in lesson {number}"></textarea></p>'
@@ -323,10 +332,10 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
     waiting = ('<p>These lessons are not in your plan yet. Each says what it waits on.</p><ul>' + ''.join(f'<li>{_e(o)}</li>' for o in out) + '</ul>') if out else \
               '<p>Every lesson is in your plan.</p>'
     pages.append(pack._page(code, [card], 'Not in your plan yet', waiting))
-    fonts = os.path.relpath(pack.FONTS, out_dir)
+    style = pack.page_style(code, out_dir, EXTRA_STYLE)
     body = _head(name) + warn + ''.join(pages)
     doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>{_e(code)} AI training plan</title><style>{pack.STYLE.replace("FONTS", fonts)}{EXTRA_STYLE}</style></head><body><main>{body}</main>{SCRIPT.replace("CODE", code + "-" + card["card"])}</body></html>')
+           f'<title>{_e(code)} AI training plan</title><style>{style}</style></head><body><main>{body}</main>{SCRIPT.replace("CODE", code + "-" + card["card"])}</body></html>')
     return doc, warnings, shown, out
 
 
@@ -336,6 +345,8 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
     code = client_dir.name
     if not pack.CODE.match(code):
         raise pack.PackRefused(f'"{code}" is not a client code like CE-DEMO-01. Nothing was built.')
+    if not pack.DEMO_CODE.match(code) and not pack.POLICY_TEMPLATE_CLEARED:
+        raise pack.PackRefused('The AI policy template is not cleared for a real client yet, so no training plan was made. Only demo codes like CE-DEMO-01 can be built. Nothing was built.')
     record = model.validate(json.loads((client_dir / 'record.json').read_text(encoding='utf-8')))
     try:
         record = model.permitted(record)
@@ -345,6 +356,8 @@ def build(client_dir, card_path=None, today=None, other_clients=()):
     if still:
         raise pack.PackRefused(still.replace('no setup plan was made', 'no training plan was made'))
     inputs = load_inputs(client_dir)
+    if not inputs['policy']['signed']:
+        raise pack.PackRefused('The AI policy is not signed yet, so no training plan was made. Make it safe first, then train. Nothing was built.')
     prof = pack.profile(record)
     paths = pack.cards_for([s['provider'] for s in prof['services']]) if card_path is None else \
         [Path(p) for p in (card_path if isinstance(card_path, (list, tuple)) else [card_path])]

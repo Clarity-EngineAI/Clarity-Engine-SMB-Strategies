@@ -3,6 +3,7 @@ Gemini, Copilot and Grok have no real cards yet, so test 1 uses stand-in cards m
 import copy
 import datetime
 import json
+import re
 import tempfile
 import unittest
 from pathlib import Path
@@ -93,6 +94,17 @@ class PackTests(unittest.TestCase):
                     self.assertNotIn(other_code, doc)
                     self.assertNotIn(other_card['provider'], doc)
             self.assertEqual(doc.count(f'<p class="stamp">Clarity Engine · {code}'), 7)
+
+    def test_1a_a_client_copy_carries_its_fonts_and_a_demo_copy_links_them(self):             # R-03
+        client_path, _ = pack.build(self.client('CE-TEST-11', record('Moa Plumbing', 'ChatGPT (OpenAI)', 'Plus')), CHATGPT, TODAY)
+        demo_path, _ = pack.build(self.client('CE-DEMO-11', record('Moa Plumbing', 'ChatGPT (OpenAI)', 'Plus')), CHATGPT, TODAY)
+        client, demo = self.text(client_path), self.text(demo_path)
+        self.assertEqual(client.count("data:font/woff2;base64,"), 3)
+        self.assertNotIn('../', re.findall(r"url\('[^']*'\)", client).__str__())             # no file link in the font rules
+        self.assertNotIn('.woff2\')', client.replace("format('woff2')", ''))
+        self.assertEqual(demo.count("data:font/woff2;base64,"), 0)
+        self.assertEqual(demo.count('.woff2'), 3)
+        self.assertGreater(len(client) - len(demo), 250000)                                        # about 280 KB bigger, as the roadmap said
 
     def test_1b_builder_refuses_a_pack_holding_another_clients_name(self):
         d = self.client('CE-TEST-06', record('Tūī Cafe', 'ChatGPT (OpenAI)', 'Plus'))
