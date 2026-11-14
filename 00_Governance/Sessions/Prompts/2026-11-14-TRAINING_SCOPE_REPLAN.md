@@ -1,5 +1,7 @@
 # Training scope replan: resume Clarity Engine from this file.
 
+**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`.**
+
 Saturday 14 November 2026. Task ID: CE-TRAINSCOPE-REPLAN-20261114. Status: queued, not started. Work in the worktree `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
 
 Model: Opus 5.5, high. Planning across several approved documents.

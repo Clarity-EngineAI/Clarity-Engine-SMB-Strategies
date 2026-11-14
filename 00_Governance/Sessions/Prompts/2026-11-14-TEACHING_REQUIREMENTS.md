@@ -1,5 +1,7 @@
 # Teaching requirements: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
+**DONE or replaced (marked 14 Nov 2026). Do not resume from this file. The live prompt is `00_Governance/Sessions/Prompts/2026-11-14-BEGINNER_READ_LESSONS.md`.**
+
 14 November 2026. Task ID: CE-TEACHREQ-20261114. Status: waits for Brad's confirmation of the training plan path. Manifest version: see PROJECT_MANIFEST.md header.
 
 ## Objective
