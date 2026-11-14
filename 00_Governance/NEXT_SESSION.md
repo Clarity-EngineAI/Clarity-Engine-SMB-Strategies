@@ -1,3 +1,17 @@
+# Owner training plan version 1 built and confirmed
+
+In plain words: owner training plan version 1 is built and Brad confirmed it. The teaching requirements review is finished and approved, so the older blocks below that call it queued are out of date.
+
+Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAININGPLAN_V1_CONFIRMED.md`. Decision: D-TRAININGPLAN-V1-20261114. Lesson wording was shortened in commit 8f10ac27 (CE-TRAININGPLAN-WORDING-20261114). Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Not safe to build on: no beginner has tried lessons 2 to 9; policy wording is template v0.1; seven wider tests fail or error and are not investigated; client use, staff check, group lists, focus pages and setup builder changes still wait.
+
+Main: no prompt file written yet. Brad picks the next step: a beginner read-through of the nine lessons, or investigating the seven failing tests.
+
+Recommended next-session model: Claude Sonnet 5.5, medium.
+
+Previous version of this block, kept below.
+
 # Setup steps plan: Brad confirms
 
 In plain words: the four new setup steps (voice, projects, app connection, Admin handoff) are planned. Brad reads the plan and confirms it with its three recommendations.
