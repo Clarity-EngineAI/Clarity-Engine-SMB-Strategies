@@ -37,4 +37,11 @@ Run the Python tests from this folder with the form's private Python, not the Ma
 .venv/bin/python -m unittest discover -p "test_*.py"
 ```
 
-If `.venv` is missing, run SET_UP_PYTHON.command first.
+## Setting up a new Mac or a new worktree
+
+1. Make sure the main Clarity Engine folder is on the same computer and holds the brand fonts (`01_Brand_System/Current/fonts/`), `web/assets/clarity-engine-logo.png` and `.local/design-blank.sqlite3`. None of the three is saved to git.
+2. Double-click SET_UP_PYTHON.command (needs the internet once). In a worktree it copies the three items from the main folder by itself.
+3. If it ends with "Setup is NOT finished", it lists what is missing and where to copy it from. Do that, then run it again.
+4. Run the tests with the command above. All 261 should pass.
+
+A Mac with no main folder and no brand fonts can use the free Liberation Sans font instead: set `CE_FONT_SOURCE` to a folder holding `LiberationSans-Regular.ttf`, `LiberationSans-Bold.ttf` and `LICENSE_LIBERATION`. The logo and the blank database still have to come from the main folder.
