@@ -101,8 +101,8 @@ class TrainingTests(unittest.TestCase):
                 self.assertIn(f'(only after step {n - 1} worked)', text)                  # 13
             self.assertIn('Before you start: step 1 should have left', text)            # 16
             self.assertIn('Leave out customer, staff, money and health details.', text)  # 15
-            self.assertEqual(page.count('<p class="label">Check this</p>'), 2, key)        # 17: steps 1 and 2 each have their own
-            self.assertEqual(page.count('<strong>Check this</strong> and'), 2, key)       # steps 3 and 4 point back to step 2
+            self.assertEqual(page.count('<p class="label">Check this</p>'), 4, key)        # 17: every step has its own
+            self.assertEqual(page.count('<strong>Check this</strong> and'), 0, key)       # steps 3 and 4 print their own check, no flip back to step 2
             self.assertEqual(text.count('If you do not see this:'), 2, key)               # 18
             self.assertIn('Finished example (skip this if you have done it before)', text)  # 10
             self.assertIn('Ticking Stuck, or Check this not working twice, both count as stuck.', text)  # 19
@@ -262,7 +262,7 @@ class TrainingTests(unittest.TestCase):
         html, _, _, _ = self.build(rec)
         text = strip_html(html)
         self.assertIn('How to keep customer details out of it.', text)
-        self.assertIn('Brad matches this to a lesson when he reviews the plan.', text)
+        self.assertIn('We will match this to a lesson at your next check-in.', text)
 
     def test_every_lesson_starts_at_step_one_in_version_one(self):                         # table "Starting step by level"
         html, shown, _, _ = self.build(self.chatgpt('Business'))

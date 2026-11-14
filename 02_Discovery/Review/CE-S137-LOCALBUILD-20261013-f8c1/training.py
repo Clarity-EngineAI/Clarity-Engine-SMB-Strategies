@@ -195,7 +195,7 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     s3 = [_e(_open(lesson, ctx))] + card_rows + [
         f'Copy this: “{_e(lesson["skeleton"])}”', 'Fill in the blanks.', 'Send it.']
     html.append(_do(s3))
-    html.append('<p><strong>Check this</strong> and <strong>Expected result:</strong> the same as step 2.</p>')
+    html.append(_check(lesson['s2']['check'], lesson['s2']['expect'], lesson['s2']['fix'], ctx, card_html))
     html.append('<h3>Step 4: write your own (only after step 3 worked)</h3>')
     html.append(f'<p><strong>Must include:</strong> {_e(lesson["must_include"])}. <strong>Leave out:</strong> {_e(leave_out)}.'
                 + (f' Not sure about something? Leave it out and ask {_e(contact)}' + ('' if contact == POLICY_FALLBACK_CONTACT else ', the person named in your AI policy') + '.' if lesson.get('leave_out_policy') else '') + '</p>')
@@ -203,7 +203,7 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
         'Write your own request for a real job, using the must-include list.',
         'Read it against the leave-out list.' if not lesson.get('leave_out_policy') else 'Read it against the "What stays out" list.', 'Send it.']
     html.append(_do(s4))
-    html.append('<p><strong>Check this</strong> and <strong>Expected result:</strong> the same as step 2.</p>')
+    html.append(_check(lesson['s2']['check'], lesson['s2']['expect'], lesson['s2']['fix'], ctx, card_html))
     # Stuck path, once
     html.append('<p class="label gap">If you get stuck</p><ol>'
                 '<li>Re-do the step you are on, with the ready lines' + (' and the "What stays out" list' if lesson.get('leave_out_policy') else '') + ' showing.</li>'
@@ -215,11 +215,12 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
         html.append(f'<p>{_e(lesson["extra_note"])}</p>')
     html.append(f'<p class="label ask">Come back to this</p><p>{_e(lesson["come_back"])}</p>'
                 '<p><strong>Done once:</strong> the step you were on worked today, and Check this showed the expected result.<br>'
-                '<strong>Can do it alone:</strong> at the next check-in, you answer the question above and do the task again without this lesson in front of you.</p>')
+                '<strong>Can do it alone:</strong> at the next check-in, you answer the question above and do the task again without this lesson in front of you. We record that with you there.</p>')
     record_box = ('<p class="label write">What happened</p>'
                   '<p>Step you finished today: ' + ''.join(f'<label class="pick"><input type="radio" name="{key}-step" data-f="{key}-step" value="{n}"> {n}</label>' for n in range(1, 5)) + '</p>'
                   f'<p><textarea rows="3" data-f="{key}-box" aria-label="What happened in lesson {number}"></textarea></p>'
-                  f'<p><label class="pick"><input type="checkbox" data-f="{key}-stuck" value="yes"> Stuck</label></p>')
+                  f'<p><label class="pick"><input type="checkbox" data-f="{key}-done" value="yes"> Done once</label> '
+                  f'<label class="pick"><input type="checkbox" data-f="{key}-stuck" value="yes"> Stuck</label></p>')
     html.append(record_box)
     return ''.join(html)
 
@@ -265,11 +266,12 @@ def render(code, record, card, svc, inputs, today, out_dir):
     ai = card['provider'].split()[0]
     wish = pack._value(record, OPEN)
     opening = ('<p>This plan teaches you to use ' + _e(ai) + ' on your own plan, one small lesson at a time. Clarity Engine setup has already done the settings. Each lesson teaches a habit.</p>'
-               + (f'<p class="label ask">You said you would like help with</p><p>{_e(wish)}</p><p>Brad matches this to a lesson when he reviews the plan.</p>' if wish else '')
+               + (f'<p class="label ask">You said you would like help with</p><p>{_e(wish)}</p><p>We will match this to a lesson at your next check-in.</p>' if wish else '')
                + ('<p class="label know">Where you start</p><p>You said you have not used AI before, so the first lesson is a short starter.</p>' if starter_needed(record) else '')
                + '<p class="label do">Your lessons, in order</p><ol>' + ''.join(f'<li>{_e(l["title"])}</li>' for l in shown) + '</ol>'
                + ('<p>Each lesson shows an example, then ready lines to copy. Each step after that is a little harder. Move up only when Check this showed the expected result.</p>'
-                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in.</p>' if shown else
+                  '<p>Do one lesson at a time. Finish it before you start the next. There is no deadline.</p>'
+                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in. What you write is saved on this page, in this web browser on this device only.</p>' if shown else
                   '<p>No lesson is ready for you yet. See the last page for what each one waits on.</p>'))
     pages = [pack._page(code, [card], 'Start here', opening)]
     previous = None
