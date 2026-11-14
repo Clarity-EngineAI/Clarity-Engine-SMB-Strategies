@@ -1,3 +1,19 @@
+# Setup steps plan: Brad confirms
+
+In plain words: the four new setup steps (voice, projects, app connection, Admin handoff) are planned. Brad reads the plan and confirms it with its three recommendations.
+
+Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-SETUP_STEPS_PLAN_WRITTEN.md`. Plan: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-SETUPSTEPS-TRAINSCOPE-20261114/SETUP_STEPS_PLAN.md`. Decision: D-TRAINSCOPE-20261114. The four training scope documents were confirmed by Brad in chat today. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
+
+Gate: Brad confirms the setup steps plan in chat.
+
+Main, after that confirmation: Teaching requirements review after the training scope change: resume Clarity Engine from 00_Governance/Sessions/Prompts/2026-11-14-TEACHING_REQUIREMENTS_SCOPE_REVIEW.md.
+
+Queued: reword the staff check voice answer (STAFF_CHECK_STRATEGY.md line 116) to match the setup steps plan. Small; Claude Haiku 5.5, low.
+
+Recommended next-session model: Claude Sonnet 5.5, reasoning level medium, for the review walkthrough.
+
+Previous version of this block, kept below.
+
 # Training scope documents: Brad confirms
 
 In plain words: the four training documents are rewritten so training teaches use of AI and setup does the settings work. Brad reads them and confirms.
