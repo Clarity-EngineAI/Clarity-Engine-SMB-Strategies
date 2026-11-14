@@ -32,7 +32,7 @@ def load_inputs(client_dir):
     """What the change record and the signed policy say, as a small file in the client folder. A missing file means nothing is Checked and no policy is signed."""
     path = Path(client_dir) / INPUTS
     if not path.exists():
-        return dict(setup_checked=[], policy=dict(signed=False, contact='', business_never=[]))
+        return dict(setup_checked=[], project_name='', policy=dict(signed=False, contact='', business_never=[]))
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
     except json.JSONDecodeError:
@@ -45,7 +45,8 @@ def load_inputs(client_dir):
     never = policy.get('business_never', [])
     if not isinstance(never, list) or not all(isinstance(n, str) and n.strip() for n in never):
         raise pack.PackRefused(f'{INPUTS}: business_never must be a list of lines. Nothing was built.')
-    return dict(setup_checked=checked, policy=dict(signed=policy.get('signed') is True, contact=str(policy.get('contact', '')).strip(), business_never=never))
+    return dict(setup_checked=checked, project_name=str(data.get('project_name', '')).strip(),
+                policy=dict(signed=policy.get('signed') is True, contact=str(policy.get('contact', '')).strip(), business_never=never))
 
 
 def policy_items(record, policy):
@@ -98,12 +99,28 @@ def _card_line(text, feature, index):
     return f'<span class="cardline" data-card="{_e(feature)}.steps.{index}">{_e(text)}</span>'
 
 
+def _open(lesson, ctx):
+    """The first Do this line. A project lesson names the project when the change record gives its name; otherwise it says who to ask."""
+    line = lesson.get('open_line', lessons.NEW_CHAT)
+    named = f', called "{ctx["project_name"]}"' if ctx.get('project_name') else ' (not sure which one? Ask at the next check-in)'
+    return line.replace('{named}', named)
+
+
+def _help_note(card, feature):
+    """One line pointing to the provider help page the card already lists for this feature, so a beginner who cannot find a button has somewhere to look."""
+    ids = card['features'][feature].get('sources', [])
+    if not ids:
+        return '<p>Not sure where to find it? Ask at the next check-in and we will show you.</p>'
+    src = card['sources'][ids[0]]
+    return f'<p>Not sure where to find it? The help page shows where: <a href="{_e(src["url"])}">{_e(src["title"])}</a>. Or ask at the next check-in.</p>'
+
+
 def _lines(lesson, key, default, ctx):
     """The Do this lines for one ladder step. {open}, {card0} and {card1} are filled in; card lines carry a marker so tests can find them."""
     rows = []
     for item in lesson.get(key, default):
         if item == '{open}':
-            rows.append(_e(lesson.get('open_line', lessons.NEW_CHAT)))
+            rows.append(_e(_open(lesson, ctx)))
         elif item in ('{card0}', '{card1}'):
             idx = int(item[5])
             use = lesson['card']
@@ -136,7 +153,7 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     """One filled lesson: every one of the 21 teaching checks is marked on this, not on an empty pack."""
     use = lesson.get('card')
     feature = card['features'][use['feature']] if use else {}
-    ctx = dict(ai=card['provider'].split()[0], card=feature)
+    ctx = dict(ai=card['provider'].split()[0], card=feature, project_name=inputs.get('project_name', ''))
     key = lesson['key']
     contact = inputs['policy']['contact'] or POLICY_FALLBACK_CONTACT
     html = [f'<p class="lessonno">Lesson {number}</p><p>{_e(_fill(lesson["goal"], ctx))}</p>']
@@ -157,6 +174,8 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     html.append('<p class="label">Ready lines</p><ul>'
                 + ''.join(f'<li><strong>{_e(a)}. {_e(name)}:</strong> “{_e(text)}”</li>' for a, name, text in lesson['ready']) + '</ul>'
                 f'<p>Every line above {_e(lesson["must"])}. {lessons.SAFE}</p>')
+    if use:
+        html.append(_help_note(card, use['feature']))
     s1 = lesson.get('s1_do', ['{open}', 'Copy one line from the list above.', 'Paste it into the chat and send it.'])
     html.append(_do(_lines(lesson, 's1_do', s1, ctx)))
     html.append(_check(lesson['s1']['check'], lesson['s1']['expect'], lesson['s1']['fix'], ctx))
@@ -164,6 +183,8 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     html.append('<h3>Step 2: choose and edit (only after step 1 worked)</h3>')
     html.append(f'<p>Before you start: step 1 should have left {_e(_fill(lesson["left_in_place"], ctx))} If it did not, go back to step 1.</p>')
     html.append(f'<p>{_e(lesson.get("real_note", "Use a real job from this week."))} Leave out customer, staff, money and health details.</p>')
+    if use:
+        html.append(_help_note(card, use['feature']))
     s2 = ['{open}', 'Copy one line from step 1.', lesson.get('job_hint', lessons.JOB_HINT), 'Send it.']
     html.append(_do(_lines(lesson, 's2_do', s2, ctx)))
     card_html = _card_line(feature['steps'][use['index']], use['feature'], use['index']) if use and use['use'] == 'line' else ''
@@ -171,14 +192,14 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     # Steps 3 and 4 repeat only the last card line (adding the file), so each step stays at five Do this lines or fewer. Steps 1 and 2 carry the owner-agreed rule line.
     card_rows = [_card_line(feature['steps'][i], use['feature'], i) for i in use['indexes'][-1:]] if use and use['use'] == 'lines' else []
     html.append('<h3>Step 3: fill in the blanks (only after step 2 worked)</h3>')
-    s3 = [_e(lesson.get('open_line', lessons.NEW_CHAT))] + card_rows + [
+    s3 = [_e(_open(lesson, ctx))] + card_rows + [
         f'Copy this: “{_e(lesson["skeleton"])}”', 'Fill in the blanks.', 'Send it.']
     html.append(_do(s3))
     html.append('<p><strong>Check this</strong> and <strong>Expected result:</strong> the same as step 2.</p>')
     html.append('<h3>Step 4: write your own (only after step 3 worked)</h3>')
     html.append(f'<p><strong>Must include:</strong> {_e(lesson["must_include"])}. <strong>Leave out:</strong> {_e(leave_out)}.'
                 + (f' Not sure about something? Leave it out and ask {_e(contact)}' + ('' if contact == POLICY_FALLBACK_CONTACT else ', the person named in your AI policy') + '.' if lesson.get('leave_out_policy') else '') + '</p>')
-    s4 = [_e(lesson.get('open_line', lessons.NEW_CHAT))] + card_rows + [
+    s4 = [_e(_open(lesson, ctx))] + card_rows + [
         'Write your own request for a real job, using the must-include list.',
         'Read it against the leave-out list.' if not lesson.get('leave_out_policy') else 'Read it against the "What stays out" list.', 'Send it.']
     html.append(_do(s4))
