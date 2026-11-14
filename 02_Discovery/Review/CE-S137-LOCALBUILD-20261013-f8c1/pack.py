@@ -23,8 +23,8 @@ CODE = re.compile(r'^CE-[A-Z0-9]{2,12}-[0-9]{2}$')
 PLAN_FIELDS = {'ChatGPT (OpenAI)': 'platform.plan_chatgpt', 'Claude (Anthropic)': 'platform.plan_claude'}
 COMPUTERS = ['Mac app', 'Windows app']
 APPS = {'ChatGPT (OpenAI)': model.WORK_APPS[:2], 'Claude (Anthropic)': model.WORK_APPS[2:]}
-GLANCE = [('glance-0', 'Who uses it, and on which computer', []), ('glance-1', 'Plan name shown in Settings, and the date you checked', [])]
-PLAN_CHECK = '<p>First, open Settings in the account and check the plan name matches the plan above. If it does not match, stop: these steps are for that plan only.</p>'
+GLANCE = [('glance-0', 'Who uses it, and on which computer', []), ('glance-1', 'Plan name shown in your AI Settings', []), ('glance-2', 'Date you checked', 'date')]
+PLAN_CHECK = '<p>First, open Settings in your chosen AI account and check the plan name matches the plan above. If it does not match, stop: these steps are for that plan only.</p>'
 RULES = [('AI policy (staff agreement)', "This business's own copy of the Clarity Engine AI policy. Section 1 lists the work accounts below.",
           ['Version and date signed:', 'Signed by the team: yes / no']),
          ('Writing voice', 'How the business sounds in writing. Its own document, tested with the owner.',
@@ -238,7 +238,9 @@ def _feature_fields(card, plan, name, pre=''):
 def _write_box(prefix, fields):
     rows = []
     for n, (fid, label, choices) in enumerate(fields):
-        if choices:
+        if choices == 'date':
+            box = f'<input type="date" id="{prefix}-{n}" data-f="{fid}" aria-label="{_e(label)}">'
+        elif choices:
             box = (f'<span role="radiogroup" aria-label="{_e(label)}">'
                    + ''.join(f'<label class="pick"><input type="radio" name="{prefix}-{n}" value="{_e(c)}" data-f="{fid}"> {_e(c)}</label>' for c in choices) + '</span>')
         else:
@@ -321,7 +323,7 @@ SCRIPT = """<script>
 (function(){var key='ce-plan-CODE',data={};
 try{data=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
 function show(){var all=document.querySelectorAll('[data-for]'),typed=0;
-all.forEach(function(td){var v=data[td.dataset.for]||'';td.textContent=v;td.parentNode.hidden=!v;if(v)typed++});
+all.forEach(function(td){var v=data[td.dataset.for]||'';var dm=/^(\\d{4})-(\\d\\d)-(\\d\\d)$/.exec(v);var dv=dm?new Date(+dm[1],+dm[2]-1,+dm[3]).toLocaleDateString('en-NZ',{day:'numeric',month:'long',year:'numeric'}):v;td.textContent=dv;td.parentNode.hidden=!v;if(v)typed++});
 document.querySelectorAll('table.found').forEach(function(t){var any=t.querySelector('tr:not([hidden])')!==null;t.hidden=!any;if(t.previousElementSibling&&t.previousElementSibling.tagName==='H3')t.previousElementSibling.hidden=!any});
 var none=document.querySelector('[data-none]'),left=document.querySelector('[data-left]'),n=all.length-typed;
 if(none)none.hidden=typed>0;
@@ -384,8 +386,8 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid
 .steps li:has(input:checked) span::after{content:" Done";font-weight:500}
 .write{list-style:none;padding:0 .75rem!important;margin:0}.write li{border-bottom:2px solid #cec8f4;padding:1rem 0 .2rem;min-height:2.4rem}
 .feature>.source{margin-top:1rem}
-textarea{width:100%;font:inherit;padding:.5rem;border:2px solid #cec8f4;background:var(--white);resize:vertical;box-sizing:border-box}
-textarea:focus{outline:3px solid var(--ink);border-color:var(--ink)}
+textarea,input[type=date]{width:100%;font:inherit;padding:.5rem;border:2px solid #cec8f4;background:var(--white);resize:vertical;box-sizing:border-box}
+textarea:focus,input[type=date]:focus{outline:3px solid var(--ink);border-color:var(--ink)}
 .write li{border-bottom:0;padding:.8rem 0}.q{display:block;font-weight:500;margin-bottom:.35rem}
 .pick{display:inline-flex;align-items:center;gap:.4rem;margin-right:1.5rem;padding:.4rem .9rem;border:2px solid #cec8f4;cursor:pointer}
 .pick:has(input:checked){background:#c5e5cb;border-color:var(--ink)}
@@ -541,7 +543,8 @@ def render(code, record, cards, today, out_dir):
         glance_fields = []
         for card, svc in pairs:
             box = [(f'{pre(card)}glance-0', f'Who uses {short(card)}, and on which computer', []),
-                   (f'{pre(card)}glance-1', f'{short(card)} plan name shown in Settings, and the date you checked', [])]
+                   (f'{pre(card)}glance-1', f'{short(card)} plan name shown in your AI Settings', []),
+                   (f'{pre(card)}glance-2', f'{short(card)} date you checked', 'date')]
             glance_fields += box
             glance += (f'<h3>{_e(card["provider"])}</h3>'
                        + _rows([('Plan', svc['plan']), ('Whose account', svc['account_type']), ('Who can change settings', svc['settings_control'])])
