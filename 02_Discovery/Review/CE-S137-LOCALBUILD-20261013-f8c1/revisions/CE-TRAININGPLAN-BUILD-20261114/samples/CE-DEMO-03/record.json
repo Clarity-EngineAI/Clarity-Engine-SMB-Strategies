@@ -1,0 +1,311 @@
+{
+ "schema": "ce-managed-1",
+ "revision": 0,
+ "answers": {
+  "business.name": {
+   "state": "answered",
+   "value": "Kiwi Builders"
+  },
+  "business.work": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "business.priority_1": {
+   "state": "answered",
+   "value": "Sales and customer relationships"
+  },
+  "business.priority_2": {
+   "state": "answered",
+   "value": "Marketing and promotion"
+  },
+  "business.priority_3": {
+   "state": "answered",
+   "value": "People and HR"
+  },
+  "business.other_area": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "business.arrangements": {
+   "state": "answered",
+   "value": [
+    "Office based"
+   ]
+  },
+  "business.locations": {
+   "state": "answered",
+   "value": [
+    "Business premises"
+   ]
+  },
+  "business.location_other": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "business.base": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "business.service_areas": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "ai.personal": {
+   "state": "answered",
+   "value": "A little"
+  },
+  "ai.tried": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "ai.business": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "ai.business.detail": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "ai.help": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "reply.style": {
+   "state": "answered",
+   "value": "Quick update"
+  },
+  "reply.tried": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "people.roles": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "people.outside": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "tools.overview": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "platform.services": {
+   "state": "answered",
+   "value": [
+    "Claude (Anthropic)"
+   ]
+  },
+  "platform.provider_other": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "platform.plan_chatgpt": {
+   "state": "answered",
+   "value": "Free"
+  },
+  "platform.account_chatgpt": {
+   "state": "answered",
+   "value": "Personal"
+  },
+  "platform.control_chatgpt": {
+   "state": "answered",
+   "value": "The owner"
+  },
+  "platform.plan_claude": {
+   "state": "answered",
+   "value": "Team"
+  },
+  "platform.account_claude": {
+   "state": "answered",
+   "value": "Personal"
+  },
+  "platform.control_claude": {
+   "state": "answered",
+   "value": "The owner"
+  },
+  "platform.plan_other": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "platform.work_apps": {
+   "state": "answered",
+   "value": [
+    "ChatGPT Work (in the ChatGPT desktop app)"
+   ]
+  },
+  "platform.devices": {
+   "state": "answered",
+   "value": [
+    "Web browser"
+   ]
+  },
+  "protection.kinds": {
+   "state": "answered",
+   "value": [
+    "Customer contact details"
+   ]
+  },
+  "protection.kinds_other": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "protection.backup_by": {
+   "state": "answered",
+   "value": "Me (the owner)"
+  },
+  "protection.signin_by": {
+   "state": "answered",
+   "value": "Me (the owner)"
+  },
+  "work.ordinary": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.sales": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.sales_gaps": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.marketing": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.marketing_planned": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.marketing_checked": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.marketing_approved": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.marketing_results": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.people": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.people_private_kinds": {
+   "state": "answered",
+   "value": [
+    "Pay and wages"
+   ]
+  },
+  "work.people_private_other": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "work.people_private_who": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "exceptions.case": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "frustrations.kinds": {
+   "state": "answered",
+   "value": [
+    "Replying to the same questions"
+   ]
+  },
+  "frustrations.kinds_other": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "frustrations.extra": {
+   "state": "unanswered",
+   "value": ""
+  },
+  "frustrations.frequency": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "summary.review": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "summary.limits": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "summary.next": {
+   "state": "answered",
+   "value": "Made-up answer"
+  },
+  "consent.terms": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.notes": {
+   "state": "answered",
+   "value": "Yes"
+  },
+  "consent.no_limits": {
+   "state": "answered",
+   "value": "Yes"
+  }
+ },
+ "people": [],
+ "tools": [],
+ "materials": [],
+ "workflows": [
+  {
+   "id": "w1",
+   "name": "New enquiry",
+   "purpose": "",
+   "start": "",
+   "finish": "",
+   "performer_mode": "",
+   "review": "",
+   "areas": [],
+   "tasks": [
+    {
+     "id": "t1",
+     "name": "Reply to the enquiry",
+     "parent": "",
+     "completion_rule": "",
+     "combination": "",
+     "inputs": "",
+     "outputs": "",
+     "join_rule": "",
+     "contributions": [],
+     "material_links": [],
+     "handovers": [],
+     "join_required": [],
+     "finished": false,
+     "checks": {
+      "who": "",
+      "other": "",
+      "what": "",
+      "when": "",
+      "wrong": "",
+      "methods": []
+     },
+     "approval": {
+      "who": "",
+      "action": "",
+      "wait": "",
+      "evidence": ""
+     }
+    }
+   ],
+   "connections": []
+  }
+ ],
+ "improvements": [],
+ "review": {
+  "corrections": "",
+  "limits": "",
+  "next": ""
+ }
+}

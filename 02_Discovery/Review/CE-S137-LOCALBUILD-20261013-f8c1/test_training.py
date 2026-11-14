@@ -1,0 +1,332 @@
+"""CE-TRAININGPLAN-BUILD-20261114: checks for the owner training plan builder (training.py) and the lesson packs (training_lessons.py).
+Each test names the teaching requirement it marks (TEACHING_REQUIREMENTS.md, checks 1 to 21, D-TEACHREQ-20261114). Checks that need a person to judge (is a word explained well, does a beginner follow it)
+are not here: they are marked by a read-through, which is not a trial."""
+import copy
+import datetime
+import json
+import re
+import tempfile
+import unittest
+from html import unescape
+from pathlib import Path
+
+import model
+import pack
+import training
+import training_lessons as lessons
+from test_pack import CHATGPT, CLAUDE, TODAY, answer, record
+
+ALL_SETUP = list(lessons.SETUP)
+POLICY = {'signed': True, 'contact': 'Mere', 'business_never': ["Alarm and gate codes for customers' homes"]}
+SCREEN_WORDS = re.compile(r'\b(settings?|menus?|buttons?|tabs?|sidebar|screens?|click|tap|icon|dropdown|toggle|personalization)\b', re.I)
+
+
+def strip_html(html):
+    html = re.sub(r'<style>.*?</style>|<svg.*?</svg>|<script>.*?</script>', '', html, flags=re.S)
+    return re.sub(r'\s+', ' ', unescape(re.sub(r'<[^>]+>', ' ', html)))
+
+
+class TrainingTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        self.n = 0
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def build(self, rec, setup=ALL_SETUP, policy=POLICY, card=None, raw_inputs=None, others=()):
+        self.n += 1
+        d = self.root / f'CE-TRAIN-{self.n:02d}'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
+        if raw_inputs is not None:
+            (d / training.INPUTS).write_text(raw_inputs, encoding='utf-8')
+        elif setup is not None:
+            (d / training.INPUTS).write_text(json.dumps({'setup_checked': setup, 'ai_policy': policy}), encoding='utf-8')
+        result = training.build(d, card, TODAY, others)
+        path, warnings, shown, out = result[0]
+        return path.read_text(encoding='utf-8'), shown, out, warnings
+
+    def lesson_html(self, html, title):
+        """The page for one lesson."""
+        pages = html.split('<section class="page">')
+        return next(p for p in pages if f'<h2>{title}</h2>' in p)
+
+    def chatgpt(self, plan='Business', personal='Yes'):
+        rec = record('Moa Plumbing', 'ChatGPT (OpenAI)', plan)
+        rec['answers']['ai.personal'] = answer(personal)
+        return rec
+
+    # Check 1, 3, 8, 10, 11
+    def test_every_pack_has_the_parts_the_checks_ask_for(self):
+        for l in [lessons.STARTER] + lessons.LESSONS:
+            with self.subTest(l['key']):
+                self.assertTrue(l['goal'].startswith('You will '))                      # 1
+                self.assertGreaterEqual(len(l['terms']), 1)                              # 8
+                self.assertTrue(l['example'])                                            # 10
+                self.assertTrue(2 <= len(l['ready']) <= 4)                               # 11
+                self.assertTrue(all(name.strip() for _, name, _ in l['ready']))          # 11: each line says what it is for
+                self.assertTrue(l['must'].strip() and l['must_include'].strip())         # 11, 14
+                self.assertIn(l['key'], lessons.SHORT)                                   # 19
+                self.assertTrue(l['come_back'].endswith('?') and l['answer'])            # 20
+                for step in ['s1', 's2']:
+                    self.assertTrue(all(l[step].get(k) for k in ['check', 'expect', 'fix']))  # 17, 18
+                self.assertEqual(len(l['skeleton'].split('[')) - 1, len(l['skeleton'].split(']')) - 1)
+
+    def test_no_pack_says_ask_brad_as_the_only_proof(self):                              # 17
+        for l in [lessons.STARTER] + lessons.LESSONS:
+            self.assertNotIn('brad', json.dumps(l).lower())
+
+    def test_ready_lines_and_skeletons_hold_no_private_details(self):                    # 11, 15
+        pattern = re.compile(r'@|\b\d{3}[ -]?\d{3,4}\b|\b(john|mere|smith)\b', re.I)
+        for l in [lessons.STARTER] + lessons.LESSONS:
+            for _, _, text in l['ready']:
+                self.assertIsNone(pattern.search(text), (l['key'], text))
+            self.assertIsNone(pattern.search(l['skeleton']), l['key'])
+
+    # Check 4, 5, 13, 14, 16, 17, 18, 19, 20 on every filled lesson
+    def test_a_filled_lesson_has_every_part_in_order(self):
+        html, shown, out, _ = self.build(self.chatgpt('Business', 'No'))
+        self.assertEqual(len(shown), 10)
+        for number, key in enumerate(shown):
+            l = next(x for x in [lessons.STARTER] + lessons.LESSONS if x['key'] == key)
+            page = self.lesson_html(html, l['title'])
+            text = strip_html(page)
+            for a, b in [('Look back', 'Words in this lesson'), ('Where you start: step 1.', 'Finished example'), ('Step 1: copy and paste', 'Step 2: choose and edit'),
+                         ('Step 2: choose and edit', 'Step 3: fill a skeleton'), ('Step 3: fill a skeleton', 'Step 4: write your own'),
+                         ('Step 4: write your own', 'If you get stuck'), ('If you get stuck', 'Come back to this'), ('Come back to this', 'Done once:')]:
+                self.assertLess(text.index(a), text.index(b), f'{key}: {a} before {b}')
+            for n in (2, 3, 4):
+                self.assertIn(f'(only after step {n - 1} worked)', text)                  # 13
+            self.assertIn('Before you start: step 1 should have left', text)            # 16
+            self.assertIn('Leave out customer, staff, money and health details.', text)  # 15
+            self.assertEqual(page.count('<p class="label">Check this</p>'), 2, key)        # 17: steps 1 and 2 each have their own
+            self.assertEqual(page.count('<strong>Check this</strong> and'), 2, key)       # steps 3 and 4 point back to step 2
+            self.assertEqual(text.count('If you do not see this:'), 2, key)               # 18
+            self.assertIn('Finished example (skip this if you have done it before)', text)  # 10
+            self.assertIn('Ticking Stuck, or Check this not working twice, both count as stuck.', text)  # 19
+            self.assertIn('Can do it alone:', text)                                       # 20
+            self.assertIn('Stuck', text)
+            self.assertIn('<textarea', page)
+            self.assertIn('type="checkbox"', page)
+            for ol in re.findall(r'<ol class="steps">(.*?)</ol>', page, flags=re.S):      # 4, 5
+                rows = re.findall(r'<li>', ol)
+                self.assertLessEqual(len(rows), 5, f'{key}: five Do this lines or fewer')
+                self.assertNotIn(';', strip_html(ol))
+            if number == 0:
+                self.assertIn('First lesson. Nothing to look back on yet.', text)       # 2
+
+    def test_look_back_asks_the_lesson_before_it_with_the_answer(self):                   # 2
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        by = {x['key']: x for x in [lessons.STARTER] + lessons.LESSONS}
+        for before, after in zip(shown, shown[1:]):
+            text = strip_html(self.lesson_html(html, by[after]['title']))
+            self.assertIn(by[before]['come_back'], text)
+            self.assertIn(by[before]['answer'], text)
+
+    # Check 6: only card lines name a screen
+    def test_no_screen_word_outside_a_card_line(self):
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        for key in shown:
+            l = next(x for x in [lessons.STARTER] + lessons.LESSONS if x['key'] == key)
+            page = self.lesson_html(html, l['title'])
+            bare = re.sub(r'<span class="cardline".*?</span>', '', page, flags=re.S)
+            bare = strip_html(bare)
+            self.assertIsNone(SCREEN_WORDS.search(bare), f'{key}: {SCREEN_WORDS.search(bare)}')
+
+    def test_card_lines_are_the_card_word_for_word(self):                                  # 6
+        card = pack.load_card(CHATGPT)
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        seen = re.findall(r'<span class="cardline" data-card="(\w+)\.steps\.(\d+)">(.*?)</span>', html)
+        self.assertTrue(seen)
+        for feature, index, text in seen:
+            from html import unescape
+            self.assertEqual(unescape(text), card['features'][feature]['steps'][int(index)])
+        self.assertEqual({f for f, _, _ in seen}, {'memory', 'files'})
+
+    def test_a_card_change_changes_the_lesson_without_touching_the_pack(self):            # 6
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        card['features']['memory']['steps'][0] = 'Open the Brain page.'
+        path = self.root / 'chatgpt-changed.json'
+        path.write_text(json.dumps(card), encoding='utf-8')
+        html, _, _, _ = self.build(self.chatgpt('Business'), card=path)
+        self.assertIn('Open the Brain page.', html)
+        self.assertNotIn('Personalization', html)
+
+    # Check 7
+    def card_with(self, feature, state, plan='Business'):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        card['plans'][plan]['features'][feature]['state'] = state
+        path = self.root / f'card-{feature}-{state[:3]}.json'
+        path.write_text(json.dumps(card), encoding='utf-8')
+        return path
+
+    def test_not_on_this_plan_leaves_the_lesson_out_with_a_reason(self):
+        html, shown, out, _ = self.build(self.chatgpt('Business'), card=self.card_with('files', 'Not on this plan'))
+        self.assertNotIn('files', shown)
+        line = next(o for o in out if o.startswith('Using files and apps safely'))
+        self.assertEqual(line, 'Using files and apps safely: left out, because the Business plan does not include Files.')
+        self.assertIn(line, strip_html(html))
+        self.assertNotIn('Using files and apps safely</h2>', html)
+
+    def test_not_checked_says_after_we_check_your_plan_and_gives_no_steps(self):
+        html, shown, out, _ = self.build(self.chatgpt('Business'), card=self.card_with('memory', 'Not checked'))
+        self.assertNotIn('memory', shown)
+        self.assertIn('Memory habits: after we check your plan.', out)
+        self.assertNotIn('Memory habits</h2>', html)
+        self.assertNotIn('Personalization', html)
+
+    def test_a_card_with_no_steps_for_a_lesson_is_treated_as_not_checked(self):
+        html, shown, out, _ = self.build(record('Moa Plumbing', 'Claude (Anthropic)', 'Team'))
+        self.assertIn('Memory habits: after we check your plan.', out)
+        self.assertIn('Using files and apps safely: after we check your plan.', out)
+        self.assertIn('projects', shown)
+        self.assertIn('Claude', strip_html(self.lesson_html(html, 'Working in projects')))
+
+    def test_a_plan_without_projects_leaves_that_lesson_out(self):
+        _, shown, out, _ = self.build(self.chatgpt('Business'), card=self.card_with('projects', 'Not on this plan'))
+        self.assertNotIn('projects', shown)
+        self.assertIn('Working in projects: left out, because the Business plan does not include Projects.', out)
+
+    def test_an_unchecked_plan_leaves_the_lesson_out_and_says_so(self):
+        _, shown, out, _ = self.build(record('Moa Plumbing', 'Claude (Anthropic)', 'Ultra'))
+        self.assertNotIn('projects', shown)
+        self.assertIn('Working in projects: after we check your plan.', out)
+
+    # Check 21 and the leave-out rule
+    def test_nothing_that_relies_on_a_setup_step_prints_until_that_step_is_checked(self):
+        for step in lessons.SETUP:
+            with self.subTest(step):
+                _, shown, out, _ = self.build(self.chatgpt('Business'), setup=[s for s in ALL_SETUP if s != step])
+                for l in lessons.LESSONS:
+                    if step in l['needs']:
+                        self.assertNotIn(l['key'], shown)
+                        self.assertIn(f'{l["title"]}: after {lessons.SETUP[step]}.', out)
+                    elif 'ai_policy' not in l['needs'] or POLICY['signed']:
+                        self.assertIn(l['key'], shown, l['key'])
+
+    def test_no_record_file_means_nothing_is_checked_and_no_policy_is_signed(self):
+        html, shown, out, _ = self.build(self.chatgpt('Business', 'Yes'), setup=None)
+        self.assertEqual(shown, [])
+        self.assertEqual(len(out), 9)  # nine lessons; the starter is not asked for here
+        self.assertIn('No lesson is ready for you yet.', strip_html(html))
+
+    def test_every_pack_names_the_setup_step_it_relies_on(self):                           # 21
+        for l in lessons.LESSONS:
+            self.assertIn('work_account', l['needs'], l['key'])                           # every lesson says "your work account"
+            for n in l['needs']:
+                self.assertTrue(n in lessons.SETUP or n == 'ai_policy')
+
+    def test_without_a_signed_policy_lesson_one_is_out_and_no_default_list_prints(self):
+        html, shown, out, _ = self.build(self.chatgpt('Business'), policy=dict(POLICY, signed=False))
+        self.assertNotIn('privacy', shown)
+        self.assertIn('What can go into the AI: after your AI policy is signed.', out)
+        text = strip_html(html)
+        self.assertNotIn('What stays out', text)
+        self.assertNotIn('Passwords, login codes', text)
+        self.assertIn('voice', shown)                                                       # the other lessons still print
+
+    def test_policy_lines_come_from_the_form_and_the_policy_with_your_business_marks(self):  # 12
+        rec = self.chatgpt('Business')
+        rec['answers']['protection.kinds'] = answer(['Health information', 'Bank account, card and payment details'])
+        html, _, _, _ = self.build(rec)
+        page = self.lesson_html(html, 'What can go into the AI')
+        items = re.findall(r'<li>(.*?)</li>', page.split('What stays out (your AI policy, section 3)')[1].split('</ul>')[0])
+        self.assertEqual(items[0], "Alarm and gate codes for customers' homes (your business)".replace("'", '&#x27;'))
+        self.assertTrue(items[1].startswith('Bank account') and items[1].endswith('(your business)'))
+        self.assertTrue(items[2].startswith("Anyone&#x27;s health") and items[2].endswith('(your business)'))
+        self.assertEqual(len(items), 7)
+        self.assertEqual([i for i in items if '(your business)' in i].__len__(), 3)
+        self.assertIn('ask Mere', strip_html(page))
+
+    def test_unticked_kinds_are_not_marked_your_business(self):
+        rec = self.chatgpt('Business')
+        rec['answers']['protection.kinds'] = answer(['None of these'])
+        html, _, _, _ = self.build(rec, policy=dict(POLICY, business_never=[]))
+        page = self.lesson_html(html, 'What can go into the AI')
+        self.assertNotIn('(your business)', page)
+
+    # Starter and opening
+    def test_never_used_ai_gets_the_starter_first_and_others_do_not(self):
+        for personal, expected in [('No', True), ('Yes', False), ('A little', False)]:
+            _, shown, _, _ = self.build(self.chatgpt('Business', personal))
+            self.assertEqual(shown[0] == 'starter', expected, personal)
+        _, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        self.assertEqual(shown.index('starter'), 0)
+        self.assertEqual(shown[1], 'privacy')
+
+    def test_opening_quotes_what_the_owner_asked_for_and_does_not_guess(self):
+        rec = self.chatgpt('Business')
+        rec['answers']['ai.help'] = answer('How to keep customer details out of it.')
+        html, _, _, _ = self.build(rec)
+        text = strip_html(html)
+        self.assertIn('How to keep customer details out of it.', text)
+        self.assertIn('Brad matches this to a lesson when he reviews the plan.', text)
+
+    def test_every_lesson_starts_at_step_one_in_version_one(self):                         # table "Starting step by level"
+        html, shown, _, _ = self.build(self.chatgpt('Business'))
+        self.assertEqual(html.count('Where you start:</strong> step 1.'), len(shown))
+        self.assertNotIn('Where you start: step 2', strip_html(html))
+
+    # Invented promises, dates and money
+    def test_no_prices_or_promised_dates_are_invented(self):
+        html, _, _, _ = self.build(self.chatgpt('Business', 'No'))
+        text = strip_html(html)
+        self.assertNotIn('$', text)
+        self.assertNotRegex(text, r'\b(guarantee|within \d+ (days|weeks)|by (monday|friday))\b')
+        dates = set(re.findall(r'\b\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) \d{4}\b', text))
+        self.assertEqual(dates, {'14 November 2026'})                                          # the card's checked date, nothing else
+
+    # Gates shared with the setup plan
+    def test_an_unfinished_form_is_refused_and_says_training_plan(self):
+        rec = self.chatgpt('Business')
+        rec['answers']['ai.personal'] = answer(model.UNKNOWN)
+        with self.assertRaises(pack.PackRefused) as e:
+            self.build(rec)
+        self.assertIn('no training plan was made', str(e.exception))
+
+    def test_a_service_without_a_card_is_refused(self):
+        with self.assertRaises(pack.PackRefused):
+            self.build(record('Moa Plumbing', 'Gemini (Google)', 'Pro'))
+
+    def test_another_clients_name_in_the_plan_stops_the_build(self):
+        with self.assertRaises(pack.PackRefused):
+            self.build(self.chatgpt('Business'), others=['Moa Plumbing'])
+
+    def test_a_bad_inputs_file_is_refused(self):
+        for raw in ['not json', json.dumps({'setup_checked': ['nonsense']}), json.dumps({'ai_policy': {'business_never': 'x'}})]:
+            with self.assertRaises(pack.PackRefused):
+                self.build(self.chatgpt('Business'), raw_inputs=raw)
+
+    def test_an_overdue_card_warns_and_prints_the_warning(self):
+        card = json.loads(CHATGPT.read_text(encoding='utf-8'))
+        card['recheck_by'] = '2026-01-01'
+        path = self.root / 'late.json'
+        path.write_text(json.dumps(card), encoding='utf-8')
+        html, _, _, warnings = self.build(self.chatgpt('Business'), card=path)
+        self.assertEqual(len(warnings), 1)
+        self.assertIn('was due for a recheck', html)
+
+    def test_output_file_is_named_for_the_client_card_and_version(self):
+        self.n += 1
+        d = self.root / 'CE-NAME-01'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(self.chatgpt('Business'))), encoding='utf-8')
+        path = training.build(d, None, TODAY)[0][0]
+        self.assertEqual(path.name, 'CE-NAME-01_chatgpt-1.8_owner-training-plan.html')
+
+    def test_a_two_service_client_gets_one_plan_for_each_card(self):
+        rec = record('Moa Plumbing', 'ChatGPT (OpenAI)', 'Business')
+        rec['answers']['platform.services'] = answer(['ChatGPT (OpenAI)', 'Claude (Anthropic)'])
+        rec['answers']['platform.plan_claude'] = answer('Team')
+        rec['answers']['platform.account_claude'] = answer('Personal')
+        d = self.root / 'CE-TWO-01'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(rec)), encoding='utf-8')
+        results = training.build(d, None, TODAY)
+        self.assertEqual(sorted(r[0].name for r in results), ['CE-TWO-01_chatgpt-1.8_owner-training-plan.html', 'CE-TWO-01_claude-0.7_owner-training-plan.html'])
+
+
+if __name__ == '__main__':
+    unittest.main()
