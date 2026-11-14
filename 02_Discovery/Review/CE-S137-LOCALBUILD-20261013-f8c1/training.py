@@ -35,18 +35,24 @@ def load_inputs(client_dir):
         return dict(setup_checked=[], project_name='', policy=dict(signed=False, contact='', business_never=[]))
     try:
         data = json.loads(path.read_text(encoding='utf-8'))
-    except json.JSONDecodeError:
+    except (json.JSONDecodeError, UnicodeDecodeError):
         raise pack.PackRefused(f'{INPUTS} is not valid JSON. Nothing was built.') from None
+    if not isinstance(data, dict):
+        raise pack.PackRefused(f'{INPUTS} must hold one set of answers, not a list. Nothing was built.')
     checked = data.get('setup_checked', [])
-    unknown = [c for c in checked if c not in lessons.SETUP]
-    if not isinstance(checked, list) or unknown:
+    if not isinstance(checked, list) or not all(isinstance(c, str) and c in lessons.SETUP for c in checked):
         raise pack.PackRefused(f'{INPUTS}: setup_checked can only hold {", ".join(lessons.SETUP)}. Nothing was built.')
     policy = data.get('ai_policy', {})
+    if not isinstance(policy, dict):
+        raise pack.PackRefused(f'{INPUTS}: ai_policy must be a set of answers. Nothing was built.')
     never = policy.get('business_never', [])
     if not isinstance(never, list) or not all(isinstance(n, str) and n.strip() for n in never):
         raise pack.PackRefused(f'{INPUTS}: business_never must be a list of lines. Nothing was built.')
-    return dict(setup_checked=checked, project_name=str(data.get('project_name', '')).strip(),
-                policy=dict(signed=policy.get('signed') is True, contact=str(policy.get('contact', '')).strip(), business_never=never))
+    project, contact = data.get('project_name', ''), policy.get('contact', '')
+    if not isinstance(project, str) or not isinstance(contact, str):
+        raise pack.PackRefused(f'{INPUTS}: project_name and contact must be words. Nothing was built.')
+    return dict(setup_checked=checked, project_name=project.strip(),
+                policy=dict(signed=policy.get('signed') is True, contact=contact.strip(), business_never=never))
 
 
 def policy_items(record, policy):
@@ -230,13 +236,18 @@ def render_lesson(lesson, number, previous, card, plan, ctx_extra, record, input
     return ''.join(html)
 
 
+# Each change re-reads what is saved before writing, so a second tab of the same page does not wipe the first tab's notes (audit 2).
+# When the browser will not save (storage blocked), the hidden "nosave" line shows.
 SCRIPT = """<script>
-(function(){var key='ce-training-CODE',data={};
-try{data=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+(function(){var key='ce-training-CODE';
+function load(){try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){return {}}}
+function nosave(){var n=document.getElementById('nosave');if(n)n.hidden=false}
+var data=load();
+try{localStorage.setItem(key+'-test','1');localStorage.removeItem(key+'-test')}catch(e){nosave()}
 document.querySelectorAll('[data-f]').forEach(function(el){var id=el.dataset.f;
 if(el.type==='radio'){el.checked=data[id]===el.value}else if(el.type==='checkbox'){el.checked=data[id]==='yes'}else if(data[id]){el.value=data[id]}
-el.addEventListener('input',function(){if(el.type==='radio'){if(!el.checked)return;data[id]=el.value}else if(el.type==='checkbox'){data[id]=el.checked?'yes':''}else{data[id]=el.value.trim()}
-try{localStorage.setItem(key,JSON.stringify(data))}catch(e){}})});
+el.addEventListener('input',function(){var v;if(el.type==='radio'){if(!el.checked)return;v=el.value}else if(el.type==='checkbox'){v=el.checked?'yes':''}else{v=el.value.trim()}
+var now=load();now[id]=v;try{localStorage.setItem(key,JSON.stringify(now))}catch(e){nosave()}})});
 })();
 </script>"""
 
@@ -276,7 +287,8 @@ def render(code, record, card, svc, inputs, today, out_dir):
                + '<p class="label do">Your lessons, in order</p><ol>' + ''.join(f'<li>{_e(l["title"])}</li>' for l in shown) + '</ol>'
                + ('<p>Each lesson shows an example, then ready lines to copy. Each step after that is a little harder. Move up only when Check this showed the expected result.</p>'
                   '<p>Do one lesson at a time. Finish it before you start the next. There is no deadline.</p>'
-                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in. What you write is saved on this page, in this web browser on this device only.</p>' if shown else
+                  '<p>Write what happened in the box at the end of each lesson. Stuck is fine: tick it and bring it to the next check-in. What you write is saved on this page, in this web browser on this device only.</p>'
+                  '<p class="warn" id="nosave" hidden>This web browser is not saving what you write. Write it on paper instead, and bring it to the next check-in.</p>' if shown else
                   '<p>No lesson is ready for you yet. See the last page for what each one waits on.</p>'))
     pages = [pack._page(code, [card], 'Start here', opening)]
     previous = None

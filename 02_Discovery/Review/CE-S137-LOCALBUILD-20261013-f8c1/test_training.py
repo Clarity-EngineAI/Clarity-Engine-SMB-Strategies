@@ -344,6 +344,72 @@ class TrainingTests(unittest.TestCase):
             with self.assertRaises(pack.PackRefused):
                 self.build(self.chatgpt('Business'), raw_inputs=raw)
 
+    def test_a_wrongly_shaped_inputs_file_is_refused_not_a_crash(self):                  # audit 2
+        for raw in [json.dumps({'setup_checked': None}), json.dumps({'setup_checked': [{'a': 1}]}), json.dumps({'ai_policy': []}), '[]',
+                    json.dumps({'project_name': {'a': 1}}), json.dumps({'ai_policy': {'signed': True, 'contact': 42}})]:
+            with self.subTest(raw), self.assertRaises(pack.PackRefused):
+                self.build(self.chatgpt('Business'), raw_inputs=raw)
+        self.n += 1
+        d = self.root / f'CE-TRAIN-{self.n:02d}'
+        d.mkdir()
+        (d / 'record.json').write_text(json.dumps(model.validate(self.chatgpt('Business'))), encoding='utf-8')
+        (d / training.INPUTS).write_bytes(b'\xff\xfe{')
+        with self.assertRaises(pack.PackRefused):
+            training.build(d, None, TODAY)
+
+    # The page record box (mutation test, audit 2): each lesson saves under its own names, on its own key
+    def test_each_lesson_saves_under_its_own_names(self):
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        fields = re.findall(r'data-f="([^"]+)"', html)
+        for key in shown:
+            page = self.lesson_html(html, next(x for x in [lessons.STARTER] + lessons.LESSONS if x['key'] == key)['title'])
+            self.assertEqual(set(re.findall(r'data-f="([^"]+)"', page)), {f'{key}-step', f'{key}-box', f'{key}-done', f'{key}-stuck'})
+            self.assertEqual(set(re.findall(r'name="([^"]+)"', page)), {f'{key}-step'})
+            self.assertIn('> Stuck</label>', page)
+        self.assertEqual(len(fields), len(set(fields)) + 3 * len(shown))  # four radios share one name per lesson
+        self.assertIn("key='ce-training-CE-TRAIN-01-chatgpt'", html)
+
+    def test_the_page_saves_without_losing_another_tabs_notes_and_says_when_it_cannot(self):
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        script = re.search(r'<script>(.*?)</script>', html, flags=re.S).group(1)
+        listener = script[script.index("addEventListener('input'"):]
+        self.assertIn('load()', listener)                                                 # reads what another tab saved before writing
+        self.assertIn('localStorage.setItem(key', listener)
+        self.assertIn('id="nosave" hidden', html)
+        self.assertIn('This web browser is not saving what you write.', strip_html(html))
+
+    def test_lessons_are_numbered_from_one_in_order(self):
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        self.assertEqual(re.findall(r'<p class="lessonno">Lesson (\d+)</p>', html), [str(n) for n in range(1, len(shown) + 1)])
+
+    def test_step_one_says_copy_before_paste_and_step_four_checks_the_leave_out_list(self):
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        for key in shown:
+            l = next(x for x in [lessons.STARTER] + lessons.LESSONS if x['key'] == key)
+            text = strip_html(self.lesson_html(html, l['title']))
+            s1 = text[text.index('Step 1: copy and paste'):text.index('Step 2: choose and edit')]
+            self.assertLess(s1.index('Copy'), s1.index('send it'), key)
+            s4 = text[text.index('Step 4: write your own'):text.index('If you get stuck')]
+            self.assertRegex(s4, r'Read it against the (leave-out list|"What stays out" list)\.', key)
+
+    def test_a_card_lesson_points_to_the_features_own_help_page_in_steps_one_and_two(self):
+        card = pack.load_card(CHATGPT)
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        for l in lessons.LESSONS:
+            if l.get('card'):
+                src = card['sources'][card['features'][l['card']['feature']]['sources'][0]]
+                self.assertEqual(self.lesson_html(html, l['title']).count(f'href="{src["url"]}"'), 2, l['key'])
+
+    def test_steps_three_and_four_work_in_a_new_chat(self):                               # audit 2: "the request I just sent" in a fresh chat
+        for l in [lessons.STARTER] + lessons.LESSONS:
+            if l.get('open_line', lessons.NEW_CHAT) == lessons.NEW_CHAT:
+                self.assertNotIn('just sent', l['skeleton'], l['key'])
+
+    def test_an_empty_memory_list_passes(self):                                            # audit 2
+        html, _, _, _ = self.build(self.chatgpt('Business'))
+        page = strip_html(self.lesson_html(html, 'Memory habits'))
+        self.assertEqual(page.count('It may also say it remembers nothing yet. That passes too.'), 4)  # step 1, and steps 2 to 4 share one check
+
     def test_an_overdue_card_warns_and_prints_the_warning(self):
         card = json.loads(CHATGPT.read_text(encoding='utf-8'))
         card['recheck_by'] = '2026-01-01'
