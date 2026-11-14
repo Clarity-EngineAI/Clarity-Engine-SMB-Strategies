@@ -1,14 +1,24 @@
-# Owner training plan version 1 built and confirmed
+# Where things stand: all 258 tests pass; next is a beginner read of the lessons
+
+In plain words: the owner training plan v1 is built and confirmed, both platform cards are rechecked (Claude v0.6, ChatGPT v1.9), and the whole test suite now passes (258 of 258). The seven "failing tests" were never real faults.
+
+Saturday 14 November 2026. This is the live handoff. The copy in the main folder was out of date (it still said "ChatGPT card recheck"), and now points here. Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). Checkpoints: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAININGPLAN_V1_CONFIRMED.md` and `2026-11-14-CHATGPT_CARD_RECHECK4_DONE.md`.
+
+Why the seven failed: five needed the project's private Python (`.venv`), which a worktree does not have; run `SET_UP_PYTHON.command` once in a new worktree. Two needed gitignored local files (`web/assets/clarity-engine-logo.png`, `.local/design-blank.sqlite3`) that only exist in the main folder; copy them across. Run the suite with `.venv/bin/python -m unittest discover -p "test_*.py"` from `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`.
+
+Not safe to build on: no beginner has tried lessons 2 to 9; policy wording is template v0.1; nothing tried in a real account or on a real computer; Free and Go ChatGPT Folders and the Enterprise storage figure are unconfirmed; client use, staff check, group lists, focus pages and setup builder changes still wait.
+
+Main: Beginner read-through of the nine training lessons (needs a person who is new to AI). No prompt file written yet.
+
+Recommended next-session model: Claude Sonnet 5.5, medium.
+
+Previous version of this block, kept below.
+
+# Owner training plan version 1 built and confirmed (older block, test line now resolved)
 
 In plain words: owner training plan version 1 is built and Brad confirmed it. The teaching requirements review is finished and approved, so the older blocks below that call it queued are out of date.
 
-Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAININGPLAN_V1_CONFIRMED.md`. Decision: D-TRAININGPLAN-V1-20261114. Lesson wording was shortened in commit 8f10ac27 (CE-TRAININGPLAN-WORDING-20261114). Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`).
-
-Not safe to build on: no beginner has tried lessons 2 to 9; policy wording is template v0.1; seven wider tests fail or error and are not investigated; client use, staff check, group lists, focus pages and setup builder changes still wait.
-
-Main: no prompt file written yet. Brad picks the next step: a beginner read-through of the nine lessons, or investigating the seven failing tests.
-
-Recommended next-session model: Claude Sonnet 5.5, medium.
+Saturday 14 November 2026. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-11-14-TRAININGPLAN_V1_CONFIRMED.md`. Decision: D-TRAININGPLAN-V1-20261114. Lesson wording was shortened in commit 8f10ac27 (CE-TRAININGPLAN-WORDING-20261114).
 
 Previous version of this block, kept below.
 
