@@ -2,7 +2,7 @@
 
 Saturday 14 November 2026. Task CE-TEACHREQ-SCOPEREVIEW-20261114. Writer: Claude.
 
-**Done:** Brad confirmed five fixes in chat. All are made in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`. The file stays at Review.
+**Done:** Brad confirmed five fixes in chat. All are made in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TEACHREQ-20261114/TEACHING_REQUIREMENTS.md`. The file is now Approved (D-TEACHREQ-20261114).
 **Next:** Brad approved on 14 November 2026. Next is a separate confirm to build owner training plan version 1.
 
 ## What changed
