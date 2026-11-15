@@ -33,9 +33,10 @@ NEW_CHAT = 'Open a new chat in your work account.'
 CHECK_LIST = 'Check it against the What stays out list.'
 
 
-def _actions(rows):
-    """Numbered actions, one each, with a tick box (reuses the existing .steps style)."""
-    return training._do(rows).replace('<p class="label do">Do this</p>', '')
+def _actions(rows, fid):
+    """Numbered actions, one each, with a tick box. Every tick has its own saved field id, so ticks are kept like notes."""
+    return ('<ol class="steps">' + ''.join(f'<li><label><input type="checkbox" data-f="{fid}-{i}" value="yes"> <span>{r}</span></label></li>'
+                                           for i, r in enumerate(rows, 1)) + '</ol>')
 
 
 def _result(check, fix):
@@ -44,13 +45,21 @@ def _result(check, fix):
 
 
 def _copybox(name, text):
+    # The hidden prompt name makes each button's spoken name different ("Copy running-late-text"); the visible word stays "Copy".
+    # The status line sits outside the button so screen readers announce it (modern-web-guidance copy-button).
     return (f'<div class="copy"><p class="cmd"><code>{_e(name)}</code></p>'
-            f'<p class="prompt">{_e(text)}</p><button type="button" class="copybtn">Copy</button></div>')
+            f'<p class="prompt">{_e(text)}</p><button type="button" class="copybtn">Copy<span class="vh"> {_e(name)}</span></button>'
+            '<span class="tip" role="status"></span></div>')
 
 
 def _step(number, title, body, open_=False):
     return (f'<details class="step"{" open" if open_ else ""}><summary><span class="no">Step {number} of 4</span> {_e(title)}</summary>'
             f'<div class="inner">{body}</div></details>')
+
+
+SAVE_LINE = ('<div class="savebox"><p><strong>Keep a copy.</strong> Save my notes makes a copy of this plan with your ticks and notes in it. '
+             'Open it on any computer, or bring it to your check-in.</p>'
+             '<button type="button" class="copybtn savebtn">Save my notes</button><span class="tip" role="status"></span></div>')
 
 
 def render_privacy(number, previous, record, inputs, ai):
@@ -78,18 +87,18 @@ def render_privacy(number, previous, record, inputs, ai):
     # A prompt is the new word: explained where it first appears.
     s1 = ('<p>A prompt is the message you send to the AI. Each one below has a name, so you can find it again.</p>'
           + ''.join(_copybox(n, t) for n, t in L['ready'])
-          + _actions([NEW_CHAT, 'Copy one prompt from above.', 'Paste it into the chat.', 'Send it.'])
+          + _actions([NEW_CHAT, 'Copy one prompt from above.', 'Paste it into the chat.', 'Send it.'], 'privacy-s1')
           + _result(f'{_e(ai)} writes a short draft. Your prompt has no name, address, phone number or money detail.',
                     'Start a new chat. Copy the prompt again exactly, then send it.'))
-    s2 = (_actions([NEW_CHAT, 'Copy the prompt you used in step 1.', 'Change one or two words to fit a real job this week.', CHECK_LIST, 'Send it.'])
+    s2 = (_actions([NEW_CHAT, 'Copy the prompt you used in step 1.', 'Change one or two words to fit a real job this week.', CHECK_LIST, 'Send it.'], 'privacy-s2')
           + _result('Nothing from the list is in your prompt. The draft fits the job.',
                     'Swap the private detail for a plain word, like "the customer". Send it again.'))
     s3 = (_copybox('fill-in-the-blanks', L['blanks'])
-          + _actions([NEW_CHAT, 'Copy the prompt above.', 'Replace each [blank] with your own words.', CHECK_LIST, 'Send it.'])
+          + _actions([NEW_CHAT, 'Copy the prompt above.', 'Replace each [blank] with your own words.', CHECK_LIST, 'Send it.'], 'privacy-s3')
           + _result('Nothing from the list is in your prompt. The draft fits the job.',
                     'Swap the private detail for a plain word, like "the customer". Send it again.'))
     s4 = ('<div class="copy"><p class="cmd">Your prompt needs</p><ul>' + ''.join(f'<li>{_e(n)}</li>' for n in L['needs']) + '</ul></div>'
-          + _actions([NEW_CHAT, 'Type a prompt for a real job this week.', 'Check it has the three things above.', CHECK_LIST, 'Send it.'])
+          + _actions([NEW_CHAT, 'Type a prompt for a real job this week.', 'Check it has the three things above.', CHECK_LIST, 'Send it.'], 'privacy-s4')
           + _result('Nothing from the list is in your prompt. The draft fits the job.',
                     'Swap the private detail for a plain word, like "the customer". Send it again.'))
     html.append(_step(1, 'Send a ready prompt', s1, open_=True) + _step(2, 'Change it to fit a real job', s2)
@@ -105,7 +114,8 @@ def render_privacy(number, previous, record, inputs, ai):
                 '<fieldset class="field"><legend>Step you reached</legend><div class="picks">' + ''.join(f'<label class="pick"><input type="radio" name="{key}-step" data-f="{key}-step" value="{n}"> {n}</label>' for n in range(1, 5)) + '</div></fieldset>'
                 f'<div class="field picks"><label class="pick"><input type="checkbox" data-f="{key}-done" value="yes"> Done</label>'
                 f'<label class="pick"><input type="checkbox" data-f="{key}-stuck" value="yes"> Stuck</label></div>'
-                f'<p class="field"><label for="{key}-box">What happened</label><textarea id="{key}-box" rows="3" data-f="{key}-box"></textarea></p>')
+                f'<p class="field"><label for="{key}-box">What happened</label><textarea id="{key}-box" rows="3" data-f="{key}-box"></textarea></p>'
+                + SAVE_LINE)
     return ''.join(html)
 
 
@@ -124,8 +134,10 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
              '<li>Do each step in order. Move on when its check works.</li>'
              '<li>At the end, tick Done or Stuck and write what happened.</li></ol>'
              '<details class="before"><summary>Read this before you begin</summary><div class="inner">'
-             '<p><strong>Your ticks and notes are kept for you.</strong> They stay in this web browser on this computer, even after you close it, ready for your check-in.</p>'
-             '<p class="warn" id="nosave" hidden>This web browser is not saving what you write. Write it on paper instead, and bring it to your next check-in.</p>'
+             '<p id="saveok"><strong>Your ticks and notes are kept for you.</strong> They stay in this web browser on this computer, ready for your check-in. '
+             'To keep a copy you can open anywhere, press Save my notes at the end of a lesson.</p>'
+             '<p class="warn" id="nosave" hidden>This web browser keeps your ticks and notes only while this page is open. '
+             'Before you close it, press Save my notes at the end of the lesson.</p>'
              '<p><strong>There is no deadline.</strong> Take a break between steps if you need one.</p>'
              '<p><strong>Done</strong> means the step worked once, today. <strong>Can do it alone</strong> means that at your next check-in you answer the lesson\'s question and do the task without the lesson in front of you. We record that with you.</p>'
              + ('<p>Clarity Engine setup has already done the settings these lessons need.</p>' if ready else '<p>Some settings are still being set up. Lessons that need them are listed at the end.</p>')
@@ -139,7 +151,7 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
     style = pack.page_style(code, out_dir, training.EXTRA_STYLE + STYLE)
     doc = (f'<!doctype html><html lang="en-NZ"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
            f'<title>{_e(code)} AI training plan</title><style>{style}</style></head><body><main>{training._head(name)}{"".join(pages)}</main>'
-           f'{training.SCRIPT.replace("CODE", code + "-" + card["card"])}{SCRIPT}</body></html>')
+           f'{STORE.replace("CODE", code + "-" + card["card"])}{SCRIPT}</body></html>')
     return doc, [], shown, out
 
 
@@ -164,6 +176,7 @@ details .inner{padding:.5rem 1rem 1rem}
 .ex .tag{padding:.3rem .9rem}.ex p:not(.tag){padding:0 .9rem .5rem}
 .ex.bad .tag{background:#ebe9ef}.ex.good .tag{background:#c5e5cb}
 .steps li:has(input:checked) span{color:var(--ink)}
+.steps li:has(input:checked) span::after{content:none}
 .ex .tag{font-weight:600;margin:0}.ex p{margin:.25rem 0}
 ul.out{padding-left:1.5rem}ul.out li{margin:.3rem 0}
 .copy{background:var(--white);border:1px solid var(--rule);border-left:4px solid #cec8f4;padding:.75rem 1rem;margin:.75rem 0}
@@ -182,17 +195,59 @@ ol.plain{padding-left:1.5rem}ol.plain li{margin:.4rem 0}
 .pick{display:inline-flex;align-items:center;gap:.35rem;min-height:2.75rem}
 .picks{display:flex;flex-wrap:wrap;gap:0 .75rem}.picks .pick{margin-right:0}
 fieldset.field{border:0;padding:0}fieldset.field legend{font-weight:600;padding:0}
-@media print{.copybtn{display:none}details>summary::before{content:none}}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tip{display:inline-block;margin-left:.75rem;font-weight:600}
+.copy .copybtn+.tip:empty,.savebox .tip:empty{margin:0}
+details.step:has(.steps input:checked):not(:has(.steps input:not(:checked)))>summary::after{content:'Done';margin-left:auto;padding:0 .5rem;background:var(--white);font-weight:600}
+.warn{border:0;border-left:6px solid #ffd64e;background:var(--white);padding:.5rem .75rem}
+.savebox{border:1px solid var(--rule);border-left:4px solid #cec8f4;padding:.75rem 1rem;margin:1.5rem 0}
+.savebox p{margin:0 0 .5rem}
+@media print{.copybtn,.tip,.savebox{display:none}details>summary::before{content:none}}
 """
 
+# Saves every [data-f] field in this browser. A stored value only replaces what the page already shows when the field has
+# been touched here, so a saved copy (Save my notes) keeps its ticks and notes when opened in a browser that has none stored.
+STORE = """<script>
+(function(){var key='ce-training-CODE';
+function load(){try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch(e){return {}}}
+function nosave(){var n=document.getElementById('nosave'),k=document.getElementById('saveok');if(n)n.hidden=false;if(k)k.hidden=true}
+var data=load();
+try{localStorage.setItem(key+'-test','1');localStorage.removeItem(key+'-test')}catch(e){nosave()}
+document.querySelectorAll('[data-f]').forEach(function(el){var id=el.dataset.f;
+if(Object.prototype.hasOwnProperty.call(data,id)){if(el.type==='radio'){el.checked=data[id]===el.value}else if(el.type==='checkbox'){el.checked=data[id]==='yes'}else{el.value=data[id]}}
+el.addEventListener('input',function(){var v;if(el.type==='radio'){if(!el.checked)return;v=el.value}else if(el.type==='checkbox'){v=el.checked?'yes':''}else{v=el.value.trim()}
+var now=load();now[id]=v;try{localStorage.setItem(key,JSON.stringify(now))}catch(e){nosave()}})});
+})();
+</script>"""
+
 # Copy buttons, and every closed section opens before printing so paper shows the whole lesson (NN/g warning, RESEARCH_NOTE section 6).
+# Copy: the status line next to each button says Copied, or why not, for sighted and screen reader users alike.
+# Plain click listeners rather than invoker commands, which older Safari on client computers does not have.
+# The page is opened from a file, so the old copy command is the fallback; selecting the words is the last resort.
+# Save my notes: writes the ticks and notes into a copy of the page and downloads it.
 SCRIPT = """<script>
 (function(){
-document.querySelectorAll('.copybtn').forEach(function(b){b.addEventListener('click',function(){
-var t=b.parentNode.querySelector('.prompt').textContent;
-function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},2000)}
-if(navigator.clipboard){navigator.clipboard.writeText(t).then(done,function(){sel(b)})}else{sel(b)}})});
-function sel(b){var r=document.createRange();r.selectNodeContents(b.parentNode.querySelector('.prompt'));var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected: now copy'}
+var timers=new WeakMap(),last='';
+function say(tip,msg,keep){clearTimeout(timers.get(tip));if(msg===last)msg+='\\u00A0';last=msg;tip.textContent='';
+requestAnimationFrame(function(){tip.textContent=msg});if(!keep)timers.set(tip,setTimeout(function(){tip.textContent=''},2500))}
+function legacy(t){var f=document.createElement('textarea');f.value=t;f.setAttribute('readonly','');f.style.cssText='position:fixed;top:0;opacity:0';
+document.body.append(f);f.select();try{return document.execCommand('copy')}catch(e){return false}finally{f.remove()}}
+function pick(p){var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+document.querySelectorAll('.copy .copybtn').forEach(function(b){b.addEventListener('click',function(){
+var p=b.parentNode.querySelector('.prompt'),tip=b.nextElementSibling,t=p.innerText.trim();
+function fail(){if(legacy(t)){say(tip,'Copied')}else{pick(p);say(tip,'Copy did not work. The words are selected: copy them yourself.',true)}}
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){say(tip,'Copied')},fail)}else{fail()}})});
+document.querySelectorAll('.savebtn').forEach(function(b){b.addEventListener('click',function(){
+var tip=b.nextElementSibling,copy=document.documentElement.cloneNode(true),mine=document.querySelectorAll('[data-f]'),theirs=copy.querySelectorAll('[data-f]');
+for(var i=0;i<mine.length;i++){var a=mine[i],c=theirs[i];
+if(a.type==='checkbox'||a.type==='radio'){if(a.checked){c.setAttribute('checked','')}else{c.removeAttribute('checked')}}else{c.textContent=a.value}}
+[].forEach.call(copy.querySelectorAll('.tip'),function(x){x.textContent=''});var ns=copy.querySelector('#nosave');if(ns)ns.setAttribute('hidden','');var ok=copy.querySelector('#saveok');if(ok)ok.removeAttribute('hidden');
+var day=new Date().toLocaleDateString('en-NZ',{day:'numeric',month:'short',year:'numeric'});
+var who=(document.querySelector('h1.client')||{}).textContent||'My';
+var name=who.trim()+' AI training plan, my notes '+day+'.html';
+try{var url=URL.createObjectURL(new Blob(['<!doctype html>\\n'+copy.outerHTML],{type:'text/html'}));
+var a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},4000);
+say(tip,'Saved. Look in your Downloads folder for "'+name+'".',true)}catch(e){say(tip,'Saving did not work. Print this page instead, and keep the paper.',true)}})});
 var shut=[];
 window.addEventListener('beforeprint',function(){shut=[].filter.call(document.querySelectorAll('details:not([open])'),function(d){d.open=true;return true})});
 window.addEventListener('afterprint',function(){shut.forEach(function(d){d.open=false})});
