@@ -56,3 +56,60 @@ Policy question 4 ("Which AI accounts did we set up") has a "Stop" if none exist
 ## Your part
 
 Decide the safety paperwork call (trip 4). The other seven are edits I can make.
+
+---
+
+# Round 2: re-run on the edited drafts
+
+In plain words: the five real fixes from round 1 hold. The safety call, the blank checker and the task counts now work. I found five new places where the wording trips, and two of them are real.
+
+Status: 15 November 2026. Paper test only. Same made-up client (Kauri Ridge Electrical), same ten tasks. Drafts tested are the edited ones from commit 886762c0. Nothing in the drafts has been changed in this round.
+
+## Ratings after the edits
+
+| # | Task | Checker | Rating now | Changed from round 1? |
+|---|---|---|---|---|
+| T1 | Pricing a switchboard upgrade | none | Keep it human | No. Now fine with no checker. |
+| T2 | Variation note | Dave | Fit with checks | No. The price line (card line 24) fixes the old clash. |
+| T3 | Why a circuit keeps tripping | none | Keep it human | No. |
+| T4 | Texting "job finished" | none | Use your software | No, if Brad knows ServiceM8. See trip 5. |
+| T5 | Safety plan (SWMS) | Dave | Fit with checks | Yes. Was Keep it human. Card line 25 now sets this. |
+| B1 | Routine booking emails | Sam | Fit with checks | No, but see trip 1. |
+| B2 | Chasing overdue invoices | none | Use your software | No, if Brad knows Xero. See trip 5. |
+| B3 | Job ad | Dave | Fit with checks | No. |
+| B4 | Supplier price lists | none | Keep it human | No. Depends on policy question 6. See trip 2. |
+| B5 | Weekly social post | Sam | Fit with checks | Yes. Was Good fit. The customer details box now applies. See trip 3. |
+
+Count: 3 Keep it human, 2 Use your software, 5 Fit with checks, 0 Good fit. Five of ten are eligible (T2, T5, B1, B3, B5), up from four. The three to choose are still B1, T2, B5.
+
+Round 1 fixes that now hold: blank checker (trip 1), task counts (trip 2), card between questions 5 and 7 (trip 3), safety paperwork (trip 4), price versus typing (trip 5), customer privacy (trip 7), "I'll check" for unknown software (trip 8), "with AI" in policy question 2 (trip 6).
+
+## New wording trips
+
+Real fixes.
+
+1. **Promises have the same clash prices had.** Card question 1 says "a promise to a customer" is a Keep it human step ([card line 22](CE_WEEK1_RATING_CARD_DRAFT.md#L22)). Question 3 says AI may draft facts, prices, dates or promises, with a checker ([card line 29](CE_WEEK1_RATING_CARD_DRAFT.md#L29)). Question 1 is asked first. So B1 (booking emails, which confirm dates) can be read as Keep it human, and question 3 never gets to "promises". The price bullet (line 24) fixes this for prices only. Fix: say the same for promises. If a person decides the date or promise and AI only writes it up, question 1 is not a yes.
+2. **Card question 1 depends on policy question 6, and the order does not say so.** B4 is Keep it human only because supplier prices came up in question 6 ("would hurt if it got out"). The policy page says to run the card between questions 5 and 7 ([policy line 9](CE_WEEK1_POLICY_QUESTIONS_DRAFT.md#L9)). Question 6 sits in that gap. Run before question 6, B4 has nothing to hold it back and drifts to Fit with checks. Fix: run the card after question 6, so between 6 and 7.
+
+Smaller ones.
+
+3. **Customer details asks what the AI sees, not what the post shows.** The box reads "will the AI see a customer's name, address, phone, photo or number plate" ([card line 15](CE_WEEK1_RATING_CARD_DRAFT.md#L15)). For B5, the AI may only write the words, while the photo goes straight on the page. Dave says "no", and the house or number plate goes public unchecked. Add "or will it be shown in what we publish".
+4. **Fewer than three eligible tasks has no rule.** The card says pick three from Good fit and Fit with checks ([card line 48](CE_WEEK1_RATING_CARD_DRAFT.md#L48)). It does not say what to do with two, one or none. Round 1 warned a site-work client may have a thin list. Not hit here, because five were eligible. Also, policy question 5's fallback is "use the tasks agreed in the setup plan" ([policy line 17](CE_WEEK1_POLICY_QUESTIONS_DRAFT.md#L17)). If that is three tasks, there is nothing to cut. Fix: say that two is fine, one is fine, and none means the visit ends with the policy only. That call is Brad's.
+5. **"I'll check" can quietly drop a task.** If Brad does not know Xero or ServiceM8, card line 28 rates it Fit with checks. T4 and B2 have no checker, so line 18 says leave them out. They are then never confirmed as Use your software, and the kind line about it ([card line 50](CE_WEEK1_RATING_CARD_DRAFT.md#L50)) is never said. Fix: for an "I'll check" task with no checker, write "check later" and keep it on the list, out of the three.
+
+Also noticed, not worth a fix on its own.
+
+- Ten tasks went past "five to eight" (card line 47). The card does not say what to do. Dave's list is made up, so this is only a note.
+- Policy question 7 says "for each task". It does not say whether that means the three chosen or every eligible task. B3 and T5 were eligible and not chosen.
+- Policy question 3 ("who should people ask before trying something new") has no "with AI". Dave's likely answer is the same as question 2, so it may feel asked twice.
+
+## Not tested
+
+- Real timing. Ten tasks in a half-day was not timed.
+- A real owner's reactions, or whether they use the words "checker" or "rating".
+- Whether the five Fit with checks ratings feel fair to a real client, or whether too many ratings landing there makes the card feel blunt.
+- Policy question 4 ("Which AI accounts did we set up"): the drafts still do not say if accounts exist before the visit.
+
+## Your part
+
+Decide trip 4 (what to do with fewer than three eligible tasks). The other four are edits I can make.
