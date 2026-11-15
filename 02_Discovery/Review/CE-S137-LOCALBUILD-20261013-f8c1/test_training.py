@@ -65,11 +65,11 @@ class TrainingTests(unittest.TestCase):
             with self.subTest(l['key']):
                 self.assertTrue(l['goal'].startswith('After this lesson, you can '))      # 1
                 self.assertTrue(l['example_before'] and l['example_after'] and l['example_note'])  # 10
-                self.assertTrue(2 <= len(l['ready']) <= 4)                               # 11
+                self.assertTrue((1 if l['key'] == 'voice' else 2) <= len(l['ready']) <= 4)   # 11: the voice setup lesson has one guided prompt
                 names = [name for name, _ in l['ready']]
                 self.assertTrue(all(re.fullmatch(r'[a-z]+(-[a-z]+)+', n) for n in names), names)  # 11: the name says what it is for
                 self.assertEqual(len(names), len(set(names)))
-                self.assertTrue(l['prompt_needs'])                                       # 14
+                self.assertTrue(l['prompt_needs'] or l['key'] == 'voice')                # 14
                 self.assertEqual(len(l['steps']), 4)
                 for step in l['steps']:
                     self.assertTrue(step['check'] and step['fix'])                       # 17, 18
@@ -134,8 +134,9 @@ class TrainingTests(unittest.TestCase):
             self.assertIn(lessons.REAL_JOB, text)                                          # 15
             self.assertEqual(page.count('<strong>Check:</strong>'), 4, key)                # 17: every step has its own
             self.assertEqual(page.count('<strong>Not right?</strong>'), 4, key)            # 18: one fix per step
-            self.assertEqual(text.count('Your prompt needs'), 1, key)                      # 14: printed beside step 4
-            self.assertLess(text.index('Step 4 of 4'), text.index('Your prompt needs'))
+            self.assertEqual(text.count('Your prompt needs'), 0 if key == 'voice' else 1, key)   # 14: printed beside step 4 (the voice setup lesson has no prompt-needs list, 16 Nov 2026)
+            if key != 'voice':
+                self.assertLess(text.index('Step 4 of 4'), text.index('Your prompt needs'))
             self.assertIn('If a check fails twice, that counts as stuck too.', text)        # 19
             self.assertIn(f'Do a shorter check: {lessons.SHORT[key]}', text)
             self.assertIn('Answer it without looking.', text)                               # 20
@@ -203,25 +204,33 @@ class TrainingTests(unittest.TestCase):
         self.assertNotIn('voice', shown_off)
         self.assertNotIn(line, off)
 
-    def test_the_voice_lesson_compares_a_sent_email_and_never_pastes_it_in(self):        # Brad, 15 Nov 2026
+    def test_the_voice_lesson_is_a_guided_setup_from_sent_emails_with_no_signature(self):        # Brad, 16 Nov 2026
         v = next(l for l in lessons.LESSONS if l['key'] == 'voice')
-        self.assertIn('Compare', v['steps'][1]['title'])
-        joined = ' '.join(v['steps'][1]['do'])
-        for point in ('greeting', 'sign-off', 'length', 'usual words', 'friendly or formal'):
-            self.assertIn(point, joined)
-        self.assertTrue(any('Do not paste it in.' in r for r in v['steps'][1]['do']))
-        self.assertIn('Start with [your greeting]. End with [your sign-off].', v['blanks'])
-        self.assertEqual(v['come_back'], 'Name three things you compare to check a draft sounds like you.')
-        self.assertIn('write it in What happened', v['steps'][3]['fix'])
+        self.assertEqual(lessons.LESSONS[0]['key'], 'voice')                                  # the first lesson
+        prompt = v['ready'][0][1]
+        for part in ('one step at a time', 'wait for my answer', '4 to 6', 'names, prices and private details', 'how I start',
+                     'how I sign off', 'Leave out my signature', 'starts like me, signs off like me and sounds like me'):
+            self.assertIn(part, prompt)
+        step2 = ' '.join(v['steps'][1]['do'])
+        self.assertIn('4 to 6', step2)
+        self.assertIn('What stays out list', step2)
+        save = ' '.join(v['steps'][2]['do']) + v['steps'][2]['note']
+        self.assertIn('your own personal instructions', save)
+        self.assertIn('Do not save it in a shared project', save)
+        self.assertIn('no signature', v['steps'][2]['check'])
+        step4 = ' '.join(v['steps'][3]['do']) + v['steps'][3]['note']
+        self.assertIn('Your email program adds your signature', step4)
+        self.assertIn('drafts folder', step4)
+        self.assertEqual(v['blanks_step'], 4)
         self.assertIn('Clarity Engine fixes the business voice at the check-in', v['steps'][3]['fix'])
-        # 16 Nov 2026: the lesson ends with the person saving their own email voice, style only, in their own instructions
-        save = ' '.join(v['steps'][3]['do'])
-        self.assertIn('Save the', v['steps'][3]['title'].replace('Save your', 'Save the'))
-        for part in ('style only', 'no names, prices or customer details', 'your own personal instructions, not a shared project'):
-            self.assertIn(part, save)
-        self.assertIn('Fix this: [what the draft got wrong].', v['blanks'])
-        self.assertIn('fewer changes than the first draft', v['steps'][2]['check'])
         self.assertNotIn(lessons.KEEP, json.dumps(v))
+
+    def test_the_start_page_lesson_list_links_to_each_lesson(self):                           # Brad, 16 Nov 2026
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        start = html.split('<section class="page">')[1]
+        for key in shown:
+            self.assertIn(f'<a href="#lesson-{key}">', start, key)
+            self.assertIn(f'id="lesson-{key}"', html, key)
 
     def test_look_back_asks_the_lesson_before_it_with_the_answer(self):                   # 2
         html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
@@ -440,7 +449,7 @@ class TrainingTests(unittest.TestCase):
             self.assertEqual(shown[0] == 'starter', expected, personal)
         _, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
         self.assertEqual(shown.index('starter'), 0)
-        self.assertEqual(shown[1], 'privacy')
+        self.assertEqual(shown[1], 'voice')
 
     def test_opening_quotes_what_the_owner_asked_for_and_does_not_guess(self):
         rec = self.chatgpt('Business')
@@ -514,7 +523,7 @@ class TrainingTests(unittest.TestCase):
 
     def test_r16_voice_check_can_fail_and_every_do_line_has_a_tick_box(self):
         self.assertNotIn('or none at all', ''.join(str(l) for l in lessons.LESSONS))
-        self.assertIn('at least one phrase to change', ''.join(str(l) for l in lessons.LESSONS))
+        self.assertIn('starts like you, signs off like you and sounds like you', ''.join(str(l) for l in lessons.LESSONS))
         html, _, _, _ = self.build(self.chatgpt('Business'))
         ols = re.findall(r'<ol class="steps[^"]*">(.*?)</ol>', html, flags=re.S)
         self.assertTrue(ols)
@@ -596,7 +605,7 @@ class TrainingTests(unittest.TestCase):
 
     def test_lessons_are_numbered_from_one_in_order(self):
         html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
-        self.assertEqual(re.findall(r'<p class="lessonno">Lesson (\d+)</p>', html), [str(n) for n in range(1, len(shown) + 1)])
+        self.assertEqual(re.findall(r'<p class="lessonno" id="lesson-[a-z]+">Lesson (\d+)</p>', html), [str(n) for n in range(1, len(shown) + 1)])
 
     def test_step_one_says_copy_before_paste_and_step_four_checks_the_leave_out_list(self):
         html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
@@ -606,6 +615,8 @@ class TrainingTests(unittest.TestCase):
             s1 = text[text.index('Step 1 of 4'):text.index('Step 2 of 4')]
             self.assertRegex(s1, r'Copy.*(Send it\.|paste and send)', key)                  # copy comes before send
             s4 = text[text.index('Step 4 of 4'):text.index('Stuck? What to do')]
+            if key == 'voice':
+                continue                                                                    # the voice setup lesson is checked in its own test
             self.assertRegex(s4, r'(Check it (against the What stays out list|has (everything in the list|the three things) above)|Add how you sound, from the list above|Check it covers style only: no names, prices or customer details)\.', key)
             if key == 'privacy':
                 self.assertIn(lessons.CHECK_LIST, s4)

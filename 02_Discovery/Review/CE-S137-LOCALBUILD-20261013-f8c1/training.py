@@ -218,7 +218,7 @@ def render_lesson(lesson, number, previous, card, record, inputs):
                shared=lessons.HOLD_UNTIL in inputs['setup_checked'], voice='voice' in inputs['setup_checked'])
     key = lesson['key']
     contact = inputs['policy']['contact'] or POLICY_FALLBACK_CONTACT
-    html = [f'<p class="lessonno">Lesson {number}</p><p class="goal">{_e(_fill(lesson["goal"], ctx))}</p>']
+    html = [f'<p class="lessonno" id="lesson-{lesson['key']}">Lesson {number}</p><p class="goal">{_e(_fill(lesson["goal"], ctx))}</p>']
     # Read this before you begin (closed): what you need, the recap (check 2), the skip, the help page, time.
     need = ['Your work account, signed in.'] + ([] if key == 'starter' else [POLICY_NEED]) + [_fill(n, ctx) for n in lesson['you_need']]
     if previous is None:
@@ -258,9 +258,9 @@ def render_lesson(lesson, number, previous, card, record, inputs):
             body += f'<p>{_e(step["note"])}</p>'
         if n == 1 and lesson.get('made_up'):
             body += _practice_file(lesson, card)
-        if n == 3:
+        if n == lesson.get('blanks_step', 3):
             body += _copybox('fill-in-the-blanks', lesson['blanks'])
-        if n == 4:
+        if n == lesson.get('needs_step', 4):
             body += ('<div class="copy"><p class="cmd">Your prompt needs</p><ul>' + ''.join(f'<li>{_e(x)}</li>' for x in lesson['prompt_needs']) + '</ul></div>')
         body += _actions(_lines(lesson, step.get('do', lessons.DEFAULT_DO[n - 1]), ctx), f'{key}-s{n}')
         check = (card_check if step.get('check_card') else '') + _e(_fill(step['check'], ctx))
@@ -434,7 +434,7 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
     ready = set(lessons.SETUP) <= set(inputs['setup_checked'])
     start = f'<p class="goal">This plan teaches you to use {_e(ai)} at work, one short lesson at a time.</p>'
     if shown:
-        start += ('<h3 class="sec">Your lessons</h3><ol class="plain">' + ''.join(f'<li>{_e(l["title"])}</li>' for l in shown) + '</ol>'
+        start += ('<h3 class="sec">Your lessons</h3><ol class="plain">' + ''.join(f'<li><a href="#lesson-{l["key"]}">{_e(l["title"])}</a></li>' for l in shown) + '</ol>'
                   + ('<p>You said you have not used AI before, so the first lesson is a short starter.</p>' if starter_needed(record) else '')
                   + (f'<p class="wish">You asked in your form: “{_e(str(wish).strip().rstrip("."))}.” We will go over it at your first check-in.</p>' if wish else '')
                   + '<h3 class="sec">How it works</h3><ol class="plain">'
