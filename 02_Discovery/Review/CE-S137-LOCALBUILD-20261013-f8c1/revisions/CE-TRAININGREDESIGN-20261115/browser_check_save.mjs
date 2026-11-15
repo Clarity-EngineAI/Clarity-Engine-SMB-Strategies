@@ -29,13 +29,13 @@ r.copy_status = await p.locator('.copy .tip').nth(1).textContent();
 r.clipboard = await p.evaluate(() => navigator.clipboard.readText());
 await p.screenshot({path: path.join(out, 'proto-step1-phone.png'), fullPage: false, clip: undefined});
 await step1.screenshot({path: path.join(out, 'proto-step1-done.png')});
-const [dl] = await Promise.all([p.waitForEvent('download'), p.locator('.savebtn').click()]);
+const [dl] = await Promise.all([p.waitForEvent('download'), p.locator('.savebtn').first().click()]);
 r.saved_file_name = dl.suggestedFilename();
 const saved = path.join(out, 'saved-copy.html');
 await dl.saveAs(saved);
 await p.waitForTimeout(200);
-r.save_status = await p.locator('.savebox .tip').textContent();
-await p.locator('.savebox').screenshot({path: path.join(out, 'proto-savebox.png')});
+r.save_status = await p.locator('.savebox .tip').first().textContent();
+await p.locator('.savebox').first().screenshot({path: path.join(out, 'proto-savebox.png')});
 // Fresh browser profile with nothing stored: the saved copy must still show the ticks and the note.
 const ctx2 = await browser.newContext();
 const p2 = await ctx2.newPage();

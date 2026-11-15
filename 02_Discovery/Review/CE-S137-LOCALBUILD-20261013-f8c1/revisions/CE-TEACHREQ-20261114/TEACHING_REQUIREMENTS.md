@@ -4,6 +4,8 @@ Saturday 14 November 2026. Task CE-TEACHREQ-20261114. Writer: Claude. Status: Ap
 
 **Superseded:** the pre-rewrite draft (15 checks, commit aa91594a) is replaced by this rewrite under D-TRAININGSYSTEM-20261114. Its check 12 ("Your turn" with no example) asked people to write from scratch and is removed.
 
+**Changed Sunday 15 November 2026 (D-TRAININGREDESIGN-20261115):** Brad signed off the lesson 1 prototype in chat, with Save my notes added. Checks 2, 10, 11, 13, 16, 19 and 20 now match the signed-off layout, and check 22 (voice comparison) is new. Layout and reasons: `revisions/CE-TRAININGREDESIGN-20261115/DESIGN_BRIEF.md`. The worked lesson below is the old layout, kept as the record of what was approved on 14 November; the built lesson 1 replaces it. Checks 6, 7, 21 and the safety gates are unchanged. Also changed in the build, not in these checks: "Check this / Expected result / If you do not see this" is now "Check:" and "Not right?" (checks 17 and 18 still hold), and every action starts with a verb, one action each, in 12 words or fewer (check 4).
+
 **Done:** 21 checks that every lesson must pass, matched to the locked training system and the training scope plan. One worked lesson using the breadcrumb ladder, marked against the checks.
 **Next:** a separate confirm from Brad to build owner training plan version 1.
 **Decision needed:** none on this file.
@@ -43,13 +45,13 @@ The lesson shape does not change: **Do this, Check this, Expected result.** Thes
 
 No lesson is a settings change. Clarity Engine setup does the settings, voice, projects, memory and app connections (D-TRAINSCOPE-20261114). A lesson teaches people to use what setup gave them.
 
-## The 21 checks
+## The 22 checks
 
-Each one is a yes or no on a single filled lesson. A lesson passes only with 21 yes answers. A check that starts with "if" counts as yes when that case does not arise in the lesson.
+Each one is a yes or no on a single filled lesson. A lesson passes only with 22 yes answers (21 until 15 November 2026). A check that starts with "if" counts as yes when that case does not arise in the lesson.
 
 **Start**
 1. It opens with one line saying what the person will be able to do, and how that helps their work. [Merrill, Knowles]
-2. It asks one quick question about the last lesson, with the answer just below. Lesson 1 says "First lesson" instead. [Rosenshine, Dunlosky]
+2. It asks one quick question about the last lesson, with the answer just below, inside the closed "Read this before you begin" section. Lesson 1 says "This is your first lesson" instead. [Rosenshine, Dunlosky] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
 
 **Small steps**
 3. It teaches one feature or one habit, nothing else. [Rosenshine, Mayer]
@@ -61,28 +63,31 @@ Each one is a yes or no on a single filled lesson. A lesson passes only with 21 
 9. A picture is used only where words cannot point to the place, and it sits right next to its step. [Mayer]
 
 **Example and options first**
-10. A short finished example comes before any practice. It is marked "Skip this if you have done it before". [Rosenshine, Kalyuga]
-11. Step 1 gives 2 to 4 ready lines to copy. Each has one line saying what it is for. The lesson says what every line must include (for example NZ English; no customer, staff, money or health details). The person writes none of their own words in step 1. [Rosenshine, Renkl and Atkinson]
+10. A short finished example comes before any practice and stays visible: a Before box, an After box and one line. The skip ("Done this before? Go straight to step 3") sits in "Read this before you begin", not on the example. [Rosenshine, Kalyuga] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
+11. Step 1 gives 2 to 4 ready prompts, each in a copy box under a name that says what it is for (for example `running-late-text`). No prompt holds customer, staff, money or health details, and no prompt says "NZ English". New words are explained where they first appear, at the top of step 1. The person writes none of their own words in step 1. [Rosenshine, Renkl and Atkinson] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
 12. If the person's form or check answers bear on the lesson (for example the kinds of information their business keeps), the matching option comes first and says "your business" (or "your choice" where the person picked it). If they answered "I don't know", the option the form already calls a good start is marked "a good start".
 
 **Climbing the ladder**
-13. After step 1, each step says "only after step N worked", and adds only one new thing to do. [Rosenshine, Renkl and Atkinson]
+13. Step 1 is open and steps 2 to 4 are closed sections, each headed "Step N of 4" and the task. One line, "Open the next step only when the one before worked.", replaces "only after step N worked" on each step. Each step adds only one new thing to do. [Rosenshine, Renkl and Atkinson] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
 14. Nothing is asked that was not shown earlier in the same lesson. Step 4 is the only place the person writes from a blank, and the must-include list is printed beside it.
 15. Steps 2 to 4 use a real job from the person's own work, and say plainly to leave out customer, staff, money and health details. [Merrill]
-16. The lesson shows "Where you start" with the step from the table above. Step 2 opens with one line saying what step 1 should have left in place, and to go back to step 1 if it is not there. [Kalyuga]
+16. The lesson opens at the step from the table above: in owner version 1, step 1 is the open step in every lesson. The "Where you start" line and step 2's "before you start" line are dropped; the closed steps and the open-next line in check 13 do that job. [Kalyuga] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
 
 **Seeing it worked**
 17. Each ladder step has its own Check this, which the person can see for themselves on screen. "Ask Brad" is never the only proof. [Hattie and Timperley, Carroll]
 18. Expected result says what they will see, in one or two lines, then "If you do not see this" with one fix. [Carroll]
 
 **When stuck**
-19. The lesson prints the stuck path once, for whichever step the person is on, in this order: (1) re-do this step with the options showing; (2) a shorter Check this, written out, with one thing to look for on screen; (3) stop, write what happened in the box, tick Stuck, and bring it to the next support check-in. It says that ticking Stuck, or Check this failing twice, both count as stuck. Practice in study or learning mode may follow as one optional line, marked as practice only. [Carroll, Hattie and Timperley]
+19. The lesson prints the stuck path once, as a closed "Stuck? What to do" section after step 4, in this order: (1) do the step again with the ready prompts (lesson 1: the What stays out list) showing; (2) a shorter check, written out, with one thing to look for; (3) tick Stuck, write what happened, and bring it to the next check-in. It says "If a check fails twice, that counts as stuck too." The optional practice line is dropped. [Carroll, Hattie and Timperley] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
 
 **Remembering and recording**
-20. It ends with one "Come back to this" question to answer at the next check-in without looking, states the "done once" and "can do it alone" tests below, and has a box for what happened and a Stuck tick. [Dunlosky, Rosenshine]
+20. It ends with a visible "Finish the lesson" block: one question for the next check-in, answered without looking; the step reached; Done and Stuck ticks; a What happened box; and Save my notes. The "done once" and "can do it alone" tests below are said once, on the start page. [Dunlosky, Rosenshine] (Changed 15 Nov 2026, D-TRAININGREDESIGN-20261115.)
 
 **Use, not setup**
 21. Teaches use, not setup: no step repeats a setup plan step. If the lesson relies on a setup step (for example the work account), it names that step, and the lesson is left out until the change record shows that step Checked. (D-TRAINSCOPE-20261114)
+
+**Voice comparison** (added 15 Nov 2026, D-TRAININGREDESIGN-20261115)
+22. The voice lesson tests a draft against a real email the person sent, side by side. It compares five things: greeting, sign-off, length, usual words, and how friendly or formal it sounds. The sent email never goes into the AI. From the voice lesson on, a step that gives a customer-facing draft adds one Check line, "It sounds like the emails and texts you send.", printed only when the voice setup is Checked. A voice that misses again and again is written in What happened, and Clarity Engine fixes the voice setup at the check-in. That fix stays setup work, never a lesson (check 21).
 
 ## What "done once" and "can do it alone" mean
 
