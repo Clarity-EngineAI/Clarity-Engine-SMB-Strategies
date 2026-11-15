@@ -430,36 +430,32 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
         warnings.append(f'This card was due for a recheck on {pack._date(card["recheck_by"])}. Check the provider\'s help pages before using these lessons.')
     warn = ''.join(f'<p class="warn">{_e(w)}</p>' for w in warnings)
     ai = card['provider'].split()[0]
-    wish = pack._value(record, OPEN)
     ready = set(lessons.SETUP) <= set(inputs['setup_checked'])
-    start = f'<p class="goal">This plan teaches you to use {_e(ai)} at work, one short lesson at a time.</p>'
+    start = f'<p class="goal">Short lessons on using {_e(ai)} at work.</p>'
     if shown:
         start += ('<h3 class="sec">Your lessons</h3><ol class="plain">' + ''.join(f'<li><a href="#lesson-{l["key"]}">{_e(l["title"])}</a></li>' for l in shown) + '</ol>'
-                  + ('<p>You said you have not used AI before, so the first lesson is a short starter.</p>' if starter_needed(record) else '')
-                  + (f'<p class="wish">You asked in your form: “{_e(str(wish).strip().rstrip("."))}.” We will go over it at your first check-in.</p>' if wish else '')
-                  + '<h3 class="sec">How it works</h3><ol class="plain">'
-                  '<li>Do one lesson at a time, in order.</li>'
-                  '<li>Do each step in order. Move on when its check works.</li>'
+                  '<h3 class="sec">How it works</h3><ol class="plain">'
+                  '<li>Do the lessons in order, one step at a time.</li>'
+                  '<li>Move on when the step\'s check works.</li>'
                   '<li>At the end, tick Done or Stuck and write what happened.</li></ol>'
                   # Words every lesson uses, explained once here (Brad, 15 Nov 2026).
-                  f'<p><strong>Your work account</strong> is the {_e(ai)} login your setup made for work. Use it, not a personal login. '
-                  'Not sure which one you are in? Ask at your next check-in.</p>'
-                  '<p><strong>A chat</strong> is one conversation with the AI. A new chat starts fresh, with nothing from the old one.</p>'
-                  '<p><strong>A check-in</strong> is a short catch-up with Clarity Engine. You show what you did and get help with anything you were stuck on.</p>')
+                  '<h3 class="sec">Three words</h3><ul class="plain">'
+                  f'<li><strong>Work account:</strong> the {_e(ai)} login setup made for work. Use it, not a personal one.</li>'
+                  '<li><strong>Chat:</strong> one conversation with the AI. A new chat starts fresh.</li>'
+                  '<li><strong>Check-in:</strong> a short catch-up with Clarity Engine.</li></ul>')
     else:
         start += '<p>No lesson is ready for you yet. See the last page for what each one waits on.</p>'
     if no_card:
         start += '<p>' + _e(', '.join(no_card)) + ': no training plan yet. Clarity Engine has no checked card for ' + ('it' if len(no_card) == 1 else 'them') + '.</p>'
     start += ('<details class="before"><summary>Read this before you begin</summary><div class="inner">'
-              '<p id="saveok"><strong>Your ticks and notes are kept for you.</strong> They stay in this web browser on this computer, ready for your check-in. '
-              'To keep a copy you can open anywhere, press Save my notes at the end of a lesson.</p>'
+              '<p id="saveok"><strong>Your ticks and notes stay in this web browser.</strong> Press Save my notes at the end of a lesson to keep a copy you can open anywhere.</p>'
               '<p class="warn" id="nosave" hidden>This web browser keeps your ticks and notes only while this page is open. '
               'Before you close it, press Save my notes at the end of the lesson.</p>'
-              '<p><strong>There is no deadline.</strong> Take a break between steps if you need one.</p>'
-              '<p><strong>Done</strong> means the step worked once, today. <strong>Can do it alone</strong> means that at your next check-in you answer the lesson\'s question and do the task without the lesson in front of you. We record that with you.</p>'
+              '<p><strong>No deadline.</strong> Take a break between steps if you need one.</p>'
+              '<p><strong>Done</strong> means the step worked once, today. <strong>Can do it alone</strong> means that at your check-in you answer the lesson\'s question and do the task without the lesson in front of you.</p>'
               + ('<p>Clarity Engine setup has already done the settings.</p>' if ready else '<p>Some settings are still being set up. Lessons that need them are listed at the end.</p>')
               + '</div></details>')
-    pages = [pack._page(code, [card], 'Start here', start)]
+    pages = [pack._page(code, [card], f'{ai} training', start)]
     previous = None
     for number, lesson in enumerate(shown, 1):
         pages.append(pack._page(code, [card], lesson['title'], render_lesson(lesson, number, previous, card, record, inputs)))

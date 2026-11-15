@@ -147,8 +147,8 @@ class TrainingTests(unittest.TestCase):
             if number == 0:
                 self.assertIn('This is your first lesson.', text)                         # 2
         start = strip_html(html.split('<section class="page">')[1])
-        for word in ('Your work account', 'A chat', 'A check-in'):                         # explained once, on the start page
-            self.assertEqual(start.count(word + ' is'), 1, word)
+        for word in ('Work account:', 'Chat:', 'Check-in:'):                         # explained once, on the start page
+            self.assertEqual(start.count(word), 1, word)
         self.assertIn('Can do it alone', start)
 
     def test_step_one_is_open_and_steps_two_to_four_are_closed(self):                     # DESIGN_BRIEF.md decision 7
@@ -451,14 +451,15 @@ class TrainingTests(unittest.TestCase):
         self.assertEqual(shown.index('starter'), 0)
         self.assertEqual(shown[1], 'voice')
 
-    def test_opening_quotes_what_the_owner_asked_for_and_does_not_guess(self):
+    def test_the_start_page_does_not_quote_the_form_answer_or_start_with_start_here(self):  # Brad, 16 Nov 2026
         rec = self.chatgpt('Business')
         rec['answers']['ai.help'] = answer('How to keep customer details out of it.')
         html, _, _, _ = self.build(rec)
         text = strip_html(html)
-        self.assertIn('How to keep customer details out of it.', text)
-        self.assertIn('You asked in your form: “How to keep customer details out of it.” We will go over it at your first check-in.', text)
-        self.assertNotIn('<h3 class="sec">You asked', html)                                # one plain line, never a heading
+        self.assertNotIn('You asked in your form', text)
+        self.assertNotIn('How to keep customer details out of it.', text)
+        self.assertNotIn('<h2>Start here</h2>', html)
+        self.assertIn('<h2>ChatGPT training</h2>', html)
 
     def test_every_lesson_starts_at_step_one_in_version_one(self):                         # table "Starting step by level": step 1 is the open one
         html, shown, _, _ = self.build(self.chatgpt('Business'))
@@ -512,7 +513,7 @@ class TrainingTests(unittest.TestCase):
     def test_r13_the_cover_says_where_notes_are_kept_and_what_to_do_when_they_are_not(self):   # replaced 15 Nov 2026 (Brad): no private-window line
         html, _, _, _ = self.build(self.chatgpt('Business'))
         start = strip_html(html.split('<section class="page">')[1])
-        self.assertEqual(start.count('Your ticks and notes are kept for you.'), 1)
+        self.assertEqual(start.count('Your ticks and notes stay in this web browser.'), 1)
         self.assertEqual(start.count('This web browser keeps your ticks and notes only while this page is open. Before you close it, press Save my notes at the end of the lesson.'), 1)
         self.assertNotIn('private window', start.lower())
 
