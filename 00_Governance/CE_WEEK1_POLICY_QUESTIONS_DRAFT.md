@@ -17,7 +17,7 @@ Run the [rating card](CE_WEEK1_RATING_CARD_DRAFT.md) between questions 6 and 7, 
 | 5 | What will people use AI for, from the setup plan? | The long list: five to eight everyday tasks in the team's own words. The card cuts it to three. | Use the tasks agreed in the setup plan. Do not add new ones. |
 | 6 | What would hurt the business if it got out? | Two to four things, such as margins or supplier prices. | Ask the owner. "I don't know yet" means leave the line out and come back to it. |
 | 7 | For each task, who reads the AI's work before it is used? | Copy from the card: one row a task, what it's for, who checks. | No checker named on a Fit with checks or Good fit task means it is not ready. Leave it out. |
-| 8 | What should never be done with AI here? | Copy from the card: every task rated Human in the loop, such as pricing or measuring. | Ask the owner directly and write down their answer. |
+| 8 | What should never be done with AI here? | Copy from the card: every task rated Human only, such as pricing or measuring. | Ask the owner directly and write down their answer. |
 | 9 | When does this start? | Version 1 and the date the owner signs. | Use the owner's signing date. |
 | 10 | When will we look at it again? | A date no more than six months away. | Six months from the start date. |
 
@@ -35,5 +35,5 @@ Run the [rating card](CE_WEEK1_RATING_CARD_DRAFT.md) between questions 6 and 7, 
 ## Not covered
 
 - The policy itself (Part B, two printed pages) is still written after the visit. The merit review notes the downside: "two printed pages is still long for a tradie team" (CE_MERIT_REVIEW.md, section 3 item 1).
-- Question 8 used to depend on a workflow map the lean offer does not produce. It now comes from the card's Human in the loop pile. Safety paperwork is rated Fit with checks, so it will not appear there.
+- Question 8 used to depend on a workflow map the lean offer does not produce. It now comes from the card's Human only pile. Safety paperwork is rated Fit with checks, so it will not appear there.
 - Questions 1 to 3 and 9 to 10 could be filled from the setup plan with no asking. Kept in so the visit is one conversation. Brad may drop them.

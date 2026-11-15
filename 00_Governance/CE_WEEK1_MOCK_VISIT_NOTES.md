@@ -164,3 +164,7 @@ Still open from round 2: policy question 7 says "for each task" without saying t
 ## Your part
 
 Confirm the recommended path for trip 1: rename to "Human only". The con is that you chose "Human in the loop" on purpose, and it fits if you plan to use it more widely, since that phrase is common in AI talk. I can make the trip 2 edit once you say so.
+
+## Round 3 follow-up
+
+Brad confirmed "Human only" (15 November 2026). Trip 1 is fixed by the rename in the two drafts, and trip 2 by a new price bullet ([card line 25](CE_WEEK1_RATING_CARD_DRAFT.md#L25)). Not re-run. The workflow map template, the website mockups and the strategy still say "Keep it human", so the card no longer matches them.

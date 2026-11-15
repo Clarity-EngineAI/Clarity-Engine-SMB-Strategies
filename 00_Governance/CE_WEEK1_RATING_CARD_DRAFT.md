@@ -15,13 +15,14 @@ If it goes wrong:   ______________________________   (the cost, and who catches 
 Customer details:   [ ] yes  [ ] no   (will the AI see, or will what we publish show, a customer's name, address, phone, photo or number plate?)
 ```
 
-If "Who checks it" is blank and the rating comes out Fit with checks or Good fit, stop. The task is not ready. Leave it out. A blank checker is fine for Human in the loop and Use your software, because AI is not used there. Rate those anyway so they can be said aloud.
+If "Who checks it" is blank and the rating comes out Fit with checks or Good fit, stop. The task is not ready. Leave it out. A blank checker is fine for Human only and Use your software, because AI is not used there. Rate those anyway so they can be said aloud.
 
 ## Ask in order. The first yes is the rating.
 
 1. Is this step where something gets decided: a judgement on site, a price, a promise to a customer, or a decision about a person? Or does it need information that must stay out of AI and can't be left out?
-   Yes: **Human in the loop.** AI stays out of this step.
+   Yes: **Human only.** AI stays out of this step.
    - A price is about who decides it, not who types it. If a person sets the price and signs it off, and AI only writes it up (a variation note, for example), this is not a yes.
+   - If a task has a price in it, ask "who works out the number?" If AI would, it is **Human only**. If only the write-up, split the write-up into its own task and rate that.
    - A promise is the same. If a person decides the date or the promise and AI only writes it up (a booking reply, for example), this is not a yes.
    - Safety paperwork (a safety plan, SWMS, a site checklist) is not a yes. Rate it **Fit with checks**, with a named checker who reads it against the real job before it is used. The judgement on site stays with a person.
 2. Does software the business already pays for do this step, or could it with a setting?
@@ -32,7 +33,7 @@ If "Who checks it" is blank and the rating comes out Fit with checks or Good fit
 4. Otherwise: **Good fit.** AI drafts. A person checks quickly. If "Customer details" is yes, use **Fit with checks** instead, and the checker also looks for details that should not be shown.
 
 ```
-Rating:  [ ] Human in the loop   [ ] Use your software   [ ] Fit with checks   [ ] Good fit
+Rating:  [ ] Human only   [ ] Use your software   [ ] Fit with checks   [ ] Good fit
 Why, in one line: _________________________________________
 ```
 
@@ -50,7 +51,7 @@ Why, in one line: _________________________________________
    - Fewer than three is fine. Two is fine, one is fine. If none qualify, the visit covers the policy only. Do not stretch a task to make up the number.
 3. Start with the ones that happen often and are quick to check.
 4. Say the other ratings aloud, kindly. "Use your software" is the honest answer, and it is a reason to trust us.
-5. If the owner wanted a task that rated Human in the loop or Use your software, say why in one line and move on. Do not argue the rating.
+5. If the owner wanted a task that rated Human only or Use your software, say why in one line and move on. Do not argue the rating.
 
 ## Not covered
 
