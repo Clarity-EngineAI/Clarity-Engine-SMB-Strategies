@@ -24,7 +24,7 @@ NEW_CHAT = 'Open a new chat in your work account.'
 KEEP = 'the one place your business keeps things it reuses (not sure where? Ask at the next check-in)'
 REAL_JOB = 'Steps 2 to 4 use a real job. Leave out customer, staff, money and health details.'
 CHECK_LIST = 'Check it against the What stays out list.'
-# From the voice lesson onward, a step that gives a customer-facing draft adds this line, once the voice setup is Checked (Brad, 15 Nov 2026).
+# From the voice lesson onward, a step that gives a customer-facing draft adds this line, once the business voice is Checked (Brad, 15 Nov 2026). From lesson 3 the person has also saved their own email voice (Brad, 16 Nov 2026).
 VOICE_CHECK = 'It sounds like the emails and texts you send.'
 
 STEP_TITLES = ['Send a ready prompt', 'Change it to fit a real job', 'Fill in the blanks', 'Write your own']
@@ -38,7 +38,7 @@ DEFAULT_DO = [
 # Setup steps a lesson may rely on (check 21). The name is the plain words printed when a lesson is left out.
 SETUP = {
     'work_account': 'your work account is set up and checked',
-    'voice': 'your voice setup is checked',
+    'voice': 'your business voice is set up and checked',
     'projects': 'your projects are set up and checked',
     'memory': 'your memory setup is checked',
     'apps': 'your app connections are checked',
@@ -104,17 +104,17 @@ LESSONS = [
         come_back='Name three things your AI policy keeps out of the AI. What do you do when you are not sure?',
         answer='Any three from the What stays out list. When not sure, leave it out and ask the person named in the policy.',
     ),
-    # Rebuilt 15 Nov 2026 (Brad): test the voice against a real email the person sent, side by side. The email never goes into the AI.
+    # Rebuilt 16 Nov 2026 (Brad): each person tunes their own email voice, on top of the business voice that setup delivers. Two rounds, then they save it. The sent email never goes into the AI.
     dict(
-        key='voice', title='Your voice: test and refine it', needs=['work_account', 'voice'],
-        goal='After this lesson, you can check a draft against an email you sent, and make it sound like you.',
+        key='voice', title='Your email voice: test and refine it', needs=['work_account', 'voice'],
+        goal='After this lesson, you can make the AI write your emails the way you write them, and save that so it keeps doing it.',
         you_need=['An email you sent a customer recently, open beside the chat. It stays out of the AI.'],
         skip='Done this before? Do step 1, then go straight to step 3.',
         example_before='We regret to inform you that your order has been delayed. We apologise for any inconvenience caused.',
         example_after='Hi, sorry, your order is running a day late. It will be with you on Thursday. Cheers.',
         tags=('The first draft', 'After comparing it with a sent email'),
-        example_note='The owner put the draft beside an email they sent last week: same greeting, same sign-off, same short sentences. They read it and sent it themselves.',
-        explain='A draft is a first go at a message. You read it and change it before anyone sees it. Your voice is how you write: your usual words, and how friendly or formal you sound.',
+        example_note='The person put the draft beside an email they sent last week: same greeting, same sign-off, same short sentences. They read it and sent it themselves.',
+        explain='A draft is a first go at a message. You read it and change it before anyone sees it. Your email voice is how you write: your usual words, and how friendly or formal you sound. Your business voice, set up for you, covers documents and proposals. Your email voice sits on top of it and is yours alone.',
         ready=[('call-back-reply', 'Write a short reply to a customer saying we got their message and will call them back today. Under 60 words.'),
                ('payment-thank-you', 'Write a short thank-you to a customer who paid on time. Under 60 words.'),
                ('fully-booked-note', 'Write a short note telling a customer we are fully booked this week. Under 60 words.')],
@@ -125,19 +125,22 @@ LESSONS = [
                dict(title='Compare it with an email you sent',
                     do=['Open an email you sent of the same kind.', 'Put it beside the draft. Do not paste it in.',
                         'Compare the greeting and the sign-off.', 'Compare the length and your usual words.', 'Compare how friendly or formal each one sounds.'],
-                    check='You can write down your greeting, your sign-off, about how many words, two of your usual words, and friendly or formal.',
+                    check='You can write down your greeting, your sign-off, about how many words, two of your usual words, friendly or formal, and one thing the draft got wrong.',
                     fix='Pick another email you were happy with, and compare again.'),
                dict(title='Fill in the blanks in the same chat',
                     do=['Go back to the chat with the draft.', 'Copy the prompt above.', 'Replace each [blank] with what you wrote down.',
                         'Send it in the same chat.', 'Read the new draft out loud.'],
-                    check='The new draft starts with your greeting and ends with your sign-off. It sounds like the emails you send.',
+                    check='The new draft starts with your greeting and ends with your sign-off. It needs fewer changes than the first draft.',
                     fix='Change the blank that missed. Send it again in the same chat.'),
-               dict(do=['{open}', 'Type a prompt for a real message this week.', 'Add how you sound, from the list above.', 'Send it.', 'Read the draft out loud.'],
+               dict(title='Save your email voice',
+                    do=['Ask it to turn your notes into a short paragraph.',
+                        'Check it covers style only: no names, prices or customer details.',
+                        'Save it in your own personal instructions, not a shared project.',
+                        '{open}', 'Send a prompt for a real message this week.'],
                     check='The draft sounds like the emails you send. You would change a word or two at most.',
-                    fix='Change one phrase yourself. If the same thing misses every time, write it in What happened. Clarity Engine fixes your voice setup at the check-in.')],
-        blanks='Rewrite this draft so it sounds like me. Start with [your greeting]. End with [your sign-off]. Under [number] words. Sound [friendly or formal].',
-        prompt_needs=['What you want written.', 'Who it is for, like "the customer".', 'How long it should be.',
-                      'How you sound: your greeting, your sign-off, and friendly or formal.'],
+                    fix='Ask again and say "Style only. No names or prices." If the same thing misses every time, write it in What happened. Clarity Engine fixes the business voice at the check-in.')],
+        blanks='Rewrite this draft so it sounds like me. Start with [your greeting]. End with [your sign-off]. Under [number] words. Sound [friendly or formal]. Fix this: [what the draft got wrong].',
+        prompt_needs=['What you want written.', 'Who it is for, like "the customer".', 'How long it should be.'],
         come_back='Name three things you compare to check a draft sounds like you.',
         answer='Any three of: the greeting, the sign-off, the length, your usual words, and how friendly or formal it sounds.',
     ),

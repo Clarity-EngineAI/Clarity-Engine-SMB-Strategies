@@ -102,7 +102,7 @@ class TrainingTests(unittest.TestCase):
                 yield l['key'], n, step.get('do', lessons.DEFAULT_DO[n - 1])
 
     def test_actions_are_verb_first_one_each_short_and_five_or_fewer(self):              # 4, 5 and DESIGN_BRIEF.md decision 8
-        verbs = {'Open', 'Copy', 'Paste', 'Send', 'Change', 'Swap', 'Replace', 'Type', 'Check', 'Read', 'Add', 'Compare', 'Put', 'Go'}
+        verbs = {'Open', 'Copy', 'Paste', 'Send', 'Change', 'Swap', 'Replace', 'Type', 'Check', 'Read', 'Add', 'Compare', 'Put', 'Go', 'Ask', 'Save'}
         for key, n, rows in self.all_actions():
             self.assertLessEqual(len(rows), 5, f'{key} step {n}')
             for row in rows:
@@ -213,7 +213,14 @@ class TrainingTests(unittest.TestCase):
         self.assertIn('Start with [your greeting]. End with [your sign-off].', v['blanks'])
         self.assertEqual(v['come_back'], 'Name three things you compare to check a draft sounds like you.')
         self.assertIn('write it in What happened', v['steps'][3]['fix'])
-        self.assertIn('Clarity Engine fixes your voice setup at the check-in', v['steps'][3]['fix'])
+        self.assertIn('Clarity Engine fixes the business voice at the check-in', v['steps'][3]['fix'])
+        # 16 Nov 2026: the lesson ends with the person saving their own email voice, style only, in their own instructions
+        save = ' '.join(v['steps'][3]['do'])
+        self.assertIn('Save the', v['steps'][3]['title'].replace('Save your', 'Save the'))
+        for part in ('style only', 'no names, prices or customer details', 'your own personal instructions, not a shared project'):
+            self.assertIn(part, save)
+        self.assertIn('Fix this: [what the draft got wrong].', v['blanks'])
+        self.assertIn('fewer changes than the first draft', v['steps'][2]['check'])
         self.assertNotIn(lessons.KEEP, json.dumps(v))
 
     def test_look_back_asks_the_lesson_before_it_with_the_answer(self):                   # 2
@@ -599,7 +606,7 @@ class TrainingTests(unittest.TestCase):
             s1 = text[text.index('Step 1 of 4'):text.index('Step 2 of 4')]
             self.assertRegex(s1, r'Copy.*(Send it\.|paste and send)', key)                  # copy comes before send
             s4 = text[text.index('Step 4 of 4'):text.index('Stuck? What to do')]
-            self.assertRegex(s4, r'(Check it (against the What stays out list|has (everything in the list|the three things) above)|Add how you sound, from the list above)\.', key)
+            self.assertRegex(s4, r'(Check it (against the What stays out list|has (everything in the list|the three things) above)|Add how you sound, from the list above|Check it covers style only: no names, prices or customer details)\.', key)
             if key == 'privacy':
                 self.assertIn(lessons.CHECK_LIST, s4)
 
