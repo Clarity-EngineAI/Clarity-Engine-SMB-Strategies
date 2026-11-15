@@ -124,7 +124,7 @@ def render(code, record, card, svc, inputs, today, out_dir, no_card=()):
              '<li>Do each step in order. Move on when its check works.</li>'
              '<li>At the end, tick Done or Stuck and write what happened.</li></ol>'
              '<details class="before"><summary>Read this before you begin</summary><div class="inner">'
-             '<p><strong>Your notes</strong> save in this web browser, on this device only. In a private window, they are lost when you close it.</p>'
+             '<p><strong>Your ticks and notes are kept for you.</strong> They stay in this web browser on this computer, even after you close it, ready for your check-in.</p>'
              '<p class="warn" id="nosave" hidden>This web browser is not saving what you write. Write it on paper instead, and bring it to your next check-in.</p>'
              '<p><strong>There is no deadline.</strong> Take a break between steps if you need one.</p>'
              '<p><strong>Done</strong> means the step worked once, today. <strong>Can do it alone</strong> means that at your next check-in you answer the lesson\'s question and do the task without the lesson in front of you. We record that with you.</p>'
@@ -160,9 +160,11 @@ details.step>summary{background:#c5e5cb}
 details.stuck>summary{background:#ebe9ef}
 details .inner{padding:.5rem 1rem 1rem}
 .no{font-weight:400;white-space:nowrap}
-.ex{border-left:6px solid var(--rule);padding:.25rem .9rem;margin:.75rem 0}
-.ex.bad{border-color:var(--red)}.ex.good{border-color:var(--leaf)}
-.ex .tag{font-weight:600;margin:.25rem 0 0}.ex p{margin:.25rem 0}
+.ex{border:1px solid var(--rule);padding:0;margin:.75rem 0}
+.ex .tag{padding:.3rem .9rem}.ex p:not(.tag){padding:0 .9rem .5rem}
+.ex.bad .tag{background:#ebe9ef}.ex.good .tag{background:#c5e5cb}
+.steps li:has(input:checked) span{color:var(--ink)}
+.ex .tag{font-weight:600;margin:0}.ex p{margin:.25rem 0}
 ul.out{padding-left:1.5rem}ul.out li{margin:.3rem 0}
 .copy{background:var(--white);border:1px solid var(--rule);border-left:4px solid #cec8f4;padding:.75rem 1rem;margin:.75rem 0}
 .copy .cmd{margin:0 0 .35rem;font-weight:600}
