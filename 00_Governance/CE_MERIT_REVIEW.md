@@ -1,6 +1,6 @@
 # Clarity Engine: merit review
 
-In plain words: the project has built a few things a paying client would notice and value, most of them about safety and checking. The lean 30-day model should keep them, smaller. None of them has been used with a real client yet.
+In plain words: the project has built a few things a paying client would notice and value, most of them about safety and checking, plus an app that writes each client's plans with those safety rules built into its code. The lean 30-day model should keep them, smaller. None of them has been used with a real client yet.
 
 Written 15 November 2026. The other side of the 15 November "outside view" critique. Market sources are at the end. Nothing here changes an approval.
 
@@ -21,7 +21,7 @@ Each item says what the client gets. All are untested with a client.
 
 ## 2. What the lean model would lose
 
-1. **Replacing the discovery form with a call** loses the written record of every AI account, its plan and whose account it is (`00_Governance/PROJECT_SCOPE_SUMMARY.md:13`). Without it, "make it safe" in week 1 has no list to work from.
+1. **Replacing the discovery form with a call** would throw away the app that writes each client's setup plan and training plan (see section 5), not just a form. It also loses the written record of every AI account, its plan and whose account it is (`00_Governance/PROJECT_SCOPE_SUMMARY.md:13`). Without it, "make it safe" in week 1 has no list to work from.
 2. **Picking "the 3 most repeated tasks"** skips the "Use your software" and "Keep it human" questions. Frequency alone could pick a task that should never touch AI, such as pricing.
 3. **"Cut most paperwork"** could cut the policy's fill-in rules (`AI_POLICY_TEMPLATE_v0.1_Review.md:11-28`), which are what make each policy correct for that business.
 4. **"Dated when last checked"** is in the lean model, but the reason is in the project: check the actual product, plan and device before writing steps (`11_Training_and_Adoption/TRAINING_ELEMENTS.md:52`). Without that habit, the date becomes a stamp.
@@ -36,7 +36,7 @@ Each item says what the client gets. All are untested with a client.
 5. **Before and after privacy example** goes into the policy briefing and the email card. Smaller: one example per card.
 6. **Read before write** becomes the rule for the calendar and email cards, and a retainer step: a card moves from read to write only after a month without errors. Downside: slower visible wins.
 7. **No made-up savings** becomes the day-30 report rule: only timed before and after numbers, labelled "measured". Downside: real numbers may be smaller than the pitch implies.
-8. **Discovery form** shrinks to a one-page account checklist filled in during the call. Downside: Brad writes it, not the owner, so some answers may be guesses.
+8. **Discovery form and app** stay. Brad fills in the form during the call, not the owner, and the app writes the setup plan and training plan. Smaller: the client never sees the form, and features no pilot needs (staff views, diagrams) are left alone. Downside: Brad's answers may include guesses the owner would have corrected, so the owner reads the plan before setup starts.
 
 ## 4. Why it could work in the market
 
@@ -47,17 +47,28 @@ Each item says what the client gets. All are untested with a client.
 5. **Why not a course or DIY ChatGPT:** a course does not set up the account, write the policy or check staff can do the job alone. The Privacy Commissioner expects leaders to decide on AI use and to check privacy impact first [OPC guidance, 2023]. DIY users rarely do that.
 6. **Thin evidence, said plainly:** no source found shows what NZ small firms will pay for AI setup help. The Thryv and Goldman figures are US. Survey figures vary widely (MYOB 36% against Xero 61% using AI) because they define "use" differently [Xero, May 2026]. Brad's $200 an hour rate (`12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md:9`) and $6,000 setup fee (line 19) are untested. The pilot is the only way to find out.
 
+## 5. The form and the app that writes the documents
+
+Added after Brad asked, 15 November 2026. The first version of this review missed it. Files are in the `chatgpt-business` worktree, branch `claude/form-platforms-chatgpt-20261030`, folder `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/`.
+
+1. **What it is:** a local app of 8,653 lines of Python (all `.py` files counted). One client record goes in. A setup plan (`pack.py:680`) and an owner training plan (`training.py:477`) come out, built from version-numbered platform cards (ChatGPT 1.11, Claude 0.10, in `platform_cards/`).
+2. **Safety the code enforces, not just describes:** no setup plan from an unfinished form (`pack.py:662`); nothing saved if another client's name appears (`pack.py:711`); policy lessons held "after your AI policy is signed" (`training.py:77`). A buyer would not see this, but it is what stops a wrong or leaked document reaching them.
+3. **What it does for a sale:** every client gets plans built the same way from cards checked on a known date. That is what lets the lean model's task cards stay current without rewriting each one by hand.
+4. **Tests, run today:** 276 ran and 271 passed. All 5 failures are PDF or image exports that need add-ons (ReportLab, Pillow, pypdf) missing from the Python used for this run. Not re-run with the project's own Python setup.
+5. **Honest downsides:** it was built for every AI service, staff views and diagrams before any client used it. It runs only on Brad's Mac: "This computer must be running" (`README.md:26`). No real owner has used it. Brad's own trials found 20 problems (F1 to F20). The client sees only the documents, so its value rests on those, which only a pilot will prove. Untested.
+6. **Where it goes in the lean model:** keep it as Brad's back-office tool. He fills in the form during the call, and the app writes the plan and task cards. Do not show the form to clients until a pilot shows they need it.
+
 ## Sources
 
 All found by web search on 15 November 2026.
 
-- MYOB Business Monitor, via IT Brief NZ, August 2026: https://itbrief.co.nz/story/new-zealand-smes-widen-ai-adoption-gap-myob-finds
-- EMA survey, via Scoop Business, 9 July 2026: https://business.scoop.co.nz/2026/07/09/ai-adoption-surges-among-smes-but-businesses-risk-falling-behind-on-workforce-readiness-ema-survey-finds/
-- Xero, Kiwi SME AI adoption research, May 2026: https://blog.xero.com/nz/data-insights/kiwi-sme-ai-adoption-research/
-- Netskope Cloud and Threat Report, via Help Net Security, 7 January 2026: https://www.helpnetsecurity.com/2026/01/07/gen-ai-data-violations-2026/
-- Thryv survey, via CPA Practice Advisor, 14 July 2026: https://www.cpapracticeadvisor.com/2026/07/14/ai-adoption-continues-to-rise-but-70-say-they-need-more-training/186565/
-- Thryv training sources, via Carrier Management, 15 July 2026: https://www.carriermanagement.com/news/2026/07/15/290015.htm
-- Goldman Sachs 10,000 Small Businesses Voices, March 2026: https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it
-- Office of the Privacy Commissioner, generative AI guidance (2023; current page version not checked): https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/generative-artificial-intelligence/
+- MYOB Business Monitor, via IT Brief NZ, August 2026: <https://itbrief.co.nz/story/new-zealand-smes-widen-ai-adoption-gap-myob-finds>
+- EMA survey, via Scoop Business, 9 July 2026: <https://business.scoop.co.nz/2026/07/09/ai-adoption-surges-among-smes-but-businesses-risk-falling-behind-on-workforce-readiness-ema-survey-finds/>
+- Xero, Kiwi SME AI adoption research, May 2026: <https://blog.xero.com/nz/data-insights/kiwi-sme-ai-adoption-research/>
+- Netskope Cloud and Threat Report, via Help Net Security, 7 January 2026: <https://www.helpnetsecurity.com/2026/01/07/gen-ai-data-violations-2026/>
+- Thryv survey, via CPA Practice Advisor, 14 July 2026: <https://www.cpapracticeadvisor.com/2026/07/14/ai-adoption-continues-to-rise-but-70-say-they-need-more-training/186565/>
+- Thryv training sources, via Carrier Management, 15 July 2026: <https://www.carriermanagement.com/news/2026/07/15/290015.htm>
+- Goldman Sachs 10,000 Small Businesses Voices, March 2026: <https://www.goldmansachs.com/pressroom/press-releases/2026/small-businesses-embrace-ai-but-need-training-and-support-to-fully-harness-it>
+- Office of the Privacy Commissioner, generative AI guidance (2023; current page version not checked): <https://www.privacy.org.nz/resources-and-learning/a-z-topics/ai/generative-artificial-intelligence/>
 
 Source limits: survey figures come from search summaries and news write-ups, not the full reports. Netskope is vendor research covering larger organisations, not NZ small firms.
