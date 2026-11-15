@@ -113,3 +113,54 @@ Also noticed, not worth a fix on its own.
 ## Your part
 
 Decide trip 4 (what to do with fewer than three eligible tasks). The other four are edits I can make.
+
+---
+
+# Round 3: re-run after the round 2 edits and the rename
+
+In plain words: the round 2 fixes hold and the ratings are the same as round 2. The rename to "Human in the loop" creates one real new trip, and the pricing task is unclear in one place.
+
+Status: 15 November 2026. Paper test only. Same made-up client (Kauri Ridge Electrical), same ten tasks. Drafts tested are the edited ones from commit d47706a8, with "Keep it human" renamed to "Human in the loop" in the two drafts. Rounds 1 and 2 above use the old name. Nothing in the drafts has been changed in this round.
+
+## Ratings now
+
+| # | Task | Checker | Rating | Changed from round 2? |
+|---|---|---|---|---|
+| T1 | Pricing a switchboard upgrade | none | Human in the loop | No, but see trip 1. |
+| T2 | Variation note | Dave | Fit with checks | No. |
+| T3 | Why a circuit keeps tripping | none | Human in the loop | No. |
+| T4 | Texting "job finished" | none | Use your software, or "check later" | No. "Check later" now keeps it on the list. |
+| T5 | Safety plan (SWMS) | Dave | Fit with checks | No. |
+| B1 | Routine booking emails | Sam | Fit with checks | No. The promise line (card line 25) fixes the old clash. |
+| B2 | Chasing overdue invoices | none | Use your software, or "check later" | No. Same as T4. |
+| B3 | Job ad | Dave | Fit with checks | No. |
+| B4 | Supplier price lists | none | Human in the loop | No. Now safe, because the card runs after policy question 6. |
+| B5 | Weekly social post | Sam | Fit with checks | No. The published-details wording catches the photo. |
+
+Count: 3 Human in the loop, 2 Use your software, 5 Fit with checks, 0 Good fit. Same as round 2. Eligible: T2, T5, B1, B3, B5. The three to choose are still B1, T2, B5.
+
+Round 2 fixes that now hold: promises (trip 1), card after question 6 (trip 2), published details (trip 3), fewer than three tasks (trip 4), "check later" (trip 5).
+
+## New wording trips
+
+Real fixes.
+
+1. **The new name says the opposite of what the rating means.** "Human in the loop" usually means AI does the work and a person checks it. That is Fit with checks. This rating means AI stays out ([card line 23](CE_WEEK1_RATING_CARD_DRAFT.md#L23)). Said aloud to Dave, B1 (AI drafts, Sam checks) sounds like "human in the loop", and T1 (AI stays out) sounds the same. Policy question 8 asks what should "never be done with AI" and copies from this pile ([policy line 20](CE_WEEK1_POLICY_QUESTIONS_DRAFT.md#L20)). A label that reads as "AI is involved" sits under a question about what AI never does. Also, the card quotes the workflow map template, which still says "Keep it human" ([template line 41](../09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/WORKFLOW_MAP_TEMPLATE_v0.1_Review.md#L41)). The old name is also on the website mockups and the strategy, so the card and those documents no longer match. Fix: a name that says AI stays out, such as "Human only". Or keep the new name and add "AI stays out" every time it is said aloud.
+2. **"Pricing a switchboard upgrade" can land in two ratings.** The price line says a person who sets the price and signs it off, with AI only writing it up, is not Human in the loop ([card line 24](CE_WEEK1_RATING_CARD_DRAFT.md#L24)). T1, as Dave words it, could mean working out the number (AI stays out) or writing up the quote after Dave sets the number (Fit with checks). Same task, two ratings, depending on a word. Fix: when a task has a price in it, ask "who works out the number?" If AI would, rate it Human in the loop. If only the write-up, split it into its own task.
+
+Smaller one.
+
+3. **The safety line does not say whether question 2 still applies.** Card line 26 says rate safety paperwork Fit with checks. It does not say if software that already does the step (a ServiceM8 safety form) can still make it Use your software. Same rating for T5 either way, so no effect here.
+
+Still open from round 2: policy question 7 says "for each task" without saying the three chosen or all eligible. Ten tasks went past "five to eight". Policy question 3 has no "with AI".
+
+## Not tested
+
+- Real timing. Ten tasks in a half-day was not timed.
+- A real owner's reactions, or whether they use the words "checker" or "rating". The new name makes this one more important to test.
+- Whether five Fit with checks ratings feel fair to a real client.
+- Policy question 4: the drafts still do not say if accounts exist before the visit.
+
+## Your part
+
+Confirm the recommended path for trip 1: rename to "Human only". The con is that you chose "Human in the loop" on purpose, and it fits if you plan to use it more widely, since that phrase is common in AI talk. I can make the trip 2 edit once you say so.
