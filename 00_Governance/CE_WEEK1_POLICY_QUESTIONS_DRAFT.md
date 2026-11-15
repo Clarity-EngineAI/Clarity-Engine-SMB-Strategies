@@ -6,7 +6,7 @@ Status: draft, 15 November 2026. Not tested with a real client. Questions are th
 
 ## Ask in this order
 
-Run the [rating card](CE_WEEK1_RATING_CARD_DRAFT.md) between questions 5 and 7. Questions 7 and 8 are then copied from the card, not asked again.
+Run the [rating card](CE_WEEK1_RATING_CARD_DRAFT.md) between questions 6 and 7, so the card can use what question 6 turned up. Questions 7 and 8 are then copied from the card, not asked again.
 
 | # | Ask this | Write down | If missing |
 |---|---|---|---|
