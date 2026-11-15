@@ -50,7 +50,7 @@ Decision D-WEBV13-LOOK-20261109 (Brad, chat, 9 November 2026): keep v13's look f
 | Colour | HEX | What it does on the website |
 |---|---|---|
 | White | #FFFFFF | Every section, including the ones that were Tide bands in v12. The inside of the sample email. |
-| Tidal ink | #051C1F | All text and headings. The 2 px rule above and below lists and above the sample email column. The selected tab of a switch. The focus ring. The footer band (white text and white logo). The "Keep it human" chip. |
+| Tidal ink | #051C1F | All text and headings. The 2 px rule above and below lists and above the sample email column. The selected tab of a switch. The focus ring. The footer band (white text and white logo). The "Human only" chip. |
 | Slate | #445D60 | Supporting text and notes. The "Use your software" chip. |
 | Rule | #D0D9DD | The 1 px line where sections turn, under the header, between list rows and around the sample email. |
 | Kōwhai | #FCBB20 | The one main button in view. The header button turns gold only once the first-screen button has scrolled away. The animation's "Approve and send" counts as that view's gold. |

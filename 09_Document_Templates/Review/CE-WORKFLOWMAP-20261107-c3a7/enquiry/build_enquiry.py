@@ -29,7 +29,7 @@ TIDE, LEAF = '#005860', '#276438'
 RATINGS = {
     'good': ('Good fit', 'AI drafts, a person checks quickly.'),
     'checks': ('Fit with checks', 'AI drafts, a named person checks facts, money and promises.'),
-    'human': ('Keep it human', 'Judgement, money and promises stay with people.'),
+    'human': ('Human only', 'Judgement, money and promises stay with people.'),
     'software': ('Use your software', 'Software you already pay for does this.'),
 }
 CHIP_COLOURS = {'good': LEAF, 'checks': TIDE, 'human': INK, 'software': SLATE}

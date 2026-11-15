@@ -64,7 +64,7 @@ Menu: How we work, Pricing, AI Insights, About, Contact (Decided). Floating butt
 
 ## T07. AI-fit labels
 
-- **Decided: Good fit, Fit with checks, Keep it human, Use your software** (Brad, 4 Nov 2026). Four ratings, not three.
+- **Decided: Good fit, Fit with checks, Human only, Use your software** (Brad, 4 Nov 2026; "Keep it human" renamed "Human only" on 15 Nov 2026). Four ratings, not three.
 
 ## T08. Core message
 

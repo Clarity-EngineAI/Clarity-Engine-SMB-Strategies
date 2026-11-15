@@ -1,0 +1,38 @@
+Clarity Engine enquiry pictures
+7 November 2026
+
+Outcome
+Four editable screen pictures: Sam's inbox, AI task window, Sam's approval, Sarah's inbox. The one gold button belongs to Sam. The AI waits for him. No email is sent by this illustration.
+
+Files
+enquiry-visuals.html: local page with relative links to the current brand fonts and logo.
+enquiry-visuals-portable.html: self-contained page with the existing logo inline and Arial, Helvetica, sans-serif. No external resources. No licensed font bytes copied or embedded.
+01-sarah-emails.png, 02-ai-gets-it-ready.png, 03-sam-approves.png, 04-sarah-gets-reply.png: 1080 x 1350 px PNG exports with the real brand typefaces.
+shots/enquiry-visuals-375.png and shots/enquiry-visuals-1340.png: full page screenshots.
+build_visuals.py and render_visuals.cjs: repeatable local build and export.
+checks.json: recorded browser layout checks.
+
+Checks passed
+Inspected the five source screenshots named in the prompt and current document style.
+PP Frama and PP Neue Montreal regular and medium load locally.
+Tested at widths 320, 375, 768, 1050, 1340 and 1600 px in Chromium. No sideways page scrolling. No caption or approval-body overflow.
+At 375 px all four screens stack in order, with Next step markers between them.
+Visual inspection of all four PNGs and desktop and phone screenshots.
+One gold Approve and send button. Human in the loop appears in the introduction and in picture 3.
+Only the nine requested colour tokens; dark text on light backgrounds. Existing master logo rendered in Tidal ink without changing its source.
+No em dashes, prices, real application branding or text saying the AI sent the email.
+Portable HTML makes no external requests.
+
+Limits
+The five-second test was an editorial check, not a live test with a business owner.
+Not tested in Safari or Firefox, on a physical phone, with a screen reader, or in print.
+The portable Arial version differs slightly in typography from the local brand-font page and PNGs.
+
+Preservation and approval
+Created new files only in enquiry/v2. No existing project files, website, forms, brand kit or shared records were edited. No commit, push or publication.
+Brad's yes approves these pictures only. B2 as a master standard, website use and client use each still need their own approval.
+Claude can review and save after Brad's verdict. The existing shared records were deliberately left unchanged because this task explicitly prohibits editing existing files.
+
+Next
+Brad reviews the four pictures and the phone view.
+Does this show the workflow clearly enough to use, yes or what to change?

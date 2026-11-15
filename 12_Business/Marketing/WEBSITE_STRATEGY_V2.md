@@ -144,9 +144,9 @@ Every line is drawn from what each stage already needs. No hours or time figures
 | Step | Who | Rating | Why |
 |---|---|---|---|
 | Enquiry comes in (phone, email, web) | Office | Fit with checks | AI drafts a friendly reply in the company's voice; a person reads it before it goes. |
-| Site visit and measure | Builder | Keep it human | Judgement on site. AI has no part here. |
+| Site visit and measure | Builder | Human only | Judgement on site. AI has no part here. |
 | Turn site notes into a tidy job note | Builder | Good fit | AI turns a voice memo or rough notes into a clear note. Builder checks measurements. |
-| Price the job | Owner | Keep it human | Pricing is a business decision. Use the estimating spreadsheet or software first. |
+| Price the job | Owner | Human only | Pricing is a business decision. Use the estimating spreadsheet or software first. |
 | Write the quote letter and scope | Office | Fit with checks | AI drafts scope wording from the job note. Owner checks inclusions, exclusions and price. |
 | Follow up quotes with no reply | Office | Good fit | AI drafts the follow-up; a person sends it. |
 | Variations during the job | Builder, office | Fit with checks | AI drafts the variation note; client sign-off stays with people. |
@@ -155,7 +155,7 @@ Every line is drawn from what each stage already needs. No hours or time figures
 **The ratings** (Decided, T07). There are four.
 - **Good fit:** AI drafts, a person checks quickly.
 - **Fit with checks:** AI drafts, a named person checks facts, money and promises before anything is sent.
-- **Keep it human:** judgement, money decisions or client commitments. AI stays out.
+- **Human only:** judgement, money decisions or client commitments. AI stays out.
 - **Use your software:** software the business already pays for already does the job.
 
 How the rating is worked out is in section 16.
@@ -437,7 +437,7 @@ All approved as recommended by Brad, 4 November 2026 (D-WEBSTRATEGY-V2-20261104)
 - **D2. Core message** (T08). Decided: "AI fitted to your business and your people, set up safely and taught by a real person." (Brad, 4 Nov 2026.)
 - **D3. Weekly, then monthly.** Weekly check-ins during stage 4, then the approved monthly support.
   *Recommended: approve.* Con: weekly time is costed in the quote, and the length of the weekly period still needs setting.
-- **D4. AI-fit ratings** (T07): Decided, Good fit, Fit with checks, Keep it human, Use your software.
+- **D4. AI-fit ratings** (T07): Decided, Good fit, Fit with checks, Human only, Use your software.
 - **D5. Free call wording** (T10). Decided: "Book a free chat" on the floating button and "Book a free 15-min chat" on the last home screen (Brad, 4 Nov 2026). This replaces the approved "Book a 15-minute intro" for that button only.
 - **D6. Build order:** design stage next, with B1 (AI policy) and B2 (workflow map) in parallel as their own tasks.
   *Recommended: approve.*

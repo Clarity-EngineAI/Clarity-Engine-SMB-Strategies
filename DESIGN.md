@@ -220,7 +220,7 @@ A light fill behind a short label in small capitals, dark text. Lilac for a stag
 Hairline Rule dividers between 2 px ink rules, a short title, one line of description. No card boxes.
 
 ### Status chips
-2 px corner, white, a 2 px border and text in one colour, the status word always shown, plus a small shape so colour never carries the meaning alone. Builder walkthrough ratings: Good fit Leaf (filled circle), Fit with checks Tide (half circle), Keep it human Tidal ink (open circle), Use your software Slate (square).
+2 px corner, white, a 2 px border and text in one colour, the status word always shown, plus a small shape so colour never carries the meaning alone. Builder walkthrough ratings: Good fit Leaf (filled circle), Fit with checks Tide (half circle), Human only Tidal ink (open circle), Use your software Slate (square).
 
 ### Large figures and pull quotes
 One to three large figures per view, each true and checkable with its words beside it. A pull quote is only a line repeated from the same page, or a real person's words with permission and name. Never invented.

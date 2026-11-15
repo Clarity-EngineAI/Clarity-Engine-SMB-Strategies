@@ -33,14 +33,14 @@ The website promises a "Workflow map: your main work, step by step, rated for AI
 ## 3. How the rating works, and why
 
 Four questions in order; the first yes wins:
-1. Is this step where something gets decided (judgement, price, promise, a decision about a person), or does it need information that must stay out of AI? Keep it human.
+1. Is this step where something gets decided (judgement, price, promise, a decision about a person), or does it need information that must stay out of AI? Human only.
 2. Does software the business already pays for do it? Use your software.
 3. Will the draft tell someone outside the business facts, prices, dates or promises they will rely on? Fit with checks.
 4. Otherwise: Good fit.
 
 Why this order:
 - Decisions first, because they are the highest cost of error and MBIE says a person "should always be involved" in decisions about money and similar (source below). It also stops a decision step being waved through as "software does it". In the first draft, software came first and "Price the job" became Use your software (the estimating spreadsheet). Moving decisions first fixed it.
-- "Writing up a decision is not making it." Without this line, "Variations" became Keep it human because it records a promise. The website rates it Fit with checks: AI writes the note, people set the price and get sign-off. The rule now asks whether the step itself decides.
+- "Writing up a decision is not making it." Without this line, "Variations" became Human only because it records a promise. The website rates it Fit with checks: AI writes the note, people set the price and get sign-off. The rule now asks whether the step itself decides.
 - Software before AI follows the existing review order in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/outputs.py` (`_plan`, "Review process and existing-tool options before AI and automation") and business.govt.nz's advice not to "force technology into every process".
 - Outside readers decide between the two AI ratings, matching business.govt.nz's tiers: rewriting and turning notes into a checklist are low risk; sending customer messages, changing prices and updating customer records are higher risk.
 - "More careful when unsure", "Not rated yet" and "never sends" carry over from the outputs plan and the AI policy.
@@ -104,7 +104,7 @@ The 7a options drew the wrong workflow. The one Brad wants drawn is Sam's: an em
 
 Files in `enquiry/`:
 - `record_enquiry.json`: one form record (`ce-managed-1`, passes `model.validate`): 1 person, 3 tools, 6 materials, 5 tasks, 6 connections, 1 proposed improvement.
-- `ai_fit_enquiry.json`: ratings by task id, worked out with the four questions in section 3. Check against Sam's rules, Check Sam's calendar and Message Sam: Good fit. Write the reply: Fit with checks (Sarah relies on the time it offers). Sam checks and taps send: Keep it human.
+- `ai_fit_enquiry.json`: ratings by task id, worked out with the four questions in section 3. Check against Sam's rules, Check Sam's calendar and Message Sam: Good fit. Write the reply: Fit with checks (Sarah relies on the time it offers). Sam checks and taps send: Human only.
 - `build_enquiry.py` writes `option-1-swimlane.html` (who does each step), `option-2-handovers.html` (what passes between steps) and `option-3-sequence.html` (what happens, in order). Every word in the diagrams comes from the two files above, apart from fixed words such as "Finish", "Only if" and "Sam must agree". The gate person, the outside person, the channel and the arrow words are all worked out from the record.
 - `shots/`: the three options at 1340 px.
 

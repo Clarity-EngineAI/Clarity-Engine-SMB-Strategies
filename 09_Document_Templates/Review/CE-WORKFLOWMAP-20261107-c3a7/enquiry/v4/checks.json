@@ -1,0 +1,244 @@
+{
+  "checks": [
+    {
+      "width": 320,
+      "step": 1,
+      "scrollWidth": 320,
+      "stageHeight": 467,
+      "visibleText": []
+    },
+    {
+      "width": 320,
+      "step": 2,
+      "scrollWidth": 320,
+      "stageHeight": 467,
+      "visibleText": []
+    },
+    {
+      "width": 320,
+      "step": 3,
+      "scrollWidth": 320,
+      "stageHeight": 620,
+      "visibleText": []
+    },
+    {
+      "width": 320,
+      "step": 4,
+      "scrollWidth": 320,
+      "stageHeight": 467,
+      "visibleText": []
+    },
+    {
+      "width": 375,
+      "step": 1,
+      "scrollWidth": 375,
+      "stageHeight": 467,
+      "visibleText": []
+    },
+    {
+      "width": 375,
+      "step": 2,
+      "scrollWidth": 375,
+      "stageHeight": 467,
+      "visibleText": []
+    },
+    {
+      "width": 375,
+      "step": 3,
+      "scrollWidth": 375,
+      "stageHeight": 620,
+      "visibleText": []
+    },
+    {
+      "width": 375,
+      "step": 4,
+      "scrollWidth": 375,
+      "stageHeight": 467,
+      "visibleText": []
+    },
+    {
+      "width": 768,
+      "step": 1,
+      "scrollWidth": 768,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 768,
+      "step": 2,
+      "scrollWidth": 768,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 768,
+      "step": 3,
+      "scrollWidth": 768,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 768,
+      "step": 4,
+      "scrollWidth": 768,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1050,
+      "step": 1,
+      "scrollWidth": 1050,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1050,
+      "step": 2,
+      "scrollWidth": 1050,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1050,
+      "step": 3,
+      "scrollWidth": 1050,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1050,
+      "step": 4,
+      "scrollWidth": 1050,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1340,
+      "step": 1,
+      "scrollWidth": 1340,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1340,
+      "step": 2,
+      "scrollWidth": 1340,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1340,
+      "step": 3,
+      "scrollWidth": 1340,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1340,
+      "step": 4,
+      "scrollWidth": 1340,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1440,
+      "step": 1,
+      "scrollWidth": 1440,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1440,
+      "step": 2,
+      "scrollWidth": 1440,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1440,
+      "step": 3,
+      "scrollWidth": 1440,
+      "stageHeight": 430,
+      "visibleText": []
+    },
+    {
+      "width": 1440,
+      "step": 4,
+      "scrollWidth": 1440,
+      "stageHeight": 430,
+      "visibleText": []
+    }
+  ],
+  "exportChecks": [
+    {
+      "step": 1,
+      "pageHeight": 450,
+      "bodyWidth": 360,
+      "stageBottom": 450
+    },
+    {
+      "step": 2,
+      "pageHeight": 450,
+      "bodyWidth": 360,
+      "stageBottom": 450
+    },
+    {
+      "step": 3,
+      "pageHeight": 450,
+      "bodyWidth": 360,
+      "stageBottom": 450
+    },
+    {
+      "step": 4,
+      "pageHeight": 450,
+      "bodyWidth": 360,
+      "stageBottom": 450
+    }
+  ],
+  "portable": [
+    {
+      "step": 1,
+      "width": 375,
+      "scrollWidth": 375,
+      "external": []
+    },
+    {
+      "step": 2,
+      "width": 375,
+      "scrollWidth": 375,
+      "external": []
+    },
+    {
+      "step": 3,
+      "width": 375,
+      "scrollWidth": 375,
+      "external": []
+    },
+    {
+      "step": 4,
+      "width": 375,
+      "scrollWidth": 375,
+      "external": []
+    }
+  ],
+  "fit": [
+    {
+      "width": 1440,
+      "scrollWidth": 1440,
+      "frameWidth": 1320,
+      "frameHeight": 675,
+      "sectionHeight": 775
+    },
+    {
+      "width": 375,
+      "scrollWidth": 375,
+      "frameWidth": 335,
+      "frameHeight": 920,
+      "sectionHeight": 1020
+    }
+  ],
+  "nextWorked": true,
+  "previousWorked": true,
+  "keyboardWorked": true,
+  "errors": []
+}

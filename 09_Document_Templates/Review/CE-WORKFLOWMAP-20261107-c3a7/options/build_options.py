@@ -21,7 +21,7 @@ RULE, RULE_SOLID, ACCENT, ACCENT_TINT = 'rgba(5,28,31,0.14)', '#D0D9DD', '#00586
 RATINGS = {
     'good': ('Good fit', 'AI drafts, a person checks quickly.'),
     'checks': ('Fit with checks', 'AI drafts, a named person checks facts, money and promises.'),
-    'human': ('Keep it human', 'Judgement, money and promises stay with people.'),
+    'human': ('Human only', 'Judgement, money and promises stay with people.'),
     'software': ('Use your software', 'Software you already pay for does this.'),
 }
 CHIP_COLOURS = {'good': '#276438', 'checks': '#005860', 'human': INK, 'software': MUTED}

@@ -1,0 +1,28 @@
+Clarity Engine animated enquiry workflow | Review revision | 7 November 2026
+
+A single compact panel automatically moves through four scenes:
+1. Sales enquiry arrives
+2. Agent checks enquiry
+3. Agent checks calendar
+4. Owner approves and sends
+
+The email agent is trained on the business and its voice. The follow-up appears from Sam and is labelled as written by the email agent. All emails use natural greetings and closings. Sarah supplies the project scope before calendar availability is checked. The proposed visit remains subject to Sam's approval.
+
+The address, customer, owner, calendar date and project details are illustrative. No email was sent and no real booking was created. Questions are example qualification questions, not a statement of established business policy.
+
+Animation
+The four scenes run for 8, 12, 8 and 10 seconds, then repeat. Pause/Play, manual step buttons, previous/next and keyboard navigation work. Manual selection pauses playback. Reduced-motion preferences start the component paused and remove transitions.
+
+Compact fit
+The active scene is 390 px high on desktop and 430 px on phone. The complete embedded component fits the existing v12 website content column at 1320 × 573 px on desktop and 335 × 649 px on phone. This is one scene at a time, not four stacked images. An isolated website preview was used; the existing website is unchanged.
+
+Files
+blinds-enquiry-animation.mp4 is the playable visual review.
+enquiry-animation-portable.html is self-contained and uses Arial, avoiding redistribution of licensed fonts.
+enquiry-animation.html is the local branded component. It references the existing licensed PP Frama and PP Neue Montreal fonts. The video uses these brand fonts.
+website-fit-preview.html is an isolated local website-context preview.
+
+Validation
+Every scene was checked at 320, 375, 768, 1050, 1200 and 1440 px for overflow and text clipping. Actual automatic playback, pause/resume, manual steps, keyboard navigation, reduced motion and portable dependencies were tested. Desktop and mobile frames were visually reviewed. This is not a beginner comprehension test.
+
+Review only. No publishing, commit, push or edits to existing website, form, brand-kit or master-document files.

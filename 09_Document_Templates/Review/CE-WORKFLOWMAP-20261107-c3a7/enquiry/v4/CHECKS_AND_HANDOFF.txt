@@ -1,0 +1,22 @@
+Clarity Engine enquiry workflow | Final review revision | 7 November 2026
+
+Sequence
+1. Sarah, a customer, asks for a blinds quote and suggests an address, date and time.
+2. The AI assistant asks about rooms, window count, supply and installation. Sarah replies with the missing details.
+3. The assistant checks the requested calendar time and prepares the visit and booking reply. The time is available; the dashed appointment remains proposed.
+4. Sam, the business owner, reviews the confirmation and attached booking invite, then approves and sends. There is no separate sent-email screen.
+
+Example only
+Sarah, Sam, 24 Tui Road in Albany, Tuesday 10 November 2026 at 1:45 pm, the six-window project, other inbox rows and calendar entries are illustrative. The qualification questions demonstrate a conversation; they are not an established business policy. No email was sent and no real booking was made.
+
+Deliverables
+Four PNG artwork files are 1080 × 1350. The interactive HTML uses four numbered tabs, Next/Previous, and keyboard navigation. The portable HTML is self-contained and uses Arial. The local HTML and rendered artwork use the existing licensed PP Frama and PP Neue Montreal files by reference; no font files are copied or embedded.
+
+Website fit
+An isolated preview inserts this component into a copy of the actual v12 website. The original website is unchanged. At 1440 px viewport the component fits the existing 1320 px content width, with 675 px component height. At 375 px the content width is 335 px and the calendar view is 920 px high. These figures cover one active tab; all four steps are reached in the same section rather than shown as four tiny screens at once.
+
+Checks
+All four states were checked at 320, 375, 768, 1050, 1340 and 1440 px with no horizontal overflow. Text bounds, calendar event bounds, loaded fonts and keyboard/Next/Previous navigation were checked. The portable file has no external dependencies. Desktop, phone and portrait exports were visually reviewed. This is not a beginner or child comprehension test.
+
+Status
+Review only. Not published, committed, pushed or approved for client use. No existing website, form, brand-kit or master-document files were changed.

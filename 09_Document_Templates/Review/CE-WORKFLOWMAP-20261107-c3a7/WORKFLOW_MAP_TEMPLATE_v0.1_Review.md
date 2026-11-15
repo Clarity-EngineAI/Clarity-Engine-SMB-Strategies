@@ -38,7 +38,7 @@ Write the steps in the order they happen. Use the team's own words for each step
 Ask these four questions in order. The first "yes" gives the rating. Write one line saying why.
 
 1. **Is this step where something gets decided: a judgement on site, a price, a promise to a customer, or a decision about a person? Or does it need information that must stay out of AI and can't be left out?**
-   Yes: **Keep it human.** AI stays out of this step.
+   Yes: **Human only.** AI stays out of this step.
 2. **Does software the business already pays for do this step, or could it with a setting?**
    Yes: **Use your software.** AI isn't needed here.
 3. **Will the AI's draft tell someone outside the business facts, prices, dates or promises they will rely on?**
@@ -60,16 +60,16 @@ Rules:
 2. Every Good fit and Fit with checks step names who checks.
 3. Nothing listed under "Stays private" appears in that step's "In".
 4. The counts in the summary match the ratings in the steps.
-5. Every Keep it human step also appears in the AI policy's "We don't use AI for" line.
+5. Every Human only step also appears in the AI policy's "We don't use AI for" line.
 6. No time savings, prices or results are promised.
 7. No codes, sources or tracking appear in Part B.
 
 ### A5. Where the map is used
 
-- AI policy: Good fit and Fit with checks steps fill "What goes in" and "Who checks". Keep it human steps fill "We don't use AI for".
+- AI policy: Good fit and Fit with checks steps fill "What goes in" and "Who checks". Human only steps fill "We don't use AI for".
 - Setup plan: which tasks the AI accounts are set up for.
 - Training: the first lessons come from the suggested starting steps.
-- Roadmap: steps rated Use your software or Keep it human are not roadmap projects. Larger jobs found while mapping go on the roadmap, each scoped and quoted on its own.
+- Roadmap: steps rated Use your software or Human only are not roadmap projects. Larger jobs found while mapping go on the roadmap, each scoped and quoted on its own.
 
 ## Part B. The map
 
@@ -90,7 +90,7 @@ We mapped this work with {{business.owner_name}}, step by step, and rated where 
 What the ratings mean:
 - **Good fit:** AI drafts, a person checks quickly.
 - **Fit with checks:** AI drafts, a named person checks facts, money and promises.
-- **Keep it human:** judgement, money and promises stay with people.
+- **Human only:** judgement, money and promises stay with people.
 - **Use your software:** software you already pay for does this.
 
 | Step | Who | Rating |
@@ -114,7 +114,7 @@ Repeat for each step.
 - Stays private: {{step.private}}
 - If it's wrong: {{step.if_wrong}}
 
-For Keep it human and Use your software steps, give only Who, How often, Used now and the reason.
+For Human only and Use your software steps, give only Who, How often, Used now and the reason.
 
 ## 3. Still to find out
 

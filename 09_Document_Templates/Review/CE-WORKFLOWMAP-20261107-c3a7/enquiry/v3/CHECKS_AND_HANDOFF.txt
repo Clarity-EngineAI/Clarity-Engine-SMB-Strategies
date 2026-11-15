@@ -1,0 +1,32 @@
+Clarity Engine enquiry pictures, revision 3
+7 November 2026
+
+Changed after Brad's feedback
+Roles are introduced before names: Customer, Sarah; Business owner, Sam.
+One large action heading per step replaces the earlier four-line captions.
+Mail screens now show a Mail header, search field, folder navigation, message selection boxes, timestamps and inbox rows.
+The first mailbox is labelled Business inbox; Sam's name is first introduced with his role at step 3.
+The mobile page gives the full sequence before the individual pictures.
+Sam remains the only person with an Approve and send button.
+
+Checks passed
+Viewed the phone and desktop layouts and all four image exports.
+No horizontal scrolling, clipped text or overlap at 320, 375, 768, 1050, 1340 and 1600 px.
+All four PNGs are exactly 1080 x 1350 px.
+Current brand fonts load. The existing logo is used without changing its source.
+Only the nine requested colour tokens. One gold button. No em dashes.
+The AI ends at Ready for the owner, Nothing sent.
+The portable HTML is self-contained and makes no external resource requests.
+
+Fonts
+Local HTML and PNG exports: PP Frama and PP Neue Montreal.
+Portable HTML: Arial with Helvetica and sans-serif fallbacks. No licensed font bytes copied or embedded.
+
+Limits
+No live five-second trial with a child or business owner. No physical-phone, Safari, Firefox, screen-reader or print test.
+
+Files and authority
+New files only in enquiry/v3; v2 and every pre-existing project file preserved.
+No website or form changes, publication, commit or push.
+Brad's yes approves these pictures only. B2 master-standard approval, website use and client use still require separate approval.
+Claude can review and save after Brad's verdict.
