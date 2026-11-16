@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User guide format sample</title>
+<style>
+/* Fonts load from the brand folder in the main project folder. Not committed font data. */
+@font-face{font-family:'PP Neue Montreal';src:url('file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Current/fonts/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Current/fonts/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'PP Neue Montreal Mono';src:url('file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Current/fonts-local/Neue%20Montreal%20Mono/web/PPNeueMontrealMono-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal Mono';src:url('file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Current/fonts-local/Neue%20Montreal%20Mono/web/PPNeueMontrealMono-Medium.woff2') format('woff2');font-weight:500}
+:root{--ink:#051C1F;--white:#fff;--rule:#D0D9DD;--lilac:#cec8f4;--mint:#c5e5cb;--yellow:#ffd64e;--grey:#ebe9ef;
+--body:'PP Neue Montreal',sans-serif;--mono:'PP Neue Montreal Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.6 var(--body);padding:0 16px 64px}
+main{max-width:760px;margin:0 auto;display:grid;gap:56px;padding-top:32px}
+h1,h2{font-family:var(--body);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,5vw,2.8rem)}h2{font-size:1.6rem}
+p{margin:0}
+.eyebrow,.lab,.time,th{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.facts{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:.95rem}
+section{display:grid;gap:16px}
+.head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.head .l{display:flex;align-items:center;gap:14px}
+.num{font:500 1rem var(--mono);width:2.3rem;height:2.3rem;display:grid;place-items:center;background:var(--mint);flex:none}
+.tick{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);padding:5px 12px;min-height:44px;font-weight:500}
+.tick input{width:18px;height:18px;accent-color:var(--ink);margin:0}
+.tick:has(input:checked){background:var(--mint)}
+ol.do{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
+ol.do>li{counter-increment:d;display:grid;grid-template-columns:2.1rem 1fr;gap:10px}
+ol.do>li::before{content:counter(d);font:500 .85rem var(--mono);border:1.5px solid var(--ink);width:1.7rem;height:1.7rem;display:grid;place-items:center;margin-top:1px}
+.path{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center}
+.key{font:500 .92em var(--body);background:var(--white);border:1px solid var(--rule);border-bottom-width:2px;border-radius:6px;padding:0 7px;white-space:nowrap}
+.sep{opacity:.6}
+code,kbd{font:400 .9em var(--mono);background:var(--grey);border-radius:4px;padding:1px 6px}
+.copy{border:1px solid var(--rule)}
+.copy header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--lilac);padding:10px 12px 10px 16px}
+.copy header b{font-weight:500;display:block}.copy header small{font-size:.85rem}
+.copy button{font:500 .95rem var(--body);border:2px solid var(--ink);background:var(--white);color:var(--ink);padding:6px 16px;min-height:44px;cursor:pointer}
+.copy pre{margin:0;padding:14px 16px;font:400 14px/1.6 var(--mono);white-space:pre-wrap;word-break:break-word;background:var(--grey)}
+.see{border-left:4px solid var(--mint);padding:4px 0 4px 14px}
+.see .lab,.note .lab{display:block;margin-bottom:2px}
+.note{padding:12px 16px}
+.note.know{background:var(--white);border:1px solid var(--rule)}.note.know .lab{background:var(--yellow);display:inline-block;padding:2px 8px;margin-bottom:6px}
+.note.stop{background:var(--yellow);border-left:6px solid var(--ink)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.spec{border-top:1px solid var(--rule);padding-top:24px;display:grid;gap:10px;font-size:.95rem}
+.spec .row{display:grid;grid-template-columns:minmax(120px,200px) 1fr;gap:12px;align-items:baseline}
+@media (max-width:560px){.spec .row{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+<main>
+
+<header style="display:grid;gap:12px">
+  <p class="eyebrow">Sample · user guide format · draft</p>
+  <h1>Your Claude Workspace</h1>
+  <p>Do one step at a time. Tick each step when it's done.</p>
+  <div class="facts"><span><b style="font-weight:500">About 2 hours</b> in total</span><span><b style="font-weight:500">9 steps</b></span><span>Every grey box has a <b style="font-weight:500">Copy</b> button</span></div>
+</header>
+
+<div class="note stop"><span class="lab">Stop</span><p>Ask your manager if you may use Claude for work before you connect a work email.</p></div>
+
+<section aria-labelledby="s3h">
+  <div class="head"><div class="l"><span class="num">3</span><h2 id="s3h">Switch on the tools</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox"> Done</label></div></div>
+  <p>Click your name in the bottom-left corner, then click <b style="font-weight:500">Settings</b>.</p>
+  <ol class="do">
+    <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Capabilities</span></span>.</span></li>
+    <li><span>Turn on <b style="font-weight:500">Code execution and file creation</b>.</span></li>
+    <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Memory</span></span>. Turn on both switches if your company allows it.</span></li>
+  </ol>
+  <div class="see"><span class="lab">You should see</span><p>Both switches show as on.</p></div>
+</section>
+
+<section aria-labelledby="s4h">
+  <div class="head"><div class="l"><span class="num">4</span><h2 id="s4h">Paste the Rulebook</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox"> Done</label></div></div>
+  <ol class="do">
+    <li><span>Click <b style="font-weight:500">Copy</b> on the Rulebook below.</span></li>
+    <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Cowork</span><span class="sep">›</span><span class="key">Edit Global Instructions</span></span>.</span></li>
+    <li><span>Paste with <kbd>Cmd V</kbd> on a Mac or <kbd>Ctrl V</kbd> on Windows.</span></li>
+    <li><span>Click <b style="font-weight:500">Save</b>.</span></li>
+  </ol>
+  <div class="copy">
+    <header><div><b>The Rulebook</b><small>Paste into Settings › Cowork › Edit Global Instructions</small></div><button type="button">Copy</button></header>
+<pre>HOW TO ANSWER
+- Put the answer first.
+- Keep it short. No introductions and no summary at the end.
+- Read every file in "01 About Me" before you answer.</pre>
+  </div>
+  <div class="note know"><span class="lab">Good to know</span><p>Button names change often. Look for the closest match.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>The Rulebook text in the box, and the word <b style="font-weight:500">Saved</b>.</p></div>
+</section>
+
+<section aria-labelledby="s7h">
+  <div class="head"><div class="l"><span class="num">7</span><h2 id="s7h">Start the interview</h2></div><div class="l"><span class="time">45 min</span><label class="tick"><input type="checkbox"> Done</label></div></div>
+  <ol class="do">
+    <li><span>Put one document you wrote into <code>08 Drop Zone</code>.</span></li>
+    <li><span>Start a new Cowork task with <code>Claude Workspace</code> chosen.</span></li>
+    <li><span>To carry on another day, type <code>Continue the interview</code>.</span></li>
+  </ol>
+</section>
+
+<div class="spec" aria-label="Which font does which job">
+  <p class="eyebrow">Fonts on this page</p>
+  <div class="row"><b style="font-weight:500">Headings</b><span>PP Neue Montreal Medium</span></div>
+  <div class="row"><b style="font-weight:500">Action lines</b><span>PP Neue Montreal Regular, 17 px</span></div>
+  <div class="row"><b style="font-weight:500">Menu paths</b><span><span class="path"><span class="key">Neue Montreal Medium</span><span class="sep">›</span><span class="key">in a key</span></span></span></div>
+  <div class="row"><b style="font-weight:500">Prompts, typing, files, keys</b><span><code>PP Neue Montreal Mono</code></span></div>
+  <div class="row"><b style="font-weight:500">Labels and times</b><span class="lab">PP Neue Montreal Mono Medium</span></div>
+</div>
+
+</main>
+</body>
+</html>
