@@ -2,7 +2,7 @@
 
 In plain words: every older brand, website and media version lives here, sorted by type. Nothing in here is current. For the current version of anything, open [BRAND_REGISTER.md](../BRAND_REGISTER.md).
 
-Filed 16 November 2026 with Brad's approval: "I approve access and management of all files in this process regardless of any standing rules. I want you to run the most logical and stable solution for the brand and associated media file cleanup." Nothing was deleted. A full copy of every moved file, taken before the move, is in `/Users/admin/Developer/_brand_tidy_backup_20261116/` (except the Pangram font pack, whose original is in `/Users/admin/Downloads/the-pangram-pangram-font`).
+Filed 16 November 2026 with Brad's approval: "I approve access and management of all files in this process regardless of any standing rules. I want you to run the most logical and stable solution for the brand and associated media file cleanup." Nothing was deleted by the move. A full copy of every moved file was kept until 16 November 2026, then deleted after Brad approved it and the layout was checked (every file was in the archive; the only exceptions were `.DS_Store` files and 16 local proof copies whose commits are on GitHub). The Pangram font pack original is in `/Users/admin/Downloads/the-pangram-pangram-font`.
 
 ## The filing rule
 
@@ -28,7 +28,7 @@ Filed 16 November 2026 with Brad's approval: "I approve access and management of
 
 ## Old review records whose links were changed
 
-Some pages in `Review_Records/` linked to files that moved. Their links were rewritten so they still open. [Review_Records/RELINK_RECORD.json](Review_Records/RELINK_RECORD.json) lists every file whose links changed anywhere in the project: SHA-256 before and after, and each exact text change. The unedited originals are in the backup named above, so old proofs that recorded a file's SHA-256 can still be checked.
+Some pages in `Review_Records/` linked to files that moved. Their links were rewritten so they still open. [Review_Records/RELINK_RECORD.json](Review_Records/RELINK_RECORD.json) lists every file whose links changed anywhere in the project: SHA-256 before and after, and each exact text change. The unedited originals were in the backup, which has since been deleted. The "before" SHA-256 in the record is now the only trace of the original file.
 
 ## Old path to new path
 
