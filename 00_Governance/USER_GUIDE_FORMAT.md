@@ -2,7 +2,7 @@
 
 In plain words: this is how a Clarity Engine guide, manual or training lesson looks. It copies the layout of Brad's Field Guide and uses the brand fonts and colours.
 
-Status: draft for Brad to approve, 16 November 2026. Once approved it moves to `01_Brand_System/Current/` beside the guide and document style page. The words follow [WRITING_RULES.md](WRITING_RULES.md).
+Status: approved by Brad as written, 17 November 2026. It moves to `01_Brand_System/Current/` beside the guide and document style page. The words follow [WRITING_RULES.md](WRITING_RULES.md).
 
 Sample page: [USER_GUIDE_FORMAT_SAMPLE.html](USER_GUIDE_FORMAT_SAMPLE.html) (open in Chrome).
 

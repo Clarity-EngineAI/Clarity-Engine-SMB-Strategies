@@ -2,7 +2,7 @@
 
 In plain words: every guide and lesson reads like a software manual. Short numbered actions, exact names, no explaining.
 
-Status: draft for Brad to read, 16 November 2026. Not yet applied to any lesson. Layout and fonts are in [USER_GUIDE_FORMAT.md](USER_GUIDE_FORMAT.md).
+Status: approved by Brad as written, 17 November 2026. Layout and fonts are in [USER_GUIDE_FORMAT.md](USER_GUIDE_FORMAT.md).
 
 Quality bar: Brad's `Claude Workspace Field Guide.html` (main folder, `Archive/Training/`).
 
