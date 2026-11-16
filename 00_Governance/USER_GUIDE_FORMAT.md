@@ -22,7 +22,7 @@ Three faults made every build repeat the same mistakes:
 4. Small labels: PP Neue Montreal Mono Medium, 12 px, capitals, spaced 0.08 em. This covers section eyebrows, callout labels (YOU SHOULD SEE, GOOD TO KNOW, STOP), the step time and table headings.
 5. Menu paths and buttons: PP Neue Montreal Medium inside a key shape, with › between keys. Key shape: white, 1 px Rule border, 2 px bottom border, 6 px corners.
 6. A button named in a sentence without a path: PP Neue Montreal Medium, no key shape.
-7. Step numbers and action-line numbers: PP Neue Montreal Mono Medium.
+7. Step numbers and action-line numbers: plain numbers in PP Neue Montreal Medium, such as "1.". No box, tile or circle around a number (Brad, 17 Nov 2026: boxed numbers mess the page up and make it harder to follow).
 
 PP Neue Montreal Mono is in the Pangram pack already in `01_Brand_System/Current/fonts-local/Neue Montreal Mono/web/`. Two files are needed: Regular and Medium.
 
@@ -33,7 +33,7 @@ How this maps from the Field Guide: Bricolage Grotesque becomes Neue Montreal Me
 From the guide and document style page:
 
 1. Text, links and focus outline: Tidal ink #051C1F. Page: white.
-2. Step number tile, Done state and progress bar: mint #c5e5cb.
+2. Done state and progress bar: mint #c5e5cb.
 3. Copy box: lilac #cec8f4 header band, prompt text on pale grey #ebe9ef.
 4. Words to type in a line, file names, keys: pale grey #ebe9ef behind them.
 5. You should see: 4 px mint left edge, no fill.
@@ -48,7 +48,7 @@ From the guide and document style page:
 3. What you need: short list. Item in Medium, then one clause.
 4. Stop box: one at most, before step 1.
 5. How it fits together: one diagram of boxes and arrows, with a written version for screen readers. Stacks top to bottom on a phone.
-6. Steps. Head row: number tile, heading, time, one Done tick. Then why line, action lines, copy box, You should see.
+6. Steps. Head row: plain step number, heading, time, one Done tick. Then why line, action lines, copy box, You should see.
 7. Use it every day: command cards and short recipes.
 8. Get good at it: weak and better prompt boxes, a prompt library (closed rows, each a copy box), a fixes table (What happened, What to do), and Words to know at the end.
 9. Footer: who to contact when a screen does not match the guide.

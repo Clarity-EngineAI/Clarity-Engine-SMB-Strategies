@@ -64,20 +64,21 @@ section{display:grid;gap:16px;min-width:0}
 .part{border-top:2px solid var(--ink);padding-top:10px}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .head .l{display:flex;align-items:center;gap:14px}
-.num{font:500 1rem var(--mono);width:2.3rem;height:2.3rem;display:grid;place-items:center;background:var(--mint);flex:none}
+.num{font:500 1.6rem/1.15 var(--body);letter-spacing:-.02em;flex:none}
 .tick{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);padding:5px 12px;min-height:44px;font-weight:500;cursor:pointer}
 .tick input{width:18px;height:18px;accent-color:var(--ink);margin:0}
 .tick:has(input:checked){background:var(--mint)}
 ol.do{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
 ol.do>li{counter-increment:d;display:grid;grid-template-columns:2.1rem 1fr;gap:10px}
-ol.do>li::before{content:counter(d);font:500 .85rem var(--mono);border:1.5px solid var(--ink);width:1.7rem;height:1.7rem;display:grid;place-items:center;margin-top:1px}
+ol.do>li::before{content:counter(d) '.';font:500 1rem/1.6 var(--body);text-align:right}
 ul.plain{margin:0;padding-left:1.2rem;display:grid;gap:8px}
 .see{border-left:4px solid var(--mint);padding:4px 0 4px 14px}
 .see .lab,.note .lab{display:block;margin-bottom:2px}
 .note{padding:12px 16px}
 .note.know{border:1px solid var(--rule)}.note.know .lab{background:var(--yellow);display:inline-block;padding:2px 8px;margin-bottom:6px}
 .note.stop{background:var(--yellow);border-left:6px solid var(--ink)}
-.note.tip{border:1px solid var(--rule)}.note.tip .lab{background:var(--mint);display:inline-block;padding:2px 8px;margin-bottom:6px}
+.note.tip{border:1px solid var(--rule)}
+.with{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px;justify-self:start}.note.tip .lab{background:var(--mint);display:inline-block;padding:2px 8px;margin-bottom:6px}
 
 /* Copy boxes */
 .copy{border:1px solid var(--rule);min-width:0}
@@ -120,8 +121,8 @@ ul.plain{margin:0;padding-left:1.2rem;display:grid;gap:8px}
 
 /* Teach loop */
 .loop{margin:0;padding:0;list-style:none;counter-reset:l;display:grid;gap:8px}
-.loop li{counter-increment:l;border:1px solid var(--rule);padding:10px 14px 10px 52px;position:relative}
-.loop li::before{content:counter(l);position:absolute;left:12px;top:10px;font:500 .85rem var(--mono);background:var(--mint);width:1.7rem;height:1.7rem;display:grid;place-items:center}
+.loop li{counter-increment:l;border:1px solid var(--rule);padding:10px 14px 10px 44px;position:relative}
+.loop li::before{content:counter(l) '.';position:absolute;left:14px;top:10px;font-weight:500}
 .loop li b{display:block}
 
 /* Commands */
@@ -315,6 +316,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <section id="s1" aria-labelledby="s1-h">
   <div class="part"><p class="eyebrow">Set it up</p></div>
   <div class="head"><div class="l"><span class="num">1</span><h2 id="s1-h">Install Claude</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s1"> Done</label></div></div>
+  <p class="with">Clarity Engine does this with you</p>
   <ol class="do">
     <li><span>Open your web browser and go to <code>claude.com/download</code>.</span></li>
     <li><span>Click the download for your computer (Mac or Windows).</span></li>
@@ -327,6 +329,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 2 ============ -->
 <section id="s2" aria-labelledby="s2-h">
   <div class="head"><div class="l"><span class="num">2</span><h2 id="s2-h">Make your folder</h2></div><div class="l"><span class="time">2 min</span><label class="tick"><input type="checkbox" id="done-s2"> Done</label></div></div>
+  <p class="with">Clarity Engine does this with you</p>
   <p>This one folder becomes Claude's desk. Everything it saves and everything it makes goes in here, so you always know where to look.</p>
   <ol class="do">
     <li><span>Open <b>Finder</b> (Mac) or <b>File Explorer</b> (Windows).</span></li>
@@ -340,6 +343,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 3 ============ -->
 <section id="s3" aria-labelledby="s3-h">
   <div class="head"><div class="l"><span class="num">3</span><h2 id="s3-h">Switch on the tools</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s3"> Done</label></div></div>
+  <p class="with">Clarity Engine does this with you</p>
   <p>To open Settings, click your initials or name in the bottom-left corner of Claude, then click <b>Settings</b>.</p>
   <ol class="do">
     <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Capabilities</span></span>. Turn on <b>Code execution and file creation</b>. Claude needs this to make Word files, slides and spreadsheets.</span></li>
@@ -353,6 +357,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 4 ============ -->
 <section id="s4" aria-labelledby="s4-h">
   <div class="head"><div class="l"><span class="num">4</span><h2 id="s4-h">Paste the Rulebook</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s4"> Done</label></div></div>
+  <p class="with">Clarity Engine does this with you</p>
   <p>The Rulebook tells Claude how to behave in every task: short answers, no fluff, no emojis, no made-up facts, drafts only, and your commands. You paste it into two places. The long one is for Cowork, where you'll do most of your work. The short one covers ordinary chats.</p>
   <ol class="do">
     <li><span>Click <b>Copy</b> on the long Rulebook below.</span></li>
@@ -437,6 +442,7 @@ When I type /log-this: give me a short note of what we did, decisions, facts wit
 <!-- ============ STEP 5 ============ -->
 <section id="s5" aria-labelledby="s5-h">
   <div class="head"><div class="l"><span class="num">5</span><h2 id="s5-h">Connect email and calendar</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s5"> Done</label></div></div>
+  <p class="with">Clarity Engine does this with you</p>
   <p>A connector is a key you give Claude so it can look at one of your apps. Your email and your calendar are two separate keys, so you connect them one at a time.</p>
   <ol class="do">
     <li><span>Go to <span class="path"><span class="key">Customize</span><span class="sep">›</span><span class="key">Connectors</span></span>. (In some versions it's under Settings, or you hover over Connectors and click <b>Manage connectors</b>.)</span></li>
@@ -454,6 +460,7 @@ When I type /log-this: give me a short note of what we did, decisions, facts wit
 <!-- ============ STEP 6 ============ -->
 <section id="s6" aria-labelledby="s6-h">
   <div class="head"><div class="l"><span class="num">6</span><h2 id="s6-h">Build your folders</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s6"> Done</label></div></div>
+  <p class="with">Clarity Engine does this with you</p>
   <p>Now you'll start your first Cowork task and ask Claude to build its own filing system inside your folder.</p>
   <ol class="do">
     <li><span>In Claude, switch to <b>Cowork</b>. The switch sits at the top of the window or in the message box. If you can't see one, your app has merged Cowork into normal chat and you're already there.</span></li>

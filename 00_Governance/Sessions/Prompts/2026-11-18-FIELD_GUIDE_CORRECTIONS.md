@@ -14,9 +14,10 @@ Model: Opus 5.5, high effort, on Mac. Paste into Claude. Folder: `/Users/admin/D
 - WRITING_RULES.md and USER_GUIDE_FORMAT.md: approved by Brad as written, 17 Nov 2026.
 - Not started: the old plan in `2026-11-17-APPLY_GUIDE_RULES.md` steps 1 to 5 (tests and lesson rewrite in the training builder). Held, because the field guide may replace the ten-lesson format.
 
-## Open decision for Brad
+## Decided by Brad, 17 Nov 2026
 
-The guide teaches setup steps (install, settings, connectors). The 14 Nov rule says Clarity Engine does setup and training covers use only. Recommended: keep the guide as the client handbook, and mark Steps 1 to 6 as "Clarity Engine does this with you" rather than removing them.
+- Steps 1 to 6 carry the label "Clarity Engine does this with you". Done.
+- No boxed numbers in any document: plain "1." numbers only. Done in the field guide, the format sample, USER_GUIDE_FORMAT.md rule 7 and `pack.py` (setup plan and training styles; 107 pack, setup plan and training tests pass). Still boxed: the brand kit examples in `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/` (index.html, examples/setup-plan.html, examples/flyer.html), held for Brad's sign-off because they are brand files. The three demo training samples were not rebuilt.
 
 ## Paste this
 

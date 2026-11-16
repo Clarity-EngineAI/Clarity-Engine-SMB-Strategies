@@ -23,13 +23,13 @@ p{margin:0}
 section{display:grid;gap:16px}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .head .l{display:flex;align-items:center;gap:14px}
-.num{font:500 1rem var(--mono);width:2.3rem;height:2.3rem;display:grid;place-items:center;background:var(--mint);flex:none}
+.num{font:500 1.6rem/1.15 var(--body);letter-spacing:-.02em;flex:none}
 .tick{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);padding:5px 12px;min-height:44px;font-weight:500}
 .tick input{width:18px;height:18px;accent-color:var(--ink);margin:0}
 .tick:has(input:checked){background:var(--mint)}
 ol.do{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
 ol.do>li{counter-increment:d;display:grid;grid-template-columns:2.1rem 1fr;gap:10px}
-ol.do>li::before{content:counter(d);font:500 .85rem var(--mono);border:1.5px solid var(--ink);width:1.7rem;height:1.7rem;display:grid;place-items:center;margin-top:1px}
+ol.do>li::before{content:counter(d) '.';font:500 1rem/1.6 var(--body);text-align:right}
 .path{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center}
 .key{font:500 .92em var(--body);background:var(--white);border:1px solid var(--rule);border-bottom-width:2px;border-radius:6px;padding:0 7px;white-space:nowrap}
 .sep{opacity:.6}

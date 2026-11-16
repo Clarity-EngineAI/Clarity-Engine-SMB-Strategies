@@ -381,8 +381,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid
 .feature{counter-increment:f;border:1px solid var(--rule);margin:1.25rem 0;padding:0 0 1rem}
 .page{counter-reset:f}
 .feature>h3{display:flex;align-items:center;gap:.75rem;margin:0;padding:.9rem 1rem;border-bottom:4px solid #ffd64e;font-size:1.5rem}
-.feature>h3::before{content:counter(f);display:inline-flex;align-items:center;justify-content:center;width:2.2rem;height:2.2rem;background:#c5e5cb;color:var(--ink);font:600 1.1rem 'PP Neue Montreal',sans-serif;flex-shrink:0}
-.feature:nth-of-type(even)>h3::before{background:#cec8f4}
+.feature>h3::before{content:counter(f) '.';color:var(--ink);flex-shrink:0}
 .feature>*:not(h3){margin-left:1rem;margin-right:1rem}
 .feature>h3+p{margin-top:.75rem;color:var(--slate)}
 .label{font-weight:600;font-size:.95rem;letter-spacing:.07em;text-transform:uppercase;padding:.4rem .75rem;margin:1.25rem 0 0;background:#cec8f4;color:var(--ink)}
@@ -402,7 +401,7 @@ table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{border:1px solid
 .steps{list-style:none;counter-reset:s;padding:0!important}
 .steps li{counter-increment:s;position:relative;padding:.7rem .5rem .7rem 6.2rem;border-bottom:1px solid var(--rule);min-height:2.2rem}
 .steps li:last-child{border-bottom:0}
-.steps li::before{content:counter(s);position:absolute;left:.5rem;top:.6rem;width:2rem;height:2rem;background:#c5e5cb;color:var(--ink);text-align:center;line-height:2rem;font-weight:600}
+.steps li::before{content:counter(s) '.';position:absolute;left:.5rem;top:.7rem;width:2rem;color:var(--ink);text-align:right;font-weight:600}
 .steps label{cursor:pointer;display:block}
 .steps input{position:absolute;left:3rem;top:.85rem;width:1.5rem;height:1.5rem;accent-color:var(--ink)}
 .steps li:has(input:checked) span{color:var(--leaf)}
