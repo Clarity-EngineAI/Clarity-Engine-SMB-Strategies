@@ -232,7 +232,7 @@ LESSONS = [
         key='ongoing', title='Ongoing work', needs=['work_account'],
         goal='After this lesson, you can ask {ai} for a plan first, so a long job stays on track.',
         you_need=[],
-        before_note='Optional, for a long chat: ask "Summarise what we have decided so far as a short list of 6 points I can paste into a new chat." Then paste the summary into a new chat.',
+        before_note='Long chat? Ask: "Summarise what we decided as 6 points." Paste the answer into a new chat.',
         tags=('Without a plan', 'With a plan'),
         example_before='"Write a follow-up to a quote." The AI writes the whole thing its own way.',
         example_after='"Before you write anything, give me a numbered plan of 3 to 5 steps. Wait for my OK." You fix the plan, then the work starts.',

@@ -149,9 +149,8 @@ def _lines(lesson, rows_in, ctx):
 
 
 def _actions(rows, fid, extra=''):
-    """Numbered actions, one each, with a tick box. Every tick has its own saved field id, so ticks are kept like notes."""
-    return (f'<ol class="steps{extra}">' + ''.join(f'<li><label><input type="checkbox" data-f="{fid}-{i}" value="yes"> <span>{r}</span></label></li>'
-                                                for i, r in enumerate(rows, 1)) + '</ol>')
+    """Numbered actions, one each, no tick boxes. A step has one Done box, added by render_lesson (Brad, 16 Nov 2026: manual style)."""
+    return f'<ol class="steps{extra}">' + ''.join(f'<li><span>{r}</span></li>' for r in rows) + '</ol>'
 
 
 def _result(check, fix):
@@ -239,21 +238,19 @@ def render_lesson(lesson, number, previous, card, record, inputs):
     tags = lesson.get('tags')
     quote = (lambda t: f'“{t}”') if not tags else (lambda t: t)
     tag_a, tag_b = tags or ('Before', 'After')
-    notes = lesson['example_note'] if isinstance(lesson['example_note'], list) else [lesson['example_note']]
     html.append('<h3 class="sec">See a finished example</h3>'
                 f'<div class="ex bad"><p class="tag">{_e(tag_a)}</p><p>{quote(_e(_fill(lesson["example_before"], ctx)))}</p></div>'
                 f'<div class="ex good"><p class="tag">{_e(tag_b)}</p><p>{quote(_e(_fill(lesson["example_after"], ctx)))}</p></div>'
-                + ''.join(f'<p>{_e(_fill(n, ctx))}</p>' for n in notes if not _held(n, ctx)))
+)
     if lesson.get('stays_out'):
         html.append(_stays_out(record, inputs, contact))
     html.append(f'<h3 class="sec">Do it, one step at a time</h3><p class="sub">{NEXT_STEP}<br>{_e(lessons.REAL_JOB)}</p>')
     card_check = _card_line(feature['steps'][use['index']], use['feature'], use['index']) + ' ' if use and use['use'] == 'line' else ''
-    explain = _fill(lesson['explain'], ctx).replace('{plain}', (feature.get('plain', '') or ' ')[0].lower() + feature.get('plain', '')[1:])
     steps = []
     for n, step in enumerate(lesson['steps'], 1):
         body = ''
         if n == 1:
-            body += f'<p>{_e(explain)}{" " if explain else ""}{_e(PROMPT_WORD)}</p>' + ''.join(_copybox(name, text) for name, text in lesson['ready'])
+            body += ''.join(_copybox(name, text) for name, text in lesson['ready'])
         if step.get('note'):
             body += f'<p>{_e(step["note"])}</p>'
         if n == 1 and lesson.get('made_up'):
@@ -267,6 +264,7 @@ def render_lesson(lesson, number, previous, card, record, inputs):
         if step.get('voice') and ctx['voice']:
             check += '<br>' + _e(lessons.VOICE_CHECK)
         body += _result(check, _e(_fill(step['fix'], ctx)))
+        body += f'<p class="stepdone"><label><input type="checkbox" data-f="{key}-s{n}-done" value="yes"> Done</label></p>'
         steps.append(_step(n, step.get('title', lessons.STEP_TITLES[n - 1]), body, open_=n == 1))
     html.append(''.join(steps))
     # Stuck path, once (check 19).
@@ -384,7 +382,7 @@ fieldset.field{border:0;padding:0}fieldset.field legend{font-weight:600;padding:
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .tip{display:inline-block;margin-left:.75rem;font-weight:600}
 .copy .copybtn+.tip:empty,.savebox .tip:empty{margin:0}
-details.step:has(ol.steps:not(.alt) input:checked):not(:has(ol.steps:not(.alt) input:not(:checked)))>summary::after{content:'Done';margin-left:auto;padding:0 .5rem;background:var(--white);font-weight:600}
+details.step:has(.stepdone input:checked)>summary::after{content:'Done';margin-left:auto;padding:0 .5rem;background:var(--white);font-weight:600}
 .warn{border:0;border-left:6px solid #ffd64e;background:var(--white);padding:.5rem .75rem}
 .savebox{border:1px solid var(--rule);border-left:4px solid #cec8f4;padding:.75rem 1rem;margin:1.5rem 0}
 .savebox p{margin:0 0 .5rem}

@@ -174,16 +174,23 @@ class TrainingTests(unittest.TestCase):
         self.assertIn('--red:#8D1B19', pack.STYLE)                                         # the setup plan's shared style is not changed here
         self.assertIn('--ink:#051C1F', html)
 
-    def test_every_step_tick_is_saved_under_its_own_name(self):                          # Brad, 15 Nov 2026
+    def test_manual_style_one_done_box_per_step_and_no_ticks_on_lines(self):             # Brad, 16 Nov 2026
         html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
         for _, key, _, page, _ in self.lessons_in(html, shown):
             for n in range(1, 5):
-                ticks = re.findall(rf'data-f="({key}-s{n}-\d+)"', page)
-                self.assertTrue(ticks, f'{key} step {n}')
-                self.assertEqual(ticks, [f'{key}-s{n}-{i}' for i in range(1, len(ticks) + 1)])
+                self.assertEqual(re.findall(rf'data-f="({key}-s{n}-[^"]*)"', page), [f'{key}-s{n}-done'], f'{key} step {n}')
         for ol in re.findall(r'<ol class="steps[^"]*">(.*?)</ol>', html, flags=re.S):
-            for li in re.findall(r'<li>(.*?)</li>', ol, flags=re.S):
-                self.assertRegex(li, r'type="checkbox" data-f="[^"]+" value="yes"')
+            self.assertNotIn('type="checkbox"', ol)                                        # no tick box on an instruction line
+
+    def test_manual_style_no_paragraph_of_explaining(self):                              # Brad, 16 Nov 2026: "word salad", asked many times
+        html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
+        for _, key, _, page, _ in self.lessons_in(html, shown):
+            for p in re.findall(r'<p(?: [^>]*)?>(.*?)</p>', re.sub(r'<div class="(?:copy|result)">.*?</div>', '', page, flags=re.S), flags=re.S):
+                if p.startswith('<strong>Quick recap:'):
+                    continue                                                           # a question and its answer, not explaining
+                words = len(re.sub(r'<[^>]+>', '', p).split())
+                self.assertLessEqual(words, 30, f'{key}: a paragraph of {words} words. Write it as a numbered line or cut it: {p[:80]}')
+        self.assertNotIn('A prompt is the message you send to the AI', html)
 
     def test_save_my_notes_is_on_every_lesson_and_no_line_mentions_private_windows(self):
         html, shown, _, _ = self.build(self.chatgpt('Business', 'No'))
@@ -440,7 +447,7 @@ class TrainingTests(unittest.TestCase):
         page = strip_html(self.lesson_html(html, 'Ongoing work'))
         self.assertEqual(lessons.LESSONS[5]['come_back'], 'Why ask for a plan first?')
         self.assertEqual(len(lessons.LESSONS[5]['ready']), 2)
-        self.assertIn('Optional, for a long chat', page)
+        self.assertIn('Long chat? Ask', page)
 
     # Starter and opening
     def test_never_used_ai_gets_the_starter_first_and_others_do_not(self):
@@ -522,15 +529,10 @@ class TrainingTests(unittest.TestCase):
         self.assertNotIn('bullet', strip_html(html).lower())
         self.assertIn("customers' homes. (your business)", strip_html(html))
 
-    def test_r16_voice_check_can_fail_and_every_do_line_has_a_tick_box(self):
+    def test_r16_voice_check_can_fail(self):
         self.assertNotIn('or none at all', ''.join(str(l) for l in lessons.LESSONS))
         self.assertIn('starts like you, signs off like you and sounds like you', ''.join(str(l) for l in lessons.LESSONS))
         html, _, _, _ = self.build(self.chatgpt('Business'))
-        ols = re.findall(r'<ol class="steps[^"]*">(.*?)</ol>', html, flags=re.S)
-        self.assertTrue(ols)
-        for ol in ols:
-            lis = re.findall(r'<li>(.*?)</li>', ol, flags=re.S)
-            self.assertTrue(lis and all('type="checkbox" data-f=' in li for li in lis))
         self.assertNotIn(' Done</span>', html)                                                # no per-line Done
         self.assertIn("summary::after{content:'Done'", html)                                  # Done shows on the step bar
 

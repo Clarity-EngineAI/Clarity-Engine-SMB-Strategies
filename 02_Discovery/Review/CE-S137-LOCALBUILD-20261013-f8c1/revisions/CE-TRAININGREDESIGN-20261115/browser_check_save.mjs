@@ -14,14 +14,13 @@ const sec = p.locator('section.page').filter({has: p.locator('#privacy-box')});
 const step1 = sec.locator('details.step').first();
 const doneMark = () => step1.locator('summary').evaluate(s => getComputedStyle(s, '::after').content);
 r.done_before = await doneMark();
-const ticks = step1.locator('.steps input');
+const ticks = step1.locator('.stepdone input');
 for (let i = 0; i < await ticks.count(); i++) await ticks.nth(i).check();
 r.done_after_all_ticked = await doneMark();
-r.line_done_mark = await step1.locator('.steps li span').first().evaluate(e => getComputedStyle(e, '::after').content);
 await p.locator('#privacy-box').fill('Step 1 worked first time.');
 await p.locator('#privacy-box').dispatchEvent('input');
 await p.reload();
-r.ticks_kept_after_reload = await step1.locator('.steps input:checked').count() + ' of ' + await ticks.count();
+r.ticks_kept_after_reload = await step1.locator('.stepdone input:checked').count() + ' of ' + await ticks.count();
 r.note_kept_after_reload = await p.locator('#privacy-box').inputValue();
 const btn = sec.locator('.copy .copybtn').nth(1);
 r.copy_button_spoken_name = await btn.evaluate(b => b.textContent.trim());
@@ -42,7 +41,7 @@ await p.locator('.savebox').first().screenshot({path: path.join(out, 'proto-save
 const ctx2 = await browser.newContext();
 const p2 = await ctx2.newPage();
 await p2.goto(pathToFileURL(saved).href);
-r.saved_copy_ticks = await p2.locator('section.page').filter({has: p2.locator('#privacy-box')}).locator('details.step').first().locator('.steps input:checked').count();
+r.saved_copy_ticks = await p2.locator('section.page').filter({has: p2.locator('#privacy-box')}).locator('details.step').first().locator('.stepdone input:checked').count();
 r.saved_copy_note = await p2.locator('#privacy-box').inputValue();
 r.saved_copy_warning_hidden = await p2.locator('#nosave').isHidden();
 // Browser that blocks storage: the calm warning shows.
