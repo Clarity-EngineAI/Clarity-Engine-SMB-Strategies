@@ -18,7 +18,7 @@ Filed 16 November 2026 with Brad's approval: "I approve access and management of
 | [Website/](Website/) | Website mockups, compare pages, strategy and copy drafts |
 | [Brand_Rules/](Brand_Rules/) | Old brand kits, style guides and brand system drafts |
 | [Colours/](Colours/) | Colour reviews and palettes that were not chosen |
-| [Fonts/](Fonts/) | Font packs and font trials (the Pangram pack is ignored by git; it exists on Brad's Mac only) |
+| [Fonts/](Fonts/) | Font packs and font trials (the Pangram pack was removed from the project after the move; the original is in `/Users/admin/Downloads/the-pangram-pangram-font`) |
 | [Logo_Brand_Kit/](Logo_Brand_Kit/) | Old logo files and logo packs |
 | [Images/](Images/) | Old pictures and screenshots |
 | [Document_Templates/](Document_Templates/) | Old document and newsletter templates |
@@ -78,8 +78,8 @@ Files counted before and after each move matched. Paths are from the project fol
 | `01_Brand_System/ChatGPT Image 29 Oct 2026, 01_45_04a.png` | `01_Brand_System/_Archive/Images/ChatGPT Image 29 Oct 2026, 01_45_04a.png` | 1 |
 | `01_Brand_System/Website - screenshots` | `01_Brand_System/_Archive/Images/Website - screenshots` | 16 |
 | `01_Brand_System/Monthly_Series` | `01_Brand_System/_Archive/Document_Templates/Monthly_Series` | 8 |
-| `01_Brand_System/the-pangram-pangram-font-starter-pack-explore-pitch_-explore-pitch_bbbf1553150a72f8` | `01_Brand_System/_Archive/Fonts/the-pangram-pangram-font-starter-pack-explore-pitch_-explore-pitch_bbbf1553150a72f8` | 4933 |
-| `01_Brand_System/the-pangram-pangram-font-starter-pack-explore-pitch_-explore-pitch_bbbf1553150a72f8.zip` | `01_Brand_System/_Archive/Fonts/the-pangram-pangram-font-starter-pack-explore-pitch_-explore-pitch_bbbf1553150a72f8.zip` | 1 |
+| `01_Brand_System/the-pangram-pangram-font-starter-pack-explore-pitch_-explore-pitch_bbbf1553150a72f8` | Removed from the project after the move; original in `/Users/admin/Downloads/the-pangram-pangram-font` | 4933 |
+| `01_Brand_System/the-pangram-pangram-font-starter-pack-explore-pitch_-explore-pitch_bbbf1553150a72f8.zip` | Removed from the project after the move; original in `/Users/admin/Downloads/the-pangram-pangram-font` | 1 |
 | `01_Brand_System/Review` | `01_Brand_System/_Archive/Review_Records/Review` | 21069 |
 | `01_Brand_System/PHOTO_INDEX.md` | `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/PHOTO_INDEX.md` | 1 |
 | `01_Brand_System/TIDY_BRANDING_PROMPT.md` | `00_Governance/Sessions/Prompts/TIDY_BRANDING_PROMPT.md` | 1 |
