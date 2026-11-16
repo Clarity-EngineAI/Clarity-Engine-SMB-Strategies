@@ -19,13 +19,22 @@ Model: Opus 5.5, high effort, on Mac. Paste into Claude. Folder: `/Users/admin/D
 - Steps 1 to 6 carry the label "Clarity Engine does this with you". Done.
 - No boxed numbers in any document: plain "1." numbers only. Done in the field guide, the format sample, USER_GUIDE_FORMAT.md rule 7 and `pack.py` (setup plan and training styles; 107 pack, setup plan and training tests pass). Still boxed: the brand kit examples in `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/` (index.html, examples/setup-plan.html, examples/flyer.html), held for Brad's sign-off because they are brand files. The three demo training samples were not rebuilt.
 
-## Phone view: Brad says it needs a full assessment (17 Nov 2026)
+## Done 18 Nov 2026
 
-Brad's screenshot of the phone view showed boxed done numbers and dot markers in the contents list. Both fixed 17 Nov: no dots, and a done step shows a small Done tag. The rest of the phone view has not been assessed. The test browser could not go below 500 px; use device emulation (chrome-devtools `emulate`) for 320 px and 375 px.
+- Phone view assessed at 320 px and 375 px (device emulation) and fixed: 44 px contents links, copy button beside its title, tables stack into cards, tighter hero and brief, Contents jump button, no stray full stop after menu paths. No sideways scroll. Not checked: Safari, a real phone, print, iPhone download.
+- Every copy opens with no step ticked. Ticks are kept per file in the browser, and "Save my progress" downloads a copy with the ticks written inside ("<name> - my progress.html"). Tested: tick, save, clear storage, open the saved copy, ticks return.
+- Three guides now build from `build_field_guide.py`: Claude (`field_guide_source.html`), ChatGPT (`field_guide_source_chatgpt.html`) and Copilot (`field_guide_source_copilot.html`). Same CSS and script in all three.
+- ChatGPT and Copilot versions were written by helpers from the Claude one and checked against help.openai.com, support.microsoft.com and learn.microsoft.com. Screens they could not confirm carry a "Check this screen" note (ChatGPT 9, Copilot 11).
+
+## Next
+
+1. Brad reads the ChatGPT and Copilot guides and gives corrections. Menu names for both products are still changing, so every "Check this screen" note needs a look in a live account.
+2. Claims to check by hand: ChatGPT token numbers in the backpack section (taken from a search snippet), `chatgpt.com/schedules`, whether ChatGPT scheduled tasks can read a calendar; Copilot notebook instructions (reported as unreliable), whether Cowork scheduled prompts need the computer on.
+3. Then decide whether the training builder makes guides like these.
 
 ## Paste this
 
-Read `00_Governance/Sessions/Prompts/2026-11-18-FIELD_GUIDE_CORRECTIONS.md`. Open `11_Training_and_Adoption/Field_Guide/Claude Workspace Field Guide.html` in Chrome. Task: assess the whole guide on a phone and fix it. Run `/impeccable audit` on `field_guide_source.html` at 320 px and 375 px (device emulation), screenshot every section, then fix what it finds: spacing, the contents list, tables, copy boxes, the example brief, step heads. No boxed numbers. Rebuild with `build_field_guide.py`. Then apply any corrections Brad gives in chat.
+Read `00_Governance/Sessions/Prompts/2026-11-18-FIELD_GUIDE_CORRECTIONS.md`. Open the three guides in `11_Training_and_Adoption/Field_Guide/` in Chrome. Apply Brad's corrections in chat to the matching `field_guide_source*.html`, rebuild with `build_field_guide.py`, and check each at 320 px.
 
 Open items outside this branch (main folder, branch `claude/website-rethink-20261104`):
 - `00_Governance/PROJECT_SCOPE_SUMMARY.md` line 49 still names the retired web and print guide. Fix the pointer.
