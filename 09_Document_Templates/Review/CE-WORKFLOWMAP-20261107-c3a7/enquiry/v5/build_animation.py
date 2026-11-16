@@ -49,7 +49,7 @@ def doc(css,content):
 (H/'enquiry-animation.html').write_text(doc(M.fonts+CSS,M.filter_svg+body.replace('LOGO_PATH',A+'LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg')))
 portablecss=CSS.replace("'PP Neue Montreal',Arial,sans-serif",'Arial,Helvetica,sans-serif').replace("'PP Frama',Arial,sans-serif",'Arial,Helvetica,sans-serif')+'\n.portable-brand{width:116px;height:28px}@media(max-width:700px){.portable-brand{width:102px;height:24px}}'
 (H/'enquiry-animation-portable.html').write_text(doc(portablecss,body.replace('<img class="brand" src="LOGO_PATH" alt="Clarity Engine">',M.svglogo)))
-source=R/'01_Brand_System/Website_Mockup_v12/index.html'; site=source.read_text().replace('<head>','<head><base href="'+source.parent.as_uri()+'/">',1)
+source=R/'01_Brand_System/_Archive/Website/Website_Mockup_v12/index.html'; site=source.read_text().replace('<head>','<head><base href="'+source.parent.as_uri()+'/">',1)
 start=site.index('  <!-- Layout 4: Switch panel. Builder walkthrough. -->');end=site.index('  <!-- Layout 5:',start)
 frame='<section class="sec ce-preview-section" style="padding:32px 0"><div class="wrap"><iframe id="ce-workflow-frame" title="Animated enquiry workflow" src="'+(H/'enquiry-animation.html').as_uri()+'?embed=1" style="display:block;width:100%;height:560px;border:0"></iframe></div></section><script>addEventListener("message",e=>{if(e.data&&e.data.type==="ce-workflow-height"&&e.source===document.getElementById("ce-workflow-frame").contentWindow)document.getElementById("ce-workflow-frame").style.height=e.data.height+"px"})</script>'
 (H/'website-fit-preview.html').write_text(site[:start]+frame+site[end:])

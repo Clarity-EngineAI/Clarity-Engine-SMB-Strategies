@@ -10,12 +10,12 @@ Pictures: [AUDIT_SHEET.html](AUDIT_SHEET.html) (one sheet, all results) and `pic
 
 | File | Format | True size | Sharp when used? |
 |---|---|---|---|
-| `assets/ce-logomark-black.svg` (= `Brand_Kit_v3/assets/CE_Logomark_Black.svg`) | Vector, 29 shapes, 1212 curve pieces, `width="913" height="941"`, no `viewBox` | Scales to any size | Yes. Error 0.2 to 2.8%, edge 0.96 to 0.99 at every size tested |
+| `assets/ce-logomark-black.svg` (= `_Archive/Brand_Rules/Brand_Kit_v3/assets/CE_Logomark_Black.svg`) | Vector, 29 shapes, 1212 curve pieces, `width="913" height="941"`, no `viewBox` | Scales to any size | Yes. Error 0.2 to 2.8%, edge 0.96 to 0.99 at every size tested |
 | `assets/ce-logomark-black.png` (= website, form, all old mockups, both `Clarity_Engine_Transfer*/Logomark_Black_MASTER.png`) | Picture, see-through | 1987 x 2048 | No. Error up to 5.0%, edge 0.80 (jagged) to 1.25 (blurred) |
 | `assets/ce-logomark-white.png` (= `Brand_Kit_v3/.../Logomark_White copy.png`) | Picture, see-through, clean white edges | 913 x 941 | Softer: edge up to 1.31. Shape differs from the black mark by 3.6% |
 | `assets/ce-favicon-website.svg` (= every mockup's `favicon.svg`) | SVG wrapper holding the full 1987 x 2048 PNG | 799 KB | No. A picture, not a vector. Old paper colour #fafbf8 |
 
-Wrong-brand files (`ce-lockup-*`, `ce-roundel-*`, 12 files plus copies in `Review/CE-S062/originals/`) stay retired. The old kit page `Brand_Kit_v3/index.html` still shows `ce-lockup-ink.svg`.
+Wrong-brand files (`ce-lockup-*`, `ce-roundel-*`, 12 files plus copies in `_Archive/Review_Records/Review/CE-S062/originals/`) stay retired. The old kit page `_Archive/Brand_Rules/Brand_Kit_v3/index.html` still shows `ce-lockup-ink.svg`.
 
 ## 2. Where the mark and the name appear
 
@@ -50,7 +50,7 @@ The prompt's suspects, tested: missing `viewBox` made no measurable difference i
 
 ## 5. Original vector found (added 28 October 2026, after the audit)
 
-Brad supplied the original vector source and confirmed in chat that he designed the mark and owns it outright (it was his Schoolwide mark). Source: `01_Brand_System/Logo Files Schoolwide.zip`. The Clarity Engine mark is that mark turned 90 degrees counter-clockwise. A side session made rotated copies in `LOGO_BRAND_KIT/SOURCE_VECTOR/` (`ce-logomark-black-rotated.svg`, `ce-logomark-white-rotated.svg`, viewBox 0 0 305 314, 31 shapes, original paths untouched) and an overlay check against the traced SVG.
+Brad supplied the original vector source and confirmed in chat that he designed the mark and owns it outright (it was his Schoolwide mark). Source: `01_Brand_System/_Archive/Logo_Brand_Kit/Logo Files Schoolwide.zip`. The Clarity Engine mark is that mark turned 90 degrees counter-clockwise. A side session made rotated copies in `LOGO_BRAND_KIT/SOURCE_VECTOR/` (`ce-logomark-black-rotated.svg`, `ce-logomark-white-rotated.svg`, viewBox 0 0 305 314, 31 shapes, original paths untouched) and an overlay check against the traced SVG.
 
 What I checked: the files exist, each has a viewBox and 31 shapes with far fewer curve pieces than the trace. What I did not check: the overlay itself (done by the other session, which reported no doubled edges), and the rotated files' sharpness with this audit's test.
 

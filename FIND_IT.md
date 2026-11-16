@@ -16,7 +16,7 @@ If a session changes where something lives, it updates this page before it finis
 - [Website strategy, version 2](12_Business/Marketing/WEBSITE_STRATEGY_V2.md): the new plan, five stages and the builder walkthrough, approved 4 Nov 2026 ([pictures](12_Business/Marketing/WEBSITE_STRATEGY_V2_DIAGRAMS.html)).
 - [Website names to decide](12_Business/Marketing/TERMS_TO_DECIDE.md): every website name still open (stages, quiz, buttons, menu), with a recommendation for each.
 - [Website v13 home page](01_Brand_System/Website_Mockup_v13_Document_Style/index.html): the current website look, in the document style (Brad kept it, 9 Nov 2026). Build new pages from this. Mockup only, not live.
-- [Website v12 and v13 side by side](01_Brand_System/Website_Mockup_v13_Compare/index.html): the older teal look next to the current one. Mockup only, not live.
+- [Website v12 and v13 side by side](01_Brand_System/_Archive/Website/Website_Mockup_v13_Compare/index.html): the older teal look next to the current one. Mockup only, not live.
 - [Website v11 launch list](12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md): what must be true before the new home page goes live (approved by Brad, 6 Nov 2026).
 - [Website wireframes, version 2](12_Business/Marketing/Website/Wireframes_v2/index.html): a layout drawing for each of the 26 pages, with every picture's size and ratio (in review; [version 1](12_Business/Marketing/Website/Wireframes/index.html) kept).
 - [Website picture slot map](12_Business/Marketing/Website/SLOT_MAP.md): every place a picture goes on the website, its size, and which picture fills it (approved for sizes).
@@ -39,14 +39,14 @@ If a session changes where something lives, it updates this page before it finis
 - [Brand kit pages](01_Brand_System/Current/LOGO_BRAND_KIT/KIT/index.html): open in a browser.
 - [Word and slide templates](01_Brand_System/Current/LOGO_BRAND_KIT/TEMPLATES/FIELD_GUIDE.md): what goes in each gap.
 - [Logo files](01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/), [email signature](01_Brand_System/Current/LOGO_BRAND_KIT/EMAIL_SIGNATURE/), [animated logo](01_Brand_System/Current/LOGO_BRAND_KIT/MOTION/), [picture prompts](01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/).
-- [Palette redo list](01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md): the six palette steps (in progress).
-- [Step 3 recoloured pictures](01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html): old and new website photos side by side (review).
+- [Palette redo list](01_Brand_System/_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md): the six palette steps (in progress).
+- [Step 3 recoloured pictures](01_Brand_System/_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html): old and new website photos side by side (review).
 
 ## Website
-- [Current website](01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html): the working copy.
-- [Website mockup, lively colours](01_Brand_System/Website_Mockup_v9/index.html): home and services restyled; for Brad to review, not the live site.
-- [Website mockup, three approaches side by side](01_Brand_System/Website_Mockup_v10_Compare/index.html): Editorial, Rail and Tiles; pick one. Not the live site.
-- [First-screen words copy](01_Brand_System/Website_v8_2_First_Screen_Copy/README.md): a copy for Brad's review, not yet the current site.
+- [Current website](01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/index.html): the working copy.
+- [Website mockup, lively colours](01_Brand_System/_Archive/Website/Website_Mockup_v9/index.html): home and services restyled; for Brad to review, not the live site.
+- [Website mockup, three approaches side by side](01_Brand_System/_Archive/Website/Website_Mockup_v10_Compare/index.html): Editorial, Rail and Tiles; pick one. Not the live site.
+- [First-screen words copy](01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy/README.md): a copy for Brad's review, not yet the current site.
 
 ## Client setup (form and guides)
 - [Discovery form, start here](02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/README.md): the current form. It runs on Brad's Mac.
@@ -76,6 +76,6 @@ If a session changes where something lives, it updates this page before it finis
 - [Saving policy](00_Governance/CE-130_ROUTINE_SAVING_POLICY.md)
 - [Clean-up list](00_Governance/Reviews/CE-CLEANUP-20261029/CLEANUP_LIST.md): what could be tidied or moved, and what was.
 
-- [Photo treatment choices](01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md): six finished designs, three colourways and the recipes for repeating them.
+- [Photo treatment choices](01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md): six finished designs, three colourways and the recipes for repeating them.
 - [PRODUCT.md](PRODUCT.md): who the website is for, what it says and what it must not do. Impeccable reads it. Review draft.
 - [DESIGN.md](DESIGN.md): the website look in one page (colours, fonts, layout, rules). Impeccable reads it. Review draft.

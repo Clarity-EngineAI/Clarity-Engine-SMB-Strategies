@@ -6,10 +6,10 @@ In plain words: one home page, one grid, one type scale, five section layouts. E
 
 ## Inputs read (Gate 0)
 - Launch list section 3 (binding): `12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md`.
-- Words: `Website_Mockup_v11/shared/COPY.md`, terms register `12_Business/Marketing/TERMS_TO_DECIDE.md`, strategy v2 section 4 (messaging, copy rules) and 13 (design bar).
+- Words: `_Archive/Website/Website_Mockup_v11/shared/COPY.md`, terms register `12_Business/Marketing/TERMS_TO_DECIDE.md`, strategy v2 section 4 (messaging, copy rules) and 13 (design bar).
 - Structure moves: `12_Business/Marketing/BRILLIANT_NOISE_ADAPTATION.md` (structure only, no words, no names).
 - Brand: `CURRENT_DESIGN_GUIDE.md`, Direction A colours, `Current/FONT_DECISION.md`.
-- Reference screenshots picked (closest to what Brad liked): the reference site shots 1, 2 and 3 in `Website_Mockup_v11_References/shots/`. What we take from them: a white page, one strong colour used with confidence, a very large headline with its second half in that colour, square-cornered buttons, a full-width coloured rule between sections, lots of white. What we leave: their words, names, blue, logos and layout details.
+- Reference screenshots picked (closest to what Brad liked): the reference site shots 1, 2 and 3 in `_Archive/Website/Website_Mockup_v11_References/shots/`. What we take from them: a white page, one strong colour used with confidence, a very large headline with its second half in that colour, square-cornered buttons, a full-width coloured rule between sections, lots of white. What we leave: their words, names, blue, logos and layout details.
 
 ## Grid
 - 12 columns. Content max width 1320 px. Gutter 24 px. Side margin: 20 px at 375, 40 px at 768, 60 px from 1200.

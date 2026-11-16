@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Clarity Engine brand review sheet</title>
+<style>
+@font-face{font-family:'CE Satoshi';src:url('../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2') format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'CE Instrument';src:url('../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf') format('truetype');font-weight:400 700;font-display:swap}
+@font-face{font-family:'PP Frama';src:url('../../Current/fonts-local/Frama/web/PPFrama-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+:root{--ink:#1c1b1f;--white:#fff;--paper:#f9f6f0;--yellow:#ffd64e;--mint:#c5e5cb;--purple:#cec8f4;--secondary:#55525b;--rule:#d5d1d6;--muted:#676367;--sand:#eae7e1;--line:#d4d0c8;--press:#eac13c;--focus:#916600;--red:#8b2828;
+--head:'PP Frama',Arial,sans-serif;--body:'PP Neue Montreal',Arial,sans-serif}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:900px){.three{grid-template-columns:1fr}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--body)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:5px}
+.dark :focus-visible{outline-color:var(--yellow)}
+main{max-width:1100px;margin:0 auto;padding:32px 16px 80px}
+h1,h2,h3{font-family:var(--head);font-weight:500;line-height:1.1;margin:0 0 16px}
+h1{font-size:clamp(36px,6vw,64px);letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,38px);margin-top:64px;padding-top:24px;border-top:1px solid var(--line)}
+h3{font-size:20px}
+p{margin:0 0 14px;max-width:680px}
+.small{font-size:14px;color:var(--muted)}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.sw div{border:1px solid var(--line);background:#fff;padding:0}
+.sw i{display:block;height:84px}
+.sw span{display:block;padding:8px 10px;font-size:13px;line-height:1.35}
+.sw b{display:block;font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.box{padding:24px;border:1px solid var(--line)}
+.dark{background:var(--ink);color:#fff}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.logo{border:1px solid var(--line);padding:20px;text-align:center;font-size:13px}
+.logo .tile{height:130px;display:flex;align-items:center;justify-content:center;margin-bottom:10px}
+.logo img{max-height:100px;width:auto;max-width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:15px 25px;border:1px solid transparent;border-radius:99px;font:500 16px/1.3 var(--body);background:var(--yellow);color:var(--ink);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--press)}
+.btn.dk{background:var(--ink);color:#fff}.btn.dk:hover{background:#363636}
+.btn.out{background:transparent;border-color:var(--muted)}.btn.out:hover{background:var(--sand)}
+.btn.outd{background:transparent;color:#fff;border-color:#afafaf}.btn.outd:hover{background:#fff;color:var(--ink)}
+.link{color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:16px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:12px 0}
+.panel{padding:18px 20px;margin:0 0 12px;max-width:560px}
+.panel .lab{display:block;font:500 12px/1 var(--head);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}
+.p-yellow{background:var(--yellow)}.p-mint{background:var(--mint)}.p-purple{background:var(--purple)}
+.p-note{background:var(--paper);border:1px solid var(--line)}
+.p-err{background:#fff;border-left:3px solid var(--red);color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.dochead{background:#fff;border:1px solid var(--line);padding:0}
+.dochead .bar{display:flex;align-items:center;gap:12px;padding:14px 20px;border-bottom:1px solid var(--rule)}
+.dochead .bar img{width:30px;height:auto}
+.dochead .name{font:500 21px/1 var(--head);letter-spacing:-.02em;white-space:nowrap}
+.dochead .doc{margin-left:auto;font-size:13px;color:var(--secondary)}
+.dochead .body{padding:28px 20px}
+.dochead h3{font-size:30px;margin-bottom:10px}
+.dochead .prep{font-size:13px;color:var(--secondary);text-transform:uppercase;letter-spacing:.1em}
+.webhead{background:var(--ink);color:#fff;padding:16px 20px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.webhead .brand{display:flex;align-items:center;gap:8px;font:500 23px/1 var(--head);letter-spacing:-.055em;color:#fff;text-decoration:none}
+.webhead .brand img{width:26px;height:auto}
+.webhead nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap;align-items:center;font-size:16px}
+.webhead nav a{color:#fff}
+.webhero{background:var(--ink);color:#fff;padding:40px 20px 48px}
+.webhero h3{font-size:clamp(34px,6vw,60px);letter-spacing:-.02em;max-width:640px}
+.fb{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.fb div{padding:14px;border:1px solid var(--line);background:#fff;font-size:15px}
+#fonttest span{font-weight:600}
+@media (max-width:640px){.two{grid-template-columns:1fr}.dochead .doc{margin-left:0;width:100%}.webhead nav{margin-left:0}}
+</style>
+</head>
+<body>
+<main>
+<p class="small">Review sheet, BS1 draft 1. 28 October 2026. For Brad to judge by looking. Not accepted. Draft 2 adds your purchased fonts. The PP fonts are read in place from your Downloads folder through the link <code>fonts-local</code> (nothing copied). Satoshi and Instrument Sans load from the website working copy folder.</p>
+<h1>How Clarity Engine looks</h1>
+<p>Look at each block. Ask: does this feel like one agency made it, and is anything here a colour, font or logo you do not want?</p>
+
+<h2>1. Colours</h2>
+<p>Yellow is a background only. Text is always charcoal or the supporting grey.</p>
+<div class="sw">
+<div><i style="background:#1c1b1f"></i><span><b>Charcoal</b>#1c1b1f<br>text, dark sections</span></div>
+<div><i style="background:#fff"></i><span><b>White</b>#ffffff<br>print page, inputs</span></div>
+<div><i style="background:#f9f6f0"></i><span><b>Warm white</b>#f9f6f0<br>web and form canvas</span></div>
+<div><i style="background:#ffd64e"></i><span><b>Yellow</b>#ffd64e<br>one button, attention</span></div>
+<div><i style="background:#c5e5cb"></i><span><b>Mint</b>#c5e5cb<br>helpful, done</span></div>
+<div><i style="background:#cec8f4"></i><span><b>Pale purple</b>#cec8f4<br>reference</span></div>
+<div><i style="background:#55525b"></i><span><b>Secondary</b>#55525b<br>supporting text</span></div>
+<div><i style="background:#676367"></i><span><b>Muted (web)</b>#676367<br>web supporting text</span></div>
+<div><i style="background:#eae7e1"></i><span><b>Sand (web)</b>#eae7e1<br>hover tint</span></div>
+<div><i style="background:#d4d0c8"></i><span><b>Line (web)</b>#d4d0c8<br>decorative rule</span></div>
+<div><i style="background:#916600"></i><span><b>Amber</b>#916600<br>focus ring on light</span></div>
+<div><i style="background:#8b2828"></i><span><b>Deep red</b>#8b2828<br>error text (proposed)</span></div>
+</div>
+<h3 style="margin-top:28px">Retired colours, for comparison</h3>
+<div class="sw">
+<div><i style="background:#f1ff42"></i><span><b>Form yellow</b>#f1ff42<br>retired</span></div>
+<div><i style="background:#dfff62"></i><span><b>Old lime</b>#dfff62<br>retired</span></div>
+<div><i style="background:#e9e3f5"></i><span><b>Form lilac</b>#e9e3f5<br>retired</span></div>
+<div><i style="background:#242424"></i><span><b>Form ink</b>#242424<br>retired</span></div>
+</div>
+
+<h2>2. Type</h2>
+<div class="three">
+<div class="box">
+<p class="small">Purchased pair (PP Frama Regular, PP Neue Montreal): selected 12 October. Shown here from your Downloads folder, read in place. Not licensed for use in files yet.</p>
+<h3 style="font-size:44px">A clear start for your business AI</h3>
+<p>PP Neue Montreal is the reading font. Do this, check this, expect this. <strong style="font-weight:500">Medium is for emphasis.</strong> <em>Italic is for titles and terms.</em></p>
+<p class="small">Small label, 13 px: Saved on this computer.</p>
+</div>
+<div class="box" style="font-family:'CE Instrument',Arial,sans-serif">
+<p class="small" style="font-family:'CE Instrument',Arial">Current website fonts (Satoshi Medium and Instrument Sans): named in the 28 October guide. Free licence confirmed.</p>
+<h3 style="font:500 44px/1.1 'CE Satoshi',Arial,sans-serif">A clear start for your business AI</h3>
+<p>Instrument Sans is the reading font. Do this, check this, expect this.</p>
+<p class="small" style="font-family:'CE Instrument',Arial">Small label, 13 px: Saved on this computer.</p>
+</div>
+<div class="box" style="font-family:Arial,sans-serif">
+<p class="small" style="font-family:Arial">Fallback (Arial), for Word, Google Docs and email</p>
+<h3 style="font:700 44px/1.1 Arial,sans-serif">A clear start for your business AI</h3>
+<p>Arial is the reading font wherever the brand fonts are not on the reader's computer. The look is plainer but the layout and colours still match.</p>
+<p class="small" style="font-family:Arial">Small label, 13 px: Saved on this computer.</p>
+</div>
+</div>
+<p class="small" style="margin-top:12px" id="fonttest">Font check (this browser): loading...</p>
+
+<h2>3. Logo</h2>
+<p>One mark, three files. No wordmark file exists yet, so the name is typed beside the mark.</p>
+<div class="logos">
+<div class="logo"><div class="tile"><img src="../../Current/assets/ce-logomark-black.svg" alt="Black mark, vector file"></div><b>Black, SVG</b><br>print, documents</div>
+<div class="logo"><div class="tile"><img src="../../Current/assets/ce-logomark-black.png" alt="Black mark, picture file"></div><b>Black, PNG</b><br>web and the form</div>
+<div class="logo" style="background:#1c1b1f;color:#fff"><div class="tile"><img src="../../Current/assets/ce-logomark-white.png" alt="White mark on charcoal"></div><b>White, PNG</b><br>dark backgrounds only</div>
+<div class="logo" style="background:#f9f6f0"><div class="tile"><img src="../../Current/assets/ce-favicon-website.svg" alt="Website favicon" style="width:64px"></div><b>Favicon</b><br>browser tab only (restricted)</div>
+</div>
+<h3 style="margin-top:28px">Smallest sizes</h3>
+<div class="row"><img src="../../Current/assets/ce-logomark-black.png" alt="Mark at 23 pixels" width="23"><img src="../../Current/assets/ce-logomark-black.png" alt="Mark at 32 pixels" width="32"><img src="../../Current/assets/ce-logomark-black.png" alt="Mark at 48 pixels" width="48"><span class="small">23 px (smallest), 32 px, 48 px</span></div>
+
+<h2>4. Buttons</h2>
+<div class="box" style="background:var(--paper)">
+<div class="row"><a class="btn" href="#4">Primary</a><a class="btn out" href="#4">Secondary</a><a class="link" href="#4">Quiet link</a></div>
+<p class="small">One solid primary. Hover and tab to each to see the states.</p>
+</div>
+<div class="box p-yellow" style="margin-top:12px">
+<div class="row"><a class="btn dk" href="#4">Primary on yellow</a><a class="link" href="#4">Quiet link</a></div>
+</div>
+<div class="box dark" style="margin-top:12px">
+<div class="row"><a class="btn" href="#4">Primary on dark</a><a class="btn outd" href="#4">Secondary on dark</a><a class="link" href="#4" style="color:#fff">Quiet link</a></div>
+</div>
+
+<h2>5. Panels and status labels</h2>
+<div class="panel p-yellow"><span class="lab">Check this</span>Your answers are saved on this computer only.</div>
+<div class="panel p-mint"><span class="lab">Done</span>The setup record is saved. Nothing else is needed.</div>
+<div class="panel p-purple"><span class="lab">Reference</span>The reply style you chose is listed in the setup record.</div>
+<div class="panel p-note"><span class="lab">Source</span>Taken from the owner's own answers on 28 October.</div>
+<div class="panel p-err"><span class="lab">Needs fixing</span>The business name is empty. Add it, then save again.</div>
+
+<h2>6. Sample headers</h2>
+<h3>Outbound document header (print and PDF)</h3>
+<div class="dochead">
+<div class="bar"><img src="../../Current/assets/ce-logomark-black.png" alt=""><span class="name">Clarity Engine</span><span class="doc">AI setup guide | Page 1</span></div>
+<div class="body"><div class="prep">Prepared for Sample Business Ltd</div><h3>Your everyday AI guide</h3><p>Short and clear. Do this, check this, expect this.</p></div>
+</div>
+<h3 style="margin-top:28px">Web header and opening section</h3>
+<div class="dark">
+<div class="webhead"><a class="brand" href="#6"><img src="../../Current/assets/ce-logomark-white.png" alt="">Clarity Engine</a><nav><a href="#6">Services</a><a href="#6">About</a><a class="btn" href="#6" style="min-height:46px;padding:12px 23px;font-size:14px;color:var(--ink)">Let's talk</a></nav></div>
+<div class="webhero"><h3>AI that knows your business.</h3><p>Setup, guides and practice so your team can use it with confidence.</p><div class="row"><a class="btn" href="#6">Book a chat</a><a class="btn outd" href="#6">See how it works</a></div></div>
+</div>
+<p class="small" style="margin-top:12px">The web header above is a mock built from the website's own rules. It is not a copy of a finished page.</p>
+
+<h2>7. What to look for</h2>
+<div class="fb">
+<div><b>Colour</b><br>Do the yellow, mint and purple panels look like the same family? Is any colour here one you do not want?</div>
+<div><b>Type</b><br>Is the Arial column an acceptable stand-in where the brand fonts cannot go?</div>
+<div><b>Logo</b><br>Are these the right files? Is typing the name beside the mark fine for now?</div>
+<div><b>Buttons and panels</b><br>One solid button and no more than two panels per page: does that suit you?</div>
+</div>
+</main>
+<script>
+(function(){var el=document.getElementById('fonttest');
+function chk(f){try{return document.fonts.check('16px "'+f+'"')}catch(e){return false}}
+function run(){
+var n=['PP Frama','PP Neue Montreal','CE Satoshi','CE Instrument'],o=n.map(function(f){return f+' <span>'+(chk(f)?'loaded':'NOT loaded')+'</span>'});
+el.innerHTML='Font check (this browser): '+o.join(', ')+'. If a PP font says NOT loaded, the link to the purchased pack (fonts-local) is missing on this computer.';}
+if(document.fonts&&document.fonts.load){Promise.all([document.fonts.load('400 20px "PP Frama"'),document.fonts.load('400 16px "PP Neue Montreal"'),document.fonts.load('500 16px "PP Neue Montreal"'),document.fonts.load('italic 400 16px "PP Neue Montreal"'),document.fonts.load('500 20px "CE Satoshi"'),document.fonts.load('400 16px "CE Instrument"')]).then(run,run)}else{run()}
+})();
+</script>
+</body>
+</html>

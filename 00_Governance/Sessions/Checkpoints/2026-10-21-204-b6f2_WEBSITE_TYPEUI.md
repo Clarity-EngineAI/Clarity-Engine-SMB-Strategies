@@ -26,7 +26,7 @@ Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
 Brad requested an entire local sibling copy of `01_Brand_System/Website_Mockup_v8/`, comparison before additions, current official TypeUI Markdown requirements, faithful design instructions, separate observed/proposed findings, rights exclusions, checked ZIP and beginner guide. The authority permits local preparation and checks only. D-CONTINUE-204-b6f2 is a record of this instruction, not approval of the design or a master standard. D-SAVE-130-3f82 separately permits reviewed routine private saving.
 
-Evidence: [01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md](../../../01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md), AUTHORITY_AND_RIGHTS.md, TYPEUI_DOCUMENTATION.md and checks JSON files. Source of actual design remains website HTML/CSS/JS, not earlier generator scripts. Supporting pages and relative paths retained.
+Evidence: [01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md](../../../01_Brand_System/_Archive/Review_Records/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md), AUTHORITY_AND_RIGHTS.md, TYPEUI_DOCUMENTATION.md and checks JSON files. Source of actual design remains website HTML/CSS/JS, not earlier generator scripts. Supporting pages and relative paths retained.
 
 ## Limitations and unresolved work
 

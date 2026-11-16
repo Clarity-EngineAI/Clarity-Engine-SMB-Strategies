@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colour comparison sheet</title>
+<style>
+@font-face{font-family:'PP Frama';src:url('../../../Current/fonts-local/Frama/web/PPFrama-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'PP Neue Montreal';src:url('../../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500;font-display:swap}
+:root{--head:'PP Frama',Arial,sans-serif;--body:'PP Neue Montreal',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#1c1b1f;font:400 16px/1.5 var(--body);padding:16px}
+h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1.15;margin:0 0 10px}
+h1{font-size:30px}h2{font-size:22px;margin-top:36px}
+.top{max-width:1200px;margin:0 auto}
+.small{font-size:14px;color:#55525b}
+.bar{position:sticky;top:0;background:#fff;padding:10px 0;border-bottom:1px solid #d4d0c8;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar button{font:500 14px var(--body);padding:8px 14px;border-radius:99px;border:1px solid #55525b;background:#fff;color:#1c1b1f;cursor:pointer}
+.bar button[aria-pressed=true]{background:#1c1b1f;color:#fff}
+.pair{display:grid;grid-template-columns:1fr;gap:16px;margin-top:12px}
+@media(min-width:900px){.pair{grid-template-columns:1fr 1fr}}
+.col>.tag{font:500 13px var(--body);letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+.stage{border:1px solid #d4d0c8;border-radius:6px;overflow:hidden}
+#view{transition:filter .15s}
+/* palettes */
+.cur{--ink:#1c1b1f;--white:#fff;--canvas:#f9f6f0;--yellow:#ffd64e;--mint:#c5e5cb;--purple:#cec8f4;--t2:#55525b;--muted:#676367;--rule:#d4d0c8;--rule-doc:#d5d1d6;--sand:#eae7e1;--press:#eac13c;--amber:#916600;--red:#8b2828;--inputb:#676367;--text-web:#676367}
+.rec{--ink:#1c1b1f;--white:#fff;--canvas:#f9f6f0;--yellow:#ffd64e;--mint:#c5e5cb;--purple:#cec8f4;--t2:#55525b;--muted:#55525b;--rule:#d4d0c8;--rule-doc:#d4d0c8;--sand:#eae7e1;--press:#eac13c;--amber:#916600;--red:#8b2828;--inputb:#55525b;--text-web:#55525b}
+.s{padding:18px;color:var(--ink)}
+.web{background:var(--canvas)}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.nav img{height:26px;vertical-align:middle;margin-right:8px}
+.nav span.l{display:flex;align-items:center;font:500 16px var(--body)}
+.nav a{color:var(--ink);font-size:15px;margin-left:16px;text-decoration:none}
+.btn{display:inline-block;border-radius:99px;padding:13px 24px;font:500 16px var(--body);border:1px solid transparent;text-decoration:none;color:var(--ink)}
+.btn.p{background:var(--yellow)}.btn.p.hover{background:var(--press)}
+.btn.o{border-color:var(--inputb);background:transparent}.btn.o.hover{background:var(--sand)}
+.btn.dis{background:var(--sand);color:var(--t2);border:1px dashed var(--t2)}
+.hero h1{font-size:34px;letter-spacing:-.03em;margin:26px 0 12px;max-width:460px}
+.hero p{color:var(--text-web);max-width:420px;margin:0 0 18px}
+.dark{background:var(--ink);color:#fff;padding:18px;margin-top:20px;border-radius:6px}
+.dark .btn.o{border-color:#afafaf;color:#fff}
+.dark p{color:#d4d0c8;margin:6px 0 12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.chip{font:500 12px var(--body);letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:99px;color:var(--ink)}
+.doc{background:var(--white)}
+.dochead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--rule-doc);padding-bottom:10px;margin-bottom:14px}
+.dochead img{height:22px;margin-right:8px;vertical-align:middle}
+.dochead .m{font-size:13px;color:var(--t2)}
+.refhead{background:var(--purple);padding:10px 14px;font-family:var(--head);font-size:20px;border-radius:2px}
+.panel{padding:12px 14px;margin:12px 0;color:var(--ink);border-radius:2px}
+.panel b{display:block;font:500 12px var(--body);letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.panel.y{background:var(--yellow)}.panel.m{background:var(--mint)}.panel.p{background:var(--purple)}
+.panel.src{background:var(--canvas);border:1px solid var(--rule)}
+.panel.err{background:var(--white);border-left:3px solid var(--red)}.panel.err b{color:var(--red)}
+.cap{color:var(--t2);font-size:13px;margin:6px 0}
+.form{background:var(--canvas)}
+.form label{display:block;font:500 15px var(--body);margin:12px 0 4px}
+.form input{width:100%;font:16px var(--body);padding:11px 12px;border:1px solid var(--inputb);border-radius:6px;background:var(--white);color:var(--ink)}
+.form input.focus{outline:3px solid var(--amber);outline-offset:3px}
+.form input.bad{border-color:var(--red);border-width:2px}
+.form .help{font-size:14px;color:var(--t2);margin:4px 0 0}
+.form .errtxt{font-size:14px;color:var(--red);margin:4px 0 0;font-weight:500}
+.tabs{display:flex;gap:6px;margin:10px 0 14px}
+.tab{padding:8px 12px;border-radius:6px;font-size:14px;border:1px solid transparent}
+.tab.sel{background:var(--sand);border-left:3px solid var(--ink)}
+.email{background:#fff;color:var(--ink)}
+.email .hd{border-bottom:3px solid var(--yellow);padding-bottom:10px;margin-bottom:14px;display:flex;align-items:center}
+.email .hd img{height:22px;margin-right:8px}
+.email .foot{border-top:1px solid var(--rule);margin-top:16px;padding-top:8px;font-size:13px;color:var(--t2)}
+.note{background:#f9f6f0;border:1px solid #d4d0c8;border-radius:6px;padding:14px;margin-top:12px;font-size:15px}
+.swatches{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.sw{width:112px;border:1px solid #d4d0c8;border-radius:6px;overflow:hidden;font-size:12px}
+.sw i{display:block;height:44px}.sw span{display:block;padding:4px 6px;line-height:1.3}
+.gone{opacity:.55}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<filter id="protan"><feColorMatrix type="matrix" values="0.152286 1.052583 -0.204868 0 0  0.114503 0.786281 0.099216 0 0  -0.003882 -0.048116 1.051998 0 0  0 0 0 1 0"/></filter>
+<filter id="deutan"><feColorMatrix type="matrix" values="0.367322 0.860646 -0.227968 0 0  0.280085 0.672501 0.047413 0 0  -0.011820 0.042940 0.968881 0 0  0 0 0 1 0"/></filter>
+<filter id="tritan"><feColorMatrix type="matrix" values="1.255528 -0.076749 -0.178779 0 0  -0.078411 0.930809 0.147602 0 0  0.004733 0.691367 0.303900 0 0  0 0 0 1 0"/></filter>
+<filter id="grey"><feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0"/></filter>
+<filter id="wash"><feComponentTransfer><feFuncR type="linear" slope="0.6" intercept="0.2"/><feFuncG type="linear" slope="0.6" intercept="0.2"/><feFuncB type="linear" slope="0.6" intercept="0.2"/></feComponentTransfer></filter>
+</svg>
+<div class="top">
+<h1>Colour comparison sheet</h1>
+<p class="small">Task CE-S304-COLOUR-20261028-9d2c. 28 October 2026. For Brad to judge by looking. Fonts are the locked PP pair, read in place from the <code>fonts-local</code> link; nothing is copied. Left is the palette as it stands in BS1 draft 2. Right is the recommended palette. The same samples sit on both sides.</p>
+<div class="note"><b>What to look for.</b> 1. The two sides look almost the same. That is the finding: the main colours are right and stay. 2. The small differences: supporting text is one grey, not two; lines are one colour; text-box borders are a little darker; disabled and selected states are drawn. 3. Press the buttons below to see the same page as a person with red-green or blue-yellow colour blindness, in greyscale, or on a washed-out projector. Check that every panel can still be told apart by its word.</div>
+<div class="bar" role="group" aria-label="View as">
+<span class="small">View as:</span>
+<button data-f="" aria-pressed="true">Normal</button>
+<button data-f="protan" aria-pressed="false">Red-blind</button>
+<button data-f="deutan" aria-pressed="false">Green-blind</button>
+<button data-f="tritan" aria-pressed="false">Blue-blind</button>
+<button data-f="grey" aria-pressed="false">Greyscale print</button>
+<button data-f="wash" aria-pressed="false">Washed-out projector</button>
+</div>
+<div id="view">
+
+<h2>1. The palette itself</h2>
+<div class="pair" id="p0"></div>
+
+<h2>2. Website header and hero</h2>
+<div class="pair" id="p1"></div>
+
+<h2>3. Document header and panels</h2>
+<div class="pair" id="p2"></div>
+
+<h2>4. Form screen with notices and errors</h2>
+<div class="pair" id="p3"></div>
+
+<h2>5. Email</h2>
+<div class="pair" id="p4"></div>
+</div>
+</div>
+<script>
+const LOGO_D='../assets/ce-logomark-black.png',LOGO_W='../assets/ce-logomark-white.png';
+const sw=(h,n,cls)=>`<div class="sw ${cls||''}"><i style="background:${h}"></i><span>${n}<br>${h}</span></div>`;
+const S={
+palette:(k)=>k==='cur'?
+`<div class="stage s" style="background:#fff"><div class="swatches">${sw('#1c1b1f','Charcoal')}${sw('#ffffff','White')}${sw('#f9f6f0','Warm white')}${sw('#ffd64e','Yellow')}${sw('#c5e5cb','Mint')}${sw('#cec8f4','Pale purple')}${sw('#55525b','Secondary text')}${sw('#676367','Website muted')}${sw('#d5d1d6','Fine rule (docs)')}${sw('#d4d0c8','Line (web)')}${sw('#eae7e1','Sand')}${sw('#eac13c','Yellow pressed')}${sw('#916600','Amber focus')}${sw('#8b2828','Deep red')}</div><p class="small">14 values. Two supporting greys, two rule greys.</p></div>`:
+`<div class="stage s" style="background:#fff"><div class="swatches">${sw('#1c1b1f','Charcoal')}${sw('#ffffff','White')}${sw('#f9f6f0','Warm white')}${sw('#ffd64e','Yellow')}${sw('#c5e5cb','Mint')}${sw('#cec8f4','Pale purple')}${sw('#55525b','Supporting text')}${sw('#d4d0c8','Rule')}${sw('#eae7e1','Sand')}${sw('#eac13c','Yellow pressed')}${sw('#916600','Amber focus')}${sw('#8b2828','Deep red')}</div><p class="small">12 values. One supporting grey, one rule. No new colours.</p></div>`,
+web:()=>`<div class="stage s web">
+<div class="nav"><span class="l"><img src="${LOGO_D}" alt="">Clarity Engine</span><span><a href="#">Services</a><a href="#">Guides</a><a href="#">Pricing</a></span></div>
+<div class="hero"><h1>Set up AI in your business without the jargon.</h1><p>We start with your people, your tools and what must stay private. Then we pick one job that eats your week.</p>
+<a class="btn p" href="#">Book a free chat</a> &nbsp; <a class="btn o" href="#">See how it works</a>
+<div class="chips"><span class="chip" style="background:var(--yellow)">Check this</span><span class="chip" style="background:var(--mint)">Done</span><span class="chip" style="background:var(--purple)">Reference</span></div></div>
+<div class="dark"><b style="font-family:var(--head);font-weight:400;font-size:22px">Not sure where to start?</b><p>Most owners begin with email. We show you how.</p><a class="btn p" href="#">Book a free chat</a> &nbsp; <a class="btn o" href="#">Pricing</a></div>
+<p class="cap" style="margin-top:16px">Buttons on show: yellow, hover, outline, hover, disabled.</p>
+<a class="btn p" href="#">Normal</a> <a class="btn p hover" href="#">Hover</a> <a class="btn o" href="#">Outline</a> <a class="btn o hover" href="#">Hover</a> <span class="btn dis">Not available yet</span>
+</div>`,
+doc:()=>`<div class="stage s doc">
+<div class="dochead"><span style="display:flex;align-items:center;font:500 15px var(--body)"><img src="${LOGO_D}" alt="">Clarity Engine</span><span class="m">Setup plan for Harbour Plumbing</span></div>
+<div class="refhead">Your accounts and tools</div>
+<p class="cap">Last checked 28 October. Supporting lines in the document grey.</p>
+<div class="panel y"><b>Check this</b>Does everyone who needs it have their own login?</div>
+<div class="panel m"><b>Done</b>Business email is now set up for the new account.</div>
+<div class="panel p"><b>Reference</b>What each plan includes, from the supplier's own page.</div>
+<div class="panel src"><b>Source</b>Supplier price page, read on 27 October.</div>
+<div class="panel err"><b>Needs fixing</b>The owner's phone number is missing.</div>
+</div>`,
+form:()=>`<div class="stage s form">
+<div class="tabs"><span class="tab sel">About the business</span><span class="tab">People</span><span class="tab">Tools</span></div>
+<div class="panel y" style="margin-top:0"><b>Check this</b>Two answers are blank. You can skip them and come back.</div>
+<label>Business name</label><input value="Harbour Plumbing">
+<label>Owner's phone</label><input class="bad" value="" placeholder="">
+<p class="errtxt">Needs fixing: add a phone number we can ring.</p>
+<label>Best email</label><input class="focus" value="sam@harbour.example">
+<p class="help">Supporting line: we only use this to send your plan.</p>
+<div class="panel m"><b>Done</b>Saved on this computer at 2:14 pm.</div>
+<a class="btn p" href="#">Save and carry on</a> &nbsp; <span class="btn dis">Send (finish first)</span>
+</div>`,
+email:()=>`<div class="stage s email">
+<div class="hd"><img src="${LOGO_D}" alt=""><b>Clarity Engine</b></div>
+<p>Kia ora Sam,</p><p>Here is your one-page plan. Two things to check before we start.</p>
+<div class="panel y"><b>Check this</b>Please confirm who needs a login.</div>
+<div class="panel m"><b>Done</b>Business email is ready.</div>
+<p><a class="btn p" href="#">Open your plan</a></p>
+<div class="foot">Clarity Engine. Supporting footer text in the supporting grey.</div>
+</div>`};
+const rows=[['palette'],['web'],['doc'],['form'],['email']];
+rows.forEach((r,i)=>{const el=document.getElementById('p'+i);
+ ['cur','rec'].forEach(k=>{const d=document.createElement('div');d.className='col '+k;
+ d.innerHTML=`<div class="tag">${k==='cur'?'Current (BS1 draft 2)':'Recommended'}</div>`+S[r[0]==='palette'?'palette':r[0]](k);el.appendChild(d)})});
+const v=document.getElementById('view');
+document.querySelectorAll('.bar button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.bar button').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');v.style.filter=b.dataset.f?`url(#${b.dataset.f})`:'none'}));
+</script>
+</body>
+</html>

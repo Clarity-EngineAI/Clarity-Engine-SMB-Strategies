@@ -55,7 +55,7 @@ Brad's real working hours are still needed. The quote sheet gives the answer onc
 
 ## 6. Earlier working prices, not Brad's numbers
 
-From [CE-PRICING-001.md](../../01_Brand_System/Website_Strategy/CE-PRICING-001.md). I found no record that Brad approved them, and the quote sheet does not use them. Do not mix them with the $200 rate above.
+From [CE-PRICING-001.md](../../01_Brand_System/_Archive/Website/Website_Strategy/CE-PRICING-001.md). I found no record that Brad approved them, and the quote sheet does not use them. Do not mix them with the $200 rate above.
 
 | Package | People | Setup | Support a month | Setup plus 6 months | With GST |
 |---|---|---|---|---|---|
@@ -91,4 +91,4 @@ From [CE-PRICING-001.md](../../01_Brand_System/Website_Strategy/CE-PRICING-001.m
 
 - [Offer and pricing framework](../Sales/OFFER_AND_PRICING_FRAMEWORK.md), sections "Brad's numbers", 3a, 4 and 5.
 - [Quote worksheet](QUOTE_WORKSHEET.html): a copy of the quote form is in this folder.
-- [Earlier pricing document](../../01_Brand_System/Website_Strategy/CE-PRICING-001.md).
+- [Earlier pricing document](../../01_Brand_System/_Archive/Website/Website_Strategy/CE-PRICING-001.md).

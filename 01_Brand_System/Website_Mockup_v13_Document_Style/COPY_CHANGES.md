@@ -1,6 +1,6 @@
 # v12 copy changes (for Brad)
 
-Every change from the v11 words (`Website_Mockup_v11/shared/COPY.md`). Approved names and meanings kept. Gate 1 covers the header, screen 1 and screen 2 only.
+Every change from the v11 words (`_Archive/Website/Website_Mockup_v11/shared/COPY.md`). Approved names and meanings kept. Gate 1 covers the header, screen 1 and screen 2 only.
 
 1. Grok removed from the tool list and its logo dropped (launch list 3.7). Four tools: ChatGPT, Claude, Gemini, Copilot.
 2. The two emails moved up into the first screen, beside the headline, so the proof sits next to the promise. Their words are unchanged, including "Untuned AI" and "Their setup" (launch list 3.1).

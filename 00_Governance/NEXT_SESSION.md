@@ -842,7 +842,7 @@ Other active tracks below are preserved.
 
 # Photo treatment review (separate website image task)
 
-30 October 2026. Six finished treatments and three Open Arch colourways are ready in [the review set](../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md). All nine images are 1536 × 1024. Brad reviews and chooses a treatment/colourway or gives a focused correction. Recommendation: Open Arch, Cobalt and Gold for a brighter alternative; Colour Echo second. No website or current brand file changed. Generated details may differ from the original photo; exact preservation requires original photo layers. Direction choice only, with rollout and website permission separate.
+30 October 2026. Six finished treatments and three Open Arch colourways are ready in [the review set](../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md). All nine images are 1536 × 1024. Brad reviews and chooses a treatment/colourway or gives a focused correction. Recommendation: Open Arch, Cobalt and Gold for a brighter alternative; Colour Echo second. No website or current brand file changed. Generated details may differ from the original photo; exact preservation requires original photo layers. Direction choice only, with rollout and website permission separate.
 
 Photo treatment review: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
 
@@ -1010,7 +1010,7 @@ Reason: marketing strategy and linked journey decisions across the whole site, n
 
 # Codex image prompt pack complete
 
-29 October 2026. CE-IMAGE-PROMPTS-20261029-c6d4. Six full prompts saved for a new session: consultant/builder, dentist, mechanic, tourism booking, guided walk and florist (the stated sixth-scene addition). [Copy the full set](../01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt). No new images generated.
+29 October 2026. CE-IMAGE-PROMPTS-20261029-c6d4. Six full prompts saved for a new session: consultant/builder, dentist, mechanic, tourism booking, guided walk and florist (the stated sixth-scene addition). [Copy the full set](../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt). No new images generated.
 
 One next action for this pack: Brad uploads an existing heatmap reference in a new session and pastes the full prompt he wants to run. Prompt preparation only; generated-image review and any website/publication decision remain separate. The project's home-page review stays preserved below.
 
@@ -1046,7 +1046,7 @@ Reason: small, bounded edits on one page once Brad gives his verdict.
 
 # Current task: review the enlarged hero and manual-work images
 
-29 October 2026. CE-IMAGES-20261029-b7e2. Four images complete, all exactly 2048 × 1152 (16:9): original trades-office hero enlarged; man handwriting with a mobile on the desk and construction site outside; woman handwriting with a laptop and construction site outside; tradesperson handwriting during a phone call in a parked van. [View the set](../01_Brand_System/Review/CE-IMAGES-20261029-b7e2/README.md).
+29 October 2026. CE-IMAGES-20261029-b7e2. Four images complete, all exactly 2048 × 1152 (16:9): original trades-office hero enlarged; man handwriting with a mobile on the desk and construction site outside; woman handwriting with a laptop and construction site outside; tradesperson handwriting during a phone call in a parked van. [View the set](../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGES-20261029-b7e2/README.md).
 
 One next action: Brad reviews the four images and names keepers/corrections. State: Review. The previous pixel-size blocker is resolved for these exports. Enlargement interpolates the 1672 × 941 source pixels, not extra fine detail. Website placement remains a separate decision; no website changed. Prior first-screen copy/colour decisions remain recoverable below.
 
@@ -1063,7 +1063,7 @@ Reason: review the final scenes against Brad's brief and make only focused image
 
 # Current bounded task: review the image series
 
-29 October 2026. CE-IMAGES-20261029-f4c8. Codex completed the image-generation step Brad directly requested. Five files: trades office, workshop measuring, café stock check, orchard packing and office paperwork. [View images](../01_Brand_System/Review/CE-IMAGES-20261029-f4c8/README.md). State: Review. Native files are 1672 × 941, near 16:9, below the recorded full-width website hero minimum. Website unchanged.
+29 October 2026. CE-IMAGES-20261029-f4c8. Codex completed the image-generation step Brad directly requested. Five files: trades office, workshop measuring, café stock check, orchard packing and office paperwork. [View images](../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGES-20261029-f4c8/README.md). State: Review. Native files are 1672 × 941, near 16:9, below the recorded full-width website hero minimum. Website unchanged.
 
 One next action: Brad reviews the images and names keepers/corrections. Recommendation: trades-office image as lead option because it follows the specific brief. Acceptance records an image choice only; website application, larger output and publication remain separate. Claude's existing first-screen copy/colour choice gates are preserved below, not resolved by generation.
 

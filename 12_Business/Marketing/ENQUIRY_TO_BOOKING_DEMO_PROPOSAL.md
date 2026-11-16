@@ -2,10 +2,10 @@
 
 **Date:** 6 November 2026, 10:30 PM NZDT
 **Status:** Review (proposal only; nothing built, no website file changed)
-**Asked for by:** Brad, chat 6 November 2026, with screenshot `01_Brand_System/Website - screenshots/Screenshot 2026-11-06 at 10.17.01 PM.png`
+**Asked for by:** Brad, chat 6 November 2026, with screenshot `01_Brand_System/_Archive/Images/Website - screenshots/Screenshot 2026-11-06 at 10.17.01 PM.png`
 **Updated:** 6 November 2026, 10:40 PM NZDT (neutral business, not a builder)
-**Applies to:** home page mockup v12 (`01_Brand_System/Website_Mockup_v12/index.html`), the "Same business, same question." panel and a new section before the builder walkthrough
-**Sources checked:** `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` (sections 1, 3, 4, 5, 6), `01_Brand_System/Website_Mockup_v12/COPY_CHANGES.md` (items 9 to 12, 25), `PRODUCT.md`, `AGENTS.md` (core controls)
+**Applies to:** home page mockup v12 (`01_Brand_System/_Archive/Website/Website_Mockup_v12/index.html`), the "Same business, same question." panel and a new section before the builder walkthrough
+**Sources checked:** `12_Business/Marketing/WEBSITE_STRATEGY_V2.md` (sections 1, 3, 4, 5, 6), `01_Brand_System/_Archive/Website/Website_Mockup_v12/COPY_CHANGES.md` (items 9 to 12, 25), `PRODUCT.md`, `AGENTS.md` (core controls)
 
 ## What Brad asked for
 

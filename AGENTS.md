@@ -63,7 +63,7 @@ Establish common client writing tasks from permitted discovery answers, includin
 
 For every reusable component: research; purpose/requirements/criteria; one representative example; accuracy/presentation/accessibility/independent-use checks; focused Brad review; correction and explicit standard approval; save accepted template/instructions/checks; next component. Brand guide, teaching requirements and accepted task/voice are prerequisites for polished writing materials. Record unavailable reader testing. Keep eventual training-material, morning-report and client brand-kit skills distinct; establish/test/accept each method before a bounded specification and explicit build authority. Observe only active project work in CE-136; no monitoring or automatic learning. Full production, unrelated reports, advanced integrations, client changes, scheduling and publication wait for their gates. No fixed page count. Template acceptance does not approve recommendations or implementation.
 
-Authority and continuation: `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md`, `01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BACKGROUND_REVIEW.md`, `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md` and `00_Governance/NEXT_SESSION.md`. D-BRANDSTART-203-a7c4 records sequence/document-set approval and bounded brand-start authority; preference answers, selected direction and inventory agreement remain pending. S202 is the accepted planning source; original records and earlier bounded approvals remain preserved.
+Authority and continuation: `01_Brand_System/_Archive/Review_Records/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md`, `01_Brand_System/_Archive/Review_Records/Review/CE-S203-BRAND-20261017-a7c4/BACKGROUND_REVIEW.md`, `00_Governance/Sessions/Checkpoints/2026-10-17-203-a7c4_BRAND_CHOICES.md` and `00_Governance/NEXT_SESSION.md`. D-BRANDSTART-203-a7c4 records sequence/document-set approval and bounded brand-start authority; preference answers, selected direction and inventory agreement remain pending. S202 is the accepted planning source; original records and earlier bounded approvals remain preserved.
 
 ## SOURCES AND APPROVALS
 
@@ -205,6 +205,10 @@ When a task changes how someone uses the solution, update the relevant practical
 ## DESIGN AND QUALITY
 
 Current brand: the kit in `01_Brand_System/Current/`, confirmed by Brad on 29 October 2026 as the one current brand (D-ONEBRAND-325-9d2c). `01_Brand_System/CURRENT_DESIGN_GUIDE.md` is the entry point and lists the kit's records (colours, fonts, logo, movement). Web and print style guide v1.0 (D-DESIGNCURRENT-20261028-b83e) is retired and kept as history; do not build from it. Preserve its starting-rule qualifications and separate implementation/release gates. `01_Brand_System/DESIGN_GUIDE_HISTORY.md` keeps the progression and rewind procedure; never overwrite retained versions.
+
+Brand files: start at `01_Brand_System/README.md`; `01_Brand_System/BRAND_REGISTER.md` names the one current version of each item. Never build from `01_Brand_System/_Archive/`.
+Filing rule (Brad, 16 November 2026): when a brand, website or media file is replaced, move the old one to `01_Brand_System/_Archive/<type>/` with its own name, and update its register row and the path table in `_Archive/README.md` in the same change.
+Never delete an archived version; fix links that pointed at the old path.
 
 Prioritise clean code, typography, spacing, hierarchy, rhythm and restraint. Avoid generic layouts, card soup, generic gradients, glass effects and decorative icons. Never put decorative underlines or highlighter bars under headings or words (Brad, 9 November 2026: "AI slop"); plain link underlines only. Unclear design needs references before finalising. Brand standards need approval.
 

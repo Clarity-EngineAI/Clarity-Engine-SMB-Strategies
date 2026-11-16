@@ -2,7 +2,7 @@
 
 **Status:** Proposal, partly decided by Brad on 4 November 2026 (see "Brad's answers" at the end). D5, D6 and D7 still open. Task CE-WEB-DESIGN-RETHINK, step 1 follow-up, 4 November 2026.
 **Why:** Brad picked Brilliant Noise as the closest match and asked to "take the bulk of their strategy and weave Clarity Engine into it" (chat, 4 Nov 2026).
-**Source:** brilliantnoise.com home, services, MakeSense, about, work and FAQ pages, read 4 November 2026. Screenshots in `01_Brand_System/Website_Mockup_v11_References/`.
+**Source:** brilliantnoise.com home, services, MakeSense, about, work and FAQ pages, read 4 November 2026. Screenshots in `01_Brand_System/_Archive/Website/Website_Mockup_v11_References/`.
 **What approval would allow:** the v11 mockups follow the structure below. It changes strategy v2 only where a decision says so. No prices, go-live or new tools are approved by this file.
 
 ## In plain words

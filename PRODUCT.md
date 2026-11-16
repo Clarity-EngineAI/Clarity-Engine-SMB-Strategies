@@ -12,8 +12,8 @@ web
 
 ## Stack
 
-Plain HTML, CSS and vanilla JavaScript with no build step, so the site can sit as static files on Cloudflare later. Current working build: [Website_Mockup_v12](01_Brand_System/Website_Mockup_v12/README.md), home page only. Hosting is not approved.
-Source: v12 [SPEC.md](01_Brand_System/Website_Mockup_v12/SPEC.md).
+Plain HTML, CSS and vanilla JavaScript with no build step, so the site can sit as static files on Cloudflare later. Current working build: [Website_Mockup_v12](01_Brand_System/_Archive/Website/Website_Mockup_v12/README.md), home page only. Hosting is not approved.
+Source: v12 [SPEC.md](01_Brand_System/_Archive/Website/Website_Mockup_v12/SPEC.md).
 
 ## Users
 
@@ -88,7 +88,7 @@ Gates:
 
 ## Evidence on Hand
 
-- Brad's photo: `brad-friis.webp` in [Website_Mockup_v12/assets](01_Brand_System/Website_Mockup_v12/assets). `people-together.webp` there is an AI-made heat-map scene, not a photograph; the 2 November photo pack retired that style and it was taken off the v12 page on 6 November 2026. Photo pack (Review, AI-made scenes): `01_Brand_System/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3`.
+- Brad's photo: `brad-friis.webp` in [Website_Mockup_v12/assets](01_Brand_System/_Archive/Website/Website_Mockup_v12/assets). `people-together.webp` there is an AI-made heat-map scene, not a photograph; the 2 November photo pack retired that style and it was taken off the v12 page on 6 November 2026. Photo pack (Review, AI-made scenes): `01_Brand_System/_Archive/Review_Records/Review/CE-WEBSITE-PHOTO-PACK-20261102-e7c3`.
 - Logo masters: `01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/`.
 - Strategy, names and launch list: [WEBSITE_STRATEGY_V2.md](12_Business/Marketing/WEBSITE_STRATEGY_V2.md), [TERMS_TO_DECIDE.md](12_Business/Marketing/TERMS_TO_DECIDE.md), [WEBSITE_V11_LAUNCH_LIST.md](12_Business/Marketing/WEBSITE_V11_LAUNCH_LIST.md).
 - Absent, so never fabricate: client testimonials, client names, case studies with results, published prices, a live booking link, a working enquiry form, a quiz.

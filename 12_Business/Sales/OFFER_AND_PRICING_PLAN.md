@@ -23,7 +23,7 @@ The safe-setup step is paid. It starts with the full form being completed, then 
 - Whether extending the form to staff is a separate fee, and how he thinks about it.
 
 ## Sources
-- `WEBSITE_STRATEGY.md` sections 4 and 11; `AGENTS.md` (Stage One direction); `00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md`; the current `pricing.html` and `services.html` in `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`; the full discovery form (find its route in `04_Memory_and_Knowledge/PROJECT_CONTEXT.md`).
+- `WEBSITE_STRATEGY.md` sections 4 and 11; `AGENTS.md` (Stage One direction); `00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md`; the current `pricing.html` and `services.html` in `01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/`; the full discovery form (find its route in `04_Memory_and_Knowledge/PROJECT_CONTEXT.md`).
 - Peer price structures already seen (29 October 2026, public pages, not verified further): AIRE (Australia) team workshops from $5,500 + GST and a $2,900 + GST session; Synap (Australia) a two-week readiness sprint at $9,950; Intech Solutions (NZ) tool seats at $30 to $60 per person per month and a one-off $800 to $2,500 to train a chatbot. Use as a sense of scale only, never as Clarity Engine's price.
 
 ## Rules

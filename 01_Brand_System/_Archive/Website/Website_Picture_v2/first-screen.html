@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Clarity Engine colour comparison</title>
+<!-- Colour comparison for Brad (29 October 2026). Not a build. Trades-office picture from
+     01_Brand_System/Review/CE-IMAGES-20261029-f4c8/ (Review, not yet chosen).
+     Default: Tide as whole sections. Add ?b to see white and Tidal ink only (Tide for links). -->
+<style>
+@font-face{font-family:'PP Frama';src:url('../Website_v8_1_TypeUI_Working_Copy/assets/brand-fonts/PPFrama-Regular.woff2') format('woff2')}
+@font-face{font-family:'PP Neue Montreal';src:url('../Website_v8_1_TypeUI_Working_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'PP Neue Montreal';src:url('../Website_v8_1_TypeUI_Working_Copy/assets/brand-fonts/PPNeueMontreal-Medium.woff2') format('woff2');font-weight:500}
+:root{--white:#FFFFFF;--ink:#051C1F;--slate:#445D60;--rule:#D0D9DD;--tide:#005860;--kowhai:#FCBB20}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:var(--ink);font:400 18px/1.5 'PP Neue Montreal',Arial,sans-serif}
+h1,h2,p,ul{margin:0}
+a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:22px 64px;border-bottom:1px solid var(--rule)}
+header img{width:165px;height:auto;display:block}
+nav{display:flex;align-items:center;gap:28px;font-size:16px;color:var(--slate)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:4px;font-weight:500}
+.btn-gold{background:var(--kowhai);color:var(--ink)}
+.btn-line{border:1.5px solid var(--ink);min-height:44px;padding:0 18px;color:var(--ink)}
+.intro{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;padding:48px 64px 36px}
+h1{font-family:'PP Frama',Georgia,serif;font-weight:400;font-size:64px;line-height:1.02;letter-spacing:-.02em}
+.line{font-size:20px;line-height:1.45;color:var(--slate)}
+.actions{display:flex;align-items:center;gap:28px;margin-top:24px}
+.textlink{font-weight:500;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.works{display:flex;align-items:center;gap:28px;padding:0 64px 28px;font-size:15px;color:var(--slate)}
+.works img{height:22px;width:auto;display:block}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block}
+.chapter{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;padding:88px 64px}
+.chapter h2{font-family:'PP Frama',Georgia,serif;font-weight:400;font-size:48px;line-height:1.05;letter-spacing:-.015em}
+.chapter .lead{font-size:22px;line-height:1.4}
+.chapter ul{list-style:none;padding:0;margin-top:24px;display:grid;gap:14px;font-size:18px}
+.chapter li strong{font-weight:500}
+.chapter .get{margin-top:28px;font-size:16px}
+.chapter .get a{text-decoration:underline;text-underline-offset:5px}
+/* Version A: Tide as a whole section */
+.c1{background:var(--tide);color:var(--white)}
+.c1 li,.c1 .get{color:#D7E6E7}
+.c2{background:var(--white)}
+.c2 li,.c2 .get{color:var(--slate)}
+.c2 .get a{color:var(--tide)}
+/* Version B (?b): white and Tidal ink only, Tide for links */
+.b .c1{background:var(--white);color:var(--ink);border-top:1px solid var(--rule)}
+.b .c1 li,.b .c1 .get{color:var(--slate)}
+.b .c1 .get a{color:var(--tide)}
+.b .c2{background:var(--ink);color:var(--white)}
+.b .c2 li,.b .c2 .get{color:var(--rule)}
+.b .c2 .get a{color:var(--white)}
+</style>
+<script>if(/b/.test(location.search))document.documentElement.classList.add('b')</script>
+</head>
+<body>
+<header>
+  <img src="../Website_v8_1_TypeUI_Working_Copy/assets/brand/ce-lockup-black.svg" width="165" height="40" alt="Clarity Engine">
+  <nav><span>Services</span><span>Pricing</span><span>Free guides</span><span>Blog</span><span>About</span><a class="btn btn-line" href="#">Let’s talk</a></nav>
+</header>
+<section class="intro">
+  <h1>AI setup and training for your business.</h1>
+  <div>
+    <p class="line">We check how AI is used now, set it up safely, train your team, then build it into your everyday work.</p>
+    <div class="actions"><a class="btn btn-gold" href="#">Get a free guide</a></div>
+  </div>
+</section>
+<div class="works"><span>Works with</span>
+  <img src="../Website_v8_1_TypeUI_Working_Copy/assets/chatgpt.webp" alt="ChatGPT">
+  <img src="../Website_v8_1_TypeUI_Working_Copy/assets/claude.png" alt="Claude">
+  <img src="../Website_v8_1_TypeUI_Working_Copy/assets/gemini.png" alt="Gemini">
+  <img src="../Website_v8_1_TypeUI_Working_Copy/assets/copilot.svg" alt="Copilot">
+  <img src="../Website_v8_1_TypeUI_Working_Copy/assets/grok.svg" alt="Grok">
+</div>
+<figure><img src="../../Review_Records/Review/CE-IMAGES-20261029-f4c8/assets/01-trades-office.png" width="1672" height="941" alt="Three people in a trades business office working together around a laptop."></figure>
+<section class="chapter c1">
+  <h2>See where you are.</h2>
+  <div>
+    <p class="lead">Before we change anything, we look at how AI is already used in your business.</p>
+    <ul>
+      <li><strong>Who uses it.</strong> The owner, staff, and which jobs they use it for.</li>
+      <li><strong>Which tools and accounts.</strong> Free or paid, personal or business, and who set them up.</li>
+      <li><strong>What needs protecting.</strong> Customer details, money, staff matters and anything private.</li>
+    </ul>
+    <p class="get">You get: <a href="#">Setup Workbook</a>, the decisions behind your setup.</p>
+  </div>
+</section>
+<section class="chapter c2">
+  <h2>Make it safe and steady.</h2>
+  <div>
+    <p class="lead">Then we set AI up properly, so everyone uses it the same safe way.</p>
+    <ul>
+      <li><strong>Business accounts, set up right.</strong> The right plan and settings for your business.</li>
+      <li><strong>Privacy and security in place.</strong> Clear rules on what goes in and what stays out.</li>
+    </ul>
+    <p class="get">You get: <a href="#">AI Configuration Pack</a>, your agreed knowledge and rules.</p>
+  </div>
+</section>
+</body>
+</html>

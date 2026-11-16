@@ -7,7 +7,7 @@ Status: Approved by Brad on 29 October 2026 (D-WEBSTRATEGY-20261029-4200), toget
 **What the approval permits:** changing website pages one at a time, in the order in R13, each change shown to Brad before it goes into the working copy.
 **What it does not approve:** any price, an email service, going live, the new ideas N1 to N7, or the optional rating line in the home first screen (it would change D-FIRSTWORDS-336-9d2c). Brad's words: "Approved: the strategy with my answers in section 11." (chat, 29 October 2026). Pictures of the plan are in `WEBSITE_STRATEGY_DIAGRAMS.html` (same folder).
 
-How to read it: each decision is marked **Already approved** (with its ID), **Recommended** (my advice, not approved) or **New idea** (not in any earlier plan). Facts I checked are marked as checked. Page names match the working copy `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/`.
+How to read it: each decision is marked **Already approved** (with its ID), **Recommended** (my advice, not approved) or **New idea** (not in any earlier plan). Facts I checked are marked as checked. Page names match the working copy `01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/`.
 
 ---
 
@@ -434,7 +434,7 @@ Each shows benefit, cost and risk. None is approved.
 - The blog ends with the cheat sheet first, not the booking.
 - The F4 audit suggestion to fold Contact into "Let's talk" is replaced by keeping a small contact page (it carries the phone, email and a note form).
 
-**Replaced:** the S337 home copy (`01_Brand_System/Website_v8_2_First_Screen_Copy/`) stays as history only and is not built from. The services page's current three-part order is replaced by the four-step order.
+**Replaced:** the S337 home copy (`01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy/`) stays as history only and is not built from. The services page's current three-part order is replaced by the four-step order.
 
 **Not touched by this strategy:** colours, fonts, the logo kit, any website file, the picture series.
 

@@ -30,7 +30,7 @@ Things that still use the older style and must switch, one task each: [consumers
 
 ## Retired
 
-Web and print style guide v1.0 (Satoshi, Instrument Sans, #ffd64e yellow), designated on 28 October 2026 (D-DESIGNCURRENT-20261028-b83e), is retired as of 29 October 2026. It stays unchanged as history: [v1.0 files](../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md) and [designation record](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md). `Website_v8_1_TypeUI_Working_Copy/` follows v1.0 and is a reference for layout only, not for colours, fonts or logo. Do not use `Brand_Kit_v3/assets/Wrong brand logo` or the old kit's colour tokens.
+Web and print style guide v1.0 (Satoshi, Instrument Sans, #ffd64e yellow), designated on 28 October 2026 (D-DESIGNCURRENT-20261028-b83e), is retired as of 29 October 2026. It stays unchanged as history: [v1.0 files](../Approved_Library/Web_and_Print_Style_Guide_v1.0/README.md) and [designation record](../00_Governance/Reviews/CE-DESIGN-CURRENT-20261028-b83e/DECISION.md). `_Archive/Website/Website_v8_1_TypeUI_Working_Copy/` follows v1.0 and is a reference for layout only, not for colours, fonts or logo. Do not use `_Archive/Brand_Rules/Brand_Kit_v3/assets/Wrong brand logo` or the old kit's colour tokens.
 
 [Verified private backup and recovery result](../00_Governance/Reviews/CE-BRAND-RECOVERY-20261028-c62a/RECOVERY_RESULT.md).
 

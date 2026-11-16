@@ -120,7 +120,7 @@ Other moments to swap in:
 
 ## 5. Website hero, heatmap people in a trades office (Brad, 29 October 2026)
 
-Brad likes the full-width heatmap people picture (`Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp`) but wants it less cosmopolitan: a typical New Zealand trades business office, not an apartment-style office. Final crop 16 by 9, full width, at least 1920 pixels wide. Then use the "enlarge" prompt above.
+Brad likes the full-width heatmap people picture (`_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp`) but wants it less cosmopolitan: a typical New Zealand trades business office, not an apartment-style office. Final crop 16 by 9, full width, at least 1920 pixels wide. Then use the "enlarge" prompt above.
 
 Best first try: upload the current picture to ChatGPT, then paste:
 

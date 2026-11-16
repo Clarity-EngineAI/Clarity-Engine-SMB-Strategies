@@ -98,7 +98,7 @@ components:
 
 Status: Review. Drafted 6 November 2026 from the brand kit and the v12 mockup. Rewritten 9 November 2026, 7:30 PM NZDT (CE-BRANDKIT-V13-20261109) to describe the v13 home page, which Brad kept for the website (D-WEBV13-LOOK-20261109). It restates recorded decisions and adds none. Brad has not approved this file as a master standard. Never pick colours, fonts or logos beyond what is written here.
 
-Source of truth: [CURRENT_DESIGN_GUIDE.md](01_Brand_System/CURRENT_DESIGN_GUIDE.md), the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-9d2c). The website follows the [guide and document style](01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md) as shown in the [v13 home page](01_Brand_System/Website_Mockup_v13_Document_Style/index.html) and its [`site.css`](01_Brand_System/Website_Mockup_v13_Document_Style/site.css). Website colour roles: [values.md, website section](01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md#website-from-9-november-2026). If this file disagrees with those, they win. Retired and never to be built from: style guide v1.0 (Satoshi, Instrument Sans), the `Website_v8_1_TypeUI_Working_Copy` colours, fonts and logo, `Brand_Kit_v3/assets/Wrong brand logo`, and v12's Tide bands (kept as history below). Product facts and voice are in [PRODUCT.md](PRODUCT.md).
+Source of truth: [CURRENT_DESIGN_GUIDE.md](01_Brand_System/CURRENT_DESIGN_GUIDE.md), the kit in `01_Brand_System/Current/` (D-ONEBRAND-325-9d2c). The website follows the [guide and document style](01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md) as shown in the [v13 home page](01_Brand_System/Website_Mockup_v13_Document_Style/index.html) and its [`site.css`](01_Brand_System/Website_Mockup_v13_Document_Style/site.css). Website colour roles: [values.md, website section](01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md#website-from-9-november-2026). If this file disagrees with those, they win. Retired and never to be built from: style guide v1.0 (Satoshi, Instrument Sans), the `Website_v8_1_TypeUI_Working_Copy` colours, fonts and logo, `_Archive/Brand_Rules/Brand_Kit_v3/assets/Wrong brand logo`, and v12's Tide bands (kept as history below). Product facts and voice are in [PRODUCT.md](PRODUCT.md).
 
 Heading font, settled 6 November 2026: PP Object Sans Bold for all website headings (D-HEADFONT-OBJECT-20261106, [FONT_DECISION.md](01_Brand_System/Current/FONT_DECISION.md)). Documents keep their own heading font.
 
@@ -268,7 +268,7 @@ Brad's own photographs. Rules: `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/IM
 
 ## Superseded on 9 November 2026 (v12 rules, kept as history)
 
-These described v12 (`01_Brand_System/Website_Mockup_v12/`, unchanged). They no longer apply to the website. The full earlier file is in git at commit cf844a90.
+These described v12 (`01_Brand_System/_Archive/Website/Website_Mockup_v12/`, unchanged). They no longer apply to the website. The full earlier file is in git at commit cf844a90.
 - The No Pale Tints Rule for the web page, and the Four Colour Rule (White, Tidal ink, Tide, Kōwhai only).
 - Whole Tide sections with white text, the dark proof panel, and a 4 px full-width Tide rule at section changes.
 - A Tide focus ring; 2 px button corners, a 3 px paper corner and a 6 px panel corner; a soft drop shadow under the sample paper on the dark panel.
@@ -278,7 +278,7 @@ These described v12 (`01_Brand_System/Website_Mockup_v12/`, unchanged). They no 
 
 Brad's answers, 6 November 2026, 9:10 PM, in chat:
 - This file and PRODUCT.md: "adhere to them but also be innovative and suggest any ideas that will improve it." Work to both files; suggestions go to Brad, not into the files. Status stays Review because Brad has not said "approved".
-- Heading font: after comparing seven fonts (`Website_Mockup_v12/heading-fonts.html`), Brad chose PP Object Sans Bold for all website headings (10:10 PM).
+- Heading font: after comparing seven fonts (`_Archive/Website/Website_Mockup_v12/heading-fonts.html`), Brad chose PP Object Sans Bold for all website headings (10:10 PM).
 - North Star name: Brad chose "Plain Paper, Real Work" (9:55 PM).
 - COPY_CHANGES items 25 and 26: Brad kept both.
 

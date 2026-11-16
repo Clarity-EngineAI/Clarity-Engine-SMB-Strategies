@@ -22,7 +22,7 @@ Pictures of every rule: [LOGO_CHAPTER.html](LOGO_CHAPTER.html). How to put it on
 | Browser tab icon | `MASTER_FILES/favicon/` (all files) |
 | Print | The SVG. Not tested on a real printer yet. |
 
-Never use the old files in `01_Brand_System/Current/assets/`, `Brand_Kit_v3/` or any `ce-lockup-*` or `ce-roundel-*` file in older folders. They are blurry or belong to the wrong brand.
+Never use the old files in `01_Brand_System/Current/assets/`, `_Archive/Brand_Rules/Brand_Kit_v3/` or any `ce-lockup-*` or `ce-roundel-*` file in older folders. They are blurry or belong to the wrong brand.
 
 ## 3. Measurements (built into the files)
 

@@ -14,7 +14,7 @@ In plain words: the v12 home page is built and passed its checks. PRODUCT.md and
 1. [PRODUCT.md](../../../PRODUCT.md) (Review draft).
 2. [DESIGN.md](../../../DESIGN.md) (Review draft). Read its "Open for Brad" list.
 3. [2026-11-06-WEBSITE_V12_DECISION.md](2026-11-06-WEBSITE_V12_DECISION.md), the existing v12 decision prompt.
-4. [Website_Mockup_v12/COPY_CHANGES.md](../../../01_Brand_System/Website_Mockup_v12/COPY_CHANGES.md).
+4. [Website_Mockup_v12/COPY_CHANGES.md](../../../01_Brand_System/_Archive/Website/Website_Mockup_v12/COPY_CHANGES.md).
 
 ## Task
 

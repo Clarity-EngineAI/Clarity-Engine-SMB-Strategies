@@ -17,7 +17,7 @@ Brad's words: "I accept and confirm the fonts are PP Frama Regular for headings,
 
 Documents, templates and slides use the PP fonts (see "Documents use the brand fonts" below, 29 October 2026). Email lists Arial only as a hidden backup font.
 
-This matches Brad's 12 October approval (D112, `01_Brand_System/Review/CE-S102-FOUNDATIONS/APPROVAL_RECORD.md` line 6) and replaces Satoshi Medium and Instrument Sans as the brand fonts. Satoshi and Instrument Sans are retired (D-ONEBRAND-325-9d2c, 29 October 2026). The existing website still shows them until its restyle. Web and print style guide v1.0 is retired and kept unchanged as history.
+This matches Brad's 12 October approval (D112, `01_Brand_System/_Archive/Review_Records/Review/CE-S102-FOUNDATIONS/APPROVAL_RECORD.md` line 6) and replaces Satoshi Medium and Instrument Sans as the brand fonts. Satoshi and Instrument Sans are retired (D-ONEBRAND-325-9d2c, 29 October 2026). The existing website still shows them until its restyle. Web and print style guide v1.0 is retired and kept unchanged as history.
 
 ## Working copy (added 28 October 2026)
 
@@ -41,7 +41,7 @@ Still true:
 
 ## Headings change to PP Neue Montreal Medium (added 4 November 2026)
 
-Decision D-HEADFONT-20261104. Brad Friis in chat, 4 November 2026, after comparing PP Frama with three PP Neue Montreal settings on the same headings (`01_Brand_System/Website_Mockup_v11/heading-fonts.html`): PP Frama "feels off, too fancy and not solid enough"; chose "Neue Montreal Medium".
+Decision D-HEADFONT-20261104. Brad Friis in chat, 4 November 2026, after comparing PP Frama with three PP Neue Montreal settings on the same headings (`01_Brand_System/_Archive/Website/Website_Mockup_v11/heading-fonts.html`): PP Frama "feels off, too fancy and not solid enough"; chose "Neue Montreal Medium".
 
 - Headings: PP Neue Montreal Medium (500), letter-spacing about -0.03 em at display sizes.
 - Reading text, labels, buttons and italic: unchanged (PP Neue Montreal Regular, Medium, Italic).
@@ -50,7 +50,7 @@ Decision D-HEADFONT-20261104. Brad Friis in chat, 4 November 2026, after compari
 
 ## Website headings change to PP Object Sans Bold (added 6 November 2026, 10:10 PM)
 
-Decision D-HEADFONT-OBJECT-20261106. Brad Friis in chat, 6 November 2026, after comparing seven heading fonts on the v12 home page (`01_Brand_System/Website_Mockup_v12/heading-fonts.html`, then the full page). On PP Neue Montreal Medium: "a little 'fancy' and not as relatable as another font might provide. for docs this font works well". He shortlisted PP Object Sans Bold, viewed it across the whole page, and chose "Yes, Object Sans Bold for all website headings".
+Decision D-HEADFONT-OBJECT-20261106. Brad Friis in chat, 6 November 2026, after comparing seven heading fonts on the v12 home page (`01_Brand_System/_Archive/Website/Website_Mockup_v12/heading-fonts.html`, then the full page). On PP Neue Montreal Medium: "a little 'fancy' and not as relatable as another font might provide. for docs this font works well". He shortlisted PP Object Sans Bold, viewed it across the whole page, and chose "Yes, Object Sans Bold for all website headings".
 
 - Website headings: PP Object Sans Bold (700), letter-spacing about -0.025 em at display sizes. Replaces D-HEADFONT-20261104 for the website.
 - Website reading text, labels, buttons and italic: unchanged (PP Neue Montreal Regular, Medium, Italic). Paragraphs set large stay in PP Neue Montreal.

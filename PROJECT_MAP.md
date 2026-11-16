@@ -20,7 +20,7 @@ Written 29 October 2026. It lists what the folder names and files showed on that
 | Find the picture prompts and style | `01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/` |
 | See the brand audit and the fix list | `00_Governance/Reviews/CE-S307-LOGOKIT-20261028-9d2c/`, start at `AUDIT_SUMMARY.md` |
 | See what happened in each work session | `00_Governance/Sessions/Checkpoints/` (what was done) and `Prompts/` (what the next session was told) |
-| Find the current website | `01_Brand_System/Website_v8_1_TypeUI_Working_Copy/` |
+| Find the current website | `01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/` |
 | Find the client discovery form | `02_Discovery/` |
 | Find the guides for staff | `11_Training_and_Adoption/User_Guide/` (contents: [USER_GUIDE.md](USER_GUIDE.md)) |
 | Find why a decision was made | `00_Governance/PROJECT_SCOPE_SUMMARY.md` |
@@ -30,7 +30,7 @@ Written 29 October 2026. It lists what the folder names and files showed on that
 ## The numbered folders
 
 - `00_Governance`: rules, decisions, reviews, session records, saving policy. The "paperwork" folder. Inside, `Reviews/` holds one folder per piece of work, `Sessions/` holds the hand-over notes.
-- `01_Brand_System`: everything about the look. `Current/` is the one brand now in use. `Website_*` folders are website versions. The older folders (`Brand_Kit_v3`, `Website_Mockup_v0.1`, `Website_Mockup_v3`, `TypeUI_v8_1...`) are history.
+- `01_Brand_System`: everything about the look. Start at `01_Brand_System/README.md`; `BRAND_REGISTER.md` lists the current version of each item. `Current/` is the one brand now in use and `Website_Mockup_v13_Document_Style/` is the current website. Older versions (`Brand_Kit_v3`, `Website_Mockup_v0.1` to `v12`, `TypeUI_v8_1...`, `Review/`) are history in `_Archive/<type>/` (filed 16 November 2026).
 - `02_Discovery`: the discovery form and guides for learning about a client's business.
 - `03_Security`: privacy and security material.
 - `04_Memory_and_Knowledge`: `PROJECT_CONTEXT.md` tells a new session which files to read.

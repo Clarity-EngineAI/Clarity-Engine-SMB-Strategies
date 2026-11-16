@@ -56,7 +56,7 @@ The three directions differ in system, not just in hue:
 
 Checked:
 
-- The mark, the PP fonts loading in place, the old palette and the earlier colour review (`COLOUR_REVIEW/`), the specification BS1 draft 2, and `CONFLICTS.md`.
+- The mark, the PP fonts loading in place, the old palette and the earlier colour review (`../_Archive/Colours/COLOUR_REVIEW/`), the specification BS1 draft 2, and `CONFLICTS.md`.
 - Two web searches: how guideline pages document colour (approved pairings, proportions, accessibility), and how AI brands use colour. Results gave practical guidance (document the reason, approved pairs, proportions, WCAG 4.5 and 3), including the common 60, 30, 10 proportion rule of thumb. They gave no verified palette values for any named brand.
 
 Could not verify:

@@ -11,7 +11,7 @@ Files:
 
 ## 1. Purpose
 
-The website promises a "Workflow map: your main work, step by step, rated for AI" (`01_Brand_System/Website_Mockup_v12/index.html` line 300) and shows a builder walkthrough with four ratings (lines 212 to 271). Strategy v2 lists the map as planned and the rating as missing (section 16). The ratings' names and meanings were decided by Brad on 4 November 2026 (T07, D4). This task gives both a reusable form and a method.
+The website promises a "Workflow map: your main work, step by step, rated for AI" (`01_Brand_System/_Archive/Website/Website_Mockup_v12/index.html` line 300) and shows a builder walkthrough with four ratings (lines 212 to 271). Strategy v2 lists the map as planned and the rating as missing (section 16). The ratings' names and meanings were decided by Brad on 4 November 2026 (T07, D4). This task gives both a reusable form and a method.
 
 ## 2. Requirements and acceptance checks
 
@@ -68,7 +68,7 @@ Not used: generic "AI readiness" scoring frameworks. They rate whole organisatio
 ## 6. Design notes
 
 - Built to `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`, reusing the AI policy example's styles: numbered topic boxes, yellow heading rule, labels (yellow Good to know, lilac table band, grey for gaps and Who must agree).
-- Departure: the rating chips copy the website's outline chips (`Website_Mockup_v12/site.css` lines 311 to 321) so the document matches its preview on the site. The Good fit chip uses Leaf, which the style guide reserves for Done. It is an outline with its own words and a filled-circle shape, never a fill, so it does not read as Done. Alternative if Brad prefers: all chips in Tidal ink, told apart by shape and words only.
+- Departure: the rating chips copy the website's outline chips (`_Archive/Website/Website_Mockup_v12/site.css` lines 311 to 321) so the document matches its preview on the site. The Good fit chip uses Leaf, which the style guide reserves for Done. It is an outline with its own words and a filled-circle shape, never a fill, so it does not read as Done. Alternative if Brad prefers: all chips in Tidal ink, told apart by shape and words only.
 - Step details show everything, not click-to-open. A document must print complete; the click version belongs to the website.
 - Print: three A4 pages in Chrome. Steps do not split across pages, which leaves some space at the foot of page 1.
 - Fonts load from `01_Brand_System/Current/fonts/web/`, kept out of git under the font licence. A copy saved elsewhere falls back to a plain sans-serif.
@@ -134,7 +134,7 @@ Not checked: print, Safari and Firefox, a screen reader, a reader test with an o
 
 Brad (chat, 7 November 2026): the options were overcomplicated. Options 2 and 3 are "complete fails", kept only as examples of what not to do (renamed `NOT-THIS_option-2-handovers.html` and `NOT-THIS_option-3-sequence.html`, screenshots likewise; `build_enquiry.py` writes the new names). Option 1 stays as history. He asked for: a simple, obvious layout; a series of pictures with "Next step" between them so it fits a phone; minimal stacked words, not sentences; "human in the loop" in the intro, because nothing goes out before a human in the loop approves it. Its only job is to show an email enquiry through to the business's reply. This is the last attempt on this diagram.
 
-Inspiration: Brad's five screenshots in `01_Brand_System/Website - screenshots/Workflow examples/`. The two closest were the row of picture cards (a small picture of the inbox, the draft and so on, a bold title, one line) and the "1 email, 3 jobs done" image (the email, the AI, then the finished jobs). No further research was needed.
+Inspiration: Brad's five screenshots in `01_Brand_System/_Archive/Images/Website - screenshots/Workflow examples/`. The two closest were the row of picture cards (a small picture of the inbox, the draft and so on, a bold title, one line) and the "1 email, 3 jobs done" image (the email, the AI, then the finished jobs). No further research was needed.
 
 File: `enquiry/enquiry-steps.html`. Four cards: 1 Sarah, emails the business; 2 AI assistant, gets it ready; 3 Sam, human in the loop, checks and approves; 4 Sarah, gets the reply. Each card has a coloured name band, a small picture of the actual thing (the email, three ticked jobs, the draft with "Approve and send", the reply and visit time) and two or three stacked words. Phones: cards stack with "Next step" and a down arrow. Wide screens: one row with arrows. Sam's card is the only one with a heavy border and a yellow band.
 

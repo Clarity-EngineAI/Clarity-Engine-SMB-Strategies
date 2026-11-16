@@ -61,7 +61,7 @@ svglogo=re.sub('width="1293" height="314"','class="portable-brand" role="img" ar
 portablecss=re.sub(r'\.brand\{[^}]+\}', '.portable-brand{width:150px;height:37px}',CSS).replace("'PP Neue Montreal',Arial,sans-serif",'Arial,Helvetica,sans-serif').replace("'PP Frama',Arial,sans-serif",'Arial,Helvetica,sans-serif').replace('.embed .brand','.embed .portable-brand').replace('.export .brand','.export .portable-brand')
 (H/'enquiry-visuals-portable.html').write_text(doc(portablecss,body.replace('<img class="brand" src="LOGO_PATH" alt="Clarity Engine">',svglogo)))
 # A separate local fit preview, leaving the actual website untouched.
-source=R/'01_Brand_System/Website_Mockup_v12/index.html'
+source=R/'01_Brand_System/_Archive/Website/Website_Mockup_v12/index.html'
 site=source.read_text();site=site.replace('<head>','<head><base href="'+source.parent.as_uri()+'/">',1)
 start=site.index('  <!-- Layout 4: Switch panel. Builder walkthrough. -->');end=site.index('  <!-- Layout 5:',start)
 frame='<section class="sec ce-preview-section" style="padding:48px 0"><div class="wrap"><iframe id="ce-workflow-frame" title="Enquiry workflow" src="'+(H/'enquiry-visuals.html').as_uri()+'?embed=1#step-2" style="display:block;width:100%;height:650px;border:0"></iframe></div></section><script>addEventListener("message",e=>{if(e.data&&e.data.type==="ce-workflow-height"&&e.source===document.getElementById("ce-workflow-frame").contentWindow)document.getElementById("ce-workflow-frame").style.height=e.data.height+"px"})</script>'

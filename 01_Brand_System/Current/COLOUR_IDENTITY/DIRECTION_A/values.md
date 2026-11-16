@@ -1,6 +1,6 @@
 # Direction A: Kōwhai values
 
-Task CE-S306-COLOURIDENTITY-20261028-9d2c. Status: Approved, current brand colours (colour decision recorded 29 October 2026, S326). Rewritten 29 October 2026 for the web rule (D-PALETTE-338-5e1b, D-REDOLIST-338-5e1b); step 1 of the palette redo, approved by Brad in chat 29 October 2026 (D-COLOURREC-338-5e1b), with both open points accepted: Tide's 3 percent cap is raised when step 5 builds the home page, and the logo is not placed on a Kōwhai ground. Not yet locked as a versioned standard (step 6). The version before the rewrite is kept in `01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP1_BEFORE_20261029/`.
+Task CE-S306-COLOURIDENTITY-20261028-9d2c. Status: Approved, current brand colours (colour decision recorded 29 October 2026, S326). Rewritten 29 October 2026 for the web rule (D-PALETTE-338-5e1b, D-REDOLIST-338-5e1b); step 1 of the palette redo, approved by Brad in chat 29 October 2026 (D-COLOURREC-338-5e1b), with both open points accepted: Tide's 3 percent cap is raised when step 5 builds the home page, and the logo is not placed on a Kōwhai ground. Not yet locked as a versioned standard (step 6). The version before the rewrite is kept in `01_Brand_System/_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP1_BEFORE_20261029/`.
 
 Updated 9 November 2026, 7:30 PM NZDT (CE-BRANDKIT-V13-20261109): a [website section](#website-from-9-november-2026) is added below. No colour value in this file was changed or removed. For the website it replaces the Tide-section, no-pale-tints and Tide-focus-ring roles in the table; for forms, documents and diagrams the [guide and document style](../../GUIDE_AND_DOCUMENT_STYLE.md) still wins.
 
@@ -71,6 +71,6 @@ Rules for the website:
 6. No decorative underlines, highlighter bars or lines under headings (Brad, 9 November 2026). Links keep a plain underline.
 7. The animation placeholder keeps its own colours as Brad accepted it (lilac, mint and yellow number tiles, a yellow bar, a mint tag). It does not set the rule for the page.
 
-Retired for the website on 9 November 2026, kept here as history: whole Tide sections with white text, the dark proof panel, the Tide focus ring and the open question about Tide's share for whole sections. The v12 page that used them stays unchanged in `01_Brand_System/Website_Mockup_v12/`.
+Retired for the website on 9 November 2026, kept here as history: whole Tide sections with white text, the dark proof panel, the Tide focus ring and the open question about Tide's share for whole sections. The v12 page that used them stays unchanged in `01_Brand_System/_Archive/Website/Website_Mockup_v12/`.
 
 Not measured for v13: the proportion limits above. Checked on 9 November 2026 before the copy changes: no text below 4.5 to 1 at 1440, 768 and 375 px.

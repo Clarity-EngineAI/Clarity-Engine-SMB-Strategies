@@ -1,0 +1,3529 @@
+{
+ "task": "Brand filing, 16 November 2026",
+ "approval": "Brad, 16 November 2026: \"I approve access and management of all files in this process regardless of any standing rules.\"",
+ "backup_of_unedited_originals": "/Users/admin/Developer/_brand_tidy_backup_20261116/ (for files outside 01_Brand_System, use git history at the commit before this one)",
+ "paths": "file is the path after the move; old paths are in ../README.md",
+ "not_edited": [
+  {
+   "file": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/local-evidence/remote-content-restore/CLAUDE_HANDOVER.md",
+   "link": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+   "reason": "ignored local proof copy (local-evidence), left unedited"
+  },
+  {
+   "file": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/local-evidence/remote-content-restore/00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CLAUDE_HANDOVER_v1.0_Snapshot.md",
+   "link": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+   "reason": "ignored local proof copy (local-evidence), left unedited"
+  }
+ ],
+ "files": [
+  {
+   "file": "00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md",
+   "sha256_before": "56559bff292e1668c563a27d4adc2b25eabf29efe8184c9e4fc2abf1da76acb3",
+   "sha256_after": "3cdf2a6ebf381aec6f3f53bbc365dcdebaa4fa28cce389914ce0917596ce80cf",
+   "link_changes": [
+    {
+     "old": "../01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BACKGROUND_REVIEW.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S203-BRAND-20261017-a7c4/BACKGROUND_REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S203-BRAND-20261017-a7c4/BRAND_SESSION_REVIEW_v1.0.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S216-CREATECOPY-20261022-b7f4/BACKGROUND_REVIEW.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S216-CREATECOPY-20261022-b7f4/BACKGROUND_REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/BACKGROUND.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/BACKGROUND.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/EDITORIAL_CORRECTION.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/EDITORIAL_CORRECTION.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/PDF_ACCEPTANCE_CONTRACT_v0.1_Review.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/PDF_ACCEPTANCE_CONTRACT_v0.1_Review.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/BACKGROUND.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/BACKGROUND.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/NEXT_SESSION.md",
+   "sha256_before": "ffeb717e9d20770cf84e05b06cbcdb2f55d630f8aa2f27074a4b53cc47bb160e",
+   "sha256_after": "2ecd05b646991776fe828c3dd325b741ad3b71b4eef72e600fd515c8b596bc23",
+   "link_changes": [
+    {
+     "old": "../01_Brand_System/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-20261029-c6d4/SIX_INDUSTRY_IMAGE_PROMPTS.txt",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-IMAGES-20261029-b7e2/README.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGES-20261029-b7e2/README.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-IMAGES-20261029-f4c8/README.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGES-20261029-f4c8/README.md",
+     "count": 1
+    },
+    {
+     "old": "../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "new": "../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "count": 1
+    }
+   ],
+   "staged_copy_note": "File had another session's uncommitted edits; the same link rewrite was applied to the committed copy only.",
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/Reviews/CE-MINDMAP-20261030-7b3e/photo_review.html",
+   "sha256_before": "bdbe4c12d840bc64979acf007ff3d15df0d87a0685caa5177e93832bcaf36c90",
+   "sha256_after": "eb6de90d64f3d1ff0e4cc278f17d270a9708b726422f6a4646ebe4b532c5195b",
+   "link_changes": [
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/01-tradesperson-in-van.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/01-tradesperson-in-van.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/04-dentist-and-patient.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/04-dentist-and-patient.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/11-cafe-owner-at-counter.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/11-cafe-owner-at-counter.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/comparison.jpg",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/comparison.jpg",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+     "count": 2
+    },
+    {
+     "old": "../../../01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/Reviews/CE-S297-CLAUDE-HANDOVER-20261027-b8e4/CLAUDE_HANDOVER_v1.0_Snapshot.md",
+   "sha256_before": "0a82b8636d2ab42cea9a4951acbf331a495baacdb3a8a45e429881866c1a5b09",
+   "sha256_after": "db6ad7df93db59b24aeab14215c88cf3526f55986e34153918be3db1a3a5cc30",
+   "link_changes": [
+    {
+     "old": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+     "new": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/_Archive/Review_Records/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/Sessions/Checkpoints/2026-10-10-091-WORDSCOPE_CHECKS/DECISIONS.md",
+   "sha256_before": "498d5baa9dd6e71364f511c8dbd70bb37d7e66b87eeee93d049407479e86e0f1",
+   "sha256_after": "85fb1d22706f76a0c548f2990b236eed5f90e4c71a3ced3efb18cee3611503a1",
+   "link_changes": [
+    {
+     "old": "../../../../01_Brand_System/Review/CE-S087-SATOSHI/REVISION_SCOPE.md",
+     "new": "../../../../01_Brand_System/_Archive/Review_Records/Review/CE-S087-SATOSHI/REVISION_SCOPE.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/Sessions/Checkpoints/2026-10-21-204-b6f2_WEBSITE_TYPEUI.md",
+   "sha256_before": "7561f248614c26524690f8698d3dbd68d005f1f0c72e9d327fcf5cdebcccf8e0",
+   "sha256_after": "c5f35d281defedecbeaf0bc54cf430d1ce190cdbefb95a57de44118f6b2cb9fa",
+   "link_changes": [
+    {
+     "old": "../../../01_Brand_System/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md",
+   "sha256_before": "2a4ee6b0eed57b5985ab8aff7fe4853f44b7e1f61b2062c38fb244f3174dddba",
+   "sha256_after": "1812bbac314149be7c63a1e15b4be9a29d45602534091ebc9c72cdaf0d4f0e0a",
+   "link_changes": [
+    {
+     "old": "../../../01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "new": "../../../01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "00_Governance/Sessions/Prompts/2026-11-06-WEBSITE_TO_IMPECCABLE.md",
+   "sha256_before": "0efc1ed40f457238d5b252fdc298c350053853e3e5384ba34b8cd5c6889fa88b",
+   "sha256_after": "be04c22dba43636b9b99028384127f505c790cd5dc86c186fb49fcfa024b4f10",
+   "link_changes": [
+    {
+     "old": "../../../01_Brand_System/Website_Mockup_v12/COPY_CHANGES.md",
+     "new": "../../../01_Brand_System/_Archive/Website/Website_Mockup_v12/COPY_CHANGES.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/CURRENT_DESIGN_GUIDE.md",
+   "sha256_before": "416bfa38634d32871aa1be690d5542a08968b113cbb4650b6cfb3f547905b820",
+   "sha256_after": "bcdae2f588580732a5bad724a88d37ec13d583f21b9b0b02456eb27c99b764c0",
+   "path_text_changes": [
+    {
+     "old": "Website_v8_1_TypeUI_Working_Copy/",
+     "new": "_Archive/Website/Website_v8_1_TypeUI_Working_Copy/"
+    },
+    {
+     "old": "Brand_Kit_v3/assets/Wrong",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/assets/Wrong"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/ASSET_REGISTER.md",
+   "sha256_before": "36f3b4e5656740e02cc51626f49add1d55bee22fb51a182a7815d5795b5ad884",
+   "sha256_after": "f2fc5536fd99cf2912463f1ce79bacb6f99b724a731a221535e849465c1ce08f",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Brand_Kit_v3",
+     "new": "01_Brand_System/_Archive/Brand_Rules/Brand_Kit_v3"
+    },
+    {
+     "old": "01_Brand_System/Brand_Kit_v3",
+     "new": "01_Brand_System/_Archive/Brand_Rules/Brand_Kit_v3"
+    },
+    {
+     "old": "01_Brand_System/Brand_Kit_v3",
+     "new": "01_Brand_System/_Archive/Brand_Rules/Brand_Kit_v3"
+    },
+    {
+     "old": "Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "new": "_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2"
+    },
+    {
+     "old": "Brand_Kit_v3/source/",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/source/"
+    },
+    {
+     "old": "Brand_Kit_v3/assets/social-post-specimen.png",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/assets/social-post-specimen.png"
+    },
+    {
+     "old": "Brand_Kit_v3/assets/tokens.css",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/assets/tokens.css"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/COLOUR_IDENTITY/DIRECTION_A/values.md",
+   "sha256_before": "a09b7f442e98e950280cb34ad2d1674005fd55b8d91928738496bfa7d610b3a9",
+   "sha256_after": "3c27616f899a884040c5d181fc777aed4efa03e398e9b924bde56dab53d4875e",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    },
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/COLOUR_IDENTITY/STRATEGY.md",
+   "sha256_before": "8a14c0a6d66dfa1e51642cc3099cec731d16c73d28f96428b881a4ae2612f9ac",
+   "sha256_after": "c0d639f9a8fd626ffc863194482ea373b095ecf410064d8cb7977b42c27a0ca6",
+   "path_text_changes": [
+    {
+     "old": "COLOUR_REVIEW/",
+     "new": "../_Archive/Colours/COLOUR_REVIEW/"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/CONFLICTS.md",
+   "sha256_before": "7a78b02ecd88d8e2dcf4ec7a63a2909f9b9c75480688bd4d3a6d4b76a8a9a074",
+   "sha256_after": "44763ea15d686bf567b03d562c3bbba7cb306ca7ed441284e56c40fc176b8156",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    },
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    },
+    {
+     "old": "Website_v8_1_TypeUI_Working_Copy/style.css",
+     "new": "_Archive/Website/Website_v8_1_TypeUI_Working_Copy/style.css"
+    },
+    {
+     "old": "Brand_Kit_v3/assets/tokens.css",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/assets/tokens.css"
+    },
+    {
+     "old": "BS1-draft-1/BRAND_SYSTEM.md",
+     "new": "../_Archive/Brand_Rules/BS1-draft-1/BRAND_SYSTEM.md"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/CONSUMERS.md",
+   "sha256_before": "7037ab27175ef5d8bf324f073927ce8a3253e08469479054169a06795bf9834f",
+   "sha256_after": "9742bc5fdc0422e34a5aa0e8bc3c4720b8d8bcf755099d990e95185eeb659fe6",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "new": "01_Brand_System/_Archive/Brand_Rules/CE-012_DOCUMENT_STYLE_GUIDE.md"
+    },
+    {
+     "old": "Website_v8_1_TypeUI_Working_Copy/style.css",
+     "new": "_Archive/Website/Website_v8_1_TypeUI_Working_Copy/style.css"
+    },
+    {
+     "old": "Website_v8_1_TypeUI_Working_Copy/AGENTS.md",
+     "new": "_Archive/Website/Website_v8_1_TypeUI_Working_Copy/AGENTS.md"
+    },
+    {
+     "old": "Website_Mockup_v12/",
+     "new": "_Archive/Website/Website_Mockup_v12/"
+    },
+    {
+     "old": "Brand_Kit_v3/",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/"
+    }
+   ],
+   "later_hand_edits": "A dated note about the 16 November 2026 filing was added by hand after the scripted rewrite, so the file now differs from sha256_after.",
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/FONT_DECISION.md",
+   "sha256_before": "609a31d63d5e29e7a5e34dfbb8f71a04dd2ba880c4594f60e8cfe5d576590748",
+   "sha256_after": "7891c0ab2a3d4a046c7b88fce067a7b111c15cdda11c4c97d114dc7ec7df5401",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v11",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v11"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    },
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/LOGO_BRAND_KIT/AUDIT/AUDIT_SHEET.html",
+   "sha256_before": "e5e8964f74c6b98cf1c12696f2648bc438037e7f5cc36feade59d1f8513afa33",
+   "sha256_after": "c4fbea92cb0ffc36390698e38cdb37a38545a593147ccdcab1cea76674ccdfcd",
+   "link_changes": [
+    {
+     "old": "../../../Website_v8_1_TypeUI_Working_Copy/assets/dm-sans.ttf",
+     "new": "../../../_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/dm-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "../../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../../../_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/LOGO_BRAND_KIT/AUDIT/DEFECTS.md",
+   "sha256_before": "d90b99f78f4ddd4bd4c04de635bc756eacaabf734676dc7b250e4cae6e7d1ab5",
+   "sha256_after": "22b41c05f3ba29371859f6151cbdd2548840484fba71b6be20d639ed388365c4",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Logo Files Schoolwide.zip",
+     "new": "01_Brand_System/_Archive/Logo_Brand_Kit/Logo Files Schoolwide.zip"
+    },
+    {
+     "old": "Brand_Kit_v3/assets/CE_Logomark_Black.svg",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/assets/CE_Logomark_Black.svg"
+    },
+    {
+     "old": "Brand_Kit_v3/index.html",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/index.html"
+    },
+    {
+     "old": "Review/CE-S062/originals/",
+     "new": "_Archive/Review_Records/Review/CE-S062/originals/"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/CHATGPT_IMAGE_PROMPTS.md",
+   "sha256_before": "47d361a70130782b5d45b7a43d8a545a39c8c218c469bcbad00254a92b4f662b",
+   "sha256_after": "6087de5f07d70c478c501271785b6e181cf47ab0cdbccf35193c075302cfc99b",
+   "path_text_changes": [
+    {
+     "old": "Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "new": "_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/LOGO_BRAND_KIT/IMAGES/PHOTO_INDEX.md",
+   "sha256_before": "ef771f1943a012cefc20b507f67c46ec986bcc94ae1848ee4afa57b36b346a2a",
+   "sha256_after": "89919db0079f6b3bcf6a22c51a3eba63b079c1af0db3b43d91cc4705f1e009d5",
+   "link_changes": [
+    {
+     "old": "Current/LOGO_BRAND_KIT/IMAGES/CHECKED/ce-img-hero-plumber-office-20261029-01.jpg",
+     "new": "CHECKED/ce-img-hero-plumber-office-20261029-01.jpg",
+     "count": 1
+    },
+    {
+     "old": "Current/LOGO_BRAND_KIT/IMAGES/IMAGE_REGISTER.md",
+     "new": "IMAGE_REGISTER.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/01-tradesperson-in-van.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/01-tradesperson-in-van.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/02-builder-in-office.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/03-consultant-and-builder-onsite.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/04-dentist-and-patient.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/04-dentist-and-patient.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/05-mechanic-at-bench.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/06-tourism-booking-office.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/07-tourism-bicycle-hire.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/08-florist-preparing-order.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/09-insurance-advisor-and-couple.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/10-team-whiteboard-session.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/11-cafe-owner-at-counter.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/11-cafe-owner-at-counter.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/12-restaurant-owner-planning.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/CONTACT_SHEET.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/REVIEW_CHECKS.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/REVIEW_CHECKS.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/01-tradesperson-in-van.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/01-tradesperson-in-van.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/02-builder-in-office.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/02-builder-in-office.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/03-consultant-and-builder-onsite.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/03-consultant-and-builder-onsite.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/04-dentist-and-patient.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/04-dentist-and-patient.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/05-mechanic-at-bench.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/05-mechanic-at-bench.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/06-tourism-booking-office.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/06-tourism-booking-office.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/07-tourism-bicycle-hire.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/07-tourism-bicycle-hire.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/08-florist-preparing-order.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/08-florist-preparing-order.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/09-insurance-advisor-and-couple.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/09-insurance-advisor-and-couple.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/10-team-whiteboard-session.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/10-team-whiteboard-session.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/11-cafe-owner-at-counter.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/11-cafe-owner-at-counter.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/12-restaurant-owner-planning.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/12-restaurant-owner-planning.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/comparison.jpg",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/_treatment_test/comparison.jpg",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/made/v2/attempts",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGES-20261029-b7e2/README.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGES-20261029-b7e2/README.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-IMAGES-20261029-f4c8/README.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-IMAGES-20261029-f4c8/README.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-INDEX-20261030-c8e4/TREATMENT_OVERVIEW.jpg",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTO-WASH-20261030-d9f6/outputs/REVIEW.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTO-WASH-20261030-d9f6/outputs/REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-PHOTOSTYLE-20261030-f6c1/REVIEW.md",
+     "new": "../../../_Archive/Review_Records/Review/CE-PHOTOSTYLE-20261030-f6c1/REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-RAMP-EXAMPLES-20261030",
+     "new": "../../../_Archive/Review_Records/Review/CE-RAMP-EXAMPLES-20261030",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/business-work.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/business-work.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/people-checking.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/people-checking.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/people-together-830.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/people-together-830.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/people-together.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/people-together.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/team-learning.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/new/team-learning.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/business-work.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/business-work.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/people-checking.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/people-checking.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/people-together-830.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/people-together-830.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/people-together.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/people-together.webp",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/team-learning.webp",
+     "new": "../../../_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/old/team-learning.webp",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/LOGO_BRAND_KIT/KIT/01-idea.html",
+   "sha256_before": "f6e012ae1680a5919b61f72ce8c2250d360236a53702846a34da6b14e38a174e",
+   "sha256_after": "ba2d35d86e569bdc99ff15d724ab31da00360f07fff287d2a661c31956b191d3",
+   "path_text_changes": [
+    {
+     "old": "Website_Strategy/CE-WEB-STRATEGY-001.md",
+     "new": "_Archive/Website/Website_Strategy/CE-WEB-STRATEGY-001.md"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Current/LOGO_BRAND_KIT/LOGO_RULES.md",
+   "sha256_before": "887f6251d6bc6bfea676ed43d6d0c49fe43a918625b2aef9f153fd24712a5300",
+   "sha256_after": "2d32045e785c191eb6c34e86fbf1cf58c94260685edb066ae56767eee7487145",
+   "path_text_changes": [
+    {
+     "old": "Brand_Kit_v3/",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/DESIGN_GUIDE_HISTORY.md",
+   "sha256_before": "e59bbcea42c9ce6d92659b790a973fab62d545fd64517477100fb25a13e76776",
+   "sha256_after": "7dcd91db0d1f66056f6e612cfc7473de3267f9569c366341772743a3f66d0731",
+   "link_changes": [
+    {
+     "old": "Brand_Kit_v3/OLD - clarity-engine-marketing-brand-guide.pdf",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/OLD - clarity-engine-marketing-brand-guide.pdf",
+     "count": 1
+    },
+    {
+     "old": "Brand_Kit_v3/README.md",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/README.md",
+     "count": 1
+    },
+    {
+     "old": "CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "new": "_Archive/Brand_Rules/CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "count": 1
+    },
+    {
+     "old": "CE-012_DOCUMENT_STYLE_PREVIEW.html",
+     "new": "_Archive/Brand_Rules/CE-012_DOCUMENT_STYLE_PREVIEW.html",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S247-BRANDKIT-20261024-c41e/WEBSITE_TO_DOCUMENT_MAP_v0.1_Review.md",
+     "new": "_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/WEBSITE_TO_DOCUMENT_MAP_v0.1_Review.md",
+     "count": 1
+    },
+    {
+     "old": "Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COLOUR_FEEDBACK_RECORD.md",
+     "new": "_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-d62b-coordination/COLOUR_FEEDBACK_RECORD.md",
+     "count": 1
+    },
+    {
+     "old": "TypeUI_v8_1_Design_Package_Review/brand.md",
+     "new": "_Archive/Website/TypeUI_v8_1_Design_Package_Review/brand.md",
+     "count": 1
+    },
+    {
+     "old": "TypeUI_v8_1_Design_Package_Review/colors.md",
+     "new": "_Archive/Website/TypeUI_v8_1_Design_Package_Review/colors.md",
+     "count": 1
+    },
+    {
+     "old": "TypeUI_v8_1_Design_Package_Review/components/layout.md",
+     "new": "_Archive/Website/TypeUI_v8_1_Design_Package_Review/components/layout.md",
+     "count": 1
+    },
+    {
+     "old": "TypeUI_v8_1_Design_Package_Review/components/typography.md",
+     "new": "_Archive/Website/TypeUI_v8_1_Design_Package_Review/components/typography.md",
+     "count": 1
+    },
+    {
+     "old": "Website_Mockup_v12/index.html",
+     "new": "_Archive/Website/Website_Mockup_v12/index.html",
+     "count": 1
+    },
+    {
+     "old": "Website_Mockup_v13_Compare/index.html",
+     "new": "_Archive/Website/Website_Mockup_v13_Compare/index.html",
+     "count": 1
+    }
+   ],
+   "path_text_changes": [
+    {
+     "old": "Website_Mockup_v12/",
+     "new": "_Archive/Website/Website_Mockup_v12/"
+    }
+   ],
+   "later_hand_edits": "A dated note about the 16 November 2026 filing was added by hand after the scripted rewrite, so the file now differs from sha256_after.",
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Website_Mockup_v13_Document_Style/COPY_CHANGES.md",
+   "sha256_before": "009841f1d29f288e7a0cf0eb7f83e3d8ebf0e0a59095c5a8a7b3bcf2993306ea",
+   "sha256_after": "28f41bcafa1480e3838fcfeeed3871f0356e5d6e853e51d5dfd2c0ace06328db",
+   "path_text_changes": [
+    {
+     "old": "Website_Mockup_v11/shared/COPY.md",
+     "new": "_Archive/Website/Website_Mockup_v11/shared/COPY.md"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Website_Mockup_v13_Document_Style/README.md",
+   "sha256_before": "60d46ff5bafde8e2b899b78bfa15c33814aa45ec7019f876ec22128e187fca19",
+   "sha256_after": "ce3cf9bc75e21f5d5e57b4c972cb47a9feb2bbea7cd56c944bd743e7684019e4",
+   "link_changes": [
+    {
+     "old": "../Website_Mockup_v13_Compare/index.html",
+     "new": "../_Archive/Website/Website_Mockup_v13_Compare/index.html",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/Website_Mockup_v13_Document_Style/SPEC.md",
+   "sha256_before": "564a0ca30f12b4f4f2a33a37747f352d77aa732dc6192811e987f25deec79d8e",
+   "sha256_after": "5059a6d5908d1c22c3bb1fac39423a9424401999ba8faa3937a627404cb02606",
+   "path_text_changes": [
+    {
+     "old": "Website_Mockup_v11_References/shots/",
+     "new": "_Archive/Website/Website_Mockup_v11_References/shots/"
+    },
+    {
+     "old": "Website_Mockup_v11/shared/COPY.md",
+     "new": "_Archive/Website/Website_Mockup_v11/shared/COPY.md"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Brand_Rules/Brand_Kit_v3/index.html",
+   "sha256_before": "5e094428a2e65f5d7a14d03463a3320e3d48e71940b1321e0ed4b93a3fc573e8",
+   "sha256_after": "bd2a433718bafc4f6100e64beee6699dd9126e2430738e4517828041dd86dba1",
+   "link_changes": [
+    {
+     "old": "../Website_Mockup_v3/setups/chatgpt.html",
+     "new": "../../Website/Website_Mockup_v3/setups/chatgpt.html",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v3/setups/claude.html",
+     "new": "../../Website/Website_Mockup_v3/setups/claude.html",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v3/setups/copilot.html",
+     "new": "../../Website/Website_Mockup_v3/setups/copilot.html",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v3/setups/gemini.html",
+     "new": "../../Website/Website_Mockup_v3/setups/gemini.html",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v3/setups/grok.html",
+     "new": "../../Website/Website_Mockup_v3/setups/grok.html",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Brand_Rules/CE-012_DOCUMENT_STYLE_PREVIEW.html",
+   "sha256_before": "d6cf7432f5c74e2a6f82bf2e49cd53932c6c0ec480ec5b7c078468fa41269e03",
+   "sha256_after": "55bea34803a37f0a75da31a289834b9e37a102c5c3b7100b1fadc92ca280a731",
+   "link_changes": [
+    {
+     "old": "../Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+     "new": "../../../Clarity_Engine_Transfer/01_Brand_Sources/Logomark_Black_MASTER.png",
+     "count": 6
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Brand_Rules/REVIEW_SHEET.html",
+   "sha256_before": "d4813b2f7a55c731624a9d9d4103a85b6985012b94c91280df2af0b92577b9b0",
+   "sha256_after": "7b836986010a5ea0f24a651170647a30ddda0f0412c48e10ffe043dc8a8dbd8d",
+   "link_changes": [
+    {
+     "old": "../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "../Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "new": "../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "count": 1
+    },
+    {
+     "old": "assets/ce-favicon-website.svg",
+     "new": "../../Current/assets/ce-favicon-website.svg",
+     "count": 1
+    },
+    {
+     "old": "assets/ce-logomark-black.png",
+     "new": "../../Current/assets/ce-logomark-black.png",
+     "count": 5
+    },
+    {
+     "old": "assets/ce-logomark-black.svg",
+     "new": "../../Current/assets/ce-logomark-black.svg",
+     "count": 1
+    },
+    {
+     "old": "assets/ce-logomark-white.png",
+     "new": "../../Current/assets/ce-logomark-white.png",
+     "count": 2
+    },
+    {
+     "old": "fonts-local/Frama/web/PPFrama-Regular.woff2",
+     "new": "../../Current/fonts-local/Frama/web/PPFrama-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Italic.woff2",
+     "new": "../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Italic.woff2",
+     "count": 1
+    },
+    {
+     "old": "fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2",
+     "new": "../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2",
+     "count": 1
+    },
+    {
+     "old": "fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2",
+     "new": "../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Colours/COLOUR_REVIEW/BACKGROUND_OPTIONS/COMPARISON_BACKGROUNDS.html",
+   "sha256_before": "9ef7983a654fba1e382e96015516b326a99687d05dbf8561e9d117b7bbe62996",
+   "sha256_after": "73c27404060e2515ff1d661b2be55a7dc7df3eeae85a9e762fe35a0469330225",
+   "link_changes": [
+    {
+     "old": "../../fonts-local/Frama/web/PPFrama-Regular.woff2",
+     "new": "../../../../Current/fonts-local/Frama/web/PPFrama-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../../fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2",
+     "new": "../../../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2",
+     "count": 1
+    },
+    {
+     "old": "../../fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2",
+     "new": "../../../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Colours/COLOUR_REVIEW/COMPARISON_SHEET.html",
+   "sha256_before": "15d40f32987b3f4455e5159fb6e7ff1dc6dfcb09112a2ee84791cb808d388f6f",
+   "sha256_after": "124624dc9db59c6bc622121fa471834448f2630e7983167fa83b17201bdd6b6b",
+   "link_changes": [
+    {
+     "old": "../fonts-local/Frama/web/PPFrama-Regular.woff2",
+     "new": "../../../Current/fonts-local/Frama/web/PPFrama-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2",
+     "new": "../../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Medium.woff2",
+     "count": 1
+    },
+    {
+     "old": "../fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2",
+     "new": "../../../Current/fonts-local/Neue Montreal v3.0 NEWLY ADDED/web/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-BLUE-FOUR-20261030-b4e7/review.css",
+   "sha256_before": "4e6efaa125cc6103fb09665ae9a97a870a9bc6f5a72fb8a5de77e221d696caef",
+   "sha256_after": "792da2cb1aa6c142af12acfe78be1c975a991c24ec7dddabb9b690b9b4bff7b7",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2",
+     "new": "../../../Website/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2",
+     "new": "../../../Website/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-COLOUR-RAMPS-20261030-a6e9/review.css",
+   "sha256_before": "7f63a2bd66c09d89010b31e76af9b6f851bc39b11c1bd010d0304d509442e60d",
+   "sha256_after": "2bd5acfbd2f5b850cc44a6f834e9ad5639abdf4b4ad43e70b15e7091010faa57",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2",
+     "new": "../../../Website/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2",
+     "new": "../../../Website/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-IMAGE-PROMPTS-DAYLIGHT-20261030-a3f7/README.md",
+   "sha256_before": "dfb93cc3377b9779edf314f226a3348aebf53f4af2f793ac008292dd17f142ef",
+   "sha256_after": "b0abe7b392c1a4d34e046496217e9ce7cb21d8ae473f1a2ed21fb1f540d874a7",
+   "link_changes": [
+    {
+     "old": "../../../00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md",
+     "new": "../../../../../00_Governance/Sessions/Prompts/2026-10-30-DAYLIGHT-V2-b2a9_PHOTO_REVIEW.md",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-INDEX-20261030-c8e4/BACKGROUND.md",
+   "sha256_before": "ba02abf544cb6de6d9a6e47bb8643c3240cb6e925ba020158066805f2a316fdc",
+   "sha256_after": "356b8c00a635b909c9ac33792270c67a962293be84f6cdf24075c134dbfde0c9",
+   "link_changes": [
+    {
+     "old": "../../../00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md",
+     "new": "../../../../../00_Governance/Sessions/Prompts/2026-10-30-PHOTO-WASH-d9f6_COLOUR_ONLY.md",
+     "count": 1
+    },
+    {
+     "old": "../../PHOTO_INDEX.md",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/PHOTO_INDEX.md",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-INDEX-20261030-c8e4/PHOTO_HISTORY.md",
+   "sha256_before": "8c4deef7c96e97110d0a192ecb104eda7039d0581510e2f4c5b6cf86a2a7b0c7",
+   "sha256_after": "a1a8d0c874dfcba702c61f17607e2c4baf5e74912266b8e6a13f56be7055f22e",
+   "link_changes": [
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/CHECKED/ce-img-hero-plumber-office-20261029-01.jpg",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/CHECKED/ce-img-hero-plumber-office-20261029-01.jpg",
+     "count": 1
+    },
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/IMAGE_REGISTER.md",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/IMAGE_REGISTER.md",
+     "count": 1
+    },
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 16-9 29 Oct 2026, 02_33_04.png",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 16-9 29 Oct 2026, 02_33_04.png",
+     "count": 1
+    },
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 29 Oct 2026, 01_45_04.png",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 29 Oct 2026, 01_45_04.png",
+     "count": 1
+    },
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 29 Oct 2026, 01_53_48.png",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 29 Oct 2026, 01_53_48.png",
+     "count": 1
+    },
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 29 Oct 2026, 02_30_40.png",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/ChatGPT Image 29 Oct 2026, 02_30_40.png",
+     "count": 1
+    },
+    {
+     "old": "../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/plumbing-office-16x9-8k.png",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/INBOX/plumbing-office-16x9-8k.png",
+     "count": 1
+    },
+    {
+     "old": "../../PHOTO_INDEX.md",
+     "new": "../../../../Current/LOGO_BRAND_KIT/IMAGES/PHOTO_INDEX.md",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/PROVENANCE.json",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/PROVENANCE.json",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/business-work.webp",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/business-work.webp",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/people-checking.webp",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/people-checking.webp",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/people-together-830.webp",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together-830.webp",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/team-learning.webp",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/team-learning.webp",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-PHOTOSTYLE-20261030-f6c1/REVIEW.md",
+   "sha256_before": "13b77fe720927f2d384d36005f8452a347941c40ee6cb834bd36645c37805bee",
+   "sha256_after": "b93fa1f40313b2141a802adb2ed89d1444872cce0d1f8a6213e6f86ad12adffa",
+   "link_changes": [
+    {
+     "old": "../../../00_Governance/Sessions/Checkpoints/2026-10-30-PHOTOSTYLE-f6c1_ONE_IMAGE.md",
+     "new": "../../../../../00_Governance/Sessions/Checkpoints/2026-10-30-PHOTOSTYLE-f6c1_ONE_IMAGE.md",
+     "count": 1
+    },
+    {
+     "old": "../../../00_Governance/Sessions/Prompts/2026-10-30-PHOTOSTYLE-f6c1_REVIEW.md",
+     "new": "../../../../../00_Governance/Sessions/Prompts/2026-10-30-PHOTOSTYLE-f6c1_REVIEW.md",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-RAMP-EXAMPLES-20261030/home-mock.html",
+   "sha256_before": "ef1bb2c065a2000df7c4de74695e0bee170ea8daafa7d857c71dbc7479799d23",
+   "sha256_after": "21bfa4903ed139019580bc57e205da12b78ba7930d50ff4f2dbbeddb937f3d8d",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/team-learning.webp",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/team-learning.webp",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-RICH-PHOTOS-20261030-c8f1/review.css",
+   "sha256_before": "b3d2ba471018e893554f69baf0d398645c1ae19c956823922d40c97fe770a0f7",
+   "sha256_after": "7c854b989a49f3a89054196be59737df0ed7d97bd25ab7dd827432b7c0cda21c",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2",
+     "new": "../../../Website/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPFrama-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2",
+     "new": "../../../Website/Website_v8_2_First_Screen_Copy/assets/brand-fonts/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S086-FONTMOCKUP/START_HERE.html",
+   "sha256_before": "23de19b20da88e56786693bc6afd9bbbe1a62b43b731896049ff409de2c7b920",
+   "sha256_after": "0cdf7dbb6c0580ca7d2f6ee507011b13fa5aa74e71bcf180ed853c1314a3baf9",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v6/about.html",
+     "new": "../../../Website/Website_Mockup_v6/about.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/create-brief.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/create-brief.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/discover-work.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/discover-work.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/favicon.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/favicon.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-create.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-create.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-discover.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-discover.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-launch.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-launch.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-sun.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-sun.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-test.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-test.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/launch-pack.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/launch-pack.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/test-together.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/test-together.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/blog/index.html",
+     "new": "../../../Website/Website_Mockup_v6/blog/index.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/contact.html",
+     "new": "../../../Website/Website_Mockup_v6/contact.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/guides.html",
+     "new": "../../../Website/Website_Mockup_v6/guides.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/home.css",
+     "new": "../../../Website/Website_Mockup_v6/home.css",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/index.html",
+     "new": "../../../Website/Website_Mockup_v6/index.html",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/pricing.html",
+     "new": "../../../Website/Website_Mockup_v6/pricing.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/privacy.html",
+     "new": "../../../Website/Website_Mockup_v6/privacy.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/services.html",
+     "new": "../../../Website/Website_Mockup_v6/services.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/style.css",
+     "new": "../../../Website/Website_Mockup_v6/style.css",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S086-FONTMOCKUP/cabinet-grotesk.html",
+   "sha256_before": "a7ae2c11efbe661cf8e1ed852fd9fe2f9ac39e25e6e18a6e91195db857dc2ea8",
+   "sha256_after": "383a33e8d5a69a7be15cb1d88f98f390223daac1d34b542d8f0d204f3fdd455b",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v6/about.html",
+     "new": "../../../Website/Website_Mockup_v6/about.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/create-brief.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/create-brief.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/discover-work.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/discover-work.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/favicon.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/favicon.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-create.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-create.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-discover.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-discover.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-launch.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-launch.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-sun.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-sun.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-test.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-test.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/launch-pack.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/launch-pack.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/test-together.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/test-together.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/blog/index.html",
+     "new": "../../../Website/Website_Mockup_v6/blog/index.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/contact.html",
+     "new": "../../../Website/Website_Mockup_v6/contact.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/guides.html",
+     "new": "../../../Website/Website_Mockup_v6/guides.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/home.css",
+     "new": "../../../Website/Website_Mockup_v6/home.css",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/index.html",
+     "new": "../../../Website/Website_Mockup_v6/index.html",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/pricing.html",
+     "new": "../../../Website/Website_Mockup_v6/pricing.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/privacy.html",
+     "new": "../../../Website/Website_Mockup_v6/privacy.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/services.html",
+     "new": "../../../Website/Website_Mockup_v6/services.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/style.css",
+     "new": "../../../Website/Website_Mockup_v6/style.css",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S086-FONTMOCKUP/clash-display.html",
+   "sha256_before": "23de19b20da88e56786693bc6afd9bbbe1a62b43b731896049ff409de2c7b920",
+   "sha256_after": "0cdf7dbb6c0580ca7d2f6ee507011b13fa5aa74e71bcf180ed853c1314a3baf9",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v6/about.html",
+     "new": "../../../Website/Website_Mockup_v6/about.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/create-brief.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/create-brief.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/discover-work.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/discover-work.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/favicon.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/favicon.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-create.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-create.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-discover.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-discover.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-launch.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-launch.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-sun.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-sun.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-test.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-test.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/launch-pack.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/launch-pack.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/test-together.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/test-together.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/blog/index.html",
+     "new": "../../../Website/Website_Mockup_v6/blog/index.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/contact.html",
+     "new": "../../../Website/Website_Mockup_v6/contact.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/guides.html",
+     "new": "../../../Website/Website_Mockup_v6/guides.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/home.css",
+     "new": "../../../Website/Website_Mockup_v6/home.css",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/index.html",
+     "new": "../../../Website/Website_Mockup_v6/index.html",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/pricing.html",
+     "new": "../../../Website/Website_Mockup_v6/pricing.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/privacy.html",
+     "new": "../../../Website/Website_Mockup_v6/privacy.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/services.html",
+     "new": "../../../Website/Website_Mockup_v6/services.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/style.css",
+     "new": "../../../Website/Website_Mockup_v6/style.css",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S086-FONTMOCKUP/satoshi.html",
+   "sha256_before": "5e1e93de357a4d8d28b5c097d3b897b8188dd4c259a4f07d571eb5f38dbd7801",
+   "sha256_after": "abd4160a27eb61b0094c46a85f1df4c5f769579c51abae64cf3a7781d3e17703",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v6/about.html",
+     "new": "../../../Website/Website_Mockup_v6/about.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v6/assets/clarity-engine-logomark.png",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/create-brief.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/create-brief.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/discover-work.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/discover-work.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/favicon.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/favicon.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage-mobile.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/hero-collage.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/hero-collage.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-create.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-create.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-discover.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-discover.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-launch.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-launch.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-sun.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-sun.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/icon-test.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/icon-test.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/launch-pack.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/launch-pack.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/assets/test-together.svg",
+     "new": "../../../Website/Website_Mockup_v6/assets/test-together.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/blog/index.html",
+     "new": "../../../Website/Website_Mockup_v6/blog/index.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/contact.html",
+     "new": "../../../Website/Website_Mockup_v6/contact.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/guides.html",
+     "new": "../../../Website/Website_Mockup_v6/guides.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/home.css",
+     "new": "../../../Website/Website_Mockup_v6/home.css",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/index.html",
+     "new": "../../../Website/Website_Mockup_v6/index.html",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v6/pricing.html",
+     "new": "../../../Website/Website_Mockup_v6/pricing.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/privacy.html",
+     "new": "../../../Website/Website_Mockup_v6/privacy.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/services.html",
+     "new": "../../../Website/Website_Mockup_v6/services.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v6/style.css",
+     "new": "../../../Website/Website_Mockup_v6/style.css",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S094-V7/REVISION_REPORT.md",
+   "sha256_before": "487ac83121b564badf34aa3914802eeac860961e2afacaa2fa26499877c0c4b0",
+   "sha256_after": "88604398150ca9a65db88638de26a213982feadee77f27fd0dffbe1081a49d8f",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v7/assets/fonts/PROVENANCE.json",
+     "new": "../../../Website/Website_Mockup_v7/assets/fonts/PROVENANCE.json",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/index.html",
+     "new": "../../../Website/Website_Mockup_v7/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S097-HEATMAP/BUILD_REVIEW.md",
+   "sha256_before": "7e9bb3eab76597aa16b363651bbd3d53fc8e2ba6a4b8e671cef399242d2895cd",
+   "sha256_after": "4ee5c3dac4d47d8721053227593038b36f635d83fedfaf4f88db4dae3c103e73",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v8/index.html",
+     "new": "../../../Website/Website_Mockup_v8/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S097-HEATMAP/DESIGN_STRATEGY.md",
+   "sha256_before": "1dd42b5eeccb0124e786be2a537813d02a2a696cbc79c6dd8a9743788ab898e0",
+   "sha256_after": "5ee475d98ad8991dd3429091cd8228d388f1f89db831d54cf36b14358c56ce6f",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v8/index.html",
+     "new": "../../../Website/Website_Mockup_v8/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S100-HERO/index.html",
+   "sha256_before": "880334046ed76b685716fb08de2586e6f026a89101a1527b3ede6acaab1e2ba0",
+   "sha256_after": "fb2d08c85a4a4ab525f3efc4bc0d68e66474b27d999efd84591658d0fae53076",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v7/./assets/favicon.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/favicon.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/./config.js",
+     "new": "../../../Website/Website_Mockup_v7/config.js",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/./site.js",
+     "new": "../../../Website/Website_Mockup_v7/site.js",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/./style.css",
+     "new": "../../../Website/Website_Mockup_v7/style.css",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/about.html",
+     "new": "../../../Website/Website_Mockup_v7/about.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/create-brief.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/create-brief.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/discover-work.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/discover-work.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/icon-create.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/icon-create.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/icon-discover.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/icon-discover.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/icon-launch.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/icon-launch.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/icon-sun.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/icon-sun.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/icon-test.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/icon-test.svg",
+     "count": 2
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/launch-pack.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/launch-pack.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/assets/test-together.svg",
+     "new": "../../../Website/Website_Mockup_v7/assets/test-together.svg",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/blog/index.html",
+     "new": "../../../Website/Website_Mockup_v7/blog/index.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/contact.html",
+     "new": "../../../Website/Website_Mockup_v7/contact.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/guides.html",
+     "new": "../../../Website/Website_Mockup_v7/guides.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/home.css",
+     "new": "../../../Website/Website_Mockup_v7/home.css",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/pricing.html",
+     "new": "../../../Website/Website_Mockup_v7/pricing.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/privacy.html",
+     "new": "../../../Website/Website_Mockup_v7/privacy.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_Mockup_v7/services.html",
+     "new": "../../../Website/Website_Mockup_v7/services.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S101-TYPE/document.html",
+   "sha256_before": "27fee80f42efae3406e32be42f9570f56de29d376ea2b7b448ca8b00a512495e",
+   "sha256_after": "a88c35e15ab2787c344007ea6643274e957eb0ba8726da61683f9b30c4229413",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S101-TYPE/index.html",
+   "sha256_before": "e41b53123b0b08c32fdcf8c11644e2ef438415d0b414fb6557d5d179639678be",
+   "sha256_after": "97ceaba169ad71543983340da3dd58db621c64ab20c682069ce40bd47c1c55db",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S102-FOUNDATIONS/index.html",
+   "sha256_before": "c606a70a421f8f238187e1cbe3f7942a2f821486486ac68f5cca790896f451f8",
+   "sha256_after": "92e791017a3d3687842cee445b1fcd8b71d39a52d602037cc06878f561e7fa16",
+   "link_changes": [
+    {
+     "old": "../../Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "new": "../../../Website/Website_Mockup_v7/assets/clarity-engine-logomark.png",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S204-TYPEUI-20261021-b6f2/BACKGROUND_REVIEW.md",
+   "sha256_before": "79f5b551ad9b7fd667a01c59387da50627a189eebc33aa209618ceacf181d95a",
+   "sha256_after": "4a7ea5b7ab0df90d676fb797a1051ed68e6ad61eb0f46feec1a7dc0fb2f9f2da",
+   "link_changes": [
+    {
+     "old": "../../../11_Training_and_Adoption/User_Guide/website-typeui.md",
+     "new": "../../../../../11_Training_and_Adoption/User_Guide/website-typeui.md",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/services.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/services.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md",
+   "sha256_before": "a06e87b4c43bc4fb0b3109ed92ee449e12bd62741e1a6bb06847440006e80ff8",
+   "sha256_after": "9ff62680d0af0693421e118eccbbf1dffa723e5f73de6c0d5c70c918a88b264c",
+   "link_changes": [
+    {
+     "old": "../../../11_Training_and_Adoption/User_Guide/website-typeui.md",
+     "new": "../../../../../11_Training_and_Adoption/User_Guide/website-typeui.md",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S206-HOMEPAGE-20261021-d4e7/HOMEPAGE_SUGGESTION.html",
+   "sha256_before": "097f22370f8d724da2fca7ebfea4b058c95a032b154ee404af1c5d1068073b76",
+   "sha256_after": "515f4b3615262bbefb0bf2ca9674d8474144084aab76147680a65897e91f7262",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md",
+   "sha256_before": "c9693c98c766da4da839f00528682cbbf927df04578b0a69271ba66b256c245a",
+   "sha256_after": "1ccc52ab749244c04d5750bd68decf99093bc1813eef009a5ba2e656f14d6a66",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S208-BORDER-20261021-c6a2/AFTER.html",
+   "sha256_before": "7b3119327ac26aa01c7c674bceaa5843ef97464d0d6690df5c196ace92872549",
+   "sha256_after": "5679dc8c5a5293df3c79009cdf00fcd9a19fbb3810f04bed0c51ebf5212d6c4f",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S208-BORDER-20261021-c6a2/COMPARISON.html",
+   "sha256_before": "d78d54597312defc3b15998a570c678e7941ef88b3ad8bb842f96205b2b23d3e",
+   "sha256_after": "9972a13cafd9297e79436f95e01a8bffa8eb06bed0609ce3b8ffab1ca708d2f2",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S209-BORDERAPPLY-20261021-b8d4/RESULT.md",
+   "sha256_before": "4dd9b79d377c071f88be0a46847b02145e95c13dbdb54568f14d5ee74c90324e",
+   "sha256_after": "940e133cccc1763dbd2402cd90e4926092ebad0170bbed940970fccf9a8f1798",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S210-HEADLINE-20261021-d5f1/AFTER.html",
+   "sha256_before": "7aaca0fffb29e5d07e95b2de36c7fbadf20cd1aeae3ba4e27f6162533dcb2b84",
+   "sha256_after": "c9efc6836cc8244ed74387ebcc5a661d51853623589d6561a28597bacfcbfd0f",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S210-HEADLINE-20261021-d5f1/COMPARISON.html",
+   "sha256_before": "8f2033c1bd875821d8bb94deb7114a8835223e4eccf74b6efac852961cc6f92d",
+   "sha256_after": "aa804538a9072231c112a73570d69b3484d3ae85e0e19f27216aa171e9f6b710",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S211-HEADLINEAPPLY-20261021-e3c7/RESULT.md",
+   "sha256_before": "504fbd8b1263799b8432e6b5108e8462d1221e951cd261631027f891c2e9891b",
+   "sha256_after": "a62be9ae3f4cac1b909b827bba0b2f64fe8863f5526488142ad1e9241244ff44",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S212-INTRO-20261021-f6a8/AFTER.html",
+   "sha256_before": "0450e5ed689c96d1d8eb181a91ae58f9120a676b88ae64deaf7782f3b93ea0ef",
+   "sha256_after": "314945337b8642906ed4b66850ee0f1dcf5f393be42dbf7996c8a86c856da209",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S212-INTRO-20261021-f6a8/COMPARISON.html",
+   "sha256_before": "2be95d61159ac0159c02a51de4cc50d087e189a30fb7044ed182b1d76c2a46d7",
+   "sha256_after": "a6be1bf4aa7a642357d896ffd199d5311387c41f86bb58875205d13b77e95e59",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S213-INTROAPPLY-20261021-a9f2/RESULT.md",
+   "sha256_before": "81683fad90b04bcff9350fd342c508395d8920565288e79d6f252ac89bf6658e",
+   "sha256_after": "99a1811c8b43a31648c9e0eed57d81f9fe4a9f255fae40fa53766bf60fd80656",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S214-DISCOVER-20261021-c4e8/AFTER.html",
+   "sha256_before": "9789d55f240d245b292db4a0c5af17c864d9dca19c1707fafe3712e68f086e13",
+   "sha256_after": "bebd725fc6f9f51528911caa1a6ad6a5b714aeacdd14c2bc3ccc361e4d2db039",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S214-DISCOVER-20261021-c4e8/BEFORE.html",
+   "sha256_before": "0450e5ed689c96d1d8eb181a91ae58f9120a676b88ae64deaf7782f3b93ea0ef",
+   "sha256_after": "314945337b8642906ed4b66850ee0f1dcf5f393be42dbf7996c8a86c856da209",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S214-DISCOVER-20261021-c4e8/COMPARISON.html",
+   "sha256_before": "99ee1eadab8194602fce88e6a5778e78ee1459ff0b278f1efe78383b2356c206",
+   "sha256_after": "eecc8b61a35b857a822507c445fac5b92c69af545f44c19b537880c73f9f2cda",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S216-CREATECOPY-20261022-b7f4/AFTER.html",
+   "sha256_before": "dec751a77fa4c386fb7db5f4ee12759b9c02212588dc17df886912052824b141",
+   "sha256_after": "c6f27b70f17d5fcaf6f39ffc0558534de9e852e372d4f0cdde26b1d44e34438d",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S216-CREATECOPY-20261022-b7f4/BEFORE.html",
+   "sha256_before": "9789d55f240d245b292db4a0c5af17c864d9dca19c1707fafe3712e68f086e13",
+   "sha256_after": "bebd725fc6f9f51528911caa1a6ad6a5b714aeacdd14c2bc3ccc361e4d2db039",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S216-CREATECOPY-20261022-b7f4/COMPARISON.html",
+   "sha256_before": "308f89f57f02c357ae3c0fafc73d863dd362323cd61cb3eb88801967d16d46e9",
+   "sha256_after": "2ad79d2241c5bed4ddad949520399aadd820168b831e253dbab7e0338ef8b753",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S217-HEADER-20261022-f6c2/AFTER.html",
+   "sha256_before": "5d561914e501466cff0e227c4b17cf304af55e2781410acbb7cc267fb5989bd6",
+   "sha256_after": "3c499d79f06df1b13eb3a7be221ea047f0271094213600c65de7822937e0ce57",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S217-HEADER-20261022-f6c2/BEFORE.html",
+   "sha256_before": "9789d55f240d245b292db4a0c5af17c864d9dca19c1707fafe3712e68f086e13",
+   "sha256_after": "bebd725fc6f9f51528911caa1a6ad6a5b714aeacdd14c2bc3ccc361e4d2db039",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S218-LOGOS-20261022-c9e4/AFTER.html",
+   "sha256_before": "5512abb8d2f144903f89b997bcc5299ea4c4aec220831dde81f2fe8be922af9d",
+   "sha256_after": "a9092e3f0a83bfe7a53567c53eb3e009b853b8958f64df59290607a3f54bd3ce",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S218-LOGOS-20261022-c9e4/BEFORE.html",
+   "sha256_before": "9789d55f240d245b292db4a0c5af17c864d9dca19c1707fafe3712e68f086e13",
+   "sha256_after": "bebd725fc6f9f51528911caa1a6ad6a5b714aeacdd14c2bc3ccc361e4d2db039",
+   "link_changes": [
+    {
+     "old": "../../Website_v8_1_TypeUI_Working_Copy/",
+     "new": "../../../Website/Website_v8_1_TypeUI_Working_Copy/",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/SESSION_INDEX.md",
+   "sha256_before": "98eb44c458a717a4c5ed74be77975b4ac28f1a07fb6e6164bb192072d674ceaa",
+   "sha256_after": "a5437be2c71e4b573041b55a23242365609544ae685a9cbed2b92bb280a1784e",
+   "link_changes": [
+    {
+     "old": "../../../00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md",
+     "new": "../../../../../00_Governance/Sessions/Checkpoints/2026-10-24-247-c41e_BRAND_KIT_ANALYSIS.md",
+     "count": 1
+    },
+    {
+     "old": "../../../00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md",
+     "new": "../../../../../00_Governance/Sessions/Prompts/2026-10-24-247-c41e_BRAND_KIT_DIRECTION.md",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-harbour.html",
+   "sha256_before": "de002b938a5ec80500e7cc92c521abe67debc722b992389cf4e5609f69dd6682",
+   "sha256_after": "a0fc3ec24053f7bc25aeb2dca1de5779f4415994330158a0ad58f563cdbe9978",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "count": 5
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/mockup-kowhai.html",
+   "sha256_before": "ba8ff0eba4524c05e3252c99256f1b0ab9768019ca6b5b71c5512a002dde4a20",
+   "sha256_after": "8f501cb6c75e17e516c9dc49f1e76a0596c26bda853f9b9eaca22d0d9d2f4832",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "count": 5
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/editorial-v0.3/sample.css",
+   "sha256_before": "8816522143853321db430ce100493b90e9417c00619efc483a06ab3005a6c21f",
+   "sha256_after": "4a2b3612fb2fdfdecfcc47e424403c9c74f9b0ee563355a27449c5b4e7bde419",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/mockup-harbour.html",
+   "sha256_before": "fb51980366b66dfdf9cc498a4aad0c17ecbf5461da38be3f32f22e4e22a51e54",
+   "sha256_after": "e139a49c461bd5a44825472fe4698fd3833ab64bb7464b430dddc593918a4231",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "count": 5
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/mockup-kowhai.html",
+   "sha256_before": "60838c45c33f54ff66a07c0a84e746d7d2fba331beaaa6eb614399fdd85a9699",
+   "sha256_after": "e2378c98bdf31f30328faa58eec66cdf47a55905be4d5c984e5e76708000f483",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "count": 5
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/people-together.webp",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-a94c-redesign/sample.css",
+   "sha256_before": "a23ad77e6414ce5ef164e123dd03ffe8e2c38002d6290e7f19176e01b2f75a8e",
+   "sha256_after": "8a2767d816a03bf380966658a0c38c17b6c098800fef1d7e8123777115e25821",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/mockup-harbour.html",
+   "sha256_before": "c1e84293cd2a57de16c4f31fcf5d9c57f1bee798ad97c48c4e6661dd9a5c3bea",
+   "sha256_after": "99c24cc615597d3d8195e849192ad69c78f3ba8f0dab772cb86d536573d9fa1f",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "count": 3
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/mockup-kowhai.html",
+   "sha256_before": "0308d6a54be707e0771a0b309ad51153aeafecfe7620263bf1c9b52c94ad840e",
+   "sha256_after": "2ca14b00e3288bcb4e7ed3ad06381703ee19ac78ffcde6d9d95900ce0cd3b7b4",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/clarity-engine-logomark.png",
+     "count": 3
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Review_Records/Review/CE-S247-BRANDKIT-20261024-c41e/continuations/2026-10-24-e83f-mockup/sample.css",
+   "sha256_before": "a945c3ddd3ba684cd1e1fda188e1146026c4f8840cf777afe6c828fcf49383f0",
+   "sha256_after": "f2403ba65059d691aaadac1c8504ccf0396ac3ae7de0e164c5105537c9486682",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/instrument-sans.ttf",
+     "count": 1
+    },
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/assets/fonts/satoshi-500.woff2",
+     "count": 1
+    }
+   ],
+   "area": "Review_Records"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v0.1/README.md",
+   "sha256_before": "5545e340b4abf4b571b5b8b84b231ef0aa5f1b2170cbcaf0c4af0c29caf87eac",
+   "sha256_after": "5c404fa7d806a9191d503bf7b63aa3deb85443553223c77a4ad60c820a7963d8",
+   "link_changes": [
+    {
+     "old": "../../00_Governance/PROJECT_MANIFEST.md",
+     "new": "../../../../00_Governance/PROJECT_MANIFEST.md",
+     "count": 1
+    },
+    {
+     "old": "../../Clarity_Engine_Transfer/01_Brand_Sources/clarity-engine-style-guide.html",
+     "new": "../../../../Clarity_Engine_Transfer/01_Brand_Sources/clarity-engine-style-guide.html",
+     "count": 1
+    },
+    {
+     "old": "../CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "new": "../../Brand_Rules/CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "count": 1
+    },
+    {
+     "old": "../Review/CE-S055/BROWSER_CHECKS.json",
+     "new": "../../Review_Records/Review/CE-S055/BROWSER_CHECKS.json",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10a_Editorial/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10a_Editorial/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10a_Editorial/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10b_Rail/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10b_Rail/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10b_Rail/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10c_Tiles/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10c_Tiles/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v10c_Tiles/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v11_TypeUI_Exploration/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v11_TypeUI_Exploration/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v11_TypeUI_Exploration/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v12/heading-fonts.html",
+   "sha256_before": "ecc759fe70c7f743ae26ca5756dcada3919fbd682e5c4e12278a1a2a8d61a2e4",
+   "sha256_after": "8a46473443e9aecd0db982b49ec04cc1945dcc708dad63214073dbba3c68b005",
+   "link_changes": [
+    {
+     "old": "../Current/fonts-local/Frama/web/PPFrama-Bold.woff2",
+     "new": "../../../Current/fonts-local/Frama/web/PPFrama-Bold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts-local/Mori/web/PPMori-Semibold.woff2",
+     "new": "../../../Current/fonts-local/Mori/web/PPMori-Semibold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts-local/Object Sans/PPObjectSans-Bold.woff2",
+     "new": "../../../Current/fonts-local/Object Sans/PPObjectSans-Bold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts-local/Pangram Sans Rounded/PPPangramSansRounded-Semibold.woff2",
+     "new": "../../../Current/fonts-local/Pangram Sans Rounded/PPPangramSansRounded-Semibold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts-local/Pangram Sans/PPPangramSans-Semibold.woff2",
+     "new": "../../../Current/fonts-local/Pangram Sans/PPPangramSans-Semibold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts-local/Pier Sans/PPPierSans-Bold.woff2",
+     "new": "../../../Current/fonts-local/Pier Sans/PPPierSans-Bold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts/web/PPFrama-Regular.woff2",
+     "new": "../../../Current/fonts/web/PPFrama-Regular.woff2",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v12/site.css",
+   "sha256_before": "888cbc08fce4b80ddda121de2ad922ab5bfadd15d425ad4859cefcd05191f3f6",
+   "sha256_after": "0830eb8b0f0228ec5878faf3c8321c053196e628cc3614add080a0f6b8d20a5e",
+   "link_changes": [
+    {
+     "old": "../Current/fonts/web/PPNeueMontreal-Italic.woff2",
+     "new": "../../../Current/fonts/web/PPNeueMontreal-Italic.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts/web/PPNeueMontreal-Medium.woff2",
+     "new": "../../../Current/fonts/web/PPNeueMontreal-Medium.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts/web/PPNeueMontreal-Regular.woff2",
+     "new": "../../../Current/fonts/web/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts/web/PPObjectSans-Bold.woff2",
+     "new": "../../../Current/fonts/web/PPObjectSans-Bold.woff2",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v13_Compare/index.html",
+   "sha256_before": "1c431559791c115a83927fa277511bfb6266bd47202262712a98338d4f774dc5",
+   "sha256_after": "5882f2b696468699ea06d8b9bbc8d1ebffea07063c2262f541a26b06a93af262",
+   "link_changes": [
+    {
+     "old": "../Current/fonts/web/PPNeueMontreal-Medium.woff2",
+     "new": "../../../Current/fonts/web/PPNeueMontreal-Medium.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts/web/PPNeueMontreal-Regular.woff2",
+     "new": "../../../Current/fonts/web/PPNeueMontreal-Regular.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Current/fonts/web/PPObjectSans-Bold.woff2",
+     "new": "../../../Current/fonts/web/PPObjectSans-Bold.woff2",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v13_Document_Style/assets/brand/ce-lockup-black.svg",
+     "new": "../../../Website_Mockup_v13_Document_Style/assets/brand/ce-lockup-black.svg",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v13_Document_Style/index.html",
+     "new": "../../../Website_Mockup_v13_Document_Style/index.html",
+     "count": 1
+    },
+    {
+     "old": "../Website_Mockup_v13_Document_Style/shots/v12-1440.png",
+     "new": "../../../Website_Mockup_v13_Document_Style/shots/v12-1440.png",
+     "count": 10
+    },
+    {
+     "old": "../Website_Mockup_v13_Document_Style/shots/v12-375.png",
+     "new": "../../../Website_Mockup_v13_Document_Style/shots/v12-375.png",
+     "count": 10
+    },
+    {
+     "old": "../Website_Mockup_v13_Document_Style/shots/v13-1440.png",
+     "new": "../../../Website_Mockup_v13_Document_Style/shots/v13-1440.png",
+     "count": 10
+    },
+    {
+     "old": "../Website_Mockup_v13_Document_Style/shots/v13-375.png",
+     "new": "../../../Website_Mockup_v13_Document_Style/shots/v13-375.png",
+     "count": 10
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v2/README.md",
+   "sha256_before": "deef431f8cf0e99186190c5562aa4a73c84c9f5c74b50aff6c95e557e261c1b4",
+   "sha256_after": "d4fc29e8a26c9f72d993e9466c7f9a62a099512fd281c9b8f395081d25751aa8",
+   "link_changes": [
+    {
+     "old": "../../00_Governance/PROJECT_MANIFEST.md",
+     "new": "../../../../00_Governance/PROJECT_MANIFEST.md",
+     "count": 1
+    },
+    {
+     "old": "../CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "new": "../../Brand_Rules/CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "count": 1
+    },
+    {
+     "old": "../Review/CE-S056/BROWSER_CHECKS.json",
+     "new": "../../Review_Records/Review/CE-S056/BROWSER_CHECKS.json",
+     "count": 1
+    },
+    {
+     "old": "../Review/CE-S056/check-website.cjs",
+     "new": "../../Review_Records/Review/CE-S056/check-website.cjs",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v3/README.md",
+   "sha256_before": "ad539af3f44ed0fa10da8da3853dc148c2aa37fdb3e99f6f6c1438ab94ea7572",
+   "sha256_after": "852b78732b74019aacc28661a1d0bec4f3cd196c57d9bed9b6bffbc06a5026ae",
+   "link_changes": [
+    {
+     "old": "../Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md",
+     "new": "../../Review_Records/Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9a_Balanced/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9a_Balanced/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9a_Balanced/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9b_Light/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9b_Light/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9b_Light/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9c_Bold/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9c_Bold/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Mockup_v9c_Bold/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Picture_v2/first-screen.html",
+   "sha256_before": "f6c35c48ca09d11359c9ab67ead53d88aeca4442435912613a51176740ae5a67",
+   "sha256_after": "b701bb049447ca878c7f01abb7eb9c7d7d58959ccd422bcca643edf3766b9f69",
+   "link_changes": [
+    {
+     "old": "../Review/CE-IMAGES-20261029-f4c8/assets/01-trades-office.png",
+     "new": "../../Review_Records/Review/CE-IMAGES-20261029-f4c8/assets/01-trades-office.png",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Strategy/CE-WEB-PORTAL-001.md",
+   "sha256_before": "3a181f206182af474e5661653901cd876ba1b4bd95a8e71fb36097e518c73f7d",
+   "sha256_after": "a007c9a27c7fd4d9dfcf0e2f2e7c93d21df85c892ff1d5f4c012d51cec8bb2ec",
+   "link_changes": [
+    {
+     "old": "../../00_Governance/PROJECT_MANIFEST.md",
+     "new": "../../../../00_Governance/PROJECT_MANIFEST.md",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_Strategy/CE-WEB-STRATEGY-001.md",
+   "sha256_before": "51ee0dcb6e60759c8cd7d9ebecc576e807a7a72e68e5b8e0f5c22a2acd5e3f2a",
+   "sha256_after": "846a35c113d7f612da243634b776c0ebc57c44b0ded5b9d28ee2dfd6e3a12438",
+   "link_changes": [
+    {
+     "old": "../Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md",
+     "new": "../../Review_Records/Review/CE-S062/LOGO_AND_MARKETING_AUDIT.md",
+     "count": 1
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy/.agents/skills/typeui-design-system/SKILL.md",
+   "sha256_before": "53eaef2f70033ab177df93404a9b2336971bf6a6db68d00ccc8ffa5051e528a2",
+   "sha256_after": "a75a90150a2c86615f2719d2fadb2e4523a52c9317254923140de0bb669fd8a3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v8",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v8"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy/.agents/skills/typeui-design-system/assets.md",
+   "sha256_before": "47909c29ca2452bfff78cd4d0e4d9378b77cd7b4330ef0ad284b76b495b046eb",
+   "sha256_after": "2743cd96fc13b9a1b28d38280a6943fd8741cb0a1d70c21b59d0f5ecfc909881",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy/.agents/skills/typeui-design-system/checks.md",
+   "sha256_before": "ad1235b70fc0f6befa76211b7dc93e0a792d5719819483641fed270354aec805",
+   "sha256_after": "56780597aada472c34669463a13af45e0375a7d5fa31e97e7a00b0f87117db74",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/TypeUI_v8_1_Design_Package_Review",
+     "new": "01_Brand_System/_Archive/Website/TypeUI_v8_1_Design_Package_Review"
+    }
+   ],
+   "area": "archive"
+  },
+  {
+   "file": "02_Discovery/Review/CE-S189-WORKFLOW-OUTCOME-20261016-d4e8/continuations/2026-10-16-e6c4-report-plan/BACKGROUND.md",
+   "sha256_before": "a99a4f6eccf59fd7dedd9eceb2f3d36147be6c8ce069ce6f5fb8813736198802",
+   "sha256_after": "7e3b73e60d2691eb255a1cdbe19f01e19351c65044908e9c9af1a00873e05a9a",
+   "link_changes": [
+    {
+     "old": "../../../../../01_Brand_System/CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "new": "../../../../../01_Brand_System/_Archive/Brand_Rules/CE-012_DOCUMENT_STYLE_GUIDE.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/BACKGROUND.md",
+   "sha256_before": "dd09b4622883cf6a0935257064f8bcdbec077188e727bbad1b1252ad94998f33",
+   "sha256_after": "799577abc57724d3768345f2b057c91cce08267c27658a1b56c0a3f4d059700e",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website - screenshots",
+     "new": "01_Brand_System/_Archive/Images/Website - screenshots"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    },
+    {
+     "old": "Website_Mockup_v12/site.css",
+     "new": "_Archive/Website/Website_Mockup_v12/site.css"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v4/build_visuals.py",
+   "sha256_before": "9084d7d567135ba7775c70a87e3fa8be9639a4364a5860603b65f636ed406871",
+   "sha256_after": "a13c60914cd0a5786108d0f9a31a6c7d4aae95a7724c12fb42dd869d7dc7e94b",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v4/website-fit-preview.html",
+   "sha256_before": "024e4c1e37611f435c3a36e4ea155d2da98d7ae170f5374291dee5c5c18e3927",
+   "sha256_after": "1722e964d339c7e217942170aff39c2a79baf2f35cb7738205673069a6b726c0",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_Mockup_v12/",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_Mockup_v12/",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v5/base_visuals.py",
+   "sha256_before": "9084d7d567135ba7775c70a87e3fa8be9639a4364a5860603b65f636ed406871",
+   "sha256_after": "a13c60914cd0a5786108d0f9a31a6c7d4aae95a7724c12fb42dd869d7dc7e94b",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v5/build_animation.py",
+   "sha256_before": "83be4ee4edc53114db00a963746acec1f81cc23672942f07a82a8f218e10bbcb",
+   "sha256_after": "8e831861e28accb59ac3823db18c0e93d494db7b3a29754ae0b33562266abd62",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "09_Document_Templates/Review/CE-WORKFLOWMAP-20261107-c3a7/enquiry/v5/website-fit-preview.html",
+   "sha256_before": "c227fd4b86d9fd4ec48c949ef7d7f3bc6fac7bb6007e9e4324fb1fa373f32ce0",
+   "sha256_after": "42272071f90f00a2116b625dc210b7c6ecab5f0fd4eec753fc3640301e4130ec",
+   "link_changes": [
+    {
+     "old": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/Website_Mockup_v12/",
+     "new": "file:///Users/admin/Developer/____Clarity%20Engine%20Business%20Setup/01_Brand_System/_Archive/Website/Website_Mockup_v12/",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "11_Training_and_Adoption/User_Guide/website-typeui.md",
+   "sha256_before": "051b3953e33c8214bf45d41a34574190675179463c8cf9a7d299b42e619b73b9",
+   "sha256_after": "75c2f523cc50a7f67d95174d494b3fddba98b0b3799aa3b64bb46dfc9f4a1756",
+   "link_changes": [
+    {
+     "old": "../../01_Brand_System/Clarity_Engine_v8_1_TypeUI_Import_Review.zip",
+     "new": "../../01_Brand_System/_Archive/Website/Clarity_Engine_v8_1_TypeUI_Import_Review.zip",
+     "count": 1
+    },
+    {
+     "old": "../../01_Brand_System/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md",
+     "new": "../../01_Brand_System/_Archive/Review_Records/Review/CE-S205-TYPEUISETUP-20261021-c8d1/BACKGROUND_REVIEW.md",
+     "count": 1
+    },
+    {
+     "old": "../../01_Brand_System/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md",
+     "new": "../../01_Brand_System/_Archive/Review_Records/Review/CE-S207-HOMEPAGE-20261021-f2b9/RESULT.md",
+     "count": 1
+    },
+    {
+     "old": "../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/AGENTS.md",
+     "new": "../../01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/AGENTS.md",
+     "count": 1
+    },
+    {
+     "old": "../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/TYPEUI_SETUP.md",
+     "new": "../../01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/TYPEUI_SETUP.md",
+     "count": 1
+    },
+    {
+     "old": "../../01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "../../01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/COPY_LIST.md",
+   "sha256_before": "3b79eddbbcf4dd803d705c3561d61192e8404e0a8af1fdd448844f273ca813d9",
+   "sha256_after": "4652d39b54d18eb9c539fc3cc2a45d9da0982697a00312e4d69fce2592e9683a",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Strategy",
+     "new": "01_Brand_System/_Archive/Website/Website_Strategy"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Finance/COSTINGS_AND_RATES_SUMMARY.md",
+   "sha256_before": "dee4b491eb4482f42f95810c3b3599d37992b42bbd649c3e3fccfd5b2d96e0e1",
+   "sha256_after": "0aa509bdeafdbb23303094e64ffb6501d441fe9c8ec5a5b55d7e3737b76f3f0c",
+   "link_changes": [
+    {
+     "old": "../../01_Brand_System/Website_Strategy/CE-PRICING-001.md",
+     "new": "../../01_Brand_System/_Archive/Website/Website_Strategy/CE-PRICING-001.md",
+     "count": 2
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Marketing/BRILLIANT_NOISE_ADAPTATION.md",
+   "sha256_before": "571f21690d1926d6233c18a770547171de0236368b940138f31957d826956802",
+   "sha256_after": "fa3f03b8ddd887f94cfb681be0c9876749bc5e01e18f0936bf89bd65ba61ba6b",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v11_References",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v11_References"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Marketing/ENQUIRY_TO_BOOKING_DEMO_PROPOSAL.md",
+   "sha256_before": "45d208fb1061360070a65b22f124e06d89893e864861c1ae0696ac103a4de595",
+   "sha256_after": "e7d4d3b5c6a1405d6ec44f3312ac8bf8d5ca84dfdd0042f4bc4bb698560f9bb0",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website - screenshots",
+     "new": "01_Brand_System/_Archive/Images/Website - screenshots"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Marketing/WEBSITE_STRATEGY.md",
+   "sha256_before": "0c39ce6c0f154939adbfed2d654d2bf248e9912da5664c5078cfe733ffc935e8",
+   "sha256_after": "927adaa8974e7017801f7f846355f48235e6dc6c0074b598bf70872c27cbdd03",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Website_v8_2_First_Screen_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Marketing/Website/README.md",
+   "sha256_before": "2ec75378d09c12490950035efd6fd60b5c5dfb291ca3f6958daad7974efc0e5c",
+   "sha256_after": "91ac1a666ea88b533f0e3a977fc381e43f17a6e5dada369d83b55d4c801ba24f",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    },
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Marketing/Website/Wireframes/index.html",
+   "sha256_before": "52a919f0c8535a6441bd2a4414f5b9113aaa3b19d16cf8150e01713b81b9f1fe",
+   "sha256_after": "39ff05318d1e2d8991a1069c28d88d35aa2c63f45627b58ee8099eb964b2c629",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Marketing/Website/Wireframes_v2/index.html",
+   "sha256_before": "39fb9873d688f309456bf1da046e2dc83e536ac6b161ae4f43c5ae31950db259",
+   "sha256_after": "c53ee4cd6d59bba38eda2bfe1dfe7c00df4ed8763475415880301bc6516530e3",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "12_Business/Sales/OFFER_AND_PRICING_PLAN.md",
+   "sha256_before": "9d2e84f6f134a323b0cd816bd75605551149d2731d4f2b1d027afa4ec0d07c2c",
+   "sha256_after": "75cb30053bad2660e87e58653ed550ceab098a68bc0ad7e83a040edf8af86316",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "AGENTS.md",
+   "sha256_before": "ad468b74022d2a8249c547b01fdb76a20f560d15a9536b2f0a578f25fa324fd3",
+   "sha256_after": "acb5b48c4787adcf2cdc5822ebc50913b096711d518942aebaa77f245f66cd50",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    },
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "later_hand_edits": "A dated note about the 16 November 2026 filing was added by hand after the scripted rewrite, so the file now differs from sha256_after.",
+   "area": "live or history"
+  },
+  {
+   "file": "CLAUDE_HANDOVER.md",
+   "sha256_before": "0a82b8636d2ab42cea9a4951acbf331a495baacdb3a8a45e429881866c1a5b09",
+   "sha256_after": "db6ad7df93db59b24aeab14215c88cf3526f55986e34153918be3db1a3a5cc30",
+   "link_changes": [
+    {
+     "old": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+     "new": "/Users/admin/Developer/____Clarity Engine Business Setup/01_Brand_System/_Archive/Review_Records/Review/CE-S203-BRAND-20261017-a7c4/APPROVAL_RECORD.md",
+     "count": 1
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "DESIGN.md",
+   "sha256_before": "c67ded6f2b5f2699f392cf1923da826f28a7afa5600717645284badcb1b052f5",
+   "sha256_after": "e5d15e2be03caf093dc400db24da3db49879c6aa76cf5c8a62752ae2fc1563c7",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v12",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12"
+    },
+    {
+     "old": "Website_Mockup_v12/heading-fonts.html",
+     "new": "_Archive/Website/Website_Mockup_v12/heading-fonts.html"
+    },
+    {
+     "old": "Brand_Kit_v3/assets/Wrong",
+     "new": "_Archive/Brand_Rules/Brand_Kit_v3/assets/Wrong"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "FIND_IT.md",
+   "sha256_before": "15c8d3a7d046b82c741867cd5249c43a195ffad05a0d0622210a5d4cd8137914",
+   "sha256_after": "5fd58548df8fb52a544d996e72771d214bf197f189baeebece37fba33cc33c66",
+   "link_changes": [
+    {
+     "old": "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "new": "01_Brand_System/_Archive/Review_Records/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md",
+     "new": "01_Brand_System/_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/REDO_LIST.md",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html",
+     "new": "01_Brand_System/_Archive/Review_Records/Review/CE-S338-PALETTETEST-20261029-5e1b/STEP3_PICTURES/compare.html",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v10_Compare/index.html",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v10_Compare/index.html",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v13_Compare/index.html",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v13_Compare/index.html",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v9/index.html",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v9/index.html",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy/index.html",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_v8_2_First_Screen_Copy/README.md",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_2_First_Screen_Copy/README.md",
+     "count": 1
+    }
+   ],
+   "staged_copy_note": "File had another session's uncommitted edits; the same link rewrite was applied to the committed copy only.",
+   "area": "live or history"
+  },
+  {
+   "file": "PRODUCT.md",
+   "sha256_before": "98730834d3f5e2628dbe0b9a440f89e2cc84ef49177eb6948711b23db9d6597b",
+   "sha256_after": "a11358373283ffd18be41918dcb49bf9474e8ba9d530ed13c29f66d899445425",
+   "link_changes": [
+    {
+     "old": "01_Brand_System/Website_Mockup_v12/README.md",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12/README.md",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v12/SPEC.md",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12/SPEC.md",
+     "count": 1
+    },
+    {
+     "old": "01_Brand_System/Website_Mockup_v12/assets",
+     "new": "01_Brand_System/_Archive/Website/Website_Mockup_v12/assets",
+     "count": 1
+    }
+   ],
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Review",
+     "new": "01_Brand_System/_Archive/Review_Records/Review"
+    }
+   ],
+   "area": "live or history"
+  },
+  {
+   "file": "PROJECT_MAP.md",
+   "sha256_before": "1efe2780585c9adec7ceeafb07d382c819c9527c689606494a5d86ac901ab210",
+   "sha256_after": "460178a2b8d10bf7156fc9007bcb33268ad3c4a5b1c35b6eb067792e5f08fb47",
+   "path_text_changes": [
+    {
+     "old": "01_Brand_System/Website_v8_1_TypeUI_Working_Copy",
+     "new": "01_Brand_System/_Archive/Website/Website_v8_1_TypeUI_Working_Copy"
+    }
+   ],
+   "later_hand_edits": "A dated note about the 16 November 2026 filing was added by hand after the scripted rewrite, so the file now differs from sha256_after.",
+   "area": "live or history"
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heading font comparison, v12</title>
+<!-- Internal comparison for Brad, 6 November 2026. Not a site page. Brad chose 4, PP Object Sans Bold (D-HEADFONT-OBJECT-20261106); kept as the record of the choice. Only the heading font changes; reading text stays PP Neue Montreal Regular. -->
+<link rel="stylesheet" href="site.css">
+<style>
+  @font-face { font-family: "PP Frama"; src: url("../../../Current/fonts/web/PPFrama-Regular.woff2") format("woff2"); font-weight: 400; }
+  @font-face { font-family: "PP Frama"; src: url("../../../Current/fonts-local/Frama/web/PPFrama-Bold.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "PP Mori"; src: url("../../../Current/fonts-local/Mori/web/PPMori-Semibold.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "PP Object Sans"; src: url("../../../Current/fonts-local/Object Sans/PPObjectSans-Bold.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "PP Pangram Sans"; src: url("../../../Current/fonts-local/Pangram Sans/PPPangramSans-Semibold.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "PP Pangram Sans Rounded"; src: url("../../../Current/fonts-local/Pangram Sans Rounded/PPPangramSansRounded-Semibold.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "PP Pier Sans"; src: url("../../../Current/fonts-local/Pier Sans/PPPierSans-Bold.woff2") format("woff2"); font-weight: 700; }
+
+  .sheet { padding: var(--s8) 0; }
+  .sheet-intro { max-width: 40em; color: var(--slate); }
+  .option { padding: var(--s7) 0; border-top: 1px solid var(--rule); display: grid; grid-template-columns: 220px 1fr; gap: var(--gutter); }
+  .option-name { font-weight: var(--strong-weight); }
+  .option-note { margin-top: var(--s2); color: var(--slate); font-size: var(--fs-small); }
+  .option-title { font-size: clamp(2.5rem, 1.6rem + 3.6vw, 4.5rem); line-height: 1.02; letter-spacing: -0.025em; }
+  .option-title .accent { color: var(--tide); display: block; }
+  .option-h2 { margin-top: var(--s5); font-size: var(--fs-h2); line-height: 1.06; letter-spacing: -0.02em; }
+  .option-body { margin-top: var(--s4); max-width: 34em; }
+  @media (max-width: 767px) { .option { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap sheet">
+  <h1 class="h2">Heading fonts, side by side</h1>
+  <p class="sheet-intro">Same words, same colours. Only the heading font changes. Reading text stays PP Neue Montreal Regular in every row.</p>
+
+  <section class="option">
+    <div><p class="option-name">1. PP Frama</p><p class="option-note">What v12 showed before 6 November. Bold title, Regular headings.</p></div>
+    <div style="font-family: 'PP Frama'">
+      <p class="option-title" style="font-weight: 700">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2" style="font-weight: 400">First safe. Then useful.</p>
+      <p class="option-body" style="font-family: var(--font-text)">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+
+  <section class="option">
+    <div><p class="option-name">2. PP Neue Montreal Medium</p><p class="option-note">Decision of 4 November. Brad, 6 November: a little fancy for the website, works well for documents.</p></div>
+    <div style="font-family: 'PP Neue Montreal'; font-weight: 500">
+      <p class="option-title">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2">First safe. Then useful.</p>
+      <p class="option-body" style="font-weight: 400">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+
+  <section class="option">
+    <div><p class="option-name">3. PP Mori Semibold</p><p class="option-note">Close to Neue Montreal, a little rounder.</p></div>
+    <div style="font-family: 'PP Mori'; font-weight: 600">
+      <p class="option-title">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2">First safe. Then useful.</p>
+      <p class="option-body" style="font-family: var(--font-text); font-weight: 400">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+
+  <section class="option">
+    <div><p class="option-name">4. PP Object Sans Bold</p><p class="option-note">Wide, round letters. Friendly and solid, like signage.</p></div>
+    <div style="font-family: 'PP Object Sans'; font-weight: 700">
+      <p class="option-title">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2">First safe. Then useful.</p>
+      <p class="option-body" style="font-family: var(--font-text); font-weight: 400">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+
+  <section class="option">
+    <div><p class="option-name">5. PP Pangram Sans Semibold</p><p class="option-note">Plain and open. The most everyday of the set.</p></div>
+    <div style="font-family: 'PP Pangram Sans'; font-weight: 600">
+      <p class="option-title">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2">First safe. Then useful.</p>
+      <p class="option-body" style="font-family: var(--font-text); font-weight: 400">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+
+  <section class="option">
+    <div><p class="option-name">6. PP Pangram Sans Rounded Semibold</p><p class="option-note">The same with softened ends. Warmest, can tip into playful.</p></div>
+    <div style="font-family: 'PP Pangram Sans Rounded'; font-weight: 600">
+      <p class="option-title">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2">First safe. Then useful.</p>
+      <p class="option-body" style="font-family: var(--font-text); font-weight: 400">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+
+  <section class="option">
+    <div><p class="option-name">7. PP Pier Sans Bold</p><p class="option-note">Sturdy and straightforward. Workwear rather than boutique.</p></div>
+    <div style="font-family: 'PP Pier Sans'; font-weight: 700">
+      <p class="option-title">AI setup and training <span class="accent">for your business.</span></p>
+      <p class="option-h2">First safe. Then useful.</p>
+      <p class="option-body" style="font-family: var(--font-text); font-weight: 400">Get AI set up safely around your business, and teach your team to use it well.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>
