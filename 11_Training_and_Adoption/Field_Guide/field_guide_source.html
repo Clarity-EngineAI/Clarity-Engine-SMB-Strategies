@@ -49,7 +49,8 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 .toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:baseline}
 .toc a:hover span:last-child{text-decoration:underline}
 .toc a .n{font:500 .8rem var(--mono)}
-.toc a.done .n{background:var(--mint);text-align:center}
+.toc a.done .n{background:var(--mint);text-align:center;padding:0 4px}
+.brief .bd{font-weight:500;font-size:1.1rem}
 .prog{border-top:1px solid var(--rule);padding-top:12px;display:grid;gap:6px}
 .bar{height:8px;background:var(--grey)}.bar i{display:block;height:100%;width:0;background:var(--mint);border-right:2px solid var(--ink);transition:width .2s}
 .bar i[style*="width: 0%"],.bar i[style*="width:0%"]{border-right:0}
@@ -628,7 +629,7 @@ Show me a one-screen summary of what you now know about me. List the gaps. Ask m
   </ol>
   <p class="eyebrow">Example of a brief (made-up data)</p>
   <div class="brief" aria-label="Example morning brief">
-    <div class="bh"><h4>Tuesday 29 September</h4><span class="lab">Morning brief · example</span></div>
+    <div class="bh"><p class="bd">Tuesday 29 September</p><span class="lab">Morning brief · example</span></div>
     <div class="stats"><div><b>3</b><span>meetings today</span></div><div><b>4</b><span>replies needed</span></div><div><b>2</b><span>deadlines this week</span></div></div>
     <div><p class="lab">Today</p><ul>
       <li><span class="t">8:00</span><span>Site visit, bathroom renovation · prep: tile order</span></li>
