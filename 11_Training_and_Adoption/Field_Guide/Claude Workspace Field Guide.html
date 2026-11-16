@@ -52,7 +52,7 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 .toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:baseline}
 .toc a:hover span:last-child{text-decoration:underline}
 .toc a .n{font:500 .8rem var(--mono)}
-.toc a.done .n{background:var(--mint);text-align:center;padding:0 4px}
+.toc a.done span:last-child::after{content:'Done';margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--mint);padding:2px 6px;vertical-align:2px}
 .brief .bd{font-weight:500;font-size:1.1rem}
 .prog{border-top:1px solid var(--rule);padding-top:12px;display:grid;gap:6px}
 .bar{height:8px;background:var(--grey)}.bar i{display:block;height:100%;width:0;background:var(--mint);border-right:2px solid var(--ink);transition:width .2s}
@@ -242,7 +242,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
   <div class="in">
     <div class="grp"><p class="eyebrow">Before you start</p>
       <a href="#need"><span class="n">0</span><span>What you need</span></a>
-      <a href="#fits"><span class="n">·</span><span>How it fits together</span></a></div>
+      <a href="#fits"><span class="n"></span><span>How it fits together</span></a></div>
     <div class="grp"><p class="eyebrow">Set it up</p>
       <a href="#s1" data-step="s1"><span class="n">1</span><span>Install Claude</span></a>
       <a href="#s2" data-step="s2"><span class="n">2</span><span>Make your folder</span></a>
@@ -254,18 +254,18 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
       <a href="#s8" data-step="s8"><span class="n">8</span><span>Your first morning brief</span></a>
       <a href="#s9" data-step="s9"><span class="n">9</span><span>Teach it your edits</span></a></div>
     <div class="grp"><p class="eyebrow">Use it every day</p>
-      <a href="#cmds"><span class="n">/</span><span>Your commands</span></a>
-      <a href="#projects"><span class="n">·</span><span>Projects</span></a>
-      <a href="#docs"><span class="n">·</span><span>Documents and slides</span></a>
-      <a href="#saved"><span class="n">·</span><span>Where things are saved</span></a></div>
+      <a href="#cmds"><span class="n"></span><span>Your commands</span></a>
+      <a href="#projects"><span class="n"></span><span>Projects</span></a>
+      <a href="#docs"><span class="n"></span><span>Documents and slides</span></a>
+      <a href="#saved"><span class="n"></span><span>Where things are saved</span></a></div>
     <div class="grp"><p class="eyebrow">Get good at it</p>
-      <a href="#backpack"><span class="n">·</span><span>The backpack (context)</span></a>
-      <a href="#prompts"><span class="n">·</span><span>Good and bad prompts</span></a>
-      <a href="#library"><span class="n">·</span><span>Prompt library</span></a>
-      <a href="#safe"><span class="n">·</span><span>Staying safe at work</span></a>
-      <a href="#wrong"><span class="n">·</span><span>When something goes wrong</span></a>
-      <a href="#next"><span class="n">·</span><span>Try these next</span></a>
-      <a href="#words"><span class="n">·</span><span>Words to know</span></a></div>
+      <a href="#backpack"><span class="n"></span><span>The backpack (context)</span></a>
+      <a href="#prompts"><span class="n"></span><span>Good and bad prompts</span></a>
+      <a href="#library"><span class="n"></span><span>Prompt library</span></a>
+      <a href="#safe"><span class="n"></span><span>Staying safe at work</span></a>
+      <a href="#wrong"><span class="n"></span><span>When something goes wrong</span></a>
+      <a href="#next"><span class="n"></span><span>Try these next</span></a>
+      <a href="#words"><span class="n"></span><span>Words to know</span></a></div>
     <div class="prog"><p id="progtext" aria-live="polite">0 of 9 setup steps done</p><div class="bar" aria-hidden="true"><i id="progbar"></i></div></div>
   </div>
 </details>

@@ -19,9 +19,13 @@ Model: Opus 5.5, high effort, on Mac. Paste into Claude. Folder: `/Users/admin/D
 - Steps 1 to 6 carry the label "Clarity Engine does this with you". Done.
 - No boxed numbers in any document: plain "1." numbers only. Done in the field guide, the format sample, USER_GUIDE_FORMAT.md rule 7 and `pack.py` (setup plan and training styles; 107 pack, setup plan and training tests pass). Still boxed: the brand kit examples in `01_Brand_System/Current/LOGO_BRAND_KIT/KIT/` (index.html, examples/setup-plan.html, examples/flyer.html), held for Brad's sign-off because they are brand files. The three demo training samples were not rebuilt.
 
+## Phone view: Brad says it needs a full assessment (17 Nov 2026)
+
+Brad's screenshot of the phone view showed boxed done numbers and dot markers in the contents list. Both fixed 17 Nov: no dots, and a done step shows a small Done tag. The rest of the phone view has not been assessed. The test browser could not go below 500 px; use device emulation (chrome-devtools `emulate`) for 320 px and 375 px.
+
 ## Paste this
 
-Read `00_Governance/Sessions/Prompts/2026-11-18-FIELD_GUIDE_CORRECTIONS.md`. Open `11_Training_and_Adoption/Field_Guide/Claude Workspace Field Guide.html` in Chrome. Apply Brad's corrections given in chat to `field_guide_source.html`, rebuild, and check at 320 px. Then recommend whether the training builder should produce this guide format.
+Read `00_Governance/Sessions/Prompts/2026-11-18-FIELD_GUIDE_CORRECTIONS.md`. Open `11_Training_and_Adoption/Field_Guide/Claude Workspace Field Guide.html` in Chrome. Task: assess the whole guide on a phone and fix it. Run `/impeccable audit` on `field_guide_source.html` at 320 px and 375 px (device emulation), screenshot every section, then fix what it finds: spacing, the contents list, tables, copy boxes, the example brief, step heads. No boxed numbers. Rebuild with `build_field_guide.py`. Then apply any corrections Brad gives in chat.
 
 Open items outside this branch (main folder, branch `claude/website-rethink-20261104`):
 - `00_Governance/PROJECT_SCOPE_SUMMARY.md` line 49 still names the retired web and print guide. Fix the pointer.
