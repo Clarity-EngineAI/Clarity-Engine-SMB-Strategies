@@ -48,3 +48,7 @@ Once Brad approves, the field guides change to match: Step 2 (where the folder l
 - Never send each staff member to IT, a manager or Clarity Engine for a decision the AI policy or the setup already made.
 - Training teaches good AI use. Setup jobs (connecting storage, admin settings) are done once by Clarity Engine and are not taught as menu clicks.
 - Say what is not checked and what could go wrong.
+
+## State
+
+- 18 Nov 2026: built and approved by Brad ("approved"). Page: `11_Training_and_Adoption/Storage_Explainer/storage_explainer.html`, built by `build_storage_explainer.py` from `storage_explainer_source.html`. Next: update the field guides to match (own task), after the Gemini guide (`2026-11-18-GEMINI_FIELD_GUIDE.md`).
