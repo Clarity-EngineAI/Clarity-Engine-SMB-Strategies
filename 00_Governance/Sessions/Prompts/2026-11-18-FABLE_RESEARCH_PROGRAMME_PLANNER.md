@@ -16,7 +16,7 @@ You produce four things, all as new files. Never overwrite an existing file in t
 
 1. **The programme plan**: what is researched, in what order, by which model at which effort, in which tool, and how each result is checked.
 2. **Every prompt** the plan needs, one file per session, ready to paste.
-3. **Brad's run sheet**: a plain checklist he follows, one action per line.
+3. **Brad's project guide**: the whole project plan as a user guide for Brad, with flowcharts and diagrams, that he follows step by step.
 4. **The Opus 5.5 orchestrator brief**: how Opus takes the finished research, checks it, fills gaps, and runs Phase 2 (building the client-facing materials and back-end tooling), passing work to OpenAI models where that saves tokens or adds a second set of eyes.
 
 Stop after these four. Do not start the research yourself, and do not edit the field guides.
@@ -120,7 +120,7 @@ Tracks: Anthropic (Claude Desktop, Cowork, Claude Code), OpenAI (ChatGPT desktop
 3. Financial plan for a one-person business: billing, cash flow, what to automate.
 4. Client management framework: sales, marketing, delivery, upsell, support, admin, and a tool for running it all. Compare real tools and say which suits a one-person operator.
 
-Workstream C depends on Brad's own numbers (hours available, income target, costs, current clients). List the inputs you need from him in the run sheet. Never invent them. Where a figure is assumed, label it as an assumption.
+Workstream C depends on Brad's own numbers (hours available, income target, costs, current clients). List the inputs you need from him in his project guide. Never invent them. Where a figure is assumed, label it as an assumption.
 
 ### D. Instructional writing standard (run this early, before anything is written for learners)
 
@@ -216,9 +216,27 @@ Every prompt you write must state:
 8. Hand-off: where the output goes, and what the next session needs from it.
 9. Size: small enough to finish in one session without running out of context. Split anything bigger.
 
-### Brad's run sheet
+### Brad's project guide (the run sheet)
 
-Plain words, one action per line, numbered. For each session: which app to open, which model and effort to choose, which prompt file to paste, where the output lands, and how Brad knows it worked. Mark the sessions that need Brad's own accounts or decisions. Give an honest total: number of sessions, rough hours of Brad's time, rough token or usage cost on each side.
+This is the whole project plan, written as a user guide for Brad. He follows it from start to finish to bring the programme to life. It is the first real test of the writing standard, so write it the way CE's learner guides must be written.
+
+Format:
+
+1. One HTML page, self-contained, opened in Chrome. Use the CE guide layout from `11_Training_and_Adoption/Field_Guide/field_guide_source.html`: contents list, numbered steps, a time on each step, a Done tick on each step, a "You should see" line after each step, and saved progress. Brand fonts and colours from `01_Brand_System/Current/` (see `GUIDE_AND_DOCUMENT_STYLE.md`). No Arial. Must read at 320 px wide.
+2. Workstream D has not run yet, so follow the instructional principles in section 2D now, plus `00_Governance/USER_GUIDE_FORMAT.md`, `00_Governance/WRITING_RULES.md` and the direction note. Numbered action lines, one action per line, no explaining paragraphs, no selling.
+3. Steps grouped by phase. For each session step: which app to open, which model and effort to choose, which prompt file to paste (as a full path), where the output lands, and how Brad knows it worked.
+4. Mark clearly the steps that need Brad's own accounts, money, decisions or numbers (the section 2C inputs).
+5. Up front, an honest total: number of sessions, rough hours of Brad's time, rough usage cost on each side, and the order the phases run in.
+
+Diagrams, drawn as inline SVG in the page (not images), each placed where Brad needs it and each replacing words, not decorating:
+
+1. **The whole sequence:** one flowchart from start to finished client materials. Phases, the gates between them (Brad approves, Opus audits), and where live tests sit.
+2. **Who does what:** Brad, Fable, Codex, ChatGPT deep research, Claude Code with Opus or Sonnet, and the files that pass between them.
+3. **The review loop:** a task file going out, a result coming back, the second-set-of-eyes review, and where Brad decides.
+4. **Where the knowledge goes:** the research folder feeding the six knowledge projects (section 4).
+5. Any other diagram that saves Brad reading. Leave out any that does not.
+
+Keep a Markdown copy of the steps beside the HTML page, so Opus and Codex can read the plan too. The HTML page is Brad's. Run `open` on it at the end so he sees it in Chrome.
 
 ### The Opus 5.5 orchestrator brief
 
@@ -270,6 +288,6 @@ Recommend a model and effort level for every session, on both sides. Pick the ch
 ## 7. Before you finish
 
 1. Show Brad a one-page summary first: the workstreams, the number of sessions, the order, the live tests he must run, and the inputs he must supply for section 2C. Wait for his approval before writing all the prompts.
-2. Once he approves, write the files, including the format reference pack. Then re-open each one and check: every prompt has all nine parts from section 4; the pack has all five examples, each marked format only; workstream D is scheduled before any Phase 2 writing; every session has a model, effort and tool; no file overwrote an existing one (`git status` shows only new files).
+2. Once he approves, write the files, including the format reference pack. Then re-open each one and check: every prompt has all nine parts from section 4; the pack has all five examples, each marked format only; the project guide has its four diagrams, a Done tick and a "You should see" line on every step, and no sideways scroll at 320 px; workstream D is scheduled before any Phase 2 writing; every session has a model, effort and tool; no file overwrote an existing one (`git status` shows only new files).
 3. Commit the new files with a message that says why, and push, following the project's git rules.
 4. Close with the next session's prompt, model and effort.
