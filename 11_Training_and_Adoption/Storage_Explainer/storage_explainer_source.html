@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where Your Files Live</title>
+<style>
+/*FONTS*/
+:root{--ink:#051C1F;--white:#fff;--rule:#D0D9DD;--lilac:#cec8f4;--mint:#c5e5cb;--yellow:#ffd64e;--grey:#ebe9ef;
+--body:'PP Neue Montreal',system-ui,sans-serif;--mono:'PP Neue Montreal Mono',ui-monospace,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--white);color:#33474a;font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
+a{color:var(--ink)}
+b,strong{font-weight:500;color:var(--ink)}
+p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+h1,h2,h3{color:var(--ink);font-family:var(--body);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0}
+h1{font-size:clamp(2rem,6vw,2.8rem)}h2{font-size:1.5rem}h3{font-size:1.1rem;letter-spacing:0}
+.eyebrow,.lab{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 16px 64px}
+.top{display:flex;align-items:center;padding:20px 0;border-bottom:1px solid var(--rule)}
+.top .logo svg{height:34px;width:auto;display:block}
+.hero{display:grid;gap:14px;padding:40px 0 32px}
+.hero .lede{font-size:1.1rem}
+
+main{display:grid;gap:56px}
+section{display:grid;gap:16px;min-width:0}
+main>section+section{border-top:1px solid var(--rule);padding-top:40px}
+h2{border-bottom:3px solid var(--yellow);padding-bottom:8px;justify-self:start}
+
+figure{margin:0;border:1px solid var(--rule);padding:20px 16px;display:grid;justify-items:center}
+figure svg{width:100%;max-width:420px;height:auto;display:block}
+svg text{font-family:var(--body);fill:var(--ink);font-size:16px}
+svg .b{font-weight:500}
+svg .s{font-size:14px}
+svg .m{font-family:var(--mono);font-size:14px;letter-spacing:.08em}
+
+ul.plain,ol.plain{margin:0;padding-left:1.3rem;display:grid;gap:8px}
+ol.plain{list-style:none;padding:0;counter-reset:n}
+ol.plain>li{counter-increment:n;display:grid;grid-template-columns:1.8rem 1fr;gap:8px}
+ol.plain>li::before{content:counter(n) '.';font-weight:500;color:var(--ink);text-align:right}
+
+.where{display:grid;gap:10px}
+.where div{border:1px solid var(--rule)}
+.where h3{background:var(--mint);padding:8px 14px}
+.where p{padding:10px 14px}
+
+.box{border:1px solid var(--rule)}
+.box>.lab{display:block;padding:6px 14px}
+.box>.in{padding:14px;display:grid;gap:12px}
+.box.know>.lab{background:var(--yellow)}
+.box.decide>.lab{background:var(--lilac)}
+
+.decide ol{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:0}
+.decide ol>li{counter-increment:d;display:grid;grid-template-columns:1.8rem 1fr;gap:4px 8px;padding:14px 0;border-top:1px solid var(--rule)}
+.decide ol>li:first-child{border-top:0;padding-top:0}
+.decide ol>li::before{content:counter(d) '.';font-weight:500;color:var(--ink);text-align:right;grid-row:span 2}
+.decide .rec::before{content:'We recommend: ';font-weight:500;color:var(--ink)}
+
+.tw{border:1px solid var(--rule)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+thead th{background:var(--grey);font-weight:500;color:var(--ink)}
+tbody th{font-weight:500;color:var(--ink);width:28%}
+tr:last-child td,tr:last-child th{border-bottom:0}
+
+details.src{border:1px solid var(--rule)}
+details.src>summary{cursor:pointer;padding:12px 16px;min-height:44px;font-weight:500;color:var(--ink)}
+details.src ul{margin:0;padding:0 16px 16px 2.2rem;display:grid;gap:6px;font-size:.9rem;line-height:1.5}
+details.src a{overflow-wrap:anywhere}
+footer.end{border-top:1px solid var(--rule);margin-top:56px;padding-top:20px;font-size:.95rem}
+
+@media (max-width:560px){
+  .hero{padding:24px 0 20px}
+  figure{padding:16px 0;border-width:1px 0}
+  .tw{border:0}
+  .tw table,.tw tbody,.tw tr,.tw td,.tw th{display:block;width:auto}
+  .tw thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tw tr{border:1px solid var(--rule);margin-bottom:8px}
+  .tw td,.tw tbody th{border:0;padding:6px 12px}
+  .tw tbody th{background:var(--grey)}
+  .tw td::before{content:attr(data-h) ': ';font-weight:500;color:var(--ink)}
+}
+@media print{
+  section,figure,.box,.where div,tr{break-inside:avoid}
+  details.src>summary{display:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <span class="logo"><!--LOGO--></span>
+</header>
+
+<div class="hero">
+  <p class="eyebrow">For business owners</p>
+  <h1>Where your files live when your staff use AI</h1>
+  <p class="lede">Keep one store for the whole company. The AI reads from it and saves into it. It never keeps its own copies.</p>
+  <p>About 5 minutes to read.</p>
+</div>
+
+<main>
+
+<!-- 1. The problem -->
+<section id="problem" aria-labelledby="h-problem">
+  <h2 id="h-problem">The problem: 15 staff, 15 copies</h2>
+  <p>If each person sets up AI on their own, each person saves their own copy of the company's files inside the AI tool.</p>
+  <figure>
+    <svg viewBox="0 0 340 300" role="img" aria-labelledby="t-problem d-problem">
+      <title id="t-problem">Each person keeps their own copy</title>
+      <desc id="d-problem">Sales, Office and Projects each have a quote template in their own AI folder, all different versions. Twelve more staff have twelve more copies. The company's real template is connected to nobody.</desc>
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#051C1F"/></marker>
+      </defs>
+      <g>
+        <rect x="1" y="1" width="96" height="48" fill="#fff" stroke="#D0D9DD"/>
+        <text x="49" y="30" text-anchor="middle" class="b">Sales</text>
+        <line x1="97" y1="25" x2="140" y2="25" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar)"/>
+        <rect x="142" y="1" width="197" height="48" fill="#ebe9ef" stroke="#D0D9DD"/>
+        <text x="154" y="21" class="s">Their own AI folder</text>
+        <text x="154" y="39" class="s b">Quote template, March</text>
+      </g>
+      <g transform="translate(0,62)">
+        <rect x="1" y="1" width="96" height="48" fill="#fff" stroke="#D0D9DD"/>
+        <text x="49" y="30" text-anchor="middle" class="b">Office</text>
+        <line x1="97" y1="25" x2="140" y2="25" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar)"/>
+        <rect x="142" y="1" width="197" height="48" fill="#ebe9ef" stroke="#D0D9DD"/>
+        <text x="154" y="21" class="s">Their own AI folder</text>
+        <text x="154" y="39" class="s b">Quote template, June</text>
+      </g>
+      <g transform="translate(0,124)">
+        <rect x="1" y="1" width="96" height="48" fill="#fff" stroke="#D0D9DD"/>
+        <text x="49" y="30" text-anchor="middle" class="b">Projects</text>
+        <line x1="97" y1="25" x2="140" y2="25" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar)"/>
+        <rect x="142" y="1" width="197" height="48" fill="#ebe9ef" stroke="#D0D9DD"/>
+        <text x="154" y="21" class="s">Their own AI folder</text>
+        <text x="154" y="39" class="s b">Quote template, 2025</text>
+      </g>
+      <g transform="translate(0,186)">
+        <rect x="1" y="1" width="96" height="48" fill="#fff" stroke="#D0D9DD" stroke-dasharray="4 3"/>
+        <text x="49" y="30" text-anchor="middle" class="s">+ 12 more</text>
+        <line x1="97" y1="25" x2="140" y2="25" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar)"/>
+        <rect x="142" y="1" width="197" height="48" fill="#ebe9ef" stroke="#D0D9DD" stroke-dasharray="4 3"/>
+        <text x="154" y="30" class="s b">12 more copies</text>
+      </g>
+      <g transform="translate(0,250)">
+        <rect x="1" y="1" width="338" height="48" fill="#fff" stroke="#051C1F" stroke-width="1.5"/>
+        <text x="14" y="21" class="s b">The company's real template</text>
+        <text x="14" y="39" class="s">Nobody's AI is using it.</text>
+      </g>
+    </svg>
+  </figure>
+  <ul class="plain">
+    <li>The copies drift apart. Nobody knows which one is right.</li>
+    <li>A change to the real template reaches nobody.</li>
+    <li>Files inside an AI tool are not in your backup.</li>
+    <li>When someone leaves, their copies and their work can leave with them.</li>
+  </ul>
+</section>
+
+<!-- 2. The fix -->
+<section id="fix" aria-labelledby="h-fix">
+  <h2 id="h-fix">The fix: one store in the middle</h2>
+  <p>Your files stay in the storage your company already pays for. Each AI tool connects to it.</p>
+  <figure>
+    <svg viewBox="0 0 340 470" role="img" aria-labelledby="t-fix d-fix">
+      <title id="t-fix">One company store, with the AI tools around it</title>
+      <desc id="d-fix">Claude, ChatGPT and Copilot each connect to one company store. They read from it and save into it. The store holds three parts: the company library, each person's own folder, and the work folders. A backup sits under the store.</desc>
+      <defs>
+        <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#051C1F"/></marker>
+      </defs>
+      <text x="1" y="12" class="m">AI TOOLS: ANY OF THESE</text>
+      <rect x="1" y="22" width="104" height="44" fill="#fff" stroke="#D0D9DD"/>
+      <text x="53" y="49" text-anchor="middle" class="b">Claude</text>
+      <rect x="118" y="22" width="104" height="44" fill="#fff" stroke="#D0D9DD"/>
+      <text x="170" y="49" text-anchor="middle" class="b">ChatGPT</text>
+      <rect x="235" y="22" width="104" height="44" fill="#fff" stroke="#D0D9DD"/>
+      <text x="287" y="49" text-anchor="middle" class="b">Copilot</text>
+      <line x1="53" y1="68" x2="53" y2="118" stroke="#051C1F" stroke-width="1.5" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+      <line x1="170" y1="68" x2="170" y2="118" stroke="#051C1F" stroke-width="1.5" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+      <line x1="287" y1="68" x2="287" y2="118" stroke="#051C1F" stroke-width="1.5" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+      <rect x="58" y="82" width="108" height="22" fill="#fff"/>
+      <text x="112" y="98" text-anchor="middle" class="s">reads and saves</text>
+
+      <rect x="1" y="120" width="338" height="262" fill="#fff" stroke="#051C1F" stroke-width="2"/>
+      <rect x="2" y="121" width="336" height="52" fill="#c5e5cb"/>
+      <text x="14" y="142" class="b">Company storage</text>
+      <text x="14" y="161" class="s">SharePoint and OneDrive, or Google Drive</text>
+
+      <rect x="14" y="186" width="312" height="56" fill="#fff" stroke="#D0D9DD"/>
+      <text x="26" y="208" class="b">Company library</text>
+      <text x="26" y="228" class="s">AI policy, templates, brand files.</text>
+      <rect x="14" y="250" width="312" height="56" fill="#fff" stroke="#D0D9DD"/>
+      <text x="26" y="272" class="b">Your own folder</text>
+      <text x="26" y="292" class="s">Your profile, writing style, lessons.</text>
+      <rect x="14" y="314" width="312" height="56" fill="#fff" stroke="#D0D9DD"/>
+      <text x="26" y="336" class="b">Work folders</text>
+      <text x="26" y="356" class="s">Client, project and team folders.</text>
+
+      <line x1="170" y1="384" x2="170" y2="414" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar2)"/>
+      <rect x="1" y="416" width="338" height="52" fill="#fff" stroke="#D0D9DD"/>
+      <text x="14" y="438" class="b">Backup</text>
+      <text x="14" y="457" class="s">A second copy, kept outside the store.</text>
+    </svg>
+  </figure>
+  <p><b>The AI tool is never the storage.</b> It is a window onto your files.</p>
+  <p>Each person's AI sees only the files that person can already open.</p>
+</section>
+
+<!-- 3. What goes where -->
+<section id="where" aria-labelledby="h-where">
+  <h2 id="h-where">What goes where</h2>
+  <div class="where">
+    <div><h3>Company library</h3><p>The AI policy, templates, brand files and company facts. One person keeps it up to date. Staff can read it, not change it.</p></div>
+    <div><h3>Your own folder</h3><p>Each person's profile, writing style and the lessons their AI has learnt. It sits in their own OneDrive or Google Drive, so it is backed up.</p></div>
+    <div><h3>Work folders</h3><p>Client, project and team folders, where they already live. The AI saves its drafts here, next to the real work.</p></div>
+  </div>
+</section>
+
+<!-- 4. A normal day -->
+<section id="day" aria-labelledby="h-day">
+  <h2 id="h-day">A normal day</h2>
+  <figure>
+    <svg viewBox="0 0 340 384" role="img" aria-labelledby="t-day d-day">
+      <title id="t-day">How one task flows</title>
+      <desc id="d-day">1. You ask the AI to draft a quote for Smith Builders. 2. The AI reads the quote template from the company library and your writing style from your own folder. 3. It saves the draft in the Smith Builders client folder. 4. You check it, fix it and send it.</desc>
+      <defs>
+        <marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#051C1F"/></marker>
+      </defs>
+      <rect x="1" y="1" width="338" height="56" fill="#fff" stroke="#D0D9DD"/>
+      <text x="14" y="23" class="b">1. You ask</text>
+      <text x="14" y="43" class="s">"Draft a quote for Smith Builders."</text>
+      <line x1="170" y1="58" x2="170" y2="96" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar3)"/>
+
+      <rect x="1" y="98" width="98" height="78" fill="#fff" stroke="#D0D9DD"/>
+      <text x="50" y="126" text-anchor="middle" class="s b">Company</text>
+      <text x="50" y="143" text-anchor="middle" class="s b">library</text>
+      <text x="50" y="162" text-anchor="middle" class="s">template</text>
+      <rect x="241" y="98" width="98" height="78" fill="#fff" stroke="#D0D9DD"/>
+      <text x="290" y="126" text-anchor="middle" class="s b">Your own</text>
+      <text x="290" y="143" text-anchor="middle" class="s b">folder</text>
+      <text x="290" y="162" text-anchor="middle" class="s">your style</text>
+      <rect x="125" y="98" width="90" height="78" fill="#c5e5cb" stroke="#051C1F" stroke-width="1.5"/>
+      <text x="170" y="134" text-anchor="middle" class="b">AI</text>
+      <text x="170" y="154" text-anchor="middle" class="s">2. reads</text>
+      <line x1="100" y1="137" x2="122" y2="137" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar3)"/>
+      <line x1="240" y1="137" x2="218" y2="137" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar3)"/>
+
+      <line x1="170" y1="177" x2="170" y2="226" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar3)"/>
+      <rect x="178" y="190" width="150" height="22" fill="#fff"/>
+      <text x="182" y="206" class="s">3. saves the draft</text>
+
+      <rect x="1" y="228" width="338" height="56" fill="#fff" stroke="#D0D9DD"/>
+      <text x="14" y="250" class="b">Work folder</text>
+      <text x="14" y="270" class="s">Clients › Smith Builders › Quote draft</text>
+      <line x1="170" y1="285" x2="170" y2="324" stroke="#051C1F" stroke-width="1.5" marker-end="url(#ar3)"/>
+
+      <rect x="1" y="326" width="338" height="56" fill="#fff" stroke="#D0D9DD"/>
+      <text x="14" y="348" class="b">4. You check it</text>
+      <text x="14" y="368" class="s">Fix it, send it. It stays in the folder.</text>
+    </svg>
+  </figure>
+  <p>Nothing is copied into the AI. Next month, a new template in the library is the one every person's AI uses.</p>
+</section>
+
+<!-- 5. Real names -->
+<section id="names" aria-labelledby="h-names">
+  <h2 id="h-names">The same picture, with real names</h2>
+  <p>Use the storage you already have. Do not move to a new one for AI.</p>
+  <div class="tw">
+  <table>
+    <thead><tr><th scope="col">Part</th><th scope="col">Microsoft 365</th><th scope="col">Google Workspace</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Company library</th><td data-h="Microsoft 365">A SharePoint site. Staff can view.</td><td data-h="Google Workspace">A shared drive. Staff are viewers.</td></tr>
+      <tr><th scope="row">Your own folder</th><td data-h="Microsoft 365">OneDrive</td><td data-h="Google Workspace">My Drive</td></tr>
+      <tr><th scope="row">Work folders</th><td data-h="Microsoft 365">SharePoint and Teams sites, as now</td><td data-h="Google Workspace">Shared drives, as now</td></tr>
+      <tr><th scope="row">Claude</th><td data-h="Microsoft 365">Microsoft 365 connector, and the desktop app on synced folders</td><td data-h="Google Workspace">Google Drive connector, and the desktop app on synced folders</td></tr>
+      <tr><th scope="row">ChatGPT</th><td data-h="Microsoft 365">SharePoint app</td><td data-h="Google Workspace">Google Drive app</td></tr>
+      <tr><th scope="row">Copilot</th><td data-h="Microsoft 365">Built in</td><td data-h="Google Workspace">Made for Microsoft 365. Use Claude or ChatGPT.</td></tr>
+      <tr><th scope="row">Backup</th><td data-h="Microsoft 365">Microsoft 365 Backup (paid add-on) or a backup service</td><td data-h="Google Workspace">A backup service</td></tr>
+    </tbody>
+  </table>
+</div>
+<h3>One set of AI instructions, not 15</h3>
+<p>The AI's house rules are set once, for everyone, on a business plan:</p>
+<ul class="plain">
+  <li><b>Claude Team or Enterprise:</b> the owner sets organisation instructions and shared skills. Every person gets them.</li>
+  <li><b>ChatGPT Business:</b> a shared project holds the instructions. Company knowledge searches your connected files.</li>
+  <li><b>Copilot:</b> a shared agent holds the instructions and points at the company library.</li>
+</ul>
+</section>
+
+<!-- 6. Decisions -->
+<section id="decide" aria-labelledby="h-decide">
+  <h2 id="h-decide">What you decide</h2>
+  <p>Clarity Engine connects the storage and sets up each AI tool once. These calls are yours.</p>
+  <div class="box decide">
+  <span class="lab">Decide this</span>
+  <div class="in"><ol>
+    <li><b>Which storage is the one store.</b><span class="rec">the one you already use for email, Microsoft 365 or Google Workspace.</span></li>
+    <li><b>Who keeps the company library.</b><span class="rec">one named person, plus one stand-in. Everyone else can only read it.</span></li>
+    <li><b>What goes in the library first.</b><span class="rec">the AI policy, then the templates people use every week. Add more later.</span></li>
+    <li><b>Which AI tool.</b><span class="rec">one tool for the whole company, on a business plan, so the instructions are set once.</span></li>
+    <li><b>How you back up.</b><span class="rec">a separate backup service. Version history and the bin are not a backup.</span></li>
+    <li><b>When to switch AI on.</b><span class="rec">after a check of who can open what. The AI shows each person everything they can open.</span></li>
+  </ol></div>
+</div>
+</section>
+
+<!-- 7. Good to know -->
+<section id="know" aria-labelledby="h-know">
+  <h2 id="h-know">Good to know</h2>
+  <div class="box know">
+  <span class="lab">Good to know</span>
+  <div class="in"><ul class="plain">
+    <li>Templates are optional. If the library has no template for a job, the AI uses plain formatting.</li>
+    <li>Uploading a file into an AI project makes a copy. Point the AI at the file in the store instead.</li>
+    <li>Claude can save into SharePoint and OneDrive only after your Microsoft admin allows it. Clarity Engine sets this up.</li>
+    <li>A Google Drive file cannot be added to a shared Claude project. Shared projects use uploaded files.</li>
+    <li>Not checked yet: how Claude's desktop app handles files kept online only. Keep the library and your own folder downloaded to the computer.</li>
+  </ul></div>
+</div>
+  <details class="src">
+  <summary>Sources, checked 18 November 2026</summary>
+  <ul>
+    <li>Claude, folders in Cowork: <a href="https://claude.com/docs/cowork/guide/projects">claude.com/docs/cowork/guide/projects</a></li>
+    <li>Claude, synced folders: <a href="https://claude.com/docs/government/config/settings">claude.com/docs/government/config/settings</a></li>
+    <li>Claude, Microsoft 365 permissions: <a href="https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide">support.claude.com/en/articles/12684923</a></li>
+    <li>Claude, Microsoft 365 saving files: <a href="https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector">support.claude.com/en/articles/12542951</a></li>
+    <li>Claude, Google Drive: <a href="https://claude.com/docs/connectors/google/drive">claude.com/docs/connectors/google/drive</a></li>
+    <li>Claude, organisation instructions: <a href="https://support.claude.com/en/articles/14546867-set-organization-instructions">support.claude.com/en/articles/14546867</a></li>
+    <li>Claude, shared skills: <a href="https://support.claude.com/en/articles/13119606">support.claude.com/en/articles/13119606</a></li>
+    <li>ChatGPT, SharePoint: <a href="https://help.openai.com/en/articles/12143177-sharepoint-app-and-setup-in-chatgpt">help.openai.com/en/articles/12143177</a></li>
+    <li>ChatGPT, Google Drive: <a href="https://help.openai.com/en/articles/10929079-google-drive-app-and-setup-in-chatgpt">help.openai.com/en/articles/10929079</a></li>
+    <li>ChatGPT, projects: <a href="https://help.openai.com/en/articles/10169521-projects-in-chatgpt">help.openai.com/en/articles/10169521</a></li>
+    <li>ChatGPT, company knowledge: <a href="https://help.openai.com/en/articles/12628342-company-knowledge-in-chatgpt">help.openai.com/en/articles/12628342</a></li>
+    <li>Copilot, permissions: <a href="https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy">learn.microsoft.com, Copilot privacy</a></li>
+    <li>Copilot, shared agents: <a href="https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/agent-builder-share-manage-agents">learn.microsoft.com, share agents</a></li>
+    <li>Microsoft, versions are not a backup: <a href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-faq">learn.microsoft.com, Microsoft 365 Backup FAQ</a></li>
+    <li>Google, Vault is not an archive: <a href="https://support.google.com/vault/answer/2462365">support.google.com/vault/answer/2462365</a></li>
+    <li>Google, 25-day restore limit: <a href="https://support.google.com/a/answer/6052340">support.google.com/a/answer/6052340</a></li>
+  </ul>
+</details>
+</section>
+
+</main>
+
+<footer class="end">
+  <p>Questions about this page: <a href="mailto:support@clarityengine.co.nz">support@clarityengine.co.nz</a></p>
+</footer>
+
+</div>
+</body>
+</html>
