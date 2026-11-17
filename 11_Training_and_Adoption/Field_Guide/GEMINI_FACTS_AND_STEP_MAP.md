@@ -1,8 +1,8 @@
 # Gemini guide: facts and step map
 
-In plain words: Gemini can do most of the Claude guide. But on a work account it cannot hold personal instructions, cannot make folders, and cannot save a file into a folder you choose. So the guide shrinks from 9 steps to 7. Nothing is built until Brad approves this map.
+In plain words: Gemini can do most of the Claude guide. On a work account it cannot hold personal instructions. The Gemini app cannot make folders, but Gemini inside Google Drive can, so the guide keeps a folder step. The guide has 7 steps. Nothing is built until Brad approves this map.
 
-Status: for Brad, 18 Nov 2026. Task prompt: `00_Governance/Sessions/Prompts/2026-11-18-GEMINI_FIELD_GUIDE.md`.
+Status: approved by Brad, 18 Nov 2026, with all four decisions. Built as `field_guide_source_gemini.html`. Revised with Brad's folder research (Part 1, section 8). Task prompt: `00_Governance/Sessions/Prompts/2026-11-18-GEMINI_FIELD_GUIDE.md`.
 
 How this was checked: three research helpers opened official Google pages on 18 Nov 2026. The quotes below are what the page fetch returned. Re-open a page before any of its wording goes into the guide word for word. Nothing was seen in a live Google Workspace account.
 
@@ -41,7 +41,7 @@ What it means: the Rulebook lives once, as a Google Doc in the company library, 
 1. Connected Google apps are on by default for business accounts, but History must be on: "Users must have Gemini conversation history turned on." knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-google-apps-in-gemini-on-or-off (2026-11-10)
 2. Each new chat must ask for the app by name: "for each new conversation, you need to ask Gemini explicitly to get information from the other app." support.google.com/gemini/answer/14959807
 3. "Only sees what the person can see": UNCONFIRMED for the Gemini app. Google says it only for Workspace Studio.
-4. Gemini cannot "create folders or move content between folders" (same page).
+4. The Gemini app cannot "create folders or move content between folders" (same page). Gemini inside Google Drive can. See section 8.
 5. Export to Docs "saves a new doc in Google Drive". No folder choice is mentioned. Files made by Ask Gemini in Drive save "to your My Drive root folder".
 6. Gmail drafts: the Export menu offers "Draft in Gmail", which makes a new draft, not a reply in the thread. Another page says the Gmail connection cannot create drafts. The two pages contradict each other.
 7. Calendar: Gemini can "Create, find, and edit your events". Whether it asks first: UNCONFIRMED.
@@ -71,26 +71,41 @@ What it means: leave it out of this guide. The shared Rulebook Doc in each Gem a
 
 What it means: there is no privacy switch to turn off, unlike Claude Step 3.
 
+### 8. Folders (Brad's research, 18 Nov 2026)
+
+Source: Brad's research doc, "Google Workspace Knowledge Bank & Automation Guide". Points 1 and 2 were re-checked on Google's pages on 18 Nov 2026. The rest is from the doc and was not re-opened. Brad's six live tests were not done; the doc lists them with the research tool's expected answers only.
+
+1. Gemini inside Google Drive can make folders and move files: "You can use Ask Gemini to move, rename, share, copy, and create files in Drive." Google's own example: "Create a new folder called Working Drafts and add @December Brainstorming to it". It asks the user to "Review suggested file management actions before confirmation." support.google.com/drive/answer/18745288 (needs "an eligible Google Workspace or Google AI plan").
+2. Gemini inside Google Drive can read a folder, with limits: "The response that Gemini provides might not include every file in your selected folder. You can use Gemini to analyse only one folder at a time." support.google.com/drive/answer/16686465
+3. The Gemini app (gemini.google.com) cannot be pointed at a folder. Typing @ picks the Drive service, and the picker takes single files only.
+4. A Gem's knowledge takes single Drive files, not folders. A new file in a folder does not reach the Gem. Edits to a file already added do.
+5. The two Google pages that seemed to contradict each other do not. The Gemini app cannot manage folders. Gemini in Drive can.
+6. Workspace Studio flows can be shared, and each person who copies one runs it as themselves. Reading a whole folder in one step is not documented.
+
+What it means: the guide can keep a Claude-style folder step. Gemini makes the folders, from one pasted prompt in Drive's Ask Gemini panel, and the reader confirms. The folders are for filing. The Gem still reads only the files added to it.
+
 ## Part 2. The step map
 
 1. Claude Step 1, Install Claude, becomes Gemini Step 1, Open Gemini. It runs in the browser at gemini.google.com with the work account. The desktop app comes later.
-2. Claude Step 2, Make your folder, stays as Gemini Step 2. The folder goes in My Drive, not Documents, per the storage explainer. It is one folder, `Gemini Workspace`.
+2. Claude Steps 2 and 6 (Make your folder, Build your folders) merge into Gemini Step 2, Build your folders. The reader opens drive.google.com, goes to My Drive, opens Ask Gemini, pastes a Folder Builder and confirms. Gemini makes `Gemini Workspace` in My Drive with four folders: `01 About Me`, `02 Briefings`, `03 Templates`, `04 Drop Zone`. Claude's other folders are left out: Cowork fills them itself, Gemini cannot, and project work stays in shared drives per the storage explainer.
 3. Claude Steps 3 and 5 (Switch on the tools, Connect email and calendar) merge into Gemini Step 3, Check Gemini can see your email and calendar. Work accounts have no memory switch or privacy switch, and email and calendar are already connected. The reader checks History is on and asks one test question.
 4. Claude Step 4, Paste the Rulebook, becomes Gemini Step 4, Make your Gem. The reader pastes a short instruction and adds the company Rulebook Doc and AI policy from the library. The Rulebook stays in one place.
-5. Claude Step 6, Build your folders, is dropped. Gemini cannot make folders, and the guide needs only one.
-6. Claude Step 7, The interview, becomes Gemini Step 5. It runs in the Gem and makes one profile Doc, `About me`, not seven files. The reader exports it once, moves it into the folder and adds it to the Gem.
-7. Claude Step 8, Your first morning brief, becomes Gemini Step 6. The brief runs in the Gem. Replies are drafted in Gmail's Gemini panel. There is no schedule.
-8. Claude Step 9, Teach it your edits, becomes Gemini Step 7. Gemini suggests rules. The reader pastes them into `About me`, which the Gem reads live.
+5. Claude Step 7, The interview, becomes Gemini Step 5. It runs in the Gem and makes one profile Doc, `About me`, not seven files. The reader exports it to Docs, asks Ask Gemini in Drive to move it into `01 About Me`, and adds it to the Gem.
+6. Claude Step 8, Your first morning brief, becomes Gemini Step 6. The brief runs in the Gem. The Gem writes each reply; the reader pastes it into a Gmail reply and sends it. (Changed at build, 18 Nov: Gmail's own Gemini panel does not read About me, so its drafts would skip the reader's voice and lessons.) There is no schedule.
+7. Claude Step 9, Teach it your edits, becomes Gemini Step 7. Gemini suggests rules. The reader pastes them into `About me`, which the Gem reads live.
 
-After the steps, the same sections as Claude, changed where Gemini differs. Commands are typed as plain words (`morning brief`), because a slash in Gemini is unchecked. Projects become one more Gem per job, with the job's shared drive folder as knowledge. The backpack section changes to "start a new chat after a long job", because no Gemini token warning is checked.
+After the steps, the same sections as Claude, changed where Gemini differs. Commands are typed as plain words (`morning brief`), because a slash in Gemini is unchecked. Projects become one more Gem per job, with the job's main files from its shared drive as knowledge (a Gem takes files, not folders). Questions about a whole folder go to Ask Gemini in Drive. The backpack section changes to "start a new chat after a long job", because no Gemini token warning is checked.
 
 ## Decisions for Brad
 
 1. Business Standard or higher in What you need. Recommended, because Starter's 32,000 window is too small. Con: Starter firms cannot use the guide.
 2. Each person makes one Gem that reads the single Rulebook Doc. Recommended, because it keeps one Rulebook and each person's own profile. Con: 15 small Gems exist, and the reader adds files to theirs in two steps.
 3. No daily schedule in the guide. Recommended, because Gemini's own schedule is unconfirmed on work accounts and a Studio flow is setup work. Con: the brief is run by hand each morning until Clarity Engine sets one up.
+4. Gemini makes four folders in My Drive, from a Folder Builder pasted into Drive's Ask Gemini. Recommended, because it matches the Claude guide, Gemini does the work, and it follows the storage explainer. Con: not yet tried in a live account. If Ask Gemini cannot make nested folders in one prompt, the step falls back to the reader making them with New › Folder.
 
 ## Not checked
+
+Brad's six live tests were not done. One 2-minute test settles the main risk: paste the Folder Builder into Ask Gemini in Drive and see if all four folders appear.
 
 1. Every screen and menu name: no live Google Workspace account was used.
 2. Whether Business Starter has Gemini in Gmail.

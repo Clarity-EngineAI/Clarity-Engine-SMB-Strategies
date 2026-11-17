@@ -1,4 +1,4 @@
-"""Builds the Workspace Field Guides (Claude, ChatGPT, Copilot) as single files that work offline and can be sent to a client.
+"""Builds the Workspace Field Guides (Claude, ChatGPT, Copilot, Gemini) as single files that work offline and can be sent to a client.
 
 Reads each field_guide_source*.html, puts the four brand fonts (fonts/) and the black Clarity Engine lockup inside it,
 and writes "<Platform> Workspace Field Guide.html" beside this script. A source that does not exist yet is skipped and named.
@@ -13,7 +13,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 GUIDES = [('field_guide_source.html', 'Claude Workspace Field Guide.html'),
           ('field_guide_source_chatgpt.html', 'ChatGPT Workspace Field Guide.html'),
-          ('field_guide_source_copilot.html', 'Copilot Workspace Field Guide.html')]
+          ('field_guide_source_copilot.html', 'Copilot Workspace Field Guide.html'),
+          ('field_guide_source_gemini.html', 'Gemini Workspace Field Guide.html')]
 LOGO = ROOT / '01_Brand_System/Current/LOGO_BRAND_KIT/MASTER_FILES/svg/ce-lockup-black.svg'
 FONTS = [('PP Neue Montreal', 400, 'PPNeueMontreal-Regular.woff2'),
          ('PP Neue Montreal', 500, 'PPNeueMontreal-Medium.woff2'),
