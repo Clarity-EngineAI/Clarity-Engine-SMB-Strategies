@@ -13,28 +13,30 @@
 --body:'PP Neue Montreal',system-ui,sans-serif;--mono:'PP Neue Montreal Mono',ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:#33474a;font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
 a{color:var(--ink)}
-b,strong{font-weight:500}
+b,strong{font-weight:500;color:var(--ink)}
 p{margin:0}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+h1,h2,h3,h4,.num{color:var(--ink)}
 h1,h2,h3,h4{font-family:var(--body);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0}
 h1{font-size:clamp(2.1rem,6vw,3rem)}h2{font-size:1.6rem}h3{font-size:1.2rem}h4{font-size:1rem;letter-spacing:0}
-.eyebrow,.lab,.time,th,.cmd-when{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.eyebrow,.lab,.time,th,.cmd-when{font:500 .9rem/1.4 var(--body);letter-spacing:0;text-transform:none}
+.time{font-weight:400;opacity:.75}
 code,kbd{font:400 .9em var(--mono);background:var(--grey);border-radius:4px;padding:1px 6px;overflow-wrap:anywhere}
 .path{display:inline}
-.key{display:inline-block;font:500 .92em var(--body);background:var(--white);border:1px solid var(--rule);border-bottom-width:2px;border-radius:6px;padding:0 7px;white-space:nowrap}
-.sep{opacity:.6;margin:0 4px}
+.key{font-weight:500;color:var(--ink)}
+.sep{margin:0 5px}
 
 /* Page frame */
 .wrap{max-width:1160px;margin:0 auto;padding:0 16px 64px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--rule)}
 .top .logo svg{height:34px;width:auto;display:block}
-.top .kind{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px}
+
 .hero{display:grid;gap:14px;padding:40px 0 32px;max-width:760px}
 .hero .lede{font-size:1.1rem}
-.facts{display:flex;flex-wrap:wrap;gap:8px}
-.facts span{border:1px solid var(--rule);padding:4px 12px;font-size:.95rem}
+.facts{display:flex;flex-wrap:wrap;gap:4px 24px}
+.facts span{font-size:.95rem}
 .layout{display:grid;gap:40px}
 @media (min-width:980px){.layout{grid-template-columns:250px 1fr;gap:56px;align-items:start}.layout>nav{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
 pre code{background:none;padding:0;border-radius:0;font:inherit}
@@ -49,10 +51,11 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 .toc .in{padding:0 16px 16px;display:grid;gap:14px}
 .toc .grp{display:grid;gap:0}
 .toc .grp .eyebrow{margin-bottom:4px}
-.toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:center;min-height:44px}
+.toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:baseline;align-content:center;min-height:44px}
 @media (min-width:980px){.toc a{min-height:0}}
 .toc a:hover span:last-child{text-decoration:underline}
-.toc a .n{font:500 .8rem var(--mono)}
+.toc a .n{font-weight:500}
+.toc a .n:not(:empty)::after{content:"."}
 .toc a.done span:last-child::after{content:'Done';margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--mint);padding:2px 6px;vertical-align:2px}
 .brief .bd{font-weight:500;font-size:1.1rem}
 .prog{border-top:1px solid var(--rule);padding-top:12px;display:grid;gap:6px}
@@ -65,7 +68,7 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 /* Sections and steps */
 .content{display:grid;gap:64px;max-width:760px;min-width:0}
 section{display:grid;gap:16px;min-width:0}
-.part{border-top:2px solid var(--ink);padding-top:10px}
+.content>section+section{border-top:1px solid var(--rule);padding-top:40px}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .head .l{display:flex;align-items:center;gap:14px}
 .num{font:500 1.6rem/1.15 var(--body);letter-spacing:-.02em;flex:none}
@@ -76,13 +79,14 @@ ol.do{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
 ol.do>li{counter-increment:d;display:grid;grid-template-columns:2.1rem 1fr;gap:10px}
 ol.do>li::before{content:counter(d) '.';font:500 1rem/1.6 var(--body);text-align:right}
 ul.plain{margin:0;padding-left:1.2rem;display:grid;gap:8px}
-.see{border-left:4px solid var(--mint);padding:4px 0 4px 14px}
+.see{background:var(--mint);padding:14px 18px}
+.see .lab{font-size:1rem;color:var(--ink)}
 .see .lab,.note .lab{display:block;margin-bottom:2px}
 .note{padding:12px 16px}
-.note.know{border:1px solid var(--rule)}.note.know .lab{background:var(--yellow);display:inline-block;padding:2px 8px;margin-bottom:6px}
+.note.know{border:1px solid var(--rule)}.note.know .lab{margin-bottom:4px;color:var(--ink)}
 .note.stop{background:var(--yellow);border-left:6px solid var(--ink)}
 .note.tip{border:1px solid var(--rule)}
-.with{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px;justify-self:start}.note.tip .lab{background:var(--mint);display:inline-block;padding:2px 8px;margin-bottom:6px}
+.note.tip .lab{margin-bottom:4px;color:var(--ink)}
 
 /* Copy boxes */
 .copy{border:1px solid var(--rule);min-width:0}
@@ -253,11 +257,9 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <path transform="translate(386.149 211.553) scale(0.070527)" fill="#000000" d="M769.0 30C1138.0 30 1408.0 -175 1420.0 -445H1195.0C1169.0 -237 985.0 -148 780.0 -148C464.0 -148 321.0 -359 321.0 -772V-775C321.0 -1184 488.0 -1399 803.0 -1399C1009.0 -1399 1171.0 -1312 1195.0 -1102H1420.0C1410.0 -1374 1172.0 -1577 813.0 -1577C357.0 -1577 96.0 -1275 96.0 -775V-772C96.0 -292 294.0 30 769.0 30ZM1632.52 0H1832.52C1831.52 -511 1831.52 -1036 1832.52 -1547H1632.52C1633.52 -1036 1633.52 -511 1632.52 0ZM2418.04 30C2565.04 30 2703.04 -21 2764.04 -121C2766.04 -80 2772.04 -34 2779.04 0H2979.04C2960.04 -95 2955.04 -142 2955.04 -358V-772C2955.04 -1030 2776.04 -1106 2519.04 -1106C2282.04 -1106 2097.04 -1034 2097.04 -779H2297.04C2301.04 -918 2374.04 -963 2518.04 -963C2656.04 -963 2758.04 -915 2758.04 -769V-682L2531.04 -673C2235.04 -661 2031.04 -554 2031.04 -306V-304C2031.04 -126 2146.04 30 2418.04 30ZM2458.04 -122C2322.04 -122 2242.04 -189 2242.04 -310V-312C2242.04 -449 2340.04 -520 2529.04 -527L2759.04 -536V-403C2759.04 -200 2606.04 -122 2458.04 -122ZM3222.56 0H3422.56V-627C3422.56 -891 3590.56 -938 3812.56 -909V-1095C3640.56 -1120 3500.56 -1046 3422.56 -914L3418.56 -1067H3218.56C3221.56 -963 3221.56 -851 3222.56 -703C3223.56 -471 3223.56 -232 3222.56 0ZM3979.08 0H4179.08C4178.08 -352 4178.08 -715 4179.08 -1067H3979.08C3980.08 -715 3980.08 -352 3979.08 0ZM3979.08 -1334H4179.08V-1547H3979.08ZM4812.6 0H4990.6V-146H4889.6C4776.6 -146 4737.6 -168 4737.6 -276V-921H4993.6V-1067H4737.6V-1360C4671.6 -1328 4603.6 -1298 4537.6 -1270V-1067H4333.6V-921H4545.6L4537.6 -269C4534.6 -57 4600.6 0 4812.6 0ZM5491.120000000001 6 5318.120000000001 423H5527.120000000001C5714.120000000001 -71 5918.120000000001 -577 6125.120000000001 -1067H5921.120000000001L5747.120000000001 -623C5688.120000000001 -474 5637.120000000001 -336 5599.120000000001 -202H5596.120000000001C5558.120000000001 -334 5504.120000000001 -472 5436.120000000001 -639L5263.120000000001 -1067H5051.120000000001C5198.120000000001 -713 5348.120000000001 -348 5491.120000000001 6ZM6675.160000000002 0H7658.160000000002V-178H6885.160000000002V-706H7598.160000000002V-884H6885.160000000002V-1369H7666.160000000002V-1547H6675.160000000002C6677.160000000002 -1036 6677.160000000002 -511 6675.160000000002 0ZM7878.680000000002 0H8078.680000000002V-665C8078.680000000002 -862 8185.680000000002 -950 8354.680000000002 -950C8509.680000000002 -950 8601.680000000002 -873 8601.680000000002 -673V0H8801.680000000002V-687C8801.680000000002 -1000 8668.680000000002 -1106 8428.680000000002 -1106C8266.680000000002 -1106 8151.680000000002 -1050 8078.680000000002 -951L8075.680000000002 -1067H7873.680000000002C7878.680000000002 -914 7877.680000000002 -851 7878.680000000002 -703C7879.680000000002 -471 7879.680000000002 -232 7878.680000000002 0ZM9472.200000000003 447C9822.200000000003 447 10043.200000000003 323 10043.200000000003 93V91C10043.200000000003 -89 9921.200000000003 -184 9583.200000000003 -184H9465.200000000003C9254.200000000003 -184 9214.200000000003 -225 9214.200000000003 -278C9214.200000000003 -352 9306.200000000003 -375 9454.200000000003 -375C9703.200000000003 -375 9897.200000000003 -513 9897.200000000003 -739V-741C9897.200000000003 -818 9875.200000000003 -884 9836.200000000003 -938H10126.200000000003V-1083L9670.200000000003 -1066C9606.200000000003 -1092 9533.200000000003 -1106 9454.200000000003 -1106C9205.200000000003 -1106 9012.200000000003 -968 9012.200000000003 -741V-739C9012.200000000003 -592 9093.200000000003 -482 9219.200000000003 -423C9093.200000000003 -383 9032.200000000003 -315 9032.200000000003 -226C9032.200000000003 -151 9077.200000000003 -96 9166.200000000003 -63C9034.200000000003 -36 8921.200000000003 41 8921.200000000003 168V170C8921.200000000003 329 9090.200000000003 447 9472.200000000003 447ZM9482.200000000003 298C9213.200000000003 298 9117.200000000003 239 9117.200000000003 140V138C9117.200000000003 34 9228.200000000003 -17 9454.200000000003 -17H9523.200000000003C9760.200000000003 -17 9836.200000000003 26 9836.200000000003 126V128C9836.200000000003 229 9750.200000000003 298 9482.200000000003 298ZM9454.200000000003 -497C9307.200000000003 -497 9216.200000000003 -590 9216.200000000003 -739V-741C9216.200000000003 -891 9307.200000000003 -984 9454.200000000003 -984C9601.200000000003 -984 9693.200000000003 -891 9693.200000000003 -741V-739C9693.200000000003 -590 9601.200000000003 -497 9454.200000000003 -497ZM10230.720000000003 0H10430.720000000003C10429.720000000003 -352 10429.720000000003 -715 10430.720000000003 -1067H10230.720000000003C10231.720000000003 -715 10231.720000000003 -352 10230.720000000003 0ZM10230.720000000003 -1334H10430.720000000003V-1547H10230.720000000003ZM10711.240000000003 0H10911.240000000003V-665C10911.240000000003 -862 11018.240000000003 -950 11187.240000000003 -950C11342.240000000003 -950 11434.240000000003 -873 11434.240000000003 -673V0H11634.240000000003V-687C11634.240000000003 -1000 11501.240000000003 -1106 11261.240000000003 -1106C11099.240000000003 -1106 10984.240000000003 -1050 10911.240000000003 -951L10908.240000000003 -1067H10706.240000000003C10711.240000000003 -914 10710.240000000003 -851 10711.240000000003 -703C10712.240000000003 -471 10712.240000000003 -232 10711.240000000003 0ZM12341.760000000004 29C12633.760000000004 29 12810.760000000004 -120 12830.760000000004 -341H12629.760000000004C12608.760000000004 -199 12497.760000000004 -122 12351.760000000004 -122C12146.760000000004 -122 12042.760000000004 -270 12042.760000000004 -493V-494H12840.760000000004L12841.760000000004 -500C12854.760000000004 -877 12687.760000000004 -1106 12357.760000000004 -1106C12052.760000000004 -1106 11835.760000000004 -916 11835.760000000004 -535V-533C11835.760000000004 -174 12021.760000000004 29 12341.760000000004 29ZM12344.760000000004 -955C12531.760000000004 -955 12617.760000000004 -830 12629.760000000004 -640V-639H12046.760000000004V-640C12052.760000000004 -826 12153.760000000004 -955 12344.760000000004 -955Z"/>
 </svg>
 </span>
-  <span class="kind">Field guide</span>
 </header>
 
 <div class="hero">
-  <p class="eyebrow">ChatGPT setup · for small business work</p>
   <h1>Your ChatGPT Workspace</h1>
   <p class="lede">This guide sets ChatGPT up to work like a sharp assistant who knows your job, your rules and the way you write. Do one step at a time. Tick each step when it's done. If a screen doesn't match what the guide says, stop and message Clarity Engine before you guess.</p>
   <div class="facts"><span><b>About 2.5 hours</b> in total</span><span><b>3 sittings</b> is fine</span><span><b>9 setup steps</b>, then daily use</span><span>Every grey box has a <b>Copy</b> button</span></div>
@@ -270,7 +272,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
   <summary>Contents</summary>
   <div class="in">
     <div class="grp"><p class="eyebrow">Before you start</p>
-      <a href="#need"><span class="n">0</span><span>What you need</span></a>
+      <a href="#need"><span class="n"></span><span>Requirements</span></a>
       <a href="#fits"><span class="n"></span><span>How it fits together</span></a></div>
     <div class="grp"><p class="eyebrow">Set it up</p>
       <a href="#s1" data-step="s1"><span class="n">1</span><span>Sign in to ChatGPT</span></a>
@@ -304,8 +306,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 
 <!-- ============ BEFORE YOU START ============ -->
 <section id="need" aria-labelledby="need-h">
-  <div class="part"><p class="eyebrow">Before you start</p></div>
-  <h2 id="need-h">What you need</h2>
+  <h2 id="need-h">Requirements</h2>
   <ul class="plain">
     <li><b>A paid ChatGPT plan</b> (Plus, Business or higher). The free plan works for trying things out, but its limits are small: your instructions box holds only 1,500 characters and a Project holds only 5 files. The Go plan has the same 1,500-character limit.</li>
     <li><b>Your computer</b>, Mac or Windows, with a web browser and room for the files you save.</li>
@@ -324,7 +325,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 </section>
 
 <section id="fits" aria-labelledby="fits-h">
-  <div class="part"><p class="eyebrow">The big picture</p></div>
   <h2 id="fits-h">How it fits together</h2>
   <p>ChatGPT can only use what is in front of it. It keeps a little between chats, but not reliably, so you'll set up three things that feed it every time you start work.</p>
   <div class="flow" role="img" aria-label="The Rulebook, your Project, and your email and calendar all feed into ChatGPT, which produces briefs, drafts and documents.">
@@ -343,9 +343,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 
 <!-- ============ STEP 1 ============ -->
 <section id="s1" aria-labelledby="s1-h">
-  <div class="part"><p class="eyebrow">Set it up</p></div>
   <div class="head"><div class="l"><span class="num">1</span><h2 id="s1-h">Sign in to ChatGPT</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s1"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <ol class="do">
     <li><span>Open your web browser and go to <code>chatgpt.com</code>.</span></li>
     <li><span>Sign in with the account that has your paid plan. Make a new account first if you don't have one.</span></li>
@@ -358,7 +356,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 2 ============ -->
 <section id="s2" aria-labelledby="s2-h">
   <div class="head"><div class="l"><span class="num">2</span><h2 id="s2-h">Make your Project</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s2"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>A ChatGPT Project is ChatGPT's desk. It keeps your files, your instructions and your chats together. You also make a plain folder on your computer, for the files ChatGPT makes that you download.</p>
   <ol class="do">
     <li><span>In ChatGPT, click <b>New project</b> in the left sidebar.</span></li>
@@ -376,7 +373,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 3 ============ -->
 <section id="s3" aria-labelledby="s3-h">
   <div class="head"><div class="l"><span class="num">3</span><h2 id="s3-h">Switch on the settings</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s3"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>To open Settings, click your profile in the corner of ChatGPT, then click <b>Settings</b>.</p>
   <ol class="do">
     <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Personalization</span></span>. Make sure <b>Enable customization</b> is switched on. The Rulebook in Step 4 needs this.</span></li>
@@ -390,7 +386,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 4 ============ -->
 <section id="s4" aria-labelledby="s4-h">
   <div class="head"><div class="l"><span class="num">4</span><h2 id="s4-h">Paste the Rulebook</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s4"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>The Rulebook tells ChatGPT how to behave in every task: short answers, no fluff, no emojis, no made-up facts, drafts only, and your shortcuts. You paste it into two places. The long one goes into your Project, where you'll do most of your work. The short one covers ordinary chats outside the Project.</p>
   <p>Inside a Project, the Project's instructions take over from your Settings instructions. That is why the long Rulebook has to be complete on its own.</p>
   <ol class="do">
@@ -478,7 +473,6 @@ When I type log this: give me a short note of what we did, decisions, facts with
 <!-- ============ STEP 5 ============ -->
 <section id="s5" aria-labelledby="s5-h">
   <div class="head"><div class="l"><span class="num">5</span><h2 id="s5-h">Connect email and calendar</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s5"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>An app is a key you give ChatGPT so it can look at one of your other services. Your email and your calendar are two separate keys, so you connect them one at a time. For Gmail and Google Calendar, connect both. For Outlook, there is an Outlook Email app and an Outlook Calendar app.</p>
   <ol class="do">
     <li><span>Go to <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Plugins</span></span>. Some screens call it <b>Apps</b> instead.</span></li>
@@ -500,7 +494,6 @@ When I type log this: give me a short note of what we did, decisions, facts with
 <!-- ============ STEP 6 ============ -->
 <section id="s6" aria-labelledby="s6-h">
   <div class="head"><div class="l"><span class="num">6</span><h2 id="s6-h">Build your folders</h2></div><div class="l"><span class="time">20 min</span><label class="tick"><input type="checkbox" id="done-s6"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>ChatGPT can't make folders on your computer by itself. So you make the folders, and ChatGPT writes the first two files for you to save. Then you upload your files into the Project. ChatGPT reads what is in the Project files. A file that sits only in a folder on your computer is invisible to it.</p>
   <ol class="do">
     <li><span>Open your <code>ChatGPT Workspace</code> folder in Documents.</span></li>
@@ -780,7 +773,6 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
 
 <!-- ============ USE IT EVERY DAY ============ -->
 <section id="cmds" aria-labelledby="cmds-h">
-  <div class="part"><p class="eyebrow">Use it every day</p></div>
   <h2 id="cmds-h">Your shortcuts</h2>
   <p>ChatGPT has no built-in commands for these. They work because your Rulebook defines each one, and the full steps sit in <code>COMMANDS.md</code> in your Project files. Type the words at the start of a message in a chat inside your Project. Leave the slash off: ChatGPT uses a slash for its own menu. You can add detail after the words.</p>
   <div class="cmds">
@@ -858,7 +850,6 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
 
 <!-- ============ GET GOOD AT IT ============ -->
 <section id="backpack" aria-labelledby="backpack-h">
-  <div class="part"><p class="eyebrow">Get good at it</p></div>
   <h2 id="backpack-h">The backpack: how much ChatGPT can hold</h2>
   <p>Think of each task as ChatGPT carrying a backpack. Everything goes in: your messages, its answers, and every email, document and web page it reads. The backpack has a size limit. When it gets full, older things drop out, and ChatGPT starts forgetting details you gave it at the start.</p>
   <p>We measure the backpack in tokens. A token is a small piece of a word. 100 tokens is about 75 words.</p>

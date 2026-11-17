@@ -10,28 +10,30 @@
 --body:'PP Neue Montreal',system-ui,sans-serif;--mono:'PP Neue Montreal Mono',ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:#33474a;font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
 a{color:var(--ink)}
-b,strong{font-weight:500}
+b,strong{font-weight:500;color:var(--ink)}
 p{margin:0}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+h1,h2,h3,h4,.num{color:var(--ink)}
 h1,h2,h3,h4{font-family:var(--body);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0}
 h1{font-size:clamp(2.1rem,6vw,3rem)}h2{font-size:1.6rem}h3{font-size:1.2rem}h4{font-size:1rem;letter-spacing:0}
-.eyebrow,.lab,.time,th,.cmd-when{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.eyebrow,.lab,.time,th,.cmd-when{font:500 .9rem/1.4 var(--body);letter-spacing:0;text-transform:none}
+.time{font-weight:400;opacity:.75}
 code,kbd{font:400 .9em var(--mono);background:var(--grey);border-radius:4px;padding:1px 6px;overflow-wrap:anywhere}
 .path{display:inline}
-.key{display:inline-block;font:500 .92em var(--body);background:var(--white);border:1px solid var(--rule);border-bottom-width:2px;border-radius:6px;padding:0 7px;white-space:nowrap}
-.sep{opacity:.6;margin:0 4px}
+.key{font-weight:500;color:var(--ink)}
+.sep{margin:0 5px}
 
 /* Page frame */
 .wrap{max-width:1160px;margin:0 auto;padding:0 16px 64px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--rule)}
 .top .logo svg{height:34px;width:auto;display:block}
-.top .kind{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px}
+
 .hero{display:grid;gap:14px;padding:40px 0 32px;max-width:760px}
 .hero .lede{font-size:1.1rem}
-.facts{display:flex;flex-wrap:wrap;gap:8px}
-.facts span{border:1px solid var(--rule);padding:4px 12px;font-size:.95rem}
+.facts{display:flex;flex-wrap:wrap;gap:4px 24px}
+.facts span{font-size:.95rem}
 .layout{display:grid;gap:40px}
 @media (min-width:980px){.layout{grid-template-columns:250px 1fr;gap:56px;align-items:start}.layout>nav{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
 pre code{background:none;padding:0;border-radius:0;font:inherit}
@@ -46,10 +48,11 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 .toc .in{padding:0 16px 16px;display:grid;gap:14px}
 .toc .grp{display:grid;gap:0}
 .toc .grp .eyebrow{margin-bottom:4px}
-.toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:center;min-height:44px}
+.toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:baseline;align-content:center;min-height:44px}
 @media (min-width:980px){.toc a{min-height:0}}
 .toc a:hover span:last-child{text-decoration:underline}
-.toc a .n{font:500 .8rem var(--mono)}
+.toc a .n{font-weight:500}
+.toc a .n:not(:empty)::after{content:"."}
 .toc a.done span:last-child::after{content:'Done';margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--mint);padding:2px 6px;vertical-align:2px}
 .brief .bd{font-weight:500;font-size:1.1rem}
 .prog{border-top:1px solid var(--rule);padding-top:12px;display:grid;gap:6px}
@@ -62,7 +65,7 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 /* Sections and steps */
 .content{display:grid;gap:64px;max-width:760px;min-width:0}
 section{display:grid;gap:16px;min-width:0}
-.part{border-top:2px solid var(--ink);padding-top:10px}
+.content>section+section{border-top:1px solid var(--rule);padding-top:40px}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .head .l{display:flex;align-items:center;gap:14px}
 .num{font:500 1.6rem/1.15 var(--body);letter-spacing:-.02em;flex:none}
@@ -73,13 +76,14 @@ ol.do{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
 ol.do>li{counter-increment:d;display:grid;grid-template-columns:2.1rem 1fr;gap:10px}
 ol.do>li::before{content:counter(d) '.';font:500 1rem/1.6 var(--body);text-align:right}
 ul.plain{margin:0;padding-left:1.2rem;display:grid;gap:8px}
-.see{border-left:4px solid var(--mint);padding:4px 0 4px 14px}
+.see{background:var(--mint);padding:14px 18px}
+.see .lab{font-size:1rem;color:var(--ink)}
 .see .lab,.note .lab{display:block;margin-bottom:2px}
 .note{padding:12px 16px}
-.note.know{border:1px solid var(--rule)}.note.know .lab{background:var(--yellow);display:inline-block;padding:2px 8px;margin-bottom:6px}
+.note.know{border:1px solid var(--rule)}.note.know .lab{margin-bottom:4px;color:var(--ink)}
 .note.stop{background:var(--yellow);border-left:6px solid var(--ink)}
 .note.tip{border:1px solid var(--rule)}
-.with{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px;justify-self:start}.note.tip .lab{background:var(--mint);display:inline-block;padding:2px 8px;margin-bottom:6px}
+.note.tip .lab{margin-bottom:4px;color:var(--ink)}
 
 /* Copy boxes */
 .copy{border:1px solid var(--rule);min-width:0}
@@ -214,11 +218,9 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 
 <header class="top">
   <span class="logo"><!--LOGO--></span>
-  <span class="kind">Field guide</span>
 </header>
 
 <div class="hero">
-  <p class="eyebrow">ChatGPT setup · for small business work</p>
   <h1>Your ChatGPT Workspace</h1>
   <p class="lede">This guide sets ChatGPT up to work like a sharp assistant who knows your job, your rules and the way you write. Do one step at a time. Tick each step when it's done. If a screen doesn't match what the guide says, stop and message Clarity Engine before you guess.</p>
   <div class="facts"><span><b>About 2.5 hours</b> in total</span><span><b>3 sittings</b> is fine</span><span><b>9 setup steps</b>, then daily use</span><span>Every grey box has a <b>Copy</b> button</span></div>
@@ -231,7 +233,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
   <summary>Contents</summary>
   <div class="in">
     <div class="grp"><p class="eyebrow">Before you start</p>
-      <a href="#need"><span class="n">0</span><span>What you need</span></a>
+      <a href="#need"><span class="n"></span><span>Requirements</span></a>
       <a href="#fits"><span class="n"></span><span>How it fits together</span></a></div>
     <div class="grp"><p class="eyebrow">Set it up</p>
       <a href="#s1" data-step="s1"><span class="n">1</span><span>Sign in to ChatGPT</span></a>
@@ -265,8 +267,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 
 <!-- ============ BEFORE YOU START ============ -->
 <section id="need" aria-labelledby="need-h">
-  <div class="part"><p class="eyebrow">Before you start</p></div>
-  <h2 id="need-h">What you need</h2>
+  <h2 id="need-h">Requirements</h2>
   <ul class="plain">
     <li><b>A paid ChatGPT plan</b> (Plus, Business or higher). The free plan works for trying things out, but its limits are small: your instructions box holds only 1,500 characters and a Project holds only 5 files. The Go plan has the same 1,500-character limit.</li>
     <li><b>Your computer</b>, Mac or Windows, with a web browser and room for the files you save.</li>
@@ -285,7 +286,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 </section>
 
 <section id="fits" aria-labelledby="fits-h">
-  <div class="part"><p class="eyebrow">The big picture</p></div>
   <h2 id="fits-h">How it fits together</h2>
   <p>ChatGPT can only use what is in front of it. It keeps a little between chats, but not reliably, so you'll set up three things that feed it every time you start work.</p>
   <div class="flow" role="img" aria-label="The Rulebook, your Project, and your email and calendar all feed into ChatGPT, which produces briefs, drafts and documents.">
@@ -304,9 +304,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 
 <!-- ============ STEP 1 ============ -->
 <section id="s1" aria-labelledby="s1-h">
-  <div class="part"><p class="eyebrow">Set it up</p></div>
   <div class="head"><div class="l"><span class="num">1</span><h2 id="s1-h">Sign in to ChatGPT</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s1"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <ol class="do">
     <li><span>Open your web browser and go to <code>chatgpt.com</code>.</span></li>
     <li><span>Sign in with the account that has your paid plan. Make a new account first if you don't have one.</span></li>
@@ -319,7 +317,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 2 ============ -->
 <section id="s2" aria-labelledby="s2-h">
   <div class="head"><div class="l"><span class="num">2</span><h2 id="s2-h">Make your Project</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s2"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>A ChatGPT Project is ChatGPT's desk. It keeps your files, your instructions and your chats together. You also make a plain folder on your computer, for the files ChatGPT makes that you download.</p>
   <ol class="do">
     <li><span>In ChatGPT, click <b>New project</b> in the left sidebar.</span></li>
@@ -337,7 +334,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 3 ============ -->
 <section id="s3" aria-labelledby="s3-h">
   <div class="head"><div class="l"><span class="num">3</span><h2 id="s3-h">Switch on the settings</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s3"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>To open Settings, click your profile in the corner of ChatGPT, then click <b>Settings</b>.</p>
   <ol class="do">
     <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Personalization</span></span>. Make sure <b>Enable customization</b> is switched on. The Rulebook in Step 4 needs this.</span></li>
@@ -351,7 +347,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 4 ============ -->
 <section id="s4" aria-labelledby="s4-h">
   <div class="head"><div class="l"><span class="num">4</span><h2 id="s4-h">Paste the Rulebook</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s4"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>The Rulebook tells ChatGPT how to behave in every task: short answers, no fluff, no emojis, no made-up facts, drafts only, and your shortcuts. You paste it into two places. The long one goes into your Project, where you'll do most of your work. The short one covers ordinary chats outside the Project.</p>
   <p>Inside a Project, the Project's instructions take over from your Settings instructions. That is why the long Rulebook has to be complete on its own.</p>
   <ol class="do">
@@ -439,7 +434,6 @@ When I type log this: give me a short note of what we did, decisions, facts with
 <!-- ============ STEP 5 ============ -->
 <section id="s5" aria-labelledby="s5-h">
   <div class="head"><div class="l"><span class="num">5</span><h2 id="s5-h">Connect email and calendar</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s5"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>An app is a key you give ChatGPT so it can look at one of your other services. Your email and your calendar are two separate keys, so you connect them one at a time. For Gmail and Google Calendar, connect both. For Outlook, there is an Outlook Email app and an Outlook Calendar app.</p>
   <ol class="do">
     <li><span>Go to <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Plugins</span></span>. Some screens call it <b>Apps</b> instead.</span></li>
@@ -461,7 +455,6 @@ When I type log this: give me a short note of what we did, decisions, facts with
 <!-- ============ STEP 6 ============ -->
 <section id="s6" aria-labelledby="s6-h">
   <div class="head"><div class="l"><span class="num">6</span><h2 id="s6-h">Build your folders</h2></div><div class="l"><span class="time">20 min</span><label class="tick"><input type="checkbox" id="done-s6"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <p>ChatGPT can't make folders on your computer by itself. So you make the folders, and ChatGPT writes the first two files for you to save. Then you upload your files into the Project. ChatGPT reads what is in the Project files. A file that sits only in a folder on your computer is invisible to it.</p>
   <ol class="do">
     <li><span>Open your <code>ChatGPT Workspace</code> folder in Documents.</span></li>
@@ -741,7 +734,6 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
 
 <!-- ============ USE IT EVERY DAY ============ -->
 <section id="cmds" aria-labelledby="cmds-h">
-  <div class="part"><p class="eyebrow">Use it every day</p></div>
   <h2 id="cmds-h">Your shortcuts</h2>
   <p>ChatGPT has no built-in commands for these. They work because your Rulebook defines each one, and the full steps sit in <code>COMMANDS.md</code> in your Project files. Type the words at the start of a message in a chat inside your Project. Leave the slash off: ChatGPT uses a slash for its own menu. You can add detail after the words.</p>
   <div class="cmds">
@@ -819,7 +811,6 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
 
 <!-- ============ GET GOOD AT IT ============ -->
 <section id="backpack" aria-labelledby="backpack-h">
-  <div class="part"><p class="eyebrow">Get good at it</p></div>
   <h2 id="backpack-h">The backpack: how much ChatGPT can hold</h2>
   <p>Think of each task as ChatGPT carrying a backpack. Everything goes in: your messages, its answers, and every email, document and web page it reads. The backpack has a size limit. When it gets full, older things drop out, and ChatGPT starts forgetting details you gave it at the start.</p>
   <p>We measure the backpack in tokens. A token is a small piece of a word. 100 tokens is about 75 words.</p>

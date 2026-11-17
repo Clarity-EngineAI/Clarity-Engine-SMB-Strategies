@@ -13,28 +13,29 @@
 --body:'PP Neue Montreal',system-ui,sans-serif;--mono:'PP Neue Montreal Mono',ui-monospace,Menlo,Consolas,monospace}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--white);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:#33474a;font:400 17px/1.6 var(--body);-webkit-text-size-adjust:100%}
 a{color:var(--ink)}
-b,strong{font-weight:500}
+b,strong{font-weight:500;color:var(--ink)}
 p{margin:0}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+h1,h2,h3,h4,.num{color:var(--ink)}
 h1,h2,h3,h4{font-family:var(--body);font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0}
 h1{font-size:clamp(2.1rem,6vw,3rem)}h2{font-size:1.6rem}h3{font-size:1.2rem}h4{font-size:1rem;letter-spacing:0}
-.eyebrow,.lab,.time,th,.cmd-when{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase}
-code,kbd{font:400 .9em var(--mono);background:var(--grey);border-radius:4px;padding:1px 6px;overflow-wrap:anywhere}
+.eyebrow,.lab,.time,th,.cmd-when{font:500 .9rem/1.4 var(--body);letter-spacing:0;text-transform:none}
+.time{font-weight:400;opacity:.75}
+code{font:400 .9em var(--mono);background:var(--grey);border-radius:4px;padding:1px 6px;overflow-wrap:anywhere}
+kbd{font:500 1em var(--body);color:var(--ink)}
 .path{display:inline}
-.key{display:inline-block;font:500 .92em var(--body);background:var(--white);border:1px solid var(--rule);border-bottom-width:2px;border-radius:6px;padding:0 7px;white-space:nowrap}
-.sep{opacity:.6;margin:0 4px}
+.key{font-weight:500;color:var(--ink)}
+.sep{margin:0 5px}
 
 /* Page frame */
 .wrap{max-width:1160px;margin:0 auto;padding:0 16px 64px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0;border-bottom:1px solid var(--rule)}
 .top .logo svg{height:34px;width:auto;display:block}
-.top .kind{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px}
+
 .hero{display:grid;gap:14px;padding:40px 0 32px;max-width:760px}
 .hero .lede{font-size:1.1rem}
-.facts{display:flex;flex-wrap:wrap;gap:8px}
-.facts span{border:1px solid var(--rule);padding:4px 12px;font-size:.95rem}
 .layout{display:grid;gap:40px}
 @media (min-width:980px){.layout{grid-template-columns:250px 1fr;gap:56px;align-items:start}.layout>nav{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}}
 pre code{background:none;padding:0;border-radius:0;font:inherit}
@@ -49,12 +50,12 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 .toc .in{padding:0 16px 16px;display:grid;gap:14px}
 .toc .grp{display:grid;gap:0}
 .toc .grp .eyebrow{margin-bottom:4px}
-.toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:center;min-height:44px}
+.toc a{display:grid;grid-template-columns:1.7rem 1fr;gap:6px;text-decoration:none;padding:3px 0;align-items:baseline;align-content:center;min-height:44px}
 @media (min-width:980px){.toc a{min-height:0}}
 .toc a:hover span:last-child{text-decoration:underline}
-.toc a .n{font:500 .8rem var(--mono)}
+.toc a .n{font-weight:500}
+.toc a .n:not(:empty)::after{content:"."}
 .toc a.done span:last-child::after{content:'Done';margin-left:8px;font:500 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--mint);padding:2px 6px;vertical-align:2px}
-.brief .bd{font-weight:500;font-size:1.1rem}
 .prog{border-top:1px solid var(--rule);padding-top:12px;display:grid;gap:6px}
 .bar{height:8px;background:var(--grey)}.bar i{display:block;height:100%;width:0;background:var(--mint);border-right:2px solid var(--ink);transition:width .2s}
 .savebtn{font:500 .95rem var(--body);border:2px solid var(--ink);background:var(--white);color:var(--ink);padding:6px 16px;min-height:44px;cursor:pointer;justify-self:start}
@@ -65,7 +66,7 @@ pre code{background:none;padding:0;border-radius:0;font:inherit}
 /* Sections and steps */
 .content{display:grid;gap:64px;max-width:760px;min-width:0}
 section{display:grid;gap:16px;min-width:0}
-.part{border-top:2px solid var(--ink);padding-top:10px}
+.content>section+section{border-top:1px solid var(--rule);padding-top:40px}
 .head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .head .l{display:flex;align-items:center;gap:14px}
 .num{font:500 1.6rem/1.15 var(--body);letter-spacing:-.02em;flex:none}
@@ -76,13 +77,11 @@ ol.do{margin:0;padding:0;list-style:none;counter-reset:d;display:grid;gap:12px}
 ol.do>li{counter-increment:d;display:grid;grid-template-columns:2.1rem 1fr;gap:10px}
 ol.do>li::before{content:counter(d) '.';font:500 1rem/1.6 var(--body);text-align:right}
 ul.plain{margin:0;padding-left:1.2rem;display:grid;gap:8px}
-.see{border-left:4px solid var(--mint);padding:4px 0 4px 14px}
+.see{background:var(--mint);padding:14px 18px}
+.see .lab{font-size:1rem;color:var(--ink)}
 .see .lab,.note .lab{display:block;margin-bottom:2px}
 .note{padding:12px 16px}
-.note.know{border:1px solid var(--rule)}.note.know .lab{background:var(--yellow);display:inline-block;padding:2px 8px;margin-bottom:6px}
 .note.stop{background:var(--yellow);border-left:6px solid var(--ink)}
-.note.tip{border:1px solid var(--rule)}
-.with{font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;background:var(--lilac);padding:4px 10px;justify-self:start}.note.tip .lab{background:var(--mint);display:inline-block;padding:2px 8px;margin-bottom:6px}
 
 /* Copy boxes */
 .copy{border:1px solid var(--rule);min-width:0}
@@ -93,50 +92,9 @@ ul.plain{margin:0;padding-left:1.2rem;display:grid;gap:8px}
 .copybtn.ok{background:var(--mint)}
 .copy pre{margin:0;padding:14px 16px;font:400 14px/1.6 var(--mono);white-space:pre-wrap;word-break:break-word;background:var(--grey);max-height:460px;overflow:auto}
 .copy.short pre{max-height:none}
-
-/* How it fits together */
-.flow{display:grid;gap:10px;grid-template-columns:1fr}
-.flow .ins{display:grid;gap:10px}
-.box{border:1px solid var(--rule);padding:10px 14px;display:grid;gap:2px}
-.box b{display:block}.box span{font-size:.95rem}
-.box.hub{background:var(--mint);border-color:var(--ink)}
-.arr{font:500 1.4rem var(--mono);text-align:center;line-height:1}
-.arr::before{content:'\2193'}
-@media (min-width:700px){.flow{grid-template-columns:1.3fr auto 1fr auto 1fr;align-items:center}.arr::before{content:'\2192'}}
-
-/* Folder tree */
-.tree{margin:0;padding:14px 16px;list-style:none;border:1px solid var(--rule);display:grid;gap:6px;font-size:.95rem}
-.tree li{display:grid;grid-template-columns:minmax(150px,auto) 1fr;gap:4px 14px}
-.tree li.root{grid-template-columns:1fr}
-.tree code{justify-self:start}
-@media (max-width:560px){.tree li{grid-template-columns:1fr}}
-
-/* Example brief */
-.brief{border:1px solid var(--ink);padding:16px;display:grid;gap:14px}
-.brief .bh{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.stats div{background:var(--grey);padding:8px 10px}.stats b{font:500 1.5rem/1.2 var(--mono);display:block}
-.stats span{font-size:.85rem;line-height:1.3;display:block}
-.brief ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:.95rem;line-height:1.45}
-.brief .lab{margin:2px 0 6px;display:block}
-.brief li{display:grid;grid-template-columns:3.4rem 1fr;gap:8px}
-.brief li .t{font:500 .85rem var(--mono)}
-.brief li.r{grid-template-columns:1fr auto}
-.pill{font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;background:var(--mint);white-space:nowrap;align-self:start}
-.pill.you{background:var(--yellow)}
-
-/* Teach loop */
-.loop{margin:0;padding:0;list-style:none;counter-reset:l;display:grid;gap:8px}
-.loop li{counter-increment:l;border:1px solid var(--rule);padding:10px 14px 10px 44px;position:relative}
-.loop li::before{content:counter(l) '.';position:absolute;left:14px;top:10px;font-weight:500}
-.loop li b{display:block}
-
-/* Commands */
-.cmds{display:grid;gap:10px}
-@media (min-width:640px){.cmds{grid-template-columns:1fr 1fr}}
-.cmd{border:1px solid var(--rule);padding:12px 14px;display:grid;gap:6px;align-content:start}
-.cmd>code{justify-self:start;font-size:1rem;background:var(--lilac)}
-.cmd .eg{font:400 .85rem/1.5 var(--mono);background:var(--grey);padding:6px 8px;overflow-wrap:anywhere}
+.copy.long:not(.open) pre{max-height:7.2em;overflow:hidden}
+.more{display:block;width:100%;font:500 .95rem var(--body);color:var(--ink);background:var(--white);border:0;border-top:1px solid var(--rule);padding:10px 16px;min-height:44px;text-align:left;cursor:pointer}
+.more:hover{text-decoration:underline}
 
 /* Tables */
 .tw{overflow-x:auto;border:1px solid var(--rule)}
@@ -146,11 +104,6 @@ th{background:var(--grey)}
 tr:last-child td{border-bottom:0}
 td:first-child{font-weight:500;width:38%}
 
-/* Backpack scale */
-.scale{display:grid;gap:6px}
-.scale .track{height:14px;background:linear-gradient(90deg,var(--mint) 0 75%,var(--yellow) 75% 100%);border:1px solid var(--ink)}
-.scale .marks{display:flex;justify-content:space-between;font:500 12px/1.4 var(--mono)}
-
 /* Prompt compare */
 .pair{display:grid;gap:10px}
 .pb{border:1px solid var(--rule)}
@@ -158,8 +111,6 @@ td:first-child{font-weight:500;width:38%}
 .pb.good .lab{background:var(--mint)}
 .pb pre{margin:0;padding:10px 12px;font:400 14px/1.6 var(--mono);white-space:pre-wrap;word-break:break-word}
 .pb p{padding:0 12px 10px;font-size:.95rem}
-.five{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
-.five div{border:1px solid var(--rule);padding:8px 12px}.five b{display:block}
 
 /* Library */
 details.lib{border:1px solid var(--rule)}
@@ -175,6 +126,7 @@ dl.words{margin:0;display:grid;gap:0;border:1px solid var(--rule)}
 dl.words div{display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:4px 16px;padding:10px 14px;border-bottom:1px solid var(--rule)}
 dl.words div:last-child{border-bottom:0}
 dl.words dt{font-weight:500}dl.words dd{margin:0}
+dl.words dt code{white-space:normal}
 @media (max-width:560px){dl.words div{grid-template-columns:1fr}}
 
 footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;font-size:.95rem;max-width:760px}
@@ -187,7 +139,6 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 @media (max-width:560px){
   .hero{padding:24px 0 20px;gap:12px}
   .hero .lede{font-size:1.05rem}
-  .facts{gap:6px}.facts span{padding:3px 10px;font-size:.9rem}
   .content{gap:48px}
   .copy pre,.pb pre{font-size:13px;line-height:1.55;padding:12px}
   .copy header{padding:8px 8px 8px 12px}
@@ -198,14 +149,13 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
   .tw td{border:0;padding:8px 12px}
   .tw td:first-child{width:auto;background:var(--grey);padding:6px 12px}
   .tw tr:last-child td{border-bottom:0}
-  .brief{padding:12px}
-  .brief li{grid-template-columns:2.9rem 1fr}
 }
 @media print{
   .tocjump{display:none}
-  .toc,.copybtn,.savebtn,.savenote{display:none}
+  .toc,.copybtn,.savebtn,.savenote,.more{display:none}
+  .copy.long pre{max-height:none!important}
   .layout{display:block}
-  section,.copy,.brief,.note{break-inside:avoid}
+  section,.copy,.note{break-inside:avoid}
   .copy pre{max-height:none;overflow:visible}
   details.lib>summary::before{content:none}
 }
@@ -253,14 +203,12 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <path transform="translate(386.149 211.553) scale(0.070527)" fill="#000000" d="M769.0 30C1138.0 30 1408.0 -175 1420.0 -445H1195.0C1169.0 -237 985.0 -148 780.0 -148C464.0 -148 321.0 -359 321.0 -772V-775C321.0 -1184 488.0 -1399 803.0 -1399C1009.0 -1399 1171.0 -1312 1195.0 -1102H1420.0C1410.0 -1374 1172.0 -1577 813.0 -1577C357.0 -1577 96.0 -1275 96.0 -775V-772C96.0 -292 294.0 30 769.0 30ZM1632.52 0H1832.52C1831.52 -511 1831.52 -1036 1832.52 -1547H1632.52C1633.52 -1036 1633.52 -511 1632.52 0ZM2418.04 30C2565.04 30 2703.04 -21 2764.04 -121C2766.04 -80 2772.04 -34 2779.04 0H2979.04C2960.04 -95 2955.04 -142 2955.04 -358V-772C2955.04 -1030 2776.04 -1106 2519.04 -1106C2282.04 -1106 2097.04 -1034 2097.04 -779H2297.04C2301.04 -918 2374.04 -963 2518.04 -963C2656.04 -963 2758.04 -915 2758.04 -769V-682L2531.04 -673C2235.04 -661 2031.04 -554 2031.04 -306V-304C2031.04 -126 2146.04 30 2418.04 30ZM2458.04 -122C2322.04 -122 2242.04 -189 2242.04 -310V-312C2242.04 -449 2340.04 -520 2529.04 -527L2759.04 -536V-403C2759.04 -200 2606.04 -122 2458.04 -122ZM3222.56 0H3422.56V-627C3422.56 -891 3590.56 -938 3812.56 -909V-1095C3640.56 -1120 3500.56 -1046 3422.56 -914L3418.56 -1067H3218.56C3221.56 -963 3221.56 -851 3222.56 -703C3223.56 -471 3223.56 -232 3222.56 0ZM3979.08 0H4179.08C4178.08 -352 4178.08 -715 4179.08 -1067H3979.08C3980.08 -715 3980.08 -352 3979.08 0ZM3979.08 -1334H4179.08V-1547H3979.08ZM4812.6 0H4990.6V-146H4889.6C4776.6 -146 4737.6 -168 4737.6 -276V-921H4993.6V-1067H4737.6V-1360C4671.6 -1328 4603.6 -1298 4537.6 -1270V-1067H4333.6V-921H4545.6L4537.6 -269C4534.6 -57 4600.6 0 4812.6 0ZM5491.120000000001 6 5318.120000000001 423H5527.120000000001C5714.120000000001 -71 5918.120000000001 -577 6125.120000000001 -1067H5921.120000000001L5747.120000000001 -623C5688.120000000001 -474 5637.120000000001 -336 5599.120000000001 -202H5596.120000000001C5558.120000000001 -334 5504.120000000001 -472 5436.120000000001 -639L5263.120000000001 -1067H5051.120000000001C5198.120000000001 -713 5348.120000000001 -348 5491.120000000001 6ZM6675.160000000002 0H7658.160000000002V-178H6885.160000000002V-706H7598.160000000002V-884H6885.160000000002V-1369H7666.160000000002V-1547H6675.160000000002C6677.160000000002 -1036 6677.160000000002 -511 6675.160000000002 0ZM7878.680000000002 0H8078.680000000002V-665C8078.680000000002 -862 8185.680000000002 -950 8354.680000000002 -950C8509.680000000002 -950 8601.680000000002 -873 8601.680000000002 -673V0H8801.680000000002V-687C8801.680000000002 -1000 8668.680000000002 -1106 8428.680000000002 -1106C8266.680000000002 -1106 8151.680000000002 -1050 8078.680000000002 -951L8075.680000000002 -1067H7873.680000000002C7878.680000000002 -914 7877.680000000002 -851 7878.680000000002 -703C7879.680000000002 -471 7879.680000000002 -232 7878.680000000002 0ZM9472.200000000003 447C9822.200000000003 447 10043.200000000003 323 10043.200000000003 93V91C10043.200000000003 -89 9921.200000000003 -184 9583.200000000003 -184H9465.200000000003C9254.200000000003 -184 9214.200000000003 -225 9214.200000000003 -278C9214.200000000003 -352 9306.200000000003 -375 9454.200000000003 -375C9703.200000000003 -375 9897.200000000003 -513 9897.200000000003 -739V-741C9897.200000000003 -818 9875.200000000003 -884 9836.200000000003 -938H10126.200000000003V-1083L9670.200000000003 -1066C9606.200000000003 -1092 9533.200000000003 -1106 9454.200000000003 -1106C9205.200000000003 -1106 9012.200000000003 -968 9012.200000000003 -741V-739C9012.200000000003 -592 9093.200000000003 -482 9219.200000000003 -423C9093.200000000003 -383 9032.200000000003 -315 9032.200000000003 -226C9032.200000000003 -151 9077.200000000003 -96 9166.200000000003 -63C9034.200000000003 -36 8921.200000000003 41 8921.200000000003 168V170C8921.200000000003 329 9090.200000000003 447 9472.200000000003 447ZM9482.200000000003 298C9213.200000000003 298 9117.200000000003 239 9117.200000000003 140V138C9117.200000000003 34 9228.200000000003 -17 9454.200000000003 -17H9523.200000000003C9760.200000000003 -17 9836.200000000003 26 9836.200000000003 126V128C9836.200000000003 229 9750.200000000003 298 9482.200000000003 298ZM9454.200000000003 -497C9307.200000000003 -497 9216.200000000003 -590 9216.200000000003 -739V-741C9216.200000000003 -891 9307.200000000003 -984 9454.200000000003 -984C9601.200000000003 -984 9693.200000000003 -891 9693.200000000003 -741V-739C9693.200000000003 -590 9601.200000000003 -497 9454.200000000003 -497ZM10230.720000000003 0H10430.720000000003C10429.720000000003 -352 10429.720000000003 -715 10430.720000000003 -1067H10230.720000000003C10231.720000000003 -715 10231.720000000003 -352 10230.720000000003 0ZM10230.720000000003 -1334H10430.720000000003V-1547H10230.720000000003ZM10711.240000000003 0H10911.240000000003V-665C10911.240000000003 -862 11018.240000000003 -950 11187.240000000003 -950C11342.240000000003 -950 11434.240000000003 -873 11434.240000000003 -673V0H11634.240000000003V-687C11634.240000000003 -1000 11501.240000000003 -1106 11261.240000000003 -1106C11099.240000000003 -1106 10984.240000000003 -1050 10911.240000000003 -951L10908.240000000003 -1067H10706.240000000003C10711.240000000003 -914 10710.240000000003 -851 10711.240000000003 -703C10712.240000000003 -471 10712.240000000003 -232 10711.240000000003 0ZM12341.760000000004 29C12633.760000000004 29 12810.760000000004 -120 12830.760000000004 -341H12629.760000000004C12608.760000000004 -199 12497.760000000004 -122 12351.760000000004 -122C12146.760000000004 -122 12042.760000000004 -270 12042.760000000004 -493V-494H12840.760000000004L12841.760000000004 -500C12854.760000000004 -877 12687.760000000004 -1106 12357.760000000004 -1106C12052.760000000004 -1106 11835.760000000004 -916 11835.760000000004 -535V-533C11835.760000000004 -174 12021.760000000004 29 12341.760000000004 29ZM12344.760000000004 -955C12531.760000000004 -955 12617.760000000004 -830 12629.760000000004 -640V-639H12046.760000000004V-640C12052.760000000004 -826 12153.760000000004 -955 12344.760000000004 -955Z"/>
 </svg>
 </span>
-  <span class="kind">Field guide</span>
 </header>
 
 <div class="hero">
-  <p class="eyebrow">Claude Desktop setup · for small business work</p>
   <h1>Your Claude Workspace</h1>
-  <p class="lede">This guide sets Claude up to work like a sharp assistant who knows your job, your rules and the way you write. Do one step at a time. Tick each step when it's done. If a screen doesn't match what the guide says, stop and message Clarity Engine before you guess.</p>
-  <div class="facts"><span><b>About 2 hours</b> in total</span><span><b>3 sittings</b> is fine</span><span><b>9 setup steps</b>, then daily use</span><span>Every grey box has a <b>Copy</b> button</span></div>
+  <p class="lede">9 steps, about 2 hours. You can stop after any step.</p>
+  <p class="lede">If a screen does not match, stop and email <a href="mailto:support@clarityengine.co.nz">support@clarityengine.co.nz</a>.</p>
 </div>
 
 <div class="layout">
@@ -270,8 +218,7 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
   <summary>Contents</summary>
   <div class="in">
     <div class="grp"><p class="eyebrow">Before you start</p>
-      <a href="#need"><span class="n">0</span><span>What you need</span></a>
-      <a href="#fits"><span class="n"></span><span>How it fits together</span></a></div>
+      <a href="#need"><span class="n"></span><span>Requirements</span></a></div>
     <div class="grp"><p class="eyebrow">Set it up</p>
       <a href="#s1" data-step="s1"><span class="n">1</span><span>Install Claude</span></a>
       <a href="#s2" data-step="s2"><span class="n">2</span><span>Make your folder</span></a>
@@ -285,17 +232,16 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
     <div class="grp"><p class="eyebrow">Use it every day</p>
       <a href="#cmds"><span class="n"></span><span>Your commands</span></a>
       <a href="#projects"><span class="n"></span><span>Projects</span></a>
-      <a href="#docs"><span class="n"></span><span>Documents and slides</span></a>
       <a href="#saved"><span class="n"></span><span>Where things are saved</span></a></div>
     <div class="grp"><p class="eyebrow">Get good at it</p>
-      <a href="#backpack"><span class="n"></span><span>The backpack (context)</span></a>
-      <a href="#prompts"><span class="n"></span><span>Good and bad prompts</span></a>
+      <a href="#backpack"><span class="n"></span><span>The backpack</span></a>
+      <a href="#prompts"><span class="n"></span><span>Better prompts</span></a>
       <a href="#library"><span class="n"></span><span>Prompt library</span></a>
       <a href="#safe"><span class="n"></span><span>Staying safe at work</span></a>
       <a href="#wrong"><span class="n"></span><span>When something goes wrong</span></a>
       <a href="#next"><span class="n"></span><span>Try these next</span></a>
       <a href="#words"><span class="n"></span><span>Words to know</span></a></div>
-    <div class="prog"><p id="progtext" aria-live="polite">0 of 9 setup steps done</p><div class="bar" aria-hidden="true"><i id="progbar"></i></div><button type="button" class="savebtn" id="savebtn">Save my progress</button><p class="savenote" id="savenote">Your ticks are kept in this browser. To keep them in the file itself, press Save my progress and keep the file it gives you. Open that file next time.</p></div>
+    <div class="prog"><p id="progtext" aria-live="polite">0 of 9 setup steps done</p><div class="bar" aria-hidden="true"><i id="progbar"></i></div><button type="button" class="savebtn" id="savebtn">Save my progress</button><p class="savenote" id="savenote">Ticks stay in this browser. Save my progress keeps them in a copy of this file.</p></div>
   </div>
 </details>
 </nav>
@@ -304,98 +250,64 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 
 <!-- ============ BEFORE YOU START ============ -->
 <section id="need" aria-labelledby="need-h">
-  <div class="part"><p class="eyebrow">Before you start</p></div>
-  <h2 id="need-h">What you need</h2>
+  <h2 id="need-h">Requirements</h2>
   <ul class="plain">
-    <li><b>A paid Claude plan</b> (Pro or higher). The free plan doesn't include Cowork, the part of Claude that can open and save files on your computer.</li>
-    <li><b>Your computer</b>, Mac or Windows, with about 2 GB of free space.</li>
-    <li><b>Your email login.</b> Your email provider may ask for your phone to confirm it's you.</li>
-    <li><b>5 to 10 emails you wrote</b>, of different kinds: a quick reply, a formal one, one saying no, one chasing something. You'll use them in Step 7.</li>
-    <li><b>One or two documents you wrote</b>, plus your company's Word and PowerPoint templates if it has them.</li>
+    <li>A paid Claude plan, Pro or higher.</li>
+    <li>A Mac or Windows computer with about 2 GB free.</li>
+    <li>Your company's AI policy.</li>
+    <li>5 to 10 email samples of your own writing style: a quick reply, a formal one, a no, a chaser.</li>
   </ul>
-  <div class="note stop"><span class="lab">Do this first</span>
-    <p>Ask your manager or IT person two questions before you connect a work email or put customer documents into Claude.</p>
-    <ol class="do" style="margin-top:10px">
-      <li><span>"Are we allowed to use Claude for work, and for which kinds of information?"</span></li>
-      <li><span>"Is there anything I must never put into it?"</span></li>
-    </ol>
-    <p style="margin-top:10px">Write the answers down. The interview in Step 7 will ask for them.</p>
-  </div>
-</section>
-
-<section id="fits" aria-labelledby="fits-h">
-  <div class="part"><p class="eyebrow">The big picture</p></div>
-  <h2 id="fits-h">How it fits together</h2>
-  <p>Claude forgets everything between chats unless you give it somewhere to keep notes. So you'll set up three things that feed it every time you start work.</p>
-  <div class="flow" role="img" aria-label="The Rulebook, your folder, and your email and calendar all feed into Claude, which produces briefs, drafts and documents.">
-    <div class="ins">
-      <div class="box"><b>The Rulebook</b><span>How Claude must behave. Lives in Settings. Step 4.</span></div>
-      <div class="box"><b>Your folder</b><span>Claude's notebook about you, your work and your voice. Steps 6 and 7.</span></div>
-      <div class="box"><b>Your email and calendar</b><span>So Claude can see your day and write drafts. Step 5.</span></div>
-    </div>
-    <div class="arr" aria-hidden="true"></div>
-    <div class="box hub"><b>Claude</b><span>Reads all three before it starts any task.</span></div>
-    <div class="arr" aria-hidden="true"></div>
-    <div class="box"><b>Your work</b><span>Morning briefs, email drafts, documents, slides, logs.</span></div>
-  </div>
-  <p>Each time you correct Claude, it writes the lesson into your folder. That's how it gets better at your job week by week. You can open those notes and read them at any time.</p>
 </section>
 
 <!-- ============ STEP 1 ============ -->
 <section id="s1" aria-labelledby="s1-h">
-  <div class="part"><p class="eyebrow">Set it up</p></div>
   <div class="head"><div class="l"><span class="num">1</span><h2 id="s1-h">Install Claude</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s1"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
   <ol class="do">
-    <li><span>Open your web browser and go to <code>claude.com/download</code>.</span></li>
-    <li><span>Click the download for your computer (Mac or Windows).</span></li>
-    <li><span>Open the file you downloaded. On a Mac, drag the Claude icon into the <b>Applications</b> folder. On Windows, click through the installer.</span></li>
-    <li><span>Open Claude and sign in with the account that has your paid plan.</span></li>
+    <li><span>In your web browser, go to <code>claude.com/download</code>.</span></li>
+    <li><span>Click the download for your computer.</span></li>
+    <li><span>Open the file. Mac: drag Claude into <b>Applications</b>. Windows: follow the installer.</span></li>
+    <li><span>Open Claude and sign in with your paid account.</span></li>
   </ol>
-  <div class="see"><span class="lab">You should see</span><p>A message box at the bottom of the window and a sidebar down the left.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>A message box at the bottom and a sidebar down the left.</p></div>
 </section>
 
 <!-- ============ STEP 2 ============ -->
 <section id="s2" aria-labelledby="s2-h">
   <div class="head"><div class="l"><span class="num">2</span><h2 id="s2-h">Make your folder</h2></div><div class="l"><span class="time">2 min</span><label class="tick"><input type="checkbox" id="done-s2"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
-  <p>This one folder becomes Claude's desk. Everything it saves and everything it makes goes in here, so you always know where to look.</p>
+  <p>Everything Claude makes goes in this one folder.</p>
   <ol class="do">
     <li><span>Open <b>Finder</b> (Mac) or <b>File Explorer</b> (Windows).</span></li>
-    <li><span>Go to your <b>Documents</b> folder.</span></li>
-    <li><span>Make a new folder. Mac: right-click, then <b>New Folder</b>. Windows: right-click, then <span class="path"><span class="key">New</span><span class="sep">›</span><span class="key">Folder</span></span>.</span></li>
-    <li><span>Name it exactly: <code>Claude Workspace</code></span></li>
+    <li><span>Open your <b>Documents</b> folder.</span></li>
+    <li><span>Right-click and choose <b>New Folder</b> (Mac) or <span class="path"><span class="key">New</span><span class="sep">›</span><span class="key">Folder</span></span> (Windows).</span></li>
+    <li><span>Name it <code>Claude Workspace</code></span></li>
   </ol>
-  <div class="see"><span class="lab">You should see</span><p>An empty folder called <code>Claude Workspace</code> inside Documents. Leave it empty. Claude fills it in Step 6.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>An empty folder called <code>Claude Workspace</code> in Documents.</p></div>
 </section>
 
 <!-- ============ STEP 3 ============ -->
 <section id="s3" aria-labelledby="s3-h">
   <div class="head"><div class="l"><span class="num">3</span><h2 id="s3-h">Switch on the tools</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s3"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
-  <p>To open Settings, click your initials or name in the bottom-left corner of Claude, then click <b>Settings</b>.</p>
   <ol class="do">
-    <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Capabilities</span></span>. Turn on <b>Code execution and file creation</b>. Claude needs this to make Word files, slides and spreadsheets.</span></li>
-    <li><span>Open <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Memory</span></span>. If your company allows it, turn on <b>Search and reference chats</b> and <b>Generate memory from chats</b>. This is a bonus. Your folder does the main remembering.</span></li>
-    <li><span>Find the privacy setting that lets Anthropic use your chats to improve Claude (look under <b>Privacy</b>). Set it the way your company wants. If nobody knows, turn it off.</span></li>
+    <li><span>Click your name in the bottom-left corner, then <b>Settings</b>.</span></li>
+    <li><span>In <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Capabilities</span></span>, turn on <b>Code execution and file creation</b>.</span></li>
+    <li><span>In <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Memory</span></span>, turn on <b>Search and reference chats</b> and <b>Generate memory from chats</b>.</span></li>
+    <li><span>Under <b>Privacy</b>, turn off the switch that lets Anthropic use your chats.</span></li>
   </ol>
-  <div class="note know"><span class="lab">If the words look different</span><p>Claude updates its app often, so a button name can shift a little. Look for the closest match. If you can't find it after a minute, skip it and tell Clarity Engine which one.</p></div>
-  <div class="see"><span class="lab">You should see</span><p>The switches you turned on show as on.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>Code execution and both Memory switches on. The Privacy switch off.</p></div>
 </section>
 
 <!-- ============ STEP 4 ============ -->
 <section id="s4" aria-labelledby="s4-h">
   <div class="head"><div class="l"><span class="num">4</span><h2 id="s4-h">Paste the Rulebook</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s4"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
-  <p>The Rulebook tells Claude how to behave in every task: short answers, no fluff, no emojis, no made-up facts, drafts only, and your commands. You paste it into two places. The long one is for Cowork, where you'll do most of your work. The short one covers ordinary chats.</p>
+  <p>The Rulebook tells Claude how to behave. The long version is for Cowork, the part of Claude that works with your files. The short version is for ordinary chats.</p>
   <ol class="do">
     <li><span>Click <b>Copy</b> on the long Rulebook below.</span></li>
     <li><span>Go to <span class="path"><span class="key">Settings</span><span class="sep">›</span><span class="key">Cowork</span><span class="sep">›</span><span class="key">Edit Global Instructions</span></span>.</span></li>
-    <li><span>Click in the box, paste (<kbd>Cmd V</kbd> on a Mac, <kbd>Ctrl V</kbd> on Windows) and save.</span></li>
-    <li><span>Copy the short version below. In Settings, find the box called <b>Instructions for Claude</b> (it may say "What personal preferences should Claude consider"). Paste and save.</span></li>
-    <li><span>Both Rulebooks use NZ English spelling. Nothing needs editing.</span></li>
+    <li><span>Paste (<kbd>Cmd V</kbd> on a Mac, <kbd>Ctrl V</kbd> on Windows), then save.</span></li>
+    <li><span>Click <b>Copy</b> on the short Rulebook below.</span></li>
+    <li><span>In Settings, paste it into <b>Instructions for Claude</b>, then save.</span></li>
   </ol>
-  <div class="copy">
+  <div class="copy long">
     <header><div><b>The Rulebook (long version)</b><small>Goes in Settings › Cowork › Edit Global Instructions</small></div><button type="button" class="copybtn">Copy</button></header>
 <pre><code>MY RULEBOOK FOR CLAUDE
 
@@ -456,6 +368,7 @@ I type these at the start of a message. The slash is optional: "log this" works 
 /new-project    Set up a ring-fenced project.
 /new-doc        A Word document in our house style.
 /new-deck       A PowerPoint deck in our house style.</code></pre>
+    <button type="button" class="more" aria-expanded="false">Show full text</button>
   </div>
   <div class="copy short">
     <header><div><b>The Rulebook (short version)</b><small>Goes in Settings › Instructions for Claude</small></div><button type="button" class="copybtn">Copy</button></header>
@@ -465,53 +378,33 @@ When I type /pros-cons: restate the decision in one line, then the strongest pro
 
 When I type /log-this: give me a short note of what we did, decisions, facts with sources, open items and the next step, ready to paste into a new chat.</code></pre>
   </div>
-  <div class="see"><span class="lab">You should see</span><p>The long Rulebook saved in Cowork's global instructions, and the short one saved in Instructions for Claude.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>Both Rulebooks saved.</p></div>
 </section>
 
 <!-- ============ STEP 5 ============ -->
 <section id="s5" aria-labelledby="s5-h">
   <div class="head"><div class="l"><span class="num">5</span><h2 id="s5-h">Connect email and calendar</h2></div><div class="l"><span class="time">10 min</span><label class="tick"><input type="checkbox" id="done-s5"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
-  <p>A connector is a key you give Claude so it can look at one of your apps. Your email and your calendar are two separate keys, so you connect them one at a time.</p>
   <ol class="do">
-    <li><span>Go to <span class="path"><span class="key">Customize</span><span class="sep">›</span><span class="key">Connectors</span></span>. (In some versions it's under Settings, or you hover over Connectors and click <b>Manage connectors</b>.)</span></li>
-    <li><span>Find your email provider in the list and click <b>Connect</b>.</span></li>
-    <li><span>A sign-in window opens. Pick your email account, read what it asks for, and click <b>Allow</b>.</span></li>
-    <li><span>Back in Claude, your email should say <b>Connected</b>.</span></li>
+    <li><span>Go to <span class="path"><span class="key">Customize</span><span class="sep">›</span><span class="key">Connectors</span></span>.</span></li>
+    <li><span>Find your email provider and click <b>Connect</b>.</span></li>
+    <li><span>Sign in, read what it asks for, and click <b>Allow</b>.</span></li>
     <li><span>Do the same for your calendar.</span></li>
   </ol>
-  <div class="note know"><span class="lab">Your email isn't in the list</span><p>Claude connects to some email providers, not all. If yours isn't listed, skip this step and tell Clarity Engine. You can still paste emails into a task. The morning brief and /draft-replies need a connected email to read your inbox.</p></div>
-  <div class="note know"><span class="lab">Work email</span><p>If your work email is run by your company and you get an error like "app blocked" or "admin approval needed", your IT person has to allow Claude first. Send them this line: "Please allow the Claude connector for our email and calendar in our admin settings." On a Claude Team or Enterprise plan, your Claude admin may also need to switch the connector on.</p></div>
-  <div class="note stop"><span class="lab">Never let it send</span><p>Claude's email key may be able to send email. Your Rulebook forbids it, and Claude asks before sending by default. If you ever see a box asking to send an email, click <b>Deny</b> and tell Clarity Engine.</p></div>
-  <div class="see"><span class="lab">You should see</span><p>Your email and your calendar both marked <b>Connected</b> in the Connectors list.</p></div>
+  <div class="note stop"><span class="lab">Never let it send</span><p>If Claude ever asks to send an email, click <b>Deny</b> and tell Clarity Engine.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>Your email and your calendar both marked Connected.</p></div>
 </section>
 
 <!-- ============ STEP 6 ============ -->
 <section id="s6" aria-labelledby="s6-h">
   <div class="head"><div class="l"><span class="num">6</span><h2 id="s6-h">Build your folders</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s6"> Done</label></div></div>
-  <p class="with">Clarity Engine does this with you</p>
-  <p>Now you'll start your first Cowork task and ask Claude to build its own filing system inside your folder.</p>
   <ol class="do">
-    <li><span>In Claude, switch to <b>Cowork</b>. The switch sits at the top of the window or in the message box. If you can't see one, your app has merged Cowork into normal chat and you're already there.</span></li>
-    <li><span>Look near the message box for the option to choose a folder. Choose <span class="path"><span class="key">Documents</span><span class="sep">›</span><span class="key">Claude Workspace</span></span>.</span></li>
-    <li><span>Copy the Folder Builder prompt below, paste it into the message box and press <kbd>Enter</kbd>.</span></li>
-    <li><span>Claude will ask permission to create files in your folder. Click <b>Allow</b>. Creating files is safe. Deleting files is the one to refuse.</span></li>
+    <li><span>In Claude, switch to <b>Cowork</b>.</span></li>
+    <li><span>Next to the message box, choose the folder <span class="path"><span class="key">Documents</span><span class="sep">›</span><span class="key">Claude Workspace</span></span>.</span></li>
+    <li><span>Copy the Folder Builder below, paste it and press <kbd>Enter</kbd>.</span></li>
+    <li><span>When Claude asks to create files, click <b>Allow</b>.</span></li>
+    <li><span>Copy your AI policy into <code>08 Drop Zone</code>.</span></li>
   </ol>
-  <div class="note tip"><span class="lab">Every task from now on</span><p>Whenever you start a new Cowork task, choose the <code>Claude Workspace</code> folder. If you forget, the Rulebook tells Claude to remind you.</p></div>
-  <h3>What Claude will build</h3>
-  <ul class="tree" aria-label="Folder map">
-    <li class="root"><code>Claude Workspace/</code></li>
-    <li><code>00 System/</code><span>the commands and the map. You rarely open this.</span></li>
-    <li><code>01 About Me/</code><span>Claude's notebook: you, your company, your rules, your voice, its lessons</span></li>
-    <li><code>02 Briefings/</code><span>one morning brief per day</span></li>
-    <li><code>03 Email Lessons/</code><span>Claude's drafts and your edits, side by side</span></li>
-    <li><code>04 Projects/</code><span>one folder per project, walled off from the others</span></li>
-    <li><code>05 Templates/</code><span>your company's Word and PowerPoint templates</span></li>
-    <li><code>06 Documents/</code><span>finished documents that don't belong to a project</span></li>
-    <li><code>07 Session Logs/</code><span>what /log-this saves</span></li>
-    <li><code>08 Drop Zone/</code><span>put files here when you want Claude to look at them</span></li>
-  </ul>
-  <div class="copy">
+  <div class="copy long">
     <header><div><b>Folder Builder</b><small>Paste into a new Cowork task with Claude Workspace chosen</small></div><button type="button" class="copybtn">Copy</button></header>
 <pre><code>Set up my Claude Workspace. You have access to the folder I chose, called "Claude Workspace". Do exactly what follows and nothing else. Do not delete or move anything already in the folder.
 
@@ -622,23 +515,22 @@ brand-voice.md: How the company sounds / Style guide rules / Fonts and colours /
 lessons-learned.md: one line at the top: "Newest first. One dated line per lesson."
 
 STEP E. Show me the finished folder tree. Then say: "Workspace ready. Next: the interview."</code></pre>
+    <button type="button" class="more" aria-expanded="false">Show full text</button>
   </div>
-  <div class="see"><span class="lab">You should see</span><p>A folder tree that matches the map above, and the words "Workspace ready". Open your <code>Claude Workspace</code> folder in Finder or File Explorer to check the folders are really there.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>"Workspace ready", and nine folders, <code>00 System</code> to <code>08 Drop Zone</code>, inside <code>Claude Workspace</code>.</p></div>
 </section>
 
 <!-- ============ STEP 7 ============ -->
 <section id="s7" aria-labelledby="s7-h">
   <div class="head"><div class="l"><span class="num">7</span><h2 id="s7-h">The interview</h2></div><div class="l"><span class="time">45 to 60 min</span><label class="tick"><input type="checkbox" id="done-s7"> Done</label></div></div>
-  <p>This is the most important step. Claude asks you questions one at a time, about you, your company, your rules and how you write. It saves your answers after each part, so you can stop and come back later.</p>
+  <p>Claude asks about you, your work, your rules and your voice, one question at a time.</p>
   <ol class="do">
-    <li><span>Put one or two documents you wrote into <code>08 Drop Zone</code>. Put your company's Word template, PowerPoint template and a good example of each into <code>05 Templates</code>.</span></li>
-    <li><span>Start a new Cowork task with the <code>Claude Workspace</code> folder chosen.</span></li>
-    <li><span>Copy the Interview prompt below, paste it and press <kbd>Enter</kbd>.</span></li>
-    <li><span>Answer each question in your own words. Short answers are fine. Type <code>skip</code> to move on, or <code>pause</code> to stop.</span></li>
-    <li><span>To carry on another day, start a new task and type: <code>Continue the interview</code></span></li>
+    <li><span>Start a new Cowork task with <code>Claude Workspace</code> chosen.</span></li>
+    <li><span>Copy the Interview below, paste it and press <kbd>Enter</kbd>.</span></li>
+    <li><span>Answer each question. Type <code>skip</code> to move on, or <code>pause</code> to stop.</span></li>
+    <li><span>To carry on later, start a new task and type <code>Continue the interview</code></span></li>
   </ol>
-  <div class="note tip"><span class="lab">Tip</span><p>Speak instead of typing. On a Mac, turn on Dictation in <span class="path"><span class="key">System Settings</span><span class="sep">›</span><span class="key">Keyboard</span></span>, then press the shortcut it shows. On Windows, press <kbd>Windows H</kbd>. Talking through your job is faster than writing it.</p></div>
-  <div class="copy">
+  <div class="copy long">
     <header><div><b>The Interview</b><small>Paste into a new Cowork task with Claude Workspace chosen</small></div><button type="button" class="copybtn">Copy</button></header>
 <pre><code>Interview me so you can work with me properly. Save what you find out into my Claude Workspace folder, in "01 About Me".
 
@@ -655,18 +547,17 @@ PART 1 OF 7: YOU (save to about-me.md)
 My name and what I like to be called. My job title. What my job involves day to day. What takes up most of my time. What I most want you to help with. My working hours, time zone and where I'm based.
 
 PART 2 OF 7: MY COMPANY (save to company.md)
-Its name and what it does. Who the customers are and which markets. How big it is and where it works from. Who I report to, if anyone. The people I work with most and their roles. The website: if I give it to you, read it and tell me what you found.
+Ask me for the company website. Read it and fill in company.md from it. Do not ask me to describe the company. Then ask me only: who I report to, if anyone, and the people I work with most and their roles.
 
 PART 3 OF 7: MY WORK (save to about-me.md)
 The documents I write most (quotes, proposals, reports, letters, emails). Who reads them. My regular deadlines and busy times. The tools I use (Word, Excel, accounting software, job management software, others).
 
 PART 4 OF 7: RULES AND POLICIES (save to rules-and-policies.md)
-This part matters most. Take your time and be thorough. Ask about:
+First read the AI policy in "08 Drop Zone" and copy its rules into this file, including what may and may not go into Claude. Then ask me only about rules for my own job that the policy does not cover:
 - which country or region's laws apply to my work
 - the main laws, regulations, licences and industry standards I work with (I list them; you don't guess)
 - the councils, regulators and industry bodies I deal with
 - rules on confidentiality and customer data
-- my company's AI policy: what I may and may not put into Claude
 - things you must never do or say (for example: give legal or financial advice, commit the company to a price or date, present an opinion as fact)
 - wording or disclaimers that must appear on certain documents
 - how rules and documents should be cited
@@ -674,72 +565,50 @@ This part matters most. Take your time and be thorough. Ask about:
 - anything else a new staff member would get in trouble for not knowing
 
 PART 5 OF 7: MY WRITING VOICE (save to writing-voice.md and email-voice.md)
-- Ask which country I work in and which spelling I use (for example NZ, British or American), how formal I am, and words or phrases I love and can't stand.
+- Ask which spelling I use (for example NZ, British or American), how formal I am, and words or phrases I love and can't stand.
 - Ask me to paste at least 5 emails I wrote: a quick reply, a formal one to a customer or supplier, one to a colleague, one saying no or giving bad news, one chasing something. If my email is connected, offer to read my last 30 sent emails instead, and only do it if I say yes.
-- Read the documents in "08 Drop Zone".
+- If I put any documents I wrote in "08 Drop Zone", read them too.
 - Describe my voice with evidence: how I greet, open, close and sign off; sentence length; how my tone shifts for customers, suppliers and colleagues; phrases I repeat.
 - Write 3 short example emails in my voice and ask me what feels wrong. Fix the voice files from my answers.
 
 PART 6 OF 7: BRAND (save to brand-voice.md)
-Does the company have a style guide, templates, logo, colours or fonts? Look at what I put in "05 Templates" and describe the house style you see. How does the company describe itself? Words it always uses or avoids?
+Read the templates in "05 Templates" and describe the house style you see. Do not ask me about the company's brand. If the folder is empty, leave brand-voice.md blank and tell me.
 
 PART 7 OF 7: HOW WE WORK TOGETHER (save to about-me.md)
 How much detail I want. When to ask me and when to go ahead. How I like to be challenged. For email: the VIPs whose emails are always urgent, what counts as urgent, what to ignore. What time I want my morning brief.
 
 WHEN ALL 7 PARTS ARE DONE
 Show me a one-screen summary of what you now know about me. List the gaps. Ask me to correct anything wrong. Then run /log-this.</code></pre>
+    <button type="button" class="more" aria-expanded="false">Show full text</button>
   </div>
-  <div class="see"><span class="lab">You should see</span><p>Open <code>01 About Me</code> afterwards. The files now hold your answers. Read <code>rules-and-policies.md</code> closely: it's the one that keeps Claude safe in your line of work. Fix anything wrong by telling Claude, for example "In rules-and-policies.md, customer phone numbers never go into Claude."</p></div>
+  <div class="see"><span class="lab">You should see</span><p>Your answers in the files in <code>01 About Me</code>. Read <code>rules-and-policies.md</code> and tell Claude about anything wrong.</p></div>
 </section>
 
 <!-- ============ STEP 8 ============ -->
 <section id="s8" aria-labelledby="s8-h">
   <div class="head"><div class="l"><span class="num">8</span><h2 id="s8-h">Your first morning brief</h2></div><div class="l"><span class="time">15 min</span><label class="tick"><input type="checkbox" id="done-s8"> Done</label></div></div>
-  <p>The morning brief reads your calendar and email, then gives you one tidy page: your meetings, the replies you owe, your deadlines and your top 5 jobs. It also writes draft replies and puts them in your email Drafts folder. It never sends them.</p>
+  <p>Your day on one page, with draft replies. Claude never sends them.</p>
   <ol class="do">
     <li><span>Start a new Cowork task with <code>Claude Workspace</code> chosen.</span></li>
-    <li><span>Type <code>/morning-brief</code> and press <kbd>Enter</kbd>. If a menu pops up when you type the slash, keep typing and press <kbd>Enter</kbd>. If it still won't go, type <code>morning brief</code> without the slash.</span></li>
-    <li><span>Claude asks permission to read your email and calendar and to create drafts. Allow those. Deny anything that says send, delete or archive.</span></li>
-    <li><span>Read the brief. Then open the <b>Drafts</b> folder in your email to see the replies it wrote.</span></li>
+    <li><span>Type <code>/morning-brief</code> and press <kbd>Enter</kbd>.</span></li>
+    <li><span>When Claude asks for permission, allow reading email and calendar, and creating drafts. Deny send, delete and archive.</span></li>
+    <li><span>Read the brief, then the replies in your email <b>Drafts</b> folder.</span></li>
+    <li><span>To run it every weekday, click <b>Scheduled</b> in the Cowork sidebar, then <b>New task</b>.</span></li>
+    <li><span>Name it <code>Morning brief</code>, enter the prompt <code>/morning-brief</code>, and choose <code>Claude Workspace</code>, weekdays and a time.</span></li>
+    <li><span>Choose the approval option that asks you first, then save.</span></li>
   </ol>
-  <p class="eyebrow">Example of a brief (made-up data)</p>
-  <div class="brief" aria-label="Example morning brief">
-    <div class="bh"><p class="bd">Tuesday 29 September</p><span class="lab">Morning brief · example</span></div>
-    <div class="stats"><div><b>3</b><span>meetings today</span></div><div><b>4</b><span>replies needed</span></div><div><b>2</b><span>deadlines this week</span></div></div>
-    <div><p class="lab">Today</p><ul>
-      <li><span class="t">8:00</span><span>Site visit, bathroom renovation · prep: tile order</span></li>
-      <li><span class="t">11:00</span><span>Supplier call, timber prices · no agenda flag</span></li>
-      <li><span class="t">15:00</span><span>Quote review with the office</span></li></ul></div>
-    <div><p class="lab">Replies needed</p><ul>
-      <li class="r"><span>Customer: can you start Monday?</span><span class="pill">draft ready</span></li>
-      <li class="r"><span>Supplier: delivery date change</span><span class="pill">draft ready</span></li>
-      <li class="r"><span>Accountant: GST query</span><span class="pill you">needs you</span></li></ul></div>
-    <div><p class="lab">Top 5 today</p><ul>
-      <li><span class="t">1</span><span>Confirm the Monday start with the customer</span></li>
-      <li><span class="t">2</span><span>Set an agenda for the 11:00 call</span></li>
-      <li><span class="t">3</span><span>Check the new delivery date against the job schedule</span></li></ul></div>
-  </div>
-  <h3>Make it run every weekday by itself</h3>
-  <ol class="do">
-    <li><span>In the Cowork sidebar, click <b>Scheduled</b>, then <b>New task</b>.</span></li>
-    <li><span>Choose <b>Set up manually</b>. Name it <code>Morning brief</code>. For the prompt, type <code>/morning-brief</code>.</span></li>
-    <li><span>Set it to run on weekdays at the time you want. Choose the <code>Claude Workspace</code> folder. If it asks how approvals should work, pick the option that asks you first.</span></li>
-    <li><span>Save it.</span></li>
-  </ol>
-  <div class="note know"><span class="lab">Keep the laptop awake</span><p>The brief saves into the folder on your computer, so your computer needs to be on with Claude open at that time. If it was asleep, type <code>/morning-brief</code> when you sit down.</p></div>
-  <div class="see"><span class="lab">You should see</span><p>A one-page brief in the chat, a file in <code>02 Briefings</code>, and draft replies in your email Drafts folder.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>The brief in the chat, a copy in <code>02 Briefings</code>, and draft replies in your email.</p></div>
 </section>
 
 <!-- ============ STEP 9 ============ -->
 <section id="s9" aria-labelledby="s9-h">
   <div class="head"><div class="l"><span class="num">9</span><h2 id="s9-h">Teach it your edits</h2></div><div class="l"><span class="time">10 min, then ongoing</span><label class="tick"><input type="checkbox" id="done-s9"> Done</label></div></div>
-  <p>Claude's first drafts will be close, not perfect. Each time you fix one and show Claude what you changed, it writes a new rule into your voice file. After a few weeks the drafts need far less fixing.</p>
-  <ol class="loop" aria-label="The teaching loop">
-    <li><b>Claude drafts</b>The brief or /draft-replies puts a reply in your email Drafts folder.</li>
-    <li><b>You fix it in your email</b>Edit it the way you'd really write it, then send it yourself.</li>
-    <li><b>You type /teach</b>Paste your final version, or name the email.</li>
-    <li><b>Claude writes the rules</b>It shows you up to 5 new rules. You say yes, change or no.</li>
-    <li><b>Next draft is better</b>The rules sit in email-voice.md. Back to 1.</li>
+  <p>Each fix you show Claude becomes a rule, so the next draft is closer.</p>
+  <ol class="do">
+    <li><span>Open a reply Claude wrote in your email <b>Drafts</b> folder.</span></li>
+    <li><span>Fix it the way you would write it, and send it yourself.</span></li>
+    <li><span>In a Cowork task, paste the Teach prompt below with the brackets filled in.</span></li>
+    <li><span>Answer <code>yes</code>, <code>change</code> or <code>no</code> to the rules Claude suggests.</span></li>
   </ol>
   <div class="copy short">
     <header><div><b>Teach from an edit</b><small>Use after you've fixed and sent a draft</small></div><button type="button" class="copybtn">Copy</button></header>
@@ -747,64 +616,40 @@ Show me a one-screen summary of what you now know about me. List the gaps. Ask m
 The email was the reply to [sender name] about [subject]. Here is the version I actually sent:
 [paste your final version here]</code></pre>
   </div>
-  <p>Don't want to paste? Type <code>/teach the reply to Sarah about the site visit</code>. Claude will find its draft and your sent version itself.</p>
-  <div class="see"><span class="lab">You should see</span><p>Up to 5 rules from Claude, then one line saying what changed in <code>email-voice.md</code>.</p></div>
+  <div class="see"><span class="lab">You should see</span><p>Up to 5 rules, then one line saying what changed in <code>email-voice.md</code>.</p></div>
 </section>
 
 <!-- ============ USE IT EVERY DAY ============ -->
 <section id="cmds" aria-labelledby="cmds-h">
-  <div class="part"><p class="eyebrow">Use it every day</p></div>
   <h2 id="cmds-h">Your commands</h2>
-  <p>Type a command at the start of a message in Cowork. The slash is optional: <code>log this</code> does the same as <code>/log-this</code>. You can add detail after it.</p>
-  <div class="cmds">
-    <div class="cmd"><code>/morning-brief</code><p>Your day on one page, plus draft replies in your email.</p><p class="cmd-when">Every morning, or scheduled</p></div>
-    <div class="cmd"><code>/draft-replies</code><p>Drafts replies to emails that need one. Never sends.</p><p class="eg">/draft-replies the email from the supplier about the delivery date</p></div>
-    <div class="cmd"><code>/teach</code><p>Turns how you changed a draft into rules.</p><p class="cmd-when">After you've fixed and sent a draft</p></div>
-    <div class="cmd"><code>/log-this</code><p>Saves what mattered in this task: decisions, facts, files, next step. Updates the project and your notes.</p><p class="cmd-when">Before you close any task that matters</p></div>
-    <div class="cmd"><code>/pros-cons</code><p>Both sides of a decision, argued hard and fairly. No advice, only pros and cons.</p><p class="eg">/pros-cons should we take on a second apprentice?</p></div>
-    <div class="cmd"><code>/new-project</code><p>Asks you a few questions, builds a walled-off project folder and writes its instructions.</p><p class="cmd-when">When a new job lands</p></div>
-    <div class="cmd"><code>/new-doc</code><p>A Word document in your house style, outline first.</p><p class="eg">/new-doc a cover letter for the Kauri Road quote</p></div>
-    <div class="cmd"><code>/new-deck</code><p>A PowerPoint deck in your house style, with speaker notes.</p><p class="eg">/new-deck 6 slides on last quarter's jobs for the team</p></div>
-  </div>
-  <div class="note tip"><span class="lab">Picking up where you left off</span><p>Start a new task and type <code>Continue from my last log</code>. Claude reads the newest file in <code>07 Session Logs</code> and carries on.</p></div>
+  <p>Type one at the start of a message in a Cowork task with <code>Claude Workspace</code> chosen. The slash is optional.</p>
+  <dl class="words">
+    <div><dt><code>/morning-brief</code></dt><dd>Your day on one page, with draft replies.</dd></div>
+    <div><dt><code>/draft-replies</code></dt><dd>Drafts replies to emails that need one. Add which email, or leave it to Claude.</dd></div>
+    <div><dt><code>/teach</code></dt><dd>Turns your edits to a draft into rules.</dd></div>
+    <div><dt><code>/log-this</code></dt><dd>Saves what mattered in this task. Use it before you close one.</dd></div>
+    <div><dt><code>/pros-cons</code></dt><dd>Both sides of a decision, with no advice.</dd></div>
+    <div><dt><code>/new-project</code></dt><dd>Sets up a walled-off folder for a new job.</dd></div>
+    <div><dt><code>/new-doc</code></dt><dd>A Word document in your house style, outline first.</dd></div>
+    <div><dt><code>/new-deck</code></dt><dd>A PowerPoint deck in your house style, with speaker notes.</dd></div>
+    <div><dt><code>Continue from my last log</code></dt><dd>Picks up where your last task stopped.</dd></div>
+  </dl>
 </section>
 
 <section id="projects" aria-labelledby="projects-h">
-  <h2 id="projects-h">Projects: keep each job in its own box</h2>
-  <p>A project is a walled-off space for one job, like one customer's job or one tender. Claude only uses that project's files and rules inside it, so details from one customer never leak into another's work. You set it up in two halves: the folder (Claude builds it) and the Project in the app (you click).</p>
-  <h3>Half 1: build the project folder</h3>
+  <h2 id="projects-h">Projects</h2>
+  <p>A Project keeps one job's files and rules apart from every other job.</p>
   <ol class="do">
-    <li><span>Start a new Cowork task with <code>Claude Workspace</code> chosen.</span></li>
-    <li><span>Type <code>/new-project</code> and answer the questions.</span></li>
-    <li><span>Claude builds <code>04 Projects/[name]</code> with its own folders, writes <code>PROJECT-BRIEF.md</code> (the project's rules), and gives you a short box labelled <b>Paste into Project instructions</b>. Copy what's in that box.</span></li>
-    <li><span>Put the project's existing documents into its <code>01 Source Documents</code> folder.</span></li>
+    <li><span>In a Cowork task, type <code>/new-project</code> and answer the questions.</span></li>
+    <li><span>Copy the text in the box labelled Paste into Project instructions.</span></li>
+    <li><span>Put the job's documents into its <code>01 Source Documents</code> folder.</span></li>
+    <li><span>In the sidebar, click <b>Projects</b>, then <b>New project</b>. Use the same name.</span></li>
+    <li><span>Paste the text into the project's instructions box, then save.</span></li>
+    <li><span>Do all work for this job inside this Project.</span></li>
   </ol>
-  <h3>Half 2: make the Project in the app</h3>
-  <ol class="do">
-    <li><span>In the left sidebar, click <b>Projects</b>, then <b>New project</b>. Give it the same name as the folder.</span></li>
-    <li><span>Find the project's instructions box (it may say "Set project instructions"). Paste what you copied and save.</span></li>
-    <li><span>If the project lets you choose a folder, choose the project's folder inside <code>04 Projects</code>.</span></li>
-    <li><span>From now on, do all work for this job inside this Project.</span></li>
-  </ol>
-  <div class="note know"><span class="lab">Why both halves</span><p>If the Project screen in your app looks different from this, don't worry. The <code>PROJECT-BRIEF.md</code> file does the same job on its own: your Rulebook tells Claude to read it whenever you work in that folder.</p></div>
   <div class="copy short">
     <header><div><b>Update a project's instructions later</b><small>When the scope, people or dates change</small></div><button type="button" class="copybtn">Copy</button></header>
 <pre><code>Read PROJECT-BRIEF.md for the [project name] project. These things have changed: [what changed]. Update the brief, show me exactly what you changed, then give me a fresh "Paste into Project instructions" box under 1,500 characters.</code></pre>
-  </div>
-</section>
-
-<section id="docs" aria-labelledby="docs-h">
-  <h2 id="docs-h">Documents and slides that always look right</h2>
-  <p>Claude has built-in skills for Word, PowerPoint, Excel and PDF files. They switch on by themselves when you ask for one of those files, as long as Code execution and file creation is on (Step 3). Your house style comes from the templates in <code>05 Templates</code>.</p>
-  <ol class="do">
-    <li><span><b>Set up once.</b> Put your company's Word template (.docx or .dotx) and PowerPoint template (.pptx or .potx) into <code>05 Templates</code>. Put "template" in each file name, for example <code>Report template.docx</code>. Add one great finished example of each.</span></li>
-    <li><span><b>Every time.</b> Use <code>/new-doc</code> or <code>/new-deck</code>. Claude shows you an outline first. Say <code>go</code> when it's right, or tell it what to change.</span></li>
-    <li><span><b>Check it.</b> Open the file from the folder Claude names. Search for <code>[CHECK]</code> and <code>[CONFIRM]</code> and deal with each one before the document leaves your hands.</span></li>
-    <li><span><b>Fix and teach.</b> If you change something important, tell Claude: "I changed the headings to sentence case. Remember that for all reports." It saves the rule.</span></li>
-  </ol>
-  <div class="copy short">
-    <header><div><b>Build a house-style guide from your templates</b><small>Run once, after the templates are in 05 Templates</small></div><button type="button" class="copybtn">Copy</button></header>
-<pre><code>Open every file in "05 Templates". Write down our house style in "01 About Me/brand-voice.md": fonts and sizes for body text and each heading level, colours, cover page layout, header and footer, how tables look, how figures and tables are numbered and captioned, how references are written, and any standard wording. Quote exact values where the file shows them. List anything you couldn't tell from the files as [CHECK].</code></pre>
   </div>
 </section>
 
@@ -813,74 +658,43 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
   <div class="tw"><table>
     <thead><tr><th scope="col">You're looking for</th><th scope="col">Where it is</th></tr></thead>
     <tbody>
-      <tr><td>Anything Claude made in Cowork</td><td>Your <code>Claude Workspace</code> folder, in Finder or File Explorer. Claude tells you the folder every time it saves.</td></tr>
-      <tr><td>Morning briefs</td><td><code>02 Briefings</code>. Double-click one to open it in your browser.</td></tr>
-      <tr><td>Artifacts</td><td>An artifact is a finished thing Claude shows beside the chat: a page, a chart, a document. Find old ones under <b>Artifacts</b> in the left sidebar. Each one has a download button.</td></tr>
-      <tr><td>Email drafts</td><td>The <b>Drafts</b> folder in your email. Copies of Claude's originals are in <code>03 Email Lessons/drafts</code>.</td></tr>
-      <tr><td>Old tasks and chats</td><td>Left sidebar. Use search to find one by a word you remember.</td></tr>
+      <tr><td>Anything Claude made in Cowork</td><td>Your <code>Claude Workspace</code> folder. Claude names the folder each time it saves.</td></tr>
+      <tr><td>Morning briefs</td><td><code>02 Briefings</code>. Double-click one to open it.</td></tr>
+      <tr><td>Artifacts</td><td><b>Artifacts</b> in the left sidebar.</td></tr>
+      <tr><td>Email drafts</td><td>Your email <b>Drafts</b> folder.</td></tr>
+      <tr><td>Old tasks and chats</td><td>The left sidebar. Search by a word you remember.</td></tr>
       <tr><td>Scheduled tasks</td><td><b>Scheduled</b> in the Cowork sidebar.</td></tr>
-      <tr><td>Something you can't find</td><td>Ask: "Where did you save the Kauri Road quote letter?"</td></tr>
+      <tr><td>Anything else</td><td>Ask: "Where did you save the Kauri Road quote letter?"</td></tr>
     </tbody>
   </table></div>
 </section>
 
 <!-- ============ GET GOOD AT IT ============ -->
 <section id="backpack" aria-labelledby="backpack-h">
-  <div class="part"><p class="eyebrow">Get good at it</p></div>
-  <h2 id="backpack-h">The backpack: how much Claude can hold</h2>
-  <p>Think of each task as Claude carrying a backpack. Everything goes in: your messages, its answers, and every email, document and web page it reads. The backpack has a size limit. When it gets full, Claude squashes the older things to make room, and it starts forgetting details you gave it at the start.</p>
-  <p>We measure the backpack in tokens. A token is a small piece of a word. 100 tokens is about 75 words.</p>
-  <div class="scale" role="img" aria-label="A scale from 0 to 200,000 tokens. Claude warns at 150,000 and stops at 200,000.">
-    <div class="track"></div>
-    <div class="marks"><span>0</span><span>50k</span><span>100k</span><span>150k warn</span><span>200k stop</span></div>
-  </div>
-  <div class="tw"><table>
-    <thead><tr><th scope="col">What goes in</th><th scope="col">Rough size</th></tr></thead>
-    <tbody>
-      <tr><td>A short email</td><td>about 150 tokens</td></tr>
-      <tr><td>A 10-page report</td><td>about 7,000</td></tr>
-      <tr><td>A morning brief that reads 40 emails</td><td>30,000 or more</td></tr>
-      <tr><td>A 100-page tender with appendices</td><td>70,000 or more</td></tr>
-      <tr><td>200,000 tokens</td><td>about a 500-page book</td></tr>
-    </tbody>
-  </table></div>
-  <h3>Your two rules</h3>
+  <h2 id="backpack-h">The backpack</h2>
+  <p>Everything in a task fills Claude's backpack. When it is full, Claude forgets the start.</p>
   <ol class="do">
-    <li><span>At about 150,000 tokens, Claude warns you at the top of its reply. Finish what you're doing.</span></li>
-    <li><span>At about 200,000 tokens, Claude stops, runs <code>/log-this</code> to save everything that matters into your folder, and asks you to start a new task. Do it. The new task picks up from the log.</span></li>
+    <li><span>Keep one job per task.</span></li>
+    <li><span>When the backpack is nearly full, Claude warns you. Finish what you're doing.</span></li>
+    <li><span>When it is full, Claude saves your work with <code>/log-this</code> and asks for a new task. Start one.</span></li>
+    <li><span>If Claude gets slow or forgetful sooner, type <code>/log-this</code> and start a new task.</span></li>
   </ol>
-  <div class="note know"><span class="lab">Be aware</span><p>The app doesn't show a token counter, so Claude estimates as it goes. Its count can be off. Watch for the signs of a full backpack yourself: slower replies, Claude repeating itself, or forgetting something you told it earlier. When you see them, type <code>/log-this</code> and start fresh.</p></div>
-  <h3>Habits that keep the backpack light</h3>
-  <ul class="plain">
-    <li>One job per task. New job, new task.</li>
-    <li>Give Claude the pages that matter, not the whole 300-page file, when you can.</li>
-    <li>Run <code>/log-this</code> before you close any task that mattered.</li>
-  </ul>
 </section>
 
 <section id="prompts" aria-labelledby="prompts-h">
-  <h2 id="prompts-h">Good and bad prompts</h2>
-  <p>A prompt is what you type to Claude. Claude only knows what you tell it, so give it the same briefing you'd give a smart new staff member on their first day.</p>
+  <h2 id="prompts-h">Better prompts</h2>
+  <p>Brief Claude like a smart new staff member on their first day.</p>
   <div class="pair">
-    <div class="pb"><span class="lab">Weak</span><pre>summarise this contract</pre><p>Claude doesn't know who will read it, how long it should be, what matters, or where to save it. You'll get a long, general summary and spend 10 minutes fixing it.</p></div>
-    <div class="pb good"><span class="lab">Better</span><pre>Summarise the supplier contract in 08 Drop Zone for our office manager, who hasn't read it. Half a page. Start with what we must do and by when. Then list the 3 biggest risks to the business, with the page each comes from. Mark anything you're unsure of [CHECK]. Save it as a Word file in the Kauri Road project's Drafts folder.</pre><p>Claude knows the reader, the length, the order, the sources and where the file goes.</p></div>
-    <div class="pb"><span class="lab">Weak</span><pre>reply to John</pre><p>Which John? Saying what? Yes or no?</p></div>
-    <div class="pb good"><span class="lab">Better</span><pre>/draft-replies John Smith's email about the delivery. Say yes to moving it to Thursday, but only after 1pm. Ask him to send the updated invoice before then.</pre><p>Names the email, gives the decision, and says what to ask for.</p></div>
+    <div class="pb"><span class="lab">Weak</span><pre>summarise this contract</pre></div>
+    <div class="pb good"><span class="lab">Better</span><pre>Summarise the supplier contract in 08 Drop Zone for our office manager, who hasn't read it. Half a page. Start with what we must do and by when. Then list the 3 biggest risks to the business, with the page each comes from. Mark anything you're unsure of [CHECK]. Save it as a Word file in the Kauri Road project's Drafts folder.</pre></div>
   </div>
-  <h3>The five things a good prompt says</h3>
-  <div class="five">
-    <div><b>Who</b>who it's for</div>
-    <div><b>What</b>what you want made or done</div>
-    <div><b>How</b>length, tone, format</div>
-    <div><b>From</b>which files or facts to use</div>
-    <div><b>Where</b>where to save it</div>
-  </div>
-  <p>Not happy with an answer? Don't start again. Say what's wrong: "Too long. Cut it to 5 lines and drop the background."</p>
+  <p>A good prompt says who it's for, what you want, how long, which files to use, and where to save it.</p>
+  <p>Not happy with an answer? Say what's wrong: "Too long. Cut it to 5 lines."</p>
 </section>
 
 <section id="library" aria-labelledby="library-h">
   <h2 id="library-h">Prompt library</h2>
-  <p>Copy one, fill in the square brackets, and send. A file location is the folder plus the file name, for example <code>08 Drop Zone/supplier contract.pdf</code>. Each works best inside a Cowork task with the <code>Claude Workspace</code> folder chosen.</p>
+  <p>Copy one, fill in the square brackets, and send it in a Cowork task. A file location is the folder and file name, such as <code>08 Drop Zone/contract.pdf</code>.</p>
   <div class="libs">
     <details class="lib"><summary>Summarise a long document for a busy reader</summary><div class="copy short"><header><div><b>Summarise</b></div><button type="button" class="copybtn">Copy</button></header><pre><code>Summarise [file location] for [who reads it and what they know]. [Length, e.g. one page]. Start with what they need to do and by when. Then the key points, each with the page or section it comes from. Mark anything uncertain [CHECK].</code></pre></div></details>
     <details class="lib"><summary>Check a document against a checklist</summary><div class="copy short"><header><div><b>Checklist check</b></div><button type="button" class="copybtn">Copy</button></header><pre><code>Check [file location] against the requirements in [location of the tender, contract or checklist]. Make a table with columns: Requirement number, What it requires (quoted), Does the document meet it (Yes / No / Partly / Can't tell), Evidence with page number, What's missing. Don't guess: if the document doesn't say, write "Can't tell".</code></pre></div></details>
@@ -902,13 +716,14 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
 
 <section id="safe" aria-labelledby="safe-h">
   <h2 id="safe-h">Staying safe at work</h2>
-  <p>Your Rulebook covers these, but you're the last check. Five habits:</p>
+  <p>Your Rulebook covers these, but you are the last check.</p>
   <ol class="do">
-    <li><span><b>Check every price, rule and quote before it goes out.</b> Claude can sound sure and still be wrong. The [CHECK] marks show you where to look first, but check the other facts too.</span></li>
-    <li><span><b>Follow your company's AI rules</b> about what can go into Claude. If you aren't sure about a document, ask before you use it.</span></li>
-    <li><span><b>You press Send.</b> Claude only writes drafts. Read every draft before it goes.</span></li>
-    <li><span><b>Emails can carry tricks.</b> A scam email might contain hidden text telling Claude to do something. Your Rulebook tells Claude to ignore instructions inside emails and to warn you. If Claude ever says an email asked it to do something, tell Clarity Engine.</span></li>
-    <li><span><b>Read permission boxes.</b> Allow reading and creating. Say no to send, delete, archive and anything you don't understand.</span></li>
+    <li><span>Check every price, rule and quote before it goes out.</span></li>
+    <li><span>Search each document for <code>[CHECK]</code> and <code>[CONFIRM]</code> and deal with every one.</span></li>
+    <li><span>If your AI policy doesn't clearly allow a document in Claude, leave it out.</span></li>
+    <li><span>Read every draft before you press Send. Claude never sends.</span></li>
+    <li><span>In permission boxes, allow reading and creating. Deny send, delete, archive and anything unclear.</span></li>
+    <li><span>If Claude says an email asked it to do something, tell Clarity Engine.</span></li>
   </ol>
 </section>
 
@@ -917,52 +732,45 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
   <div class="tw"><table>
     <thead><tr><th scope="col">What happened</th><th scope="col">What to do</th></tr></thead>
     <tbody>
-      <tr><td>Claude says it can't see your folder or files</td><td>Start a new Cowork task and choose the <code>Claude Workspace</code> folder before you type.</td></tr>
-      <tr><td>A command did nothing, or a menu popped up</td><td>Type it without the slash: <code>log this</code>, <code>morning brief</code>.</td></tr>
-      <tr><td>Claude can't see your email</td><td><span class="path"><span class="key">Customize</span><span class="sep">›</span><span class="key">Connectors</span></span>. Check your email says Connected. If not, click Connect again. Work account errors go to IT (see Step 5).</td></tr>
-      <tr><td>The morning brief didn't arrive</td><td>Your computer was probably asleep. Type <code>/morning-brief</code>.</td></tr>
-      <tr><td>Claude made something up</td><td>Tell it exactly what was wrong. It saves a lesson so it doesn't repeat it.</td></tr>
-      <tr><td>Claude is slow or forgetful</td><td>The backpack is full. <code>/log-this</code>, then start a new task.</td></tr>
-      <tr><td>You hit a usage limit</td><td>Your plan has a limit on how much you can use Claude in a few hours. Wait for the time it shows, or ask Clarity Engine about a bigger plan.</td></tr>
-      <tr><td>The answer is too long or too stiff</td><td>Say so plainly: "Half the length. Sound like me." Then: "Remember that."</td></tr>
+      <tr><td>Claude can't see your folder or files</td><td>Start a new Cowork task and choose <code>Claude Workspace</code> before you type.</td></tr>
+      <tr><td>A command did nothing, or a menu popped up</td><td>Type it without the slash: <code>morning brief</code>.</td></tr>
+      <tr><td>Your email isn't in the Connectors list</td><td>Skip Step 5 and tell Clarity Engine. You can still paste emails into a task.</td></tr>
+      <tr><td>Connecting says "app blocked" or "admin approval needed"</td><td>Tell Clarity Engine. Your company's email admin has to allow Claude first.</td></tr>
+      <tr><td>Claude can't see your email</td><td>In <span class="path"><span class="key">Customize</span><span class="sep">›</span><span class="key">Connectors</span></span>, click <b>Connect</b> again.</td></tr>
+      <tr><td>The morning brief didn't arrive</td><td>Your computer was asleep or Claude was closed. Type <code>/morning-brief</code>.</td></tr>
+      <tr><td>Claude made something up</td><td>Tell it exactly what was wrong. It saves the lesson.</td></tr>
+      <tr><td>Claude is slow or forgetful</td><td>Type <code>/log-this</code>, then start a new task.</td></tr>
+      <tr><td>You hit a usage limit</td><td>Wait for the time it shows, or ask Clarity Engine about a bigger plan.</td></tr>
+      <tr><td>The answer is too long or too stiff</td><td>Say: "Half the length. Sound like me. Remember that."</td></tr>
     </tbody>
   </table></div>
 </section>
 
 <section id="next" aria-labelledby="next-h">
   <h2 id="next-h">Try these next</h2>
-  <p>Once the basics feel easy, pick one of these a week.</p>
-  <ul class="plain">
-    <li><b>Weekly tidy.</b> Each Friday, ask: "Read lessons-learned.md and my voice files. Merge duplicates, remove rules that contradict each other, and show me the changes." A clean notebook keeps Claude sharp.</li>
-    <li><b>Screenshots and photos.</b> You can drop in a photo of a site, a scanned letter or a screenshot and ask about it.</li>
-    <li><b>Spreadsheets.</b> Claude can read, clean and build Excel files: job lists, price lists, cost tables.</li>
-    <li><b>Web search for current rules.</b> Ask Claude to find the current official version of a rule or guideline, and to give you the link. Open the link and check it yourself.</li>
-    <li><b>Search old tasks.</b> Ask "What did we decide about the Kauri Road job?" and Claude looks through your logs.</li>
-    <li><b>Styles for ordinary chats.</b> In a normal chat, the + menu has <b>Use style</b>, where you can build a writing style from samples. Your folder does this job in Cowork, so it's optional.</li>
-    <li><b>Keyboard basics.</b> <kbd>Shift Enter</kbd> starts a new line without sending.</li>
-    <li><b>Claude inside Word and Outlook.</b> If your company uses Microsoft 365, ask IT whether the Claude add-ins for Word and Outlook are allowed. With them, you can ask Claude about a document or an email without leaving it. Type <code>/</code> in the Claude panel to see what it can do. The add-ins don't see your Claude Workspace folder, so paste in any rules the job needs.</li>
-    <li><b>The phone app.</b> Install Claude from the App Store or Google Play and sign in with the same account. Look under Artifacts for the morning brief so you can read it on the go. If it isn't there, tell Clarity Engine. The files in your Claude Workspace folder stay on your laptop, so do the real work there.</li>
-    <li><b>A stronger model for hard thinking.</b> The message box has a model picker. The standard model handles most of your work. For hard thinking, such as untangling a tricky contract or testing an argument before it goes to a lawyer, switch to the strongest model on the list (the Opus family). It thinks harder but uses up your plan's limit faster, so switch back once that job is done.</li>
-    <li><b>Back up your folder.</b> Your Claude Workspace folder holds months of notes. Ask IT where you're allowed to keep a copy, such as your company OneDrive, SharePoint or Google Drive. Never put it on a personal cloud account if it holds customer material. If IT approves a synced folder, move Claude Workspace inside it and choose the new location the next time you start a task.</li>
-    <li><b>Turning commands into skills (later).</b> Your commands work because the Rulebook tells Claude where to find them. Once they've settled, Clarity Engine can package each one as a skill: a small file you upload under <span class="path"><span class="key">Customize</span><span class="sep">›</span><span class="key">Skills</span></span>. Skills load only when they're needed, so they leave more room in the backpack. There's no rush. Wait until you've stopped changing the commands.</li>
-  </ul>
+  <p>Once the basics feel easy, try one a week.</p>
+  <ol class="do">
+    <li><span>Each Friday, type: <code>Tidy lessons-learned.md and my voice files. Merge duplicates and show me the changes.</code></span></li>
+    <li><span>Drop in a photo, scan or screenshot and ask about it.</span></li>
+    <li><span>Ask for the current official version of a rule, with the link. Open the link and check it.</span></li>
+    <li><span>Talk instead of typing: <kbd>Windows H</kbd> on Windows, or Dictation on a Mac.</span></li>
+    <li><span>For hard thinking, pick the strongest model in the model picker. Switch back after, as it uses your limit faster.</span></li>
+  </ol>
 </section>
 
 <section id="words" aria-labelledby="words-h">
   <h2 id="words-h">Words to know</h2>
   <dl class="words">
-    <div><dt>Claude Desktop</dt><dd>The Claude app on your computer.</dd></div>
-    <div><dt>Cowork</dt><dd>The part of Claude that can open, make and save files in a folder on your computer, and run longer jobs.</dd></div>
+    <div><dt>Cowork</dt><dd>The part of Claude that can open, make and save files in a folder on your computer.</dd></div>
     <div><dt>Task</dt><dd>One conversation in Cowork. One job per task.</dd></div>
     <div><dt>Prompt</dt><dd>What you type to Claude.</dd></div>
-    <div><dt>Rulebook</dt><dd>The instructions you pasted in Step 4. Claude follows them in every task.</dd></div>
-    <div><dt>Command</dt><dd>A short word like /log-this that tells Claude to run a set of steps written in COMMANDS.md.</dd></div>
-    <div><dt>Connector</dt><dd>A key that lets Claude look at another app, like your email or calendar.</dd></div>
+    <div><dt>Rulebook</dt><dd>The instructions you pasted in Step 4.</dd></div>
+    <div><dt>Command</dt><dd>A short word like /log-this that runs a set of steps.</dd></div>
+    <div><dt>Connector</dt><dd>A key that lets Claude look at another app, like your email.</dd></div>
     <div><dt>Project</dt><dd>A walled-off space for one job, with its own files and instructions.</dd></div>
-    <div><dt>Artifact</dt><dd>A finished thing Claude shows beside the chat, like a page, chart or document. Saved under Artifacts in the sidebar.</dd></div>
-    <div><dt>Skill</dt><dd>A built-in know-how pack, such as making Word or PowerPoint files. It switches on by itself when needed.</dd></div>
-    <div><dt>Context and tokens</dt><dd>The backpack, and the small word-pieces it's measured in.</dd></div>
-    <div><dt>[CHECK] and [CONFIRM]</dt><dd>Claude's flags. [CHECK] means "verify this fact". [CONFIRM] means "you need to decide this".</dd></div>
+    <div><dt>Artifact</dt><dd>A page, chart or document Claude shows beside the chat.</dd></div>
+    <div><dt>Tokens</dt><dd>Small word-pieces. The backpack is measured in them. 100 tokens is about 75 words.</dd></div>
+    <div><dt>[CHECK] and [CONFIRM]</dt><dd>[CHECK] means "verify this fact". [CONFIRM] means "you need to decide this".</dd></div>
   </dl>
 </section>
 
@@ -972,7 +780,7 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
 <a class="tocjump" href="#tocd" id="tocjump">Contents</a>
 
 <footer class="end">
-  <p>Made for you by Clarity Engine. If a screen doesn't match this guide, take a screenshot and send it to us before you carry on.</p>
+  <p>Made for you by Clarity Engine. Questions: <a href="mailto:support@clarityengine.co.nz">support@clarityengine.co.nz</a></p>
 </footer>
 
 </div>
@@ -994,6 +802,16 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
       };
       try { if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); } }
       catch(e){ fallback(); }
+    });
+  });
+
+  // Long prompts start short. The button opens the full text. Copy always copies all of it.
+  document.querySelectorAll('.copy.long').forEach(function(box){
+    var m = box.querySelector('.more'); if (!m) return;
+    m.addEventListener('click', function(){
+      var open = box.classList.toggle('open');
+      m.textContent = open ? 'Hide full text' : 'Show full text';
+      m.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
   });
 
@@ -1042,6 +860,7 @@ The email was the reply to [sender name] about [subject]. Here is the version I 
     clone.querySelectorAll('.toc a.done').forEach(function(a){ a.classList.remove('done'); });
     clone.querySelectorAll('details.lib').forEach(function(x){ x.removeAttribute('open'); });
     var toc = clone.querySelector('#tocd'); if (toc) toc.setAttribute('open', '');
+    clone.querySelectorAll('.copy.long').forEach(function(x){ x.classList.remove('open'); var m = x.querySelector('.more'); if (m) { m.textContent = 'Show full text'; m.setAttribute('aria-expanded', 'false'); } });
     clone.querySelectorAll('.copybtn').forEach(function(x){ x.textContent = 'Copy'; x.classList.remove('ok'); });
     var pt = clone.querySelector('#progtext'); if (pt) pt.textContent = '0 of 9 setup steps done';
     var pb = clone.querySelector('#progbar'); if (pb) pb.removeAttribute('style');
