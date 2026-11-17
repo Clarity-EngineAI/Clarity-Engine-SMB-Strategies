@@ -18,7 +18,7 @@ Folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktr
 
 1. Approve this storage explainer change (proposed, not made), in `11_Training_and_Adoption/Storage_Explainer/storage_explainer.html` line 322:
    - Copilot, Google column: "Made for Microsoft 365. Use Gemini, Claude or ChatGPT."
-   - New Gemini row. Microsoft 365: "Made for Google Workspace. Use Copilot, Claude or ChatGPT." Google Workspace: "Built in. A Gem reads Drive files. Ask Gemini in Drive files them."
+   - New Gemini row. Microsoft 365: "Made for Google Workspace. Use Copilot, Claude or ChatGPT." Google Workspace: "Built in. A Gem reads the Drive files you add to it."
 
 ## Task
 
