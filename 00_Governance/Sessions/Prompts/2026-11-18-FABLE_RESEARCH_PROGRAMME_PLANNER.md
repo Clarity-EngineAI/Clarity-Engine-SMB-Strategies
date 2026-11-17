@@ -122,7 +122,22 @@ Tracks: Anthropic (Claude Desktop, Cowork, Claude Code), OpenAI (ChatGPT desktop
 
 Workstream C depends on Brad's own numbers (hours available, income target, costs, current clients). List the inputs you need from him in the run sheet. Never invent them. Where a figure is assumed, label it as an assumption.
 
-### D. Areas Brad did not list that you should consider
+### D. Instructional writing standard (run this early, before anything is written for learners)
+
+Brad has struggled to get LLMs to write training material properly. They drift into paragraphs, explain instead of instruct, and write as if the document were selling something. CE's guides teach people how to do things. The output must be clean, professional instructional design, the standard of a top software manual or a good airline checklist.
+
+This workstream needs a deep assessment, not a style sheet off the top of a model's head:
+
+1. Research current best practice in instructional and procedural writing, with sources. Starting points to verify and quote: minimalism in technical communication (John Carroll), task topics in DITA, the procedures sections of the Microsoft Writing Style Guide and the Google developer documentation style guide, Mayer's multimedia learning principles, cognitive load research, action mapping (Cathy Moore), plain-language standards (including NZ's Plain Language Act 2022). Add better sources if you find them.
+2. Read CE's existing rules and make the standard agree with them or say where it should change them: `00_Governance/USER_GUIDE_FORMAT.md`, `00_Governance/WRITING_RULES.md`, `11_Training_and_Adoption/Field_Guide/DIRECTION_NOTE.md`. Known CE rules: numbered action lines, one action per line, a "You should see" check after each step, a Done tick per step, no explaining paragraphs, plain "1." numbers, NZ English.
+3. Produce **CE's Instructional Writing Standard**: one document covering each kind of content CE makes (step-by-step guide, quick reference card, explainer for a business owner, slide, video script, prompt library card, glossary entry). For each: its purpose, its structure, its line and length limits, and what it must never contain.
+4. **Do and don't examples, side by side**, for every rule. Each "don't" is a real failure mode written the way LLMs actually write it (a paragraph where steps belong, a sales line, a hedge, a stack of reasons, a step with two actions, a vague "navigate to"). Each "do" is the same content fixed.
+5. **A mechanical check.** Prose rules alone have not held, so specify checks a script can run over any guide: paragraph length in step sections, more than one verb per action line, lines that do not start with an action or a place, banned marketing and filler words, missing "You should see" per step, sentence length. Write the specification; Phase 2 builds the script.
+6. **A self-check every writing prompt must include**, so the model reviews its own draft against the standard before handing it in, and reports what failed and what it fixed.
+
+Every Phase 2 prompt that produces learner or client material must load this standard, include its do and don't examples, and run the mechanical check before the work counts as done. Codex is a good second reviewer for this check.
+
+### E. Areas Brad did not list that you should consider
 
 Add any that earn their place, and say why. Candidates: staff offboarding (what leaves with a person), backup and recovery, data residency, shadow AI (staff using personal accounts), measuring adoption and return on investment, accessibility, Māori data considerations, insurance and liability, CE's own terms and disclaimers, incident response, vendor lock-in and how to leave a provider, cost per seat compared across providers.
 
@@ -160,7 +175,7 @@ The research ends up in five knowledge projects, one per provider plus General I
 2. OpenAI
 3. Google
 4. Microsoft
-5. General Information (everything that applies to all providers, including sections 2B, 2C and 2D)
+5. General Information (everything that applies to all providers, including sections 2B to 2E)
 6. Processed Work (what Phase 2 builds from the research)
 
 Before you fix the format, check the current limits on what a Claude Project, a ChatGPT project and Codex can hold (file count, file size, total size) and design to fit. Recommended default unless the limits rule it out:
@@ -174,6 +189,18 @@ Before you fix the format, check the current limits on what a Claude Project, a 
 7. Client-facing HTML is built in Phase 2 from these files, not during research.
 
 Choose a home for it in this project, such as a new top-level folder `12_Research_Programme/`, and give the folder map.
+
+### The format reference pack (make this in this session)
+
+Codex sessions need a model to copy, or each one will lay out its findings differently. Make a small pack of examples in the research folder, every file marked at the top "FORMAT EXAMPLE ONLY. Not facts. Do not cite.":
+
+1. One complete topic file in the knowledge-base format: header block, body, "Back to index", research credits, evidence labels in use.
+2. One workflow diagram in Mermaid, showing a person, the AI tool, the company library, their own folder and a work folder, with the direction each file moves.
+3. One stepped screenshot sequence: numbered action lines, each paired with a placeholder image named `topic-step-01.png` and a "You should see" line.
+4. One glossary entry and one prompt library card.
+5. One short do and don't pair from workstream D, so the writing standard is visible from the first research session.
+
+Every research prompt points at this pack and says "match this layout". Keep it short. It sets the format, not the visual polish. Polished client-facing explainers come in Phase 2, measured against CE's existing benchmarks: `11_Training_and_Adoption/Storage_Explainer/storage_explainer.html` and the Claude field guide.
 
 ### Each research prompt
 
@@ -235,13 +262,14 @@ Recommend a model and effort level for every session, on both sides. Pick the ch
 4. Never tell a user to copy company files into their own AI space.
 5. Field guides and other existing documents are never overwritten. Changes go into new, versioned files (Brad, 18 Nov 2026).
 6. No emojis. Plain "1." numbers, no boxed numbers. No Arial in documents.
-7. Say what is not checked and what could go wrong, every time.
+7. Anything a learner or client reads follows CE's Instructional Writing Standard (workstream D) and passes its mechanical check. It teaches. It never sells.
+8. Say what is not checked and what could go wrong, every time.
 
 ---
 
 ## 7. Before you finish
 
 1. Show Brad a one-page summary first: the workstreams, the number of sessions, the order, the live tests he must run, and the inputs he must supply for section 2C. Wait for his approval before writing all the prompts.
-2. Once he approves, write the files. Then re-open each one and check: every prompt has all nine parts from section 4; every session has a model, effort and tool; no file overwrote an existing one (`git status` shows only new files).
+2. Once he approves, write the files, including the format reference pack. Then re-open each one and check: every prompt has all nine parts from section 4; the pack has all five examples, each marked format only; workstream D is scheduled before any Phase 2 writing; every session has a model, effort and tool; no file overwrote an existing one (`git status` shows only new files).
 3. Commit the new files with a message that says why, and push, following the project's git rules.
 4. Close with the next session's prompt, model and effort.
