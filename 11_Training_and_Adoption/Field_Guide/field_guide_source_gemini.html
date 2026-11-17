@@ -232,23 +232,15 @@ footer.end{border-top:1px solid var(--rule);margin-top:64px;padding-top:20px;fon
 <!-- ============ STEP 2 ============ -->
 <section id="s2" aria-labelledby="s2-h">
   <div class="head"><div class="l"><span class="num">2</span><h2 id="s2-h">Build your folders</h2></div><div class="l"><span class="time">5 min</span><label class="tick"><input type="checkbox" id="done-s2"> Done</label></div></div>
-  <p>Your own Gemini files go in one folder in My Drive. Gemini builds it.</p>
+  <p>Your own Gemini files go in one folder in My Drive.</p>
   <ol class="do">
     <li><span>In your web browser, go to <code>drive.google.com</code>.</span></li>
     <li><span>Click <b>My Drive</b> on the left.</span></li>
-    <li><span>Click <b>Ask Gemini</b> at the top right.</span></li>
-    <li><span>Copy the Folder Builder below, paste it and press <kbd>Enter</kbd>.</span></li>
-    <li><span>Check the folders Gemini lists, then confirm.</span></li>
+    <li><span>Click <span class="path"><span class="key">New</span><span class="sep">›</span><span class="key">New folder</span></span>.</span></li>
+    <li><span>Name it <code>Gemini Workspace</code> and click <b>Create</b>.</span></li>
+    <li><span>Open <code>Gemini Workspace</code>.</span></li>
+    <li><span>Make four folders the same way: <code>01 About Me</code>, <code>02 Briefings</code>, <code>03 Templates</code>, <code>04 Drop Zone</code>.</span></li>
   </ol>
-  <div class="copy short">
-    <header><div><b>Folder Builder</b><small>Paste into Ask Gemini in Google Drive</small></div><button type="button" class="copybtn">Copy</button></header>
-<pre><code>In My Drive, create a new folder called "Gemini Workspace". Inside it, create these four folders:
-01 About Me
-02 Briefings
-03 Templates
-04 Drop Zone
-Do not move, rename or delete anything else.</code></pre>
-  </div>
   <div class="see"><span class="lab">You should see</span><p>A folder called <code>Gemini Workspace</code> in My Drive, with four folders inside, <code>01 About Me</code> to <code>04 Drop Zone</code>.</p></div>
 </section>
 
@@ -341,7 +333,8 @@ Give me a short note to paste into a new chat: what we did, decisions and why, f
     <li><span>Answer each question. Type <code>skip</code> to move on.</span></li>
     <li><span>To stop, type <code>pause</code>. Later, paste Gemini's note into a new chat with your Gem.</span></li>
     <li><span>At the end, click <b>Export to Docs</b> on the About me document.</span></li>
-    <li><span>In Drive, ask Ask Gemini: <code>Move my newest Doc into Gemini Workspace / 01 About Me and name it About me</code></span></li>
+    <li><span>In Drive, drag the new Doc from My Drive into <code>Gemini Workspace</code> › <code>01 About Me</code>.</span></li>
+    <li><span>Right-click it, choose <b>Rename</b>, and name it <code>About me</code>.</span></li>
     <li><span>Edit your Gem. Under <b>Knowledge</b>, add <code>About me</code> from Drive, then click <b>Save</b>.</span></li>
   </ol>
   <div class="copy long">
@@ -474,7 +467,7 @@ Use only the files in your knowledge and what I give you. Mark anything you are 
       <tr><td>Email replies</td><td>Your Gmail, once you paste and send them. Gemini saves no drafts.</td></tr>
       <tr><td>The Rulebook and AI policy</td><td>Your company library, in Shared drives.</td></tr>
       <tr><td>Old chats</td><td>The left side of Gemini. Search by a word you remember.</td></tr>
-      <tr><td>Anything else in Drive</td><td>Ask Ask Gemini in Drive: "Where is the Kauri Road quote letter?"</td></tr>
+      <tr><td>Anything else in Drive</td><td>Type a word you remember into <b>Search in Drive</b> at the top of Google Drive.</td></tr>
     </tbody>
   </table></div>
 </section>
@@ -542,7 +535,6 @@ Use only the files in your knowledge and what I give you. Mark anything you are 
     <thead><tr><th scope="col">What happened</th><th scope="col">What to do</th></tr></thead>
     <tbody>
       <tr><td>Gemini can't see your email or calendar</td><td>Start with "Using Gmail" or "Using Google Calendar". If it still can't, tell Clarity Engine.</td></tr>
-      <tr><td>Ask Gemini made only some of the folders</td><td>Ask again for the missing ones, or click <span class="path"><span class="key">New</span><span class="sep">›</span><span class="key">Folder</span></span> in Drive and make them.</td></tr>
       <tr><td>A command did nothing</td><td>Check you are in a chat with your Gem, not plain Gemini.</td></tr>
       <tr><td>Gemini doesn't know your rules or voice</td><td>Check <code>About me</code> is under your Gem's Knowledge.</td></tr>
       <tr><td>Your Gem missed a new file</td><td>Add the file to the Gem's Knowledge. A Gem reads only the files you add.</td></tr>
@@ -576,7 +568,7 @@ Use only the files in your knowledge and what I give you. Mark anything you are 
     <div><dt>Prompt</dt><dd>What you type to Gemini.</dd></div>
     <div><dt>Rulebook</dt><dd>The company's rules for AI, in the company library. Your Gem reads it.</dd></div>
     <div><dt>About me</dt><dd>Your profile, voice and lessons, made in Step 5.</dd></div>
-    <div><dt>Ask Gemini in Drive</dt><dd>The Gemini panel inside Google Drive. It can make folders and move files.</dd></div>
+    <div><dt>Ask Gemini in Drive</dt><dd>The Gemini panel inside Google Drive. It reads the files in one folder at a time.</dd></div>
     <div><dt>Command</dt><dd>A few words like log this that run a set of steps.</dd></div>
     <div><dt>Export to Docs</dt><dd>Turns a Gemini answer into a Google Doc.</dd></div>
     <div><dt>Shared drive</dt><dd>Team storage in Google Drive. The company library is one.</dd></div>
