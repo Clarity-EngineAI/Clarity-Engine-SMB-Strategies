@@ -21,6 +21,10 @@ You produce four things, all as new files. Never overwrite an existing file in t
 
 Stop after these four. Do not start the research yourself, and do not edit the field guides.
 
+This whole programme is planning and new work. Nothing existing is overwritten or changed: not the guides, not the brand files, not the website.
+
+**Session size.** Your plan must also schedule two more design jobs, workstreams F (brand and document template) and G (website). Both are too big to fit into this session alongside the plan. Write their prompts here, recommend Fable 5.2 or Opus 5.5 for each with a reason, and place them in the sequence. If you judge the brand assessment small enough to start here without crowding the plan, say so in the one-page summary and let Brad decide.
+
 ---
 
 ## 1. Background you need
@@ -74,6 +78,8 @@ Browser and cloud features count only where the desktop route depends on them, o
    - `00_Governance/CE-005_SERVICE_AND_DISCOVERY_PLAN.md`
    - `01_Brand_System/Current/GUIDE_AND_DOCUMENT_STYLE.md`
    - `AGENTS.md` (how Codex works in this project)
+   - `12_Business/` (Finance, Marketing, Operations, Sales): skim for what exists, for workstream C
+   - For workstreams F and G only (the prompts you write for them should list these): `01_Brand_System/CURRENT_DESIGN_GUIDE.md`, `01_Brand_System/BRAND_REGISTER.md`, `01_Brand_System/Current/`, `01_Brand_System/Website_Mockup_v13_Document_Style/`, `00_Governance/Reviews/CE-WEBSTRATEGY-20261029-4200/WEBSITE_STRATEGY.md`, `09_Document_Templates/`
 
 Skim the field guides for the ChatGPT, Copilot and Gemini versions in the same folder. Read only what you need.
 
@@ -141,6 +147,44 @@ Every Phase 2 prompt that produces learner or client material must load this sta
 
 Add any that earn their place, and say why. Candidates: staff offboarding (what leaves with a person), backup and recovery, data residency, shadow AI (staff using personal accounts), measuring adoption and return on investment, accessibility, Māori data considerations, insurance and liability, CE's own terms and disclaimers, incident response, vendor lock-in and how to leave a provider, cost per seat compared across providers.
 
+Also plan for these, which Brad has not asked for but the programme needs:
+
+1. **Keeping it current.** The products change monthly. Who re-checks each topic after the programme ends, how often, and how a change flows into the guides.
+2. **A decision log.** One file recording each approved decision (brand, template, writing standard, offer), so settled choices are not reopened. This is the cure for going round in circles.
+3. **A budget and stop rule** for each phase: the most time and usage it may take before Brad reviews.
+4. **A pilot.** Run the first setup playbook and guides with one friendly client before selling them.
+5. **CE uses it first.** Brad's own business runs on the same setup, which proves the workflows and supplies the screenshots.
+6. **The assess stage.** CE's service starts with assessing a client. Plan the discovery questions and assessment tool that come before setup.
+
+### F. Brand assessment and the CE document template system
+
+Brad's words: "We are building a solid base once and for all and going to get this thing right finally. No more going round in circles with document design, copy quality and style."
+
+**Do not follow the project's current branding rules.** Assess them instead. This overrides the project's usual rule that brand choices come only from `01_Brand_System/Current/`. The output is a proposal for Brad to approve. Nothing in the brand folder changes.
+
+1. **Assess the current brand as it stands:** logo, colours, fonts, the document and guide style, the slides, and how consistently they are used across the project's real documents. Say what works, what does not, and why, against professional brand and document-design practice, with sources. Recommend changes, each with its reason and its cost to apply.
+2. **Design the CE document template system.** One base template every CE document uses, showing every element that can appear, each with the rules for its use: title block, document label, headings, body text, numbered steps, "You should see" check, Stop and safety note, tip, table, copy box for prompts, diagram frame, screenshot with step caption, glossary entry, prompt card, research credits, footer, page numbers, version and date.
+3. **Provider marking.** A document about one provider carries that provider's logo at the top right and a clear label saying which provider and product it covers (for example "Anthropic: Claude Desktop and Cowork"). Use official logo files from each provider's brand or press page.
+4. **Colour code per provider**, so Brad can tell at a glance which provider a document covers: one colour each for Anthropic, OpenAI, Google and Microsoft, plus one for General Information and one for CE's own business documents. Colour is never the only signal; the label and logo carry it too. Check every colour for contrast (WCAG AA) and for colour-blind readers. Say whether to echo each provider's own colours or keep CE's palette, and why.
+5. **Formats.** Decide which formats the template must exist in, from how CE works and what clients use: likely HTML (guides in a browser), Word and Google Docs, PowerPoint and Google Slides, and PDF for print. Specify each. Phase 2 builds them.
+6. **Client branding.** Decide how a document looks when CE delivers it to a client's staff: CE-branded, client-branded, or co-branded. Recommend one with reasons.
+7. **The template specimen:** one page that shows every element in use with its rule beside it, in every provider colour. This is the reference all Phase 2 work is checked against.
+
+The writing inside the template follows workstream D. F and D together make one standard: how it looks and how it reads.
+
+### G. Website assessment
+
+Assess the Clarity Engine website: its strategy, the offer, the content, the design, and what to improve or add. Brad is open to a restart with a new look and a fully rewritten content strategy if that is the better path.
+
+1. Start from what exists: the v13 home page mockup, the written strategy (not yet approved), and the brand assessment from F. Check for a live site and say whether one exists.
+2. Judge it as a buyer would: a NZ SMB owner who is new to AI. Can they tell what CE does, why it matters, what it costs, and what to do next?
+3. Compare against credible competitors and good small-consultancy sites, with sources.
+4. Recommend one path: keep and fix, or restart. Give the reasons, the cons, and the rough effort.
+5. Order matters: the offer and prices come from workstream C, and the look from F. Schedule G's final strategy after both, with an early assessment of the current site allowed before them.
+
+Planning only. No website page changes.
+
+
 ---
 
 ## 3. How sure a fact must be
@@ -188,7 +232,16 @@ Before you fix the format, check the current limits on what a Claude Project, a 
 6. One glossary per project, plus a combined glossary in General Information.
 7. Client-facing HTML is built in Phase 2 from these files, not during research.
 
-Choose a home for it in this project, such as a new top-level folder `12_Research_Programme/`, and give the folder map.
+Choose a home for it in this project and give the folder map. `12_Business/` already exists in the main folder, so check the top-level names in both the main folder and this worktree and pick a free one (for example `13_Research_Programme/`).
+
+### The project content map
+
+Map exactly what goes into each of the six projects at the end, in two stages:
+
+1. **After Phase 1 (knowledge):** which research files load into the Anthropic, OpenAI, Google, Microsoft and General Information projects.
+2. **After Phase 2 (business assets):** which finished assets go where: setup playbooks, client guides, training materials, prompt libraries, policy templates, pricing and service packages, back-end tools, the document template set. Say which project each belongs in, including Processed Work.
+
+For each project: its purpose, its instructions (what the AI in that project should do with the files), the file list, and how it stays inside that product's limits. Show it as a table in the plan and as a diagram in Brad's project guide. Say how a file moves from research to processed work, and who updates a project when a product changes.
 
 ### The format reference pack (make this in this session)
 
@@ -222,7 +275,7 @@ This is the whole project plan, written as a user guide for Brad. He follows it 
 
 Format:
 
-1. One HTML page, self-contained, opened in Chrome. Use the CE guide layout from `11_Training_and_Adoption/Field_Guide/field_guide_source.html`: contents list, numbered steps, a time on each step, a Done tick on each step, a "You should see" line after each step, and saved progress. Brand fonts and colours from `01_Brand_System/Current/` (see `GUIDE_AND_DOCUMENT_STYLE.md`). No Arial. Must read at 320 px wide.
+1. One HTML page, self-contained, opened in Chrome. Use the CE guide layout from `11_Training_and_Adoption/Field_Guide/field_guide_source.html`: contents list, numbered steps, a time on each step, a Done tick on each step, a "You should see" line after each step, and saved progress. The new template (workstream F) does not exist yet, so use a plain temporary look: black on white, one readable font that is not Arial, and mark the page "temporary look". It moves into the new template once Brad approves it. No Arial. Must read at 320 px wide.
 2. Workstream D has not run yet, so follow the instructional principles in section 2D now, plus `00_Governance/USER_GUIDE_FORMAT.md`, `00_Governance/WRITING_RULES.md` and the direction note. Numbered action lines, one action per line, no explaining paragraphs, no selling.
 3. Steps grouped by phase. For each session step: which app to open, which model and effort to choose, which prompt file to paste (as a full path), where the output lands, and how Brad knows it worked.
 4. Mark clearly the steps that need Brad's own accounts, money, decisions or numbers (the section 2C inputs).
@@ -279,7 +332,7 @@ Recommend a model and effort level for every session, on both sides. Pick the ch
 3. Training teaches good AI use. Setup jobs (admin settings, connecting storage, shared projects) are done once by CE and are not taught as menu clicks.
 4. Never tell a user to copy company files into their own AI space.
 5. Field guides and other existing documents are never overwritten. Changes go into new, versioned files (Brad, 18 Nov 2026).
-6. No emojis. Plain "1." numbers, no boxed numbers. No Arial in documents.
+6. No emojis. Plain "1." numbers, no boxed numbers. No Arial in documents. Once Brad approves the template from workstream F, every document uses it. Until then, mark any styled output as temporary.
 7. Anything a learner or client reads follows CE's Instructional Writing Standard (workstream D) and passes its mechanical check. It teaches. It never sells.
 8. Say what is not checked and what could go wrong, every time.
 
@@ -288,6 +341,6 @@ Recommend a model and effort level for every session, on both sides. Pick the ch
 ## 7. Before you finish
 
 1. Show Brad a one-page summary first: the workstreams, the number of sessions, the order, the live tests he must run, and the inputs he must supply for section 2C. Wait for his approval before writing all the prompts.
-2. Once he approves, write the files, including the format reference pack. Then re-open each one and check: every prompt has all nine parts from section 4; the pack has all five examples, each marked format only; the project guide has its four diagrams, a Done tick and a "You should see" line on every step, and no sideways scroll at 320 px; workstream D is scheduled before any Phase 2 writing; every session has a model, effort and tool; no file overwrote an existing one (`git status` shows only new files).
+2. Once he approves, write the files, including the format reference pack. Then re-open each one and check: every prompt has all nine parts from section 4; the pack has all five examples, each marked format only; the project guide has its four diagrams, a Done tick and a "You should see" line on every step, and no sideways scroll at 320 px; workstream D is scheduled before any Phase 2 writing; the prompts for workstreams F and G exist and sit in the sequence; the project content map covers all six projects at both stages; every session has a model, effort and tool; no file overwrote an existing one (`git status` shows only new files).
 3. Commit the new files with a message that says why, and push, following the project's git rules.
 4. Close with the next session's prompt, model and effort.
