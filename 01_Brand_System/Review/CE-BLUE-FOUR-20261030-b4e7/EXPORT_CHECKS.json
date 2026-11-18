@@ -1,0 +1,58 @@
+{
+  "exports": [
+    {
+      "id": "01-tradesperson-in-van",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "03-consultant-and-builder-onsite",
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "id": "04-dentist-and-patient",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "id": "11-cafe-owner-at-counter",
+      "width": 1536,
+      "height": 1024
+    }
+  ],
+  "referencePixelComparison": {
+    "width": 1536,
+    "height": 1024,
+    "differingChannels": 0
+  },
+  "sources_unchanged": true,
+  "png_verify": "pass",
+  "final_browser_findings": [
+    {
+      "level": "WARN",
+      "id": "first-action",
+      "width": 1440,
+      "message": "No visible button in the first screen.",
+      "fix": "Give the one primary action a real button in the first screen (a filled or solid-bordered control, 44px or taller), not only a link in the navigation.",
+      "alsoAt": [
+        768,
+        390
+      ]
+    },
+    {
+      "level": "WARN",
+      "id": "no-footage",
+      "width": 1440,
+      "message": "No video anywhere on the page.",
+      "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+    }
+  ],
+  "source_lint": "0 FAIL, 0 WARN",
+  "screenshots_visually_inspected": [
+    "desktop-page-01.jpg",
+    "desktop-page-02.jpg",
+    "tablet-page-01.jpg",
+    "mobile-page-01.jpg"
+  ]
+}
