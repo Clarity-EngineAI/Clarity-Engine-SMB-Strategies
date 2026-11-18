@@ -1,0 +1,25 @@
+{
+  "files": [
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/BACKGROUND.md",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/BROWSER_CHECKS.json",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/DOWNLOAD_CHECKS.json",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/FINAL_EXPORT_CHECKS.json",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/PILOT_REVIEW.md",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/PREFLIGHT.json",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/RECIPES.md",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/SHARED_UPDATES_PENDING.md",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/SOURCES.json",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/VISUAL_REVIEW.md",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/index.html",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/recipes.json",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/render.py",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/review.css",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/pilot/v1/recipes.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-30-RICH-PHOTOS-c8f1_COMPLETE.md",
+    "00_Governance/Sessions/Prompts/2026-10-30-RICH-PHOTOS-c8f1_REVIEW.md",
+    "01_Brand_System/Review/CE-RICH-PHOTOS-20261030-c8f1/INCLUSION.json"
+  ],
+  "eligibility": "new neutral original code, review prose and checks; no secrets or private client content; generated code/prose authored in this task",
+  "exclusions": "all PNG/JPG/ZIP/font files, unrelated work, dirty shared records; photographic redistribution unconfirmed",
+  "review": "All included text read back; code run and recipe/links inspected. Binary media kept local. Two-commit finite save."
+}
