@@ -44,7 +44,13 @@ Files selected for saving:
 1. `USER_GUIDE.md`
 1. `00_Governance/Sessions/Checkpoints/2026-11-18-SESSION_ROUTING-4a7d_MAIN_CHECKOUT.patch`
 
-Scoped save verification: pending. The live research checkout will retain these applied routing edits; saving on a separate codex branch is not a merge into its claude branch. This is not a complete backup of the older workspace.
+Scoped save verification: content commit `994600b12afc9e0b6befa2cfa76ee6b2a970ae09` is pushed to private repository `Clarity-EngineAI/Clarity-Engine-SMB-Strategies`, branch `codex/research-session-routing-20261118-4a7d`. `git ls-remote --heads origin refs/heads/codex/research-session-routing-20261118-4a7d` returned:
+
+```text
+994600b12afc9e0b6befa2cfa76ee6b2a970ae09	refs/heads/codex/research-session-routing-20261118-4a7d
+```
+
+A subsequent `git fetch --no-tags origin codex/research-session-routing-20261118-4a7d` returned the same FETCH_HEAD. All 14 explicit saved paths matched their network-fetched Git contents and live worktree files. All eight protected main files still match their original fingerprints. No executable custom hooks or tracked GitHub workflows were present in the save base. The final receipt is saved in one further bounded commit; its own hash is checked after pushing rather than embedded recursively. The live research checkout will retain these applied routing edits; saving on a separate codex branch is not a merge into its claude branch. This is not a complete backup of the older workspace.
 
 ## Next task and gate
 
