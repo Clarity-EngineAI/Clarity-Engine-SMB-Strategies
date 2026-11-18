@@ -1,13 +1,18 @@
-# Where things stand: the new lesson layout is built for every lesson; Brad's review is next
+# Clarity Engine: research-programme handover
 
-In plain words: the lesson 1 layout Brad signed off on 15 Nov 2026 now runs in the real builder for the start page and all ten lessons, with the new voice lesson; Brad reviews the three samples next.
+In plain words: continue from the research queue. Do not resume the older training review from the previous handover.
 
-Work in `.claude/worktrees/chatgpt-business/` (branch `claude/form-platforms-chatgpt-20261030`). The copy of this file in the main folder is a stop notice that points here. Older blocks are in git history and `00_Governance/Archive/2026-11-14_NEXT_SESSION_history.md`; do not resume from them.
+- Working folder: `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business`.
+- Current state: S01 Done; independent review not yet recorded. Check `13_Research_Programme/STATUS.md` again before starting.
+- Next task: S02, review the two checkers. Its need is S01 Done. A Done result does not mean PASS.
+- Exact task: [S02_review-the-checkers.md](../13_Research_Programme/Prompts/S02_review-the-checkers.md).
+- Evidence: [R-S01.md](../13_Research_Programme/Handoff/Results/R-S01.md).
+- Copyable handover: [00_Governance/Sessions/Prompts/2026-11-18-S02_RESEARCH_REVIEW-4a7d.md](Sessions/Prompts/2026-11-18-S02_RESEARCH_REVIEW-4a7d.md).
+- Rule and clean-workspace recommendation: [SESSION_ROUTING.md](../13_Research_Programme/SESSION_ROUTING.md).
+- Older training-review handover: [00_Governance/Archive/2026-11-18_NEXT_SESSION_before_research_routing.md](Archive/2026-11-18_NEXT_SESSION_before_research_routing.md). It is retained separately and has not been cancelled or approved by this routing change.
 
-Done this session: builder, lesson packs, rules file (checks 2, 10, 11, 13, 16, 19, 20 changed, check 22 added) and tests rewritten. 276 tests pass. Samples in `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAININGREDESIGN-APPLY-20261115/samples/`. Browser check passed in headless Chrome.
+Recommended next-session model: Sonnet 5.5, as specified by S02; picker availability not verified.
+Reasoning level: medium.
+Reason: S02 independently challenges finished scripts and tests.
 
-Not safe to build on: Brad has not seen lessons 2 to 10 in the new layout. Not tested in Safari, Edge, phones, printing, or with a real beginner or a real model.
-
-Next: Training redesign review: resume Clarity Engine from `00_Governance/Sessions/Prompts/2026-11-15-TRAINING_REDESIGN_REVIEW.md`. Your part: look at the three samples and say what to change.
-
-Model: Sonnet 5.5, medium effort, on Mac.
+Review the research checkers: read /Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business/13_Research_Programme/Prompts/S02_review-the-checkers.md and do exactly what it says.

@@ -1,0 +1,49 @@
+diff --git a/AGENTS.md b/AGENTS.md
+index f76f24e5..e9b0a9e4 100644
+--- a/AGENTS.md
++++ b/AGENTS.md
+@@ -2,0 +3,15 @@
++## SESSION ROUTING: named task before general handover
++
++Brad requested this rule on 18 November 2026 after a generic resume line sent Claude to older training work instead of the research programme.
++
++- A task file or programme named in Brad's current message selects the work. Read that task first, check its stated folder and queue, and follow its scope and hand-off. Do not select a different task from an older NEXT_SESSION, manifest entry or remembered chat.
++- For research-programme sessions, work in `/Users/admin/Developer/____Clarity Engine Business Setup/.claude/worktrees/chatgpt-business`. Use `13_Research_Programme/STATUS.md` for current state, the named file in `13_Research_Programme/Prompts/` for instructions, and the programme's result/review files for evidence. A Ready row still needs all its prerequisites. Never substitute Done for PASS.
++- A generic request to resume this project's current work routes to that research queue. If no named task is given, identify the first Ready row whose needs are met. If a row is Running or ownership is unclear, stop and clarify instead of starting a competing writer. Do not silently resume the older training review.
++- Every next-session message and saved handover must give the exact next task ID, full absolute task-file path, working folder, required predecessor result/review and approval gate. Start with the specific work title. Use "Read [full task-file path] and do exactly what it says." Never append the bare instruction "Resume Clarity Engine from 00_Governance/NEXT_SESSION.md" as a substitute or additional fallback.
++- Check that the offered task file exists and its queue row is eligible immediately before handing it over. Do not start a dependent task merely because you have written its next-session prompt.
++- Older work is retained reference, not an automatic task queue. Existing approvals, privacy limits, ownership and release gates still apply within their recorded scope. A newer approved programme controls its own sequence; it does not approve old proposals or cancel unrelated accepted decisions. Read older material only when needed and explicitly referenced for the active task.
++- The task's specific output list and hand-off take precedence over the general startup and close-out routes below. Do not add legacy governance outputs to a research session whose task forbids them. Never edit a file another assistant has unsaved changes in.
++- A clean workspace is a proposal until Brad approves its scope and carry-over list. Do not move, delete, copy the whole project, change branches for working sessions, cancel earlier approvals or publish as part of this routing rule.
++
++The programme's [routing and clean-workspace note](.claude/worktrees/chatgpt-business/13_Research_Programme/SESSION_ROUTING.md) records the boundary, checks and proposed next decision. In the older main checkout, that note is inside `.claude/worktrees/chatgpt-business/`.
++
+@@ -126 +141 @@ Framework installation, settings, automations and permission expansion need auth
+-1. Read 00_Governance/NEXT_SESSION.md.
++1. Apply SESSION ROUTING first. Read the named task and its queue. Use 00_Governance/NEXT_SESSION.md only as a routing pointer when no task was named.
+@@ -167,0 +183,2 @@ Brad authorised “Save routinely within agreed limits” on 13 October 2026. Fo
++Apply the named task's explicit hand-off first. The general steps below apply only when that task does not supply a narrower output list or a different hand-off.
++
+@@ -180 +197 @@ Every substantive task, pause, blockage or approval gate:
+-Start every next-session prompt with the specific work title, then the resume instruction on the same first line. Example: "Card storage test: resume Clarity Engine from 00_Governance/NEXT_SESSION.md." Put metadata and detail after that line. Use the same title-first wording wherever the next prompt is offered for copying. This is Brad's prompt-format instruction from 15 October 2026; do not guarantee the app's automatic chat title.
++Start every next-session prompt with the specific work title, then the resume instruction on the same first line. Example: "Review the research checkers: read [full absolute path to S02_review-the-checkers.md] and do exactly what it says." Put metadata and detail after that line. Use the same title-first wording wherever the next prompt is offered for copying. This is Brad's prompt-format instruction from 15 October 2026; do not guarantee the app's automatic chat title.
+@@ -186,2 +203 @@ Pending approval: next action is review. Never self-authorise dependent work. Pr
+-End with outcome, limitation or approval needed, model recommendation and:
+-Resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
++End with outcome, limitation or approval needed, model recommendation and the exact verified next task-file instruction required by SESSION ROUTING. Do not add the former generic resume footer.
+diff --git a/USER_GUIDE.md b/USER_GUIDE.md
+index a52bb063..dca2e6fe 100644
+--- a/USER_GUIDE.md
++++ b/USER_GUIDE.md
+@@ -2,0 +3,2 @@
++[Start the next research session in the current worktree](.claude/worktrees/chatgpt-business/11_Training_and_Adoption/User_Guide/research-sessions.md). Use the exact task prompt, not an older generic resume instruction.
++
+diff --git a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+index c467d841..98d2aed8 100644
+--- a/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
++++ b/00_Governance/CE-136_WORKFLOW_SKILL_OPPORTUNITIES.md
+@@ -0,0 +1,4 @@
++## 2026-11-18: task-specific handover correction, existing handover opportunity
++
++Evidence: after S01, a generic resume footer selected the older training handover instead of S02. Brad requested a permanent project rule. Smallest useful aid: explicit task-file handovers, checked queue prerequisites and corrected current pointers. Implemented in AGENTS.md, CLAUDE.md and the research worktree routing files, not a new skill. Benefit: avoid repeating task-selection failures; no time-saving claim. Upkeep: keep the queue and offered task path current. Normal check: named S02 and generic resume both reach the research queue without selecting training. Failure check: Done must not satisfy PASS, historical Next lines must not choose work, and occupied main files must remain unchanged. [Evidence and proposal](../.claude/worktrees/chatgpt-business/13_Research_Programme/SESSION_ROUTING.md). Fresh Claude-session behaviour remains untested. No agents, monitoring, skill installation or migration authorised by this observation.
++

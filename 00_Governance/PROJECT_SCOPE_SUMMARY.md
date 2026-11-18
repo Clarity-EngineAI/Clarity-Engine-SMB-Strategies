@@ -1,5 +1,9 @@
 # Clarity Engine | Clean handover and roles scope v0.36
 
+## Research-session routing boundary | 2026-11-18 | CE-SESSIONROUTE-20261118-4a7d
+
+Brad authorised a rule preventing generic resumes from selecting older work. A named task and its queue now select the session; the current generic route points to the research programme. Older work is retained reference, with earlier approvals and protection/release gates preserved. No wholesale reset, migration, deletion or cancellation is approved. [Routing and clean-workspace proposal](../13_Research_Programme/SESSION_ROUTING.md); [immutable request/scope checkpoint](Sessions/Checkpoints/2026-11-18-SESSION_ROUTING-4a7d.md). Next execution task remains S02; preparing a carry-over list is proposed after it.
+
 ## Training scope confirmed | Saturday 14 November 2026
 
 D-TRAINSCOPE-20261114: Brad confirmed the training scope plan. Four of the old nine topics taught setup work (settings, account instructions, project building, memory). They move to the setup service. Training keeps the habits of using AI well, in a new nine-topic list. Report: `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-TRAINSCOPE-REPLAN-20261114/TRAINING_SCOPE_REPLAN.md`. Four documents are rewritten next, then four setup steps are planned. Teaching requirements stay at Review until both are done.

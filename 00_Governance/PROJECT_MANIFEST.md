@@ -1,5 +1,12 @@
 # CLARITY ENGINE - MASTER BUILD MANIFEST
 
+## Session routing corrected | 2026-11-18 | CE-SESSIONROUTE-20261118-4a7d
+
+- Completed: named-task routing in AGENTS/CLAUDE; research handover corrected; previous training handover preserved unchanged. No queue state or checker changed.
+- Current/next: S02 independent checker review, if still eligible. S01 Done is not PASS.
+- Approval needed: none for the requested rule. Clean workspace/carry-over is a proposal only; no migration or deletion authority inferred.
+- Files/checks/limits: [00_Governance/Sessions/Checkpoints/2026-11-18-SESSION_ROUTING-4a7d.md](Sessions/Checkpoints/2026-11-18-SESSION_ROUTING-4a7d.md), [routing note](../13_Research_Programme/SESSION_ROUTING.md), [exact handover](Sessions/Prompts/2026-11-18-S02_RESEARCH_REVIEW-4a7d.md). Existing main-checkout edits remain untouched. Fresh Claude-session demonstration still pending.
+
 ## Second adversarial audit, part 2 | Saturday 14 November 2026, late night
 
 - CE-AUDIT2-20261114 part 2 Review, verdict DEFECTIVE: part 2 section of `02_Discovery/Review/CE-S137-LOCALBUILD-20261013-f8c1/revisions/CE-AUDIT2-20261114/REVIEW.md`. 20 findings (P2-01 to P2-20); no foundation check failed.
