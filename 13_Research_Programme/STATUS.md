@@ -12,7 +12,7 @@ These rows are cleared to run. Each one runs when everything in its Needs cell i
 
 | ID | Session | Tool | Model, effort | Needs | State | Result | Review | Date |
 |---|---|---|---|---|---|---|---|---|
-| S01 | Build the two checkers, with tests | Codex | GPT-6.2-Sol, medium | none | Ready | | | |
+| S01 | Build the two checkers, with tests | Codex | GPT-6.2-Sol, medium | none | Done | Handoff/Results/R-S01.md | | 2026-11-18 |
 | S02 | Review the checkers; try to break them | Claude Code | Sonnet 5.5, medium | S01 | Ready | | | |
 | S03 | Test-account plan: cheapest two-user route per provider, NZ prices, trials, which computers each app runs on | Codex | GPT-6.2-Sol, medium | S01 PASS | Ready | | | |
 | S04 | Screenshot pilot: can an agent capture five clean steps in the Claude desktop app | Codex with Computer Use, Brad present | GPT-6.1 Terra, medium | Brad at the Mac (Brad) | Ready | | | |
