@@ -1,0 +1,321 @@
+# Project context and source map
+
+Version: 1.34. Updated: 13 October 2026. Status: working navigation record.
+
+## Startup routing
+
+### Always read
+
+- `AGENTS.md`: stable operating rules.
+- `00_Governance/NEXT_SESSION.md`: compact current briefing and next single task.
+- `00_Governance/PROJECT_MANIFEST.md`: header and “Read for current task”, then named current-state sections, task rows and approval entries. This remains the authority.
+- This “Startup routing” section. The rest of this file is selective reference material.
+
+### Read for the current task
+
+**S134 content save verified:** `fcd3693158591c5674067993eb59628d37140d2c` on `codex/routine-saving-20261013-3f82`, 2026-10-13T16:09:25.366906+13:00. All thirty named content files match GitHub blobs and a fresh network clone, with readable Markdown/JSON. One six-path final receipt-record commit follows; 32 distinct files across this two-commit sequence. Its exact identifier belongs in chat and local FINAL_VERIFICATION.json. No further receipt commit. Receipt: `00_Governance/CE-134_GITHUB_SAVE_RECEIPT.md`. Next: Brad reviews `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/FORM_SIGN_OFF.md`. Baseline form code, detailed maps, three histories and client/mixed backlog remain local; this is a review save point, not complete backup.
+
+Current S134 route: CE-INTEGRATION-134 REVIEW; D-INT-134-a6d2. Integration gaps and concrete sign-off prepared in `02_Discovery/Review/CE-S134-INTEGRATION-20261013-a6d2/INTEGRATION_GAPS_REVIEW.md` and `FORM_SIGN_OFF.md`. One next task: Brad records exact acceptance or corrections. Existing treatment approvals preserved. Saving protects Review work; wider blueprint/build/client/release decisions remain separate. Current local form sources are not remotely covered merely because they exist in the main workspace. Baseline eligibility/save remains due before implementation. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-13-134-a6d2_INTEGRATION_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-13-134-a6d2_CE-R134-INTEGRATION.md`. Older current/next statements below are historical within this scope.
+
+**S133 scoped save verified:** Content `615bfb8207b05e5cb69487498e3713c35d55bb2d` verified on `codex/routine-saving-20261013-3f82` at 2026-10-13T15:39:55.693986+13:00; all twelve content files freshly restored from GitHub and matched. One final receipt-record commit saves six named paths; its identifier is reported in chat and local FINAL_VERIFICATION.json. Fourteen distinct files across two commits; no further receipt commit. See `00_Governance/CE-133_GITHUB_SAVE_RECEIPT.md`.
+
+Current S133 reusable-work coverage route: header/2.1/D-REUSE-133-c9e4/CE-REUSE-133/7.1. Current forms/core sources already preserved in main; all 159 definitions have blueprint candidates, with identifier-only limits recorded. Neutral discovery-session additions now captured in `02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md`. Review: `02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/REUSABLE_WORK_COVERAGE_REVIEW.md`. Three historical navigation files stay local by Brad's direct instruction; no classification question remains. Brad reviews the reusable-work coverage and neutral discovery-session additions, then records any corrections or the specific next implementation scope. Shared form/builder adoption remains separate.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md`.
+
+Current paused navigation-review route: header/2.1/D-SAVE-130-3f82/CE-NAVREVIEW-132/7.1. Review IN PROGRESS; checkpoint saved at Brad's explicit stop request. No historical file cleared, no Git upload this session. Local-only exception evidence: `00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVREVIEW_CHECKS/LOCAL_EXCEPTIONS.json`. Next: Continue the four-file historical navigation eligibility review from the saved S132 exception evidence; read remaining text in bounded sections, resolve actual inclusion uncertainty and save only cleared paths under D-SAVE-130-3f82.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_ELIGIBILITY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-132-7c42_CE-R132-NAVREVIEW.md`.
+
+**S131 final save verified:** `codex/routine-saving-20261013-3f82`, content `20b4959540db9361f34fc8f30d9d2ad247a9a292`, final record `3fae89fb166f5c122854332ba06d58166d977d8c`, 2026-10-13T15:00:29.101357+13:00. All fifteen named files match the final GitHub tree and fresh final clone. Draft PR #2 open; main and PR #1 unchanged. Details: `00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/FINAL_VERIFICATION.json`. Two-commit sequence complete; no further receipt commit.
+
+Current governance-save route: header/2.1/D-SAVE-130-3f82/CE-GOVSAVE-131/7.1; `00_Governance/CE-131_GOVERNANCE_SAVE_REVIEW.md`. Seven historical records reviewed, original bytes/status retained. Standing saving authority remains active; no repeated permission question. Current content save and thirteen-file fresh restore verified; final receipt-record commit reported separately. Full historical navigation and supporting evidence outside this group stay local. One next task: Review the full historical manifest, next-session pointer/index and project context for upload eligibility; save only cleared files and record exact exceptions under the standing policy.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVERNANCE_SAVE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-131-b61e_CE-R131-GOVSAVE.md`. Inclusion: `00_Governance/Sessions/Checkpoints/2026-10-13-131-b61e_GOVSAVE_CHECKS/INCLUSION.json`.
+
+**GitHub save verified:** `codex/routine-saving-20261013-3f82`, content `560d23ac758da2645aad2cdddffd87a95c8fa651`, final record `dbae570011b608cc65ed4e2e6db6fb088d3fd1f6`, 2026-10-13T14:45:20.483298+13:00. Twelve reviewed text/JSON files match the final GitHub tree and fresh remote checkout. Draft PR #2 remains open; main and PR #1 unchanged. Detailed local verification: `00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/FINAL_VERIFICATION.json`.
+
+Current routine-saving route: header/2.1/D-SAVE-130-3f82/CE-SAVING-130/7.1; `00_Governance/CE-130_ROUTINE_SAVING_POLICY.md`. Brad directly authorised “Save routinely within agreed limits” on 13 October 2026. Standing authority is active for reviewed eligible reusable files and session records only; do not request it again. First scoped save result: `00_Governance/CE-130_GITHUB_SAVE_RECEIPT.md` after verification. Full mixed-backlog clearance, private recovery setup and independent content/release gates remain unresolved. One next task after first verification: review and save the next eligible governance group. Earlier pending-saving-permission statements below are historical.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_ROUTINE_SAVING.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-130-3f82_CE-R130-SAVING.md`. Scope: `00_Governance/Sessions/Checkpoints/2026-10-13-130-3f82_SAVING_CHECKS/INCLUSION.json`. Remainder: `00_Governance/SAVING_STATUS.md`.
+
+Current GitHub strategy-review route: header/2.1/D-GIT-129-9d71/CE-GITHUB-STRATEGY-129/7.1; `00_Governance/CE-129_GITHUB_SAVING_STRATEGY_REVIEW.md`. Review complete; ten findings, strategy not ready for catch-up or complete-backup reliance. One next task: Brad reviews CE-129 and records the bounded saving, inclusion and separate recovery decisions before any catch-up upload. Latest explicit SonarCloud scope was completed: access removed only from this private repository; the other 31 current repositories retain access. Future repositories now require selection. Cancelled historical checks are not successful saving checks. No saving, content adoption, publication or settings authority inferred. Earlier next-task text below is historical where this current route applies.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-129-9d71_CE-R129-GITHUB-STRATEGY.md`. Evidence: `00_Governance/Sessions/Checkpoints/2026-10-13-129-9d71_GITHUB_STRATEGY_CHECKS/CHECKS.json`.
+
+Current record-reconciliation route: header/2.1/D-RECORDS-128-6e2a/CE-RECORDS-128/7.1; `00_Governance/CE-128_SESSION_RECORD_RECONCILIATION_REVIEW.md`. Recent S112-S127 records checked and missing S126 GitHub handover links repaired. One next task: Brad reviews CE-GITHUB-126 saving plan and bounded standing permission. No upload or ongoing permission inferred. S126 v1.1 corrections are already applied; exact wording/blueprint acceptance and restricted-trial adoption remain separate. Earlier current/next language below is historical where newer recorded decisions apply.
+
+Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-128-6e2a_SESSION_RECORD_RECONCILIATION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-128-6e2a_CE-R128-RECORDS.md`. GitHub plan: `00_Governance/CE-126_GITHUB_WORKFLOW_PLAN_REVIEW.md`. Original plan checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-126_GITHUB_WORKFLOW_PLAN.md`. Original plan prompt: `00_Governance/Sessions/Prompts/2026-10-13-126_CE-R126-GITHUB.md`. Read the plan for the exact proposed standing permission. Existing discovery/trial routes below retain their scope and independent gates.
+
+Current trial close-out: header/2.1/D-CTX-127-8f4c/CE-CTX-127/7.1; `10_Deployment_and_Testing/Trials/CE-S127-CONTEXT-20261013-8f4c/REVIEW.md`. Restricted installation and smoke checks complete, evidence REVIEW; interactive benefit unverified. One next task remains Brad review of the existing GitHub saving plan and standing permission. No Git upload, full-plugin, capture, broader source-access or adoption authority. Concurrent GitHub/discovery records and all independent gates preserved. Earlier routes below retain their scoped evidence.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-127-8f4c_CONTEXT_MODE_TRIAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-127-8f4c_CE-R127-CONTEXT.md`. Installation evidence is scoped to the trial and does not replace the existing GitHub or discovery decisions.
+
+Current workflow-correction route: header/2.1/D138/D137/D136/D128/D134/D135/CE-DISCOVERY-CORRECTIONS-126/Q-DISCOVERY-CORRECTIONS-126/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S126-CORRECTIONS-20261013-4c91/REVIEW.md`. F01/F02 applied under the current direct request in CE-DISCOVERY-WORKFLOW-124 v1.1 Review. One next task: exact-version wording and linked-treatment review. D128/D134/D135 retained; wider design/blueprint, implementation/client/master/action/release gates stay separate. Earlier routes below are historical and do not re-open preparation authority.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-126-4c91_WORKFLOW_CORRECTIONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-126-4c91_CE-R126-CORRECTIONS.md`. F01/F02 are applied. Review S126 v1.1 next; no exact-version acceptance or dependent authority inferred.
+
+Earlier routes below retain source history and former next actions.
+
+Current joint workflow review route: header/2.1/D137/D136/D128/D134/D135/CE-DISCOVERY-LINKED-125/Q-DISCOVERY-LINKED-125/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S125-LINKED-REVIEW-20261013-2a96/REVIEW.md`. Review complete; F01/F02 proposed corrections await Brad's scoped decisions. S124 unchanged. One next task: review these findings before any correction revision or exact-version acceptance. Wider design/blueprint, implementation/client/master/action/release gates stay separate. Earlier routes retain evidence and historical next actions.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-125-2a96_LINKED_WORKFLOW_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-125-2a96_CE-R125-LINKED.md`. Read S125 evidence/checks and S124 exact sources. No correction implementation or acceptance inferred.
+
+Earlier routes are historical to this inserted joint review.
+
+Current workflow-design revision route: header/2.1/D136/D128/D134/D135/CE-DISCOVERY-WORKFLOW-124/Q-DISCOVERY-WORKFLOW-124/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S124-WORKFLOWS-20261013-8f31/REVIEW.md`. Current direct request authorises a preserved local design revision, with diagram-design same-turn steering. One next task: review S124 exact wording, field treatments, structure and report/diagram-export requirements. Wider question-design/blueprint acceptance and implementation/client handling remain separate. R07/R08 accepted treatments stay resolved. Remaining S123 location/checking copy remains Review. Earlier routes preserve evidence and former next actions; this route is the current single review task.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-124-8f31_WORKFLOW_COLLECTION_DESIGN.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-124-8f31_CE-R124-WORKFLOWS.md`. Read the S124 linked review documents and Background/REVIEW_RECORD, exact maps and checks. Diagram skill application is written design only; before later generation resolve branding/profile scope. No implementation or client handling authorised.
+
+Current accepted-treatment revision route: header/2.1/D135/D134/D128/CE-DISCOVERY-TREATMENTS-123/Q-DISCOVERY-TREATMENTS-123/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S123-TREATMENTS-20261013-6b2f/REVIEW.md`. R07/R08 treatment decisions resolved and applied locally. One next task: Brad reviews the S123 revised wording, agreement and linked map, and records exact-version corrections or content acceptance; location and checking copy remain pending. Keep final question-design and blueprint acceptance separate. No implementation or client handling authorised. Earlier pending R07/R08 statements are historical, superseded only for these two treatments by D135. Other agreements and independent gates unchanged.
+
+Earlier routes below preserve their evidence and former next actions. Use the D135 route above for current review; do not re-request accepted treatments or the prior geographical-choice decision.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-123-6b2f_REVIEW_PERMISSION_TREATMENTS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-123-6b2f_CE-R123-TREATMENTS.md`. Read S123 current questions/agreement/explanation, Background/ACCEPTANCE_RECORD/PERMISSION_RECORD/COMMENT_RECORDS/WORDING_MAP/REVIEW_RECORD/CHECKS. R07/R08 accepted treatment decisions are resolved; new exact wording and location/checking copy remain Review. No implementation or client-information permission.
+
+Current missed-comment reconciliation route: header/2.1/D134/D128/CE-DISCOVERY-COMMENTS-122/Q-DISCOVERY-COMMENTS-122/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S122-COMMENTS-20261013-e881/COMMENT_RECONCILIATION.md`. All eight outcomes recorded; clear local review agreements applied; location/checking copy pending. One next task: Brad reviews exact limit/permission explanations and answers R07/R08. Earlier location-choice prompt is historical; no acceptance or dependent build. Independent gates unchanged.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-122-e881_DISCOVERY_COMMENT_RECONCILIATION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-122-e881_CE-R122-COMMENTS.md`. Read reconciliation, current question/workflow/explanation views and Background/COMMENT_RECORDS/WORDING_MAP/REVIEW_RECORD/CHECKS. R07/R08 decisions next; no implementation or actual client handling.
+
+Current meaning/permission choice route: header/2.1/D133/D128/CE-DISCOVERY-CHOICES-121/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S121-CHOICES-20261013-c744/DECISION_REVIEW.md`. Two required choices presented; no answers recorded. Review notes saved. One next task: Brad resolves location meaning and permission design. Then prepare agreed wording/maps for acceptance review within explicit scope. No acceptance or dependent build inferred. Earlier review routes remain evidence; independent gates unchanged.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-121-c744_MEANING_PERMISSION_CHOICES.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-121-c744_CE-R121-CHOICES.md`. Read the current choice review and Background/DECISION_RECORD/SESSION/CHECKS. Both questions pending. Preserve source packages and independent gates.
+
+Current question-correction/permission review route: header/2.1/D132/D128/CE-DISCOVERY-PREACCEPT-120/CE-DISCOVERY-QUESTION-119/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/revisions/CE-S120-PREACCEPT-20261013-90ef/REVIEW.md`. Eight targeted proposals and all fifteen finding dispositions complete for Review. One next task: Brad resolves location and records acceptance/corrections to C01-C08. No question-design/blueprint acceptance or dependent build inferred. Earlier direct acceptance-next pointers are historical; independent gates remain separate.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-13-120-90ef_QUESTION_PERMISSION_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-13-120-90ef_CE-R120-PREACCEPT.md`. Read the current review, exact correction proposals and Background/REVIEW_RECORD/CORRECTION_TRACE/CHECKS. One next task: Brad resolves location and records acceptance/corrections to C01-C08. Previous S119 direct sign-off wording remains historical to this review. Existing forms/blueprint unchanged; no dependent build.
+
+Current deep question-assessment route: header/2.1/D131/D128/CE-DISCOVERY-QUESTION-119/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S119-QUESTION-ASSESSMENT-20261012-5b74/REVIEW.md`. Assessments and wording proposals complete, Review. One next task: Brad reviews corrections before blueprint acceptance. Review completed is not sign-off. Parent blueprint and revised wording acceptance NOT CONFIRMED; no build/master/client/action/release authority. Earlier direct acceptance-next pointers are historical to this inserted assessment stage.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-119-5b74_QUESTION_ASSESSMENT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-119-5b74_CE-R119-QUESTION-ASSESSMENT.md`. Read the assessment, example rules, question wording and background findings/individual maps/checks. One next task: Brad reviews corrections before blueprint acceptance. The prior direct sign-off route is historical to this inserted assessment. No dependent build authorised.
+
+Current original-field blueprint route: header/2.1/D130/D128/CE-DISCOVERY-BLUEPRINT-117/Q-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S118-FIELD-BLUEPRINT-20261012-d4e7/REVIEW.md`. Blueprint complete, Review. One next task: Brad reviews and records acceptance/corrections. Previous IN PROGRESS/complete-mapping instructions below are historical. No acceptance, build, master/client/action or release authority inferred.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-118-d4e7_FIELD_BLUEPRINT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-118-d4e7_CE-R118-FIELD-BLUEPRINT.md`. Read the blueprint review, conditions, evidence/output requirements and background index/checks. Original-field planning is complete for Review. Brad review is the one next action; older complete-mapping/IN PROGRESS statements below are historical. D128 unchanged; no build/master/client/release authority.
+
+Current source reconciliation route: header/2.1/D129/CE-DISCOVERY-SOURCES-117/CE-DISCOVERY-BLUEPRINT-117/7.1; `02_Discovery/Review/CE-S117-SOURCE-RECONCILE-20261012-f2a8/REVIEW.md`. Source register and meaning/permission reconciliation complete, Review. Parent blueprint IN PROGRESS; one next task is the full original-field map under unchanged D128 authority. No full blueprint acceptance/build/master/client/release authority. Prior READY wording below is historical to the pre-reconciliation stage.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-117-f2a8_SOURCE_RECONCILIATION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-117-f2a8_CE-R117-SOURCE-RECONCILE.md`. Read source register, RC01-RC29 and comparison evidence before completing the individual field blueprint. Source stage complete; parent task IN PROGRESS under D128. Earlier READY/next-source-register wording below is historical. No build/client/master/release authority.
+
+Current planning authority route: header/2.1/D128/CE-PLANNING-AUTHORITY-116/CE-DISCOVERY-BLUEPRINT-117/Q-DEPENDENCY-REVIEW-115/7.1; `02_Discovery/Review/CE-S116-PLANNING-AUTHORITY-20261012-b7c9/REVIEW.md`. S114 basis and discovery views/non-AI treatment accepted for planning; original-field blueprint authorised under four S115 conditions. Prior pending planning statements below are historical, resolved only to this scope by D128. One next task: original-field blueprint, source register first. No build/master/client/release authority. Earlier sources and independent gates preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-116-b7c9_PLANNING_AUTHORITY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-116-b7c9_CE-R116-PLANNING-AUTHORITY.md`. Read S116 review/authority/request/checks, then S115 four conditions and S114 resolved sources. D128 resolves the earlier pending design/output/non-AI/blueprint-planning decisions to this scope. Start local source reconciliation next; source assets remain preserved, blueprint acceptance/build scope separate.
+
+Current dependency review route: header/2.1/D127/CE-DEPENDENCY-REVIEW-115/Q-DEPENDENCY-REVIEW-115/7.1; `02_Discovery/Review/CE-S115-DEPENDENCY-REVIEW-20261012-a6d2/REVIEW.md`. Review complete; recommend conditional planning authority. Brad records acceptance/corrections and separate blueprint progression next. No blueprint/build/adoption/client authority inferred; originals and independent gates preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-115-a6d2_DEPENDENCY_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-115-a6d2_CE-R115-DEPENDENCY-REVIEW.md`. Read the short S115 review and its background assessment/checks. Pending Brad decision; no original-field blueprint is active. S114 remains preserved as the design candidate.
+
+Current discovery resolution route: header/2.1/D126/CE-DISCOVERY-RESOLVE-114/Q-DISCOVERY-RESOLVE-114/7.1; `02_Discovery/Review/CE-S114-DISCOVERY-RESOLVE-20261012-72fa/REVIEW.md`. Concrete finding treatments and evidence dependencies complete, Review. Brad reviews before full original-field blueprint progression. No strategy acceptance, build/adoption or client-action authority inferred; separate BOOST review/authority preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-114-72fa_DISCOVERY_RESOLUTION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-114-72fa_CE-R114-DISCOVERY-RESOLVE.md`. Read the resolution, rules, document dependencies and Background/ source/authority/trace/scenario/check records. Current next action is review; complete original-field mapping and later implementation remain separate.
+
+Current reusable discovery audit route: header/2.1/D125/CE-DISCOVERY-AUDIT-113/7.1; `02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/REVIEW.md`. Review of S112 strategy complete: 18 improvements, conditional/evidence/document map and desk checks. Brad reviews findings in a new session before the full blueprint. No build/adoption authority; separate BOOST approval/review preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-113-cb79_DISCOVERY_AUDIT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-113-cb79_CE-R113-DISCOVERY-AUDIT.md`. Evidence/authority/trace data: `02_Discovery/Review/CE-S113-DISCOVERY-AUDIT-20261012-cb79/Background/`. This completed pre-blueprint audit does not replace the complete original-field mapping task or approve implementation.
+
+Current BOOST implementation route: header/2.1/D124/CE-BOOST-IMPLEMENT-112-6d48/7.1; `02_Discovery/Review/CE-S112-BOOST-IMPLEMENT-20261012-6d48/REVIEW.md`. Local S111 design/implementation approved; finished form and manual report await review. Neutral solo/team planning and master/client/distribution gates stay separate.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-112-6d48_BOOST_IMPLEMENTATION.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-112-6d48_CE-R112-BOOST-IMPLEMENT.md`. Read the package review/background/checks. S111 local design and implementation scope are approved; finished assets remain Review. The separate CE-S112-DISCOVERY-20261012-9c27 strategy and prior sources are preserved.
+
+Current reusable discovery strategy route: header/2.1/D123/CE-DISCOVERY-112/7.1; `02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/STRATEGY_REVIEW.md`. Brad reviews the two versions, three parts and initial outputs before the detailed blueprint. Planning only; no form/report generation build or master adoption. Earlier BOOST and independent gates remain preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-112-9c27_DISCOVERY_STRATEGY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-112-9c27_CE-R112-DISCOVERY.md`. Initial strategy only. Supporting record: `02_Discovery/Review/CE-S112-DISCOVERY-20261012-9c27/Background/DESIGN_BASIS_REVIEW.md`; checks/authority alongside. Detailed question mapping remains future work.
+
+Preserved S111 proposal route: D122; accepted for local isolated BOOST implementation by D124. The original proposal is unchanged. Implementation review uses the latest route above; external/master/client authority remains separate.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-111-3e91_BOOST_DISCOVERY_REPORT_PROPOSAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-111-3e91_CE-R111-BOOST-GROWTH.md`. Read the complete updated audit, question design, worked examples/material list, sample report and linked assumptions. S108 form/S110 proposal unchanged; implementation waits for review.
+
+Preserved S110 BOOST workflow proposal route: header/2.1/D121/CE-BOOST-FLOW-110/7.1; `02_Discovery/Review/CE-S110-BOOST-FLOW-20261012-c6d2/PROPOSAL_REVIEW.md`. This chat returns recommendations under the current user request. No larger form redesign or adoption is complete.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-110-c6d2_BOOST_WORKFLOW_PROPOSAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-110-c6d2_CE-R110-BOOST-FLOW.md`. Read the field audit and linked review record for all proposed treatments, authority and limits. S108 form unchanged.
+
+Current catalogue layout route: header/2.1/D120/CE-DOC-109/7.1; `01_Brand_System/Review/CE-S109-CATALOGUE-20261012-f19c/REVIEW.md`. This supersedes only the earlier catalogue layout candidate for the requested pages; the original complete system and BOOST review routes remain independent.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-109-f19c_CATALOGUE_LAYOUT.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-109-f19c_CE-R109-CATALOGUE.md`. Other session routes remain independent.
+
+Current BOOST current-style route: `02_Discovery/Review/CE-S108-BOOST-20261012-e42a/REVIEW.md`. CE-S108-BOOST-20261012-e42a, D119, all assets Review. One next task: Brad reviews the completed outputs and records acceptance/corrections. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-108-e42a_BOOST_CURRENT_STYLE_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-108-e42a_CE-R108-BOOST-REVIEW.md`. Source authority, font hold, persistence, visual evidence and isolated/shared boundaries are linked in the review. Earlier independent routes remain below.
+
+Current DOCREFINE route: header/2.1/D118/CE-DOC-107/CE-DOC-106/CE-012/CE-013/Q13/7.1; `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/revisions/CE-S107-DOCREFINE-20261012-bb53/REVIEW.md` and `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/REVIEW_INDEX.html`. Three user-requested catalogue corrections complete; v1.0.1 Review. One next task: Brad reviews the complete revised system and records acceptance/corrections. v1.0.0 preserved; no adoption or publication.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-107-bb53_DOCUMENT_CATALOGUE_CORRECTIONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-107-bb53_CE-R107-DOCREFINE.md`. Latest correction review/checks/readback: `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/revisions/CE-S107-DOCREFINE-20261012-bb53/`. Complete system specification and fonts/licence records remain in `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/`. Current version is v1.0.1; v1.0.0 is preserved in versions/1.0.0. Earlier decisions remain independent.
+
+Preserved original DOCUMENT-SYSTEM route: header/2.1/D117/CE-DOC-106/CE-012/CE-013/Q13/7.1; `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/REVIEW_INDEX.html`. Complete local design/templates/exports/testing for Review. One next task: Brad reviews the complete system and records acceptance or specific corrections. No master adoption or publication. Earlier independent routes remain preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-106-a91c_DOCUMENT_SYSTEM_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-106-a91c_CE-R106-DOCSYSTEM.md`. Complete specification, source map and typography evidence are in `01_Brand_System/Review/CE-S106-DOCSYSTEM-20261012-a91c/background/`; final checks in checks/. All 688 protected source hashes match. No adoption or font-distribution entitlement is inferred.
+
+Current TOOL-SCOPE route: header/2.1/D116/CE-TOOL-105/Q19/7.1; `06_Project_Architecture/Assessments/CE-TOOL-105_SCOPE_REVIEW.md` and `06_Project_Architecture/Assessments/CE-TOOL-105_BACKGROUND_REVIEW.md`. Research/cost assessment complete, Review. Brad reviews scope and proposed pilot conditions next. No build, connection, installation, settings, spend or publication authority. Earlier independent gates remain preserved.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-105_REUSABLE_TOOL_SCOPE.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-105_CE-R105-TOOL-SCOPE.md`. One next task: Brad reviews scope, assumptions, costs and pilot conditions. Review does not approve tests or implementation.
+
+Current BOOST single-operator review route: header/2.1/D115/CE-BOOST-104-7f3a/7.1; `02_Discovery/Review/CE-S104-BOOST-20261012-7f3a/REVIEW.md`. The current user request is active for this chat; complete isolated outputs wait for Brad review. Earlier chats retain their separate pending decisions below.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-104-7f3a_BOOST_FORM_REVIEW.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-104-7f3a_CE-R104-BOOST-REVIEW.md`. One next task: Brad reviews completed isolated assets. Original pack/masters remain unchanged; font embedding awaits purchase-specific evidence. Earlier source routes below belong to their separate decisions.
+
+Current FEASIBILITY route: header/2.1/D114/CE-UI-103/Q18/7.1; `06_Project_Architecture/Assessments/CE-UI-103_PLATFORM_ASSESSMENT_REVIEW.md` and `06_Project_Architecture/Assessments/CE-UI-103_BACKGROUND_REVIEW.md`. Research complete. Brad reviews the assessment and proposed bounded pilot next. No implementation or account-change authority. Earlier design routes retain their separate gates.
+
+Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-103_PLATFORM_INTERFACE_FEASIBILITY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-103_CE-R103-FEASIBILITY.md`. Recommendation: bounded preparation-only pilot first, pending Brad review. Existing foundation review is preserved below.
+
+Current FOUNDATION route: header/2.1/D112–D113/CE-FOUNDATION-102/7.1; `01_Brand_System/Review/CE-S102-FOUNDATIONS/FOUNDATIONS.md` and `01_Brand_System/Review/CE-S102-FOUNDATIONS/APPROVAL_RECORD.md`. A is approved for the staged direction. Review new foundations for Stage 3 next; logo unchanged pending Brad's file. No live systems or publication.
+
+Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-102_FOUNDATIONS_AND_TYPE_APPROVAL.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-102_CE-R102-FOUNDATIONS.md`. Visuals and checks: `01_Brand_System/Review/CE-S102-FOUNDATIONS/`. Prior A/B/C pending text below is historical; D112 resolves the bounded selection.
+
+Preserved TYPE route: header/2.1/D111/CE-TYPE-101/7.1; `01_Brand_System/Review/CE-S101-TYPE/REVIEW.md`. Brad chooses among three rendered typography directions. No brand rules, full animation or publication before the staged decisions. Prior routes below retain their own evidence.
+
+Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-101_TYPOGRAPHY_COMPARISONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-101_CE-R101-TYPE.md`. Research, exact file specification and checks: `01_Brand_System/Review/CE-S101-TYPE/REVIEW.md`. Font binaries remain in the supplied Downloads location. Review the boards/PDFs; local HTML automatic opening was blocked by browser URL policy. Prior website versions/document rules preserved.
+
+Current HERO route: manifest header/2.1/D110/CE-WEB-HERO-100/7.1. Read `01_Brand_System/Review/CE-S100-HERO/REVISION_REPORT.md`. Review `01_Brand_System/Review/CE-S100-HERO/index.html`; own styles in `preview.css`. Separate screenshot-style refinement only; v6/v7/current v8 preserved. Checkpoint `00_Governance/Sessions/Checkpoints/2026-10-12-100_CUSTOMER_ENQUIRY_PREVIEW.md`; full prompt `00_Governance/Sessions/Prompts/2026-10-12-100_CE-R100-HERO.md`. One next task: Brad visual review. Earlier routes retain their own pending reviews.
+
+Current HIERARCHY route: manifest header/2.1/D109/CE-WEB-001/CE-WEB-HIERARCHY-099/Q14/7.1. Read `01_Brand_System/Review/CE-S099-HIERARCHY/REVISION_REPORT.md`. Local result v8.1: `01_Brand_System/Website_Mockup_v8/index.html` and `01_Brand_System/Website_Mockup_v8/services.html`. One next task: Brad visually reviews both and records acceptance or specific corrections. No repeat scope gate. Final design/master-brand/use/publication acceptance NOT CONFIRMED. Prior v8 snapshot/v7 and portal/BOOST gates retained.
+
+Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-099_WEBSITE_HIERARCHY_CORRECTIONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-099_CE-R099-HIERARCHY.md`. Verification: `01_Brand_System/Review/CE-S099-HIERARCHY/CLOSEOUT_VERIFICATION.json`.
+
+Earlier routes below are preserved historical briefings; the latest bounded correction task supersedes their homepage next action.
+
+Latest roadmap record: D108/CE-WEB-PORTAL-001/7.1; `01_Brand_System/Website_Strategy/CE-WEB-PORTAL-001.md`. Recording complete; portal BACKLOG, with no date or build authority. Latest shared next task remains homepage v8 review under D107; BOOST form review retains its separate route. Latest recording checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-098_PORTAL_ROADMAP.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-098_CE-R098-PORTAL-ROADMAP.md`.
+
+Current HEATMAP route: manifest header/2.1/D107/CE-WEB-001/CE-WEB-DIRECTION-097/7.1. Read `01_Brand_System/Review/CE-S097-HEATMAP/BUILD_REVIEW.md` and `01_Brand_System/Review/CE-S097-HEATMAP/DESIGN_STRATEGY.md`. Local result `01_Brand_System/Website_Mockup_v8/index.html`. One next task: Brad visually reviews v8 and records acceptance or specific corrections. No repeated scope gate; finished website/master-brand/use/publication acceptance NOT CONFIRMED. Task examples and guide covers are local illustrations, not client results or live AI. v7/supporting pages retained. BOOST review and other gates remain separate.
+
+Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-097_HOMEPAGE_VISUAL_STORY.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-097_CE-R097-HEATMAP.md`. Verification: `01_Brand_System/Review/CE-S097-HEATMAP/CLOSEOUT_VERIFICATION.json`.
+
+Preserved BOOST AI route below belongs to its separate form review.
+
+Preserved BOOST AI route: header/2.1/D105/D106/CE-005-BOOST-SYSTEMS-001/7.1; external `/Users/admin/Developer/__BOOST/Discovery_Preparation_2026-10-09/OWNER_FORM_REVIEW.md`. v1.1 corrections and draft-upgrade checks complete; one next task: Brad reviews the revised form. Acceptance NOT CONFIRMED. Prior homepage/P2-P7/API gates preserved; no dependent implementation.
+
+Preserved V7 route below belongs to the earlier homepage review and is not the active task in this chat.
+
+Current checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-12-096_BOOST_AI_CORRECTIONS.md`. Full prompt: `00_Governance/Sessions/Prompts/2026-10-12-096_CE-R096-BOOST-AI.md`. Form: `/Users/admin/Developer/__BOOST/Discovery_Preparation_2026-10-09/Forms/Owner_Discovery.html`. Evidence: `/Users/admin/Developer/__BOOST/Discovery_Preparation_2026-10-09/Checks/CE-S096-BOOST-AI/RESULTS.json`; client background holds the v1.1 mapping, facilitator steps and preserved v1.0 history. Next: Brad review. v1.0 drafts import into v1.1 with new questions blank; original answers/permissions/progress/records preserved. Prior v1.0 checkpoint/prompt/evidence remain in the index.
+
+Current V7 route: header/2.1/D103/D104/CE-WEB-001/7.1; `01_Brand_System/Review/CE-S094-V7/REVISION_REPORT.md`. Bounded implementation/checks complete; one next task: Brad visually reviews v7 and records acceptance or specific corrections. Website/evidence Review; no repeated scope question. P2-P7 wait/API BLOCKED; separate gates retained.
+
+Earlier routes below are historical briefings, not current instructions to rebuild or seek already-recorded scope approval.
+
+Current continuation prompt: `00_Governance/Sessions/Prompts/2026-10-11-094_CE-R094-V7.md`. Checkpoint: `00_Governance/Sessions/Checkpoints/2026-10-11-094_V7_HOMEPAGE_REVISION.md`. Local preview: `01_Brand_System/Website_Mockup_v7/index.html`; direct-file opening checked.
+
+Preserved APPROVAL route: header/2.1/D102/D103/CE-APPROVAL-093/CE-WEB-001/7.1; `00_Governance/Sessions/Checkpoints/2026-10-11-093_APPROVAL_RECORD.md`. W1 P1 v0.2 wording and S1 scope v1.0 accepted separately. One next task: bounded local v7 implementation/checks, READY. P2 needs separate authority. Older pending statements below are historical and superseded only for these two decisions.
+
+Preserved approval-recording prompt: `00_Governance/Sessions/Prompts/2026-10-11-093_CE-R093-APPROVAL.md`.
+
+Earlier routes below are historical briefings, not renewed approval requests.
+
+CE-S092-DECISIONREVIEW / CE-R092-DECISIONREVIEW: `00_Governance/Sessions/Checkpoints/2026-10-10-092-DECISIONREVIEW_CHECKS/REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-092_TWO_DECISIONS_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-10-092_CE-R092-DECISIONREVIEW.md`. Manifest header/2.1/D101/CE-DECISIONREVIEW-092/7.1. Recommend W1 P1 v0.2 wording and S1 website scope v1.0 separately; both acceptance NOT CONFIRMED. One next task: Brad records separate responses. No asset edits or dependent work; P2-P7 wait/API BLOCKED. Earlier routes and TEAMREVIEW findings preserved below.
+
+CE-S091-TEAMREVIEW / CE-R091-TEAMREVIEW: `00_Governance/Sessions/Checkpoints/2026-10-10-091-TEAMREVIEW_CHECKS/REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-091_TWO_AGENT_MATERIAL_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-10-091_CE-R091-TEAMREVIEW.md`. Manifest header/2.1/D100/CE-MATERIAL-091-TEAMREVIEW/7.1. Both helpers finished; lead report/close-out only. Brad reviews combined findings next. No asset correction/dependency/external action by this review. Initial 203 D97 non-governance hashes matched; 25 protected paths changed concurrently (24 at the mid-review check) and latest affected findings reread. Corrected pack/staff wording excluded. WORDSCOPE/D99/P1 v0.2 and W1/S1 gates preserved below. One-off delegation exhausted. D87/P2-P7/v7/API/master/release boundaries unchanged.
+
+CE-S091-WORDSCOPE: `00_Governance/Sessions/Checkpoints/2026-10-10-091-WORDSCOPE_CHECKS/DECISIONS.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-091_WORDING_AND_SCOPE.md`; prompt `00_Governance/Sessions/Prompts/2026-10-10-091_CE-R091-WORDSCOPE.md`. Manifest D99/CE-WORDSCOPE-091. Wording fixes complete, P1 v0.2 Review. One next task: Brad reviews W1 wording and S1 v7 scope separately. P2-P7 wait/API BLOCKED; concurrent TEAMREVIEW and diagram routes preserved. Current source files supersede earlier “small defects remain” findings only where recorded in CHANGES.json.
+
+Latest diagram CE-S090-MACHINE / CE-MACHINE-090: `06_Project_Architecture/The_Machine/Clarity_Engine_The_Machine.pdf` and text companion; internal review/source/check records in `06_Project_Architecture/The_Machine/Review/`. Manifest header/2.1/D98/CE-MACHINE-090/7.1. One next task in this chat: Brad reviews diagram clarity/coverage. Prompt `00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MACHINE.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-090_THE_MACHINE_DIAGRAM.md`. Saved on isolated GitHub branch, PR https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/1, observed MERGEABLE; no merge or whole-workspace backup. Concurrent material/P1/v7 review decisions retained below, not automatically continued. API BLOCKED unchanged.
+
+Latest supplemental review CE-S090-REVIEW: `00_Governance/Sessions/Checkpoints/2026-10-10-090-REVIEW_CHECKS/REVIEW.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-090_SUPPLEMENTAL_MATERIAL_REVIEW.md`; prompt `00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-REVIEW.md`. Read manifest header/2.1/CE-MATERIAL-090-SUPPLEMENT/7.1. P1 simplification recommended, no asset or approval change. CE-S090-MATERIALREVIEW report restored exactly after filename collision and retained below. One next task: Brad reviews combined findings and gives bounded direction. Existing D97 authority/separate P1/v7/API gates unchanged. Preserve active diagram/Git work.
+
+Latest review CE-S090-MATERIALREVIEW: read `00_Governance/Sessions/Checkpoints/2026-10-10-090_MATERIAL_AND_SCOPE_REVIEW.md`, manifest header/2.1/CE-MATERIAL-090-REVIEW/Q14/Q17/7.1. Small copy findings recorded but reader assets unchanged. One next task in this chat: Brad reviews findings and identifies amendments to remaining scope decisions. Recommend v7 scope v1.0 as written; this is not acceptance. P1 remains Review, P2-P7 wait, API BLOCKED. “Map Clarity Engine components” was active in the same workspace; preserve diagram/Git work and recheck shared records before editing. Full prompt `00_Governance/Sessions/Prompts/2026-10-10-090_CE-R090-MATERIALREVIEW.md`; verification `00_Governance/Sessions/Checkpoints/2026-10-10-090-MATERIALREVIEW_CHECKS/CLOSEOUT_VERIFICATION.json`. Older P1 READY/next wording in scope records is superseded by the current manifest and P1 close-out.
+
+Active CE-S089-MATERIAL/D97: reader-facing label clean-up complete. Read `00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/COPY_CLEANUP.md`, manifest header/2.1/D94-D97/CE-MATERIAL-089/7.1. One next task in this chat: Brad reviews cleaned material and requests remaining wording corrections. Originals/status/provenance are private background records. Full prompt `00_Governance/Sessions/Prompts/2026-10-10-089_CE-R089-MATERIAL.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-089_MATERIAL_PRESENTATION_CLEANUP.md`; verification `00_Governance/Sessions/Checkpoints/2026-10-10-089-MATERIAL_CHECKS/CLOSEOUT_VERIFICATION.json`. No v7 scope acceptance or live release is inferred. Separate P1 below is Review; its source files unchanged here. The retained scope v1.0 is unchanged; Satoshi/Instrument choices remain settled.
+
+CE-S088-P1: source and placement candidate complete under D95, two assets v0.1 Review. Read manifest header/2.1/D89-D95/CE-005-PACK-PROC-001/Q17/7.1; `04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_SOURCE_AND_PLACEMENT.md` and `04_Memory_and_Knowledge/Review/CE-005-PACK-PROC/CE-PACK_EVIDENCE_RECORD.md`. The guide holds reader actions; background holds status, authority, source references, product expectations and Waiting actual-control records. One next task: Brad reviews/amends both files. P2-P7 do not start automatically. C01-C08 accepted; no repeat specification approval. General CE-006+ remain Backlog with unchanged dependencies.
+
+Garden account unverified; library provider/account unselected. No actual observation, applied setting, placement, participant/recovery/security-control/API trial or real-use approval. Automatic API/form stage remains BLOCKED separately. P6 waits for reviewed procedure/pack content. Final templates retain document-style/module gates.
+
+Scope/dependencies: `02_Discovery/Internal/CE-005_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md`. Original accepted specification: `02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md`; historical pending agreement superseded by D95. Full prompt `00_Governance/Sessions/Prompts/2026-10-10-088_CE-R088-P1.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-10-088_P1_SOURCE_AND_PLACEMENT.md`; verification `00_Governance/Sessions/Checkpoints/2026-10-10-088-P1_CHECKS/CLOSEOUT_VERIFICATION.json`.
+
+Separate chat's latest close-out preserved: CE-S088-SCOPEREVIEW / CE-R088-SCOPEREVIEW. See the manifest's preserved concurrent close-out and `00_Governance/Sessions/Checkpoints/2026-10-10-088-P1_CHECKS/pre-closeout/00_Governance/NEXT_SESSION.md` for exact latest paths and its next action. Reader-facing label clean-up does not change factual provenance, approvals or actual observations, which stay in background. Satoshi/Instrument choices remain settled; P1 does not decide or implement website scope. No automatic continuation between chats.
+
+### Historical files
+
+`00_Governance/NEXT_SESSION_MANIFEST.md` indexes preserved prompts/checkpoints. Older session records, the notes below and `LIve files/PROJECT_MANIFEST.md` explain past events; they do not override current manifest state. Search by ID/date/question, then read the matching record.
+
+### Do not load unless specifically required
+
+Root transfer reports, ZIP bundles, extracted transfer folders, `Archive/`, BOOST/client material, brand references, full source inventories and complete session directories. Use only for a named source, provenance, identity, design or historical question. Sanitise client derivatives; no approval to migrate, delete or promote pilot material follows from reading it.
+
+### Source-selection rule
+
+Start with the question and gate. Search headings/IDs; read the smallest complete section that answers them, with its dependencies and limits. Expand to the full source when deriving an asset, checking conflicting evidence or assessing complete approval scope. If the pointer and manifest disagree, stop dependent work and reconcile against current decisions. Do not load every linked file, both transfer reports or both detailed handovers automatically. Detailed prompts/checkpoints remain discoverable audit records, not compulsory startup duplication.
+
+## Selective source reference
+
+| File | Controls | When to read |
+|---|---|---|
+| `AGENTS.md` | How to work in this repository | Every substantive task |
+| `00_Governance/PROJECT_MANIFEST.md` | Build order, current task, decision and approval states | Named sections/rows every substantive task |
+| `00_Governance/NEXT_SESSION.md` | Latest restart prompt and checkpoint | Start or resume |
+| `00_Governance/NEXT_SESSION_MANIFEST.md` | Historical prompt index | Locate a named or older handover |
+| `00_Governance/Source_Review/CE-002_SOURCE_RECONCILIATION.md` | Source review and bounded acceptance, v0.5 Approved as review input under D16 | Source questions and later derivation with retained limits |
+| `00_Governance/CE-003_ARCHITECTURE_ASSESSMENT.md` | Outcomes, stage adaptation, exact dependency amendments, G0-G6 gates and A1-A5, v0.2 Approved within D20 scope | Approved architecture input; D05 detail, client actions and release remain gated |
+| `02_Discovery/CE-004_DISCOVERY_BASELINE.md` | Minimum evidence, shared record, outcome comparison and hand-off, v0.2 Approved for assessment specification only | D05/D23 accepted scope; no client deployment or CE-005 drafting authority |
+| `03_Security/CE-004_SECURITY_BASELINE.md` | Minimum controls, eight conditional triggers, stop/resume and capability record, v0.2 Approved for assessment specification only | D05/D23 accepted with discovery companion; no verified client readiness or measured burden |
+| `03_Security/CE-005_CLIENT_PRIVACY_DRAFT.md` / `CE-005_DISCOVERY_HANDLING_DRAFT.md` | Current v0.3 Review passages, accepted retention/contact directions and actual-control release checks | Current pack review; verify evidence before real use |
+| `02_Discovery/Client-facing/Owner_Discovery/START_HERE.html` | Adaptive owner/IT manager first-meeting form v0.4 Review | Sunday priority; individual completion, AI account/provider inventory |
+| `02_Discovery/Client-facing/Staff_Discovery/START_HERE.html` | Separate shorter staff form v0.2 Review | Individual work, AI experience and support input |
+| `02_Discovery/Internal/Full_Discovery/OWNER_FORM_REVISION.md` | Owner feedback mapping, conditional controls and handling record v0.4 Review | Before reviewing/facilitating the revised owner form |
+| `02_Discovery/Internal/Full_Discovery/AUDIENCE_FORMS.md` | Sources, staged coverage, permissions and remaining checks v0.3 Review | Before facilitating or interpreting short-form answers |
+| `02_Discovery/Client-facing/Full_Discovery/START_HERE.html` | Full six-section follow-up discovery v0.3 Review | Current client form review; expanding answers, saved drafts and correction copies |
+| `02_Discovery/Client-facing/Interview_Test/START_HERE.html` | Six-question expanding typed test v0.1 Review; creates shared client review | Bounded capture trial, not full assessment |
+| `02_Discovery/Internal/Interview_Test/README.md` | Prototype structure, controls, audio dependencies and untested limits | Run/debug/check trial results |
+| `02_Discovery/Internal/CE-005_GUIDED_DISCOVERY_PROPOSAL.md` | Preserved competency proposal v0.8 Review, parked under D52 | Read only when Brad resumes the separate competency task; historical next-review wording is superseded |
+| `02_Discovery/Internal/CE-005_AI_COMPETENCY_BACKLOG.md` | CE-005-COMP-001 BACKLOG; no date | Later skills-test scope and intended initial-discovery inclusion, after completion/approval |
+| `02_Discovery/CE-005_SHARED_ASSESSMENT_RECORD.md` | Six-section detailed source form v0.7 Review; experience/support without competency testing | Current CE-005 content review; detailed record linked rather than repeated |
+| `02_Discovery/Internal/CE-005_PACK_SETUP_CONTENT_REVIEW.md` | Original v0.1 Review findings/specification; C01-C08 accepted under D95 | Read with current scope plan; not executable procedure or master/client approval |
+| `02_Discovery/Internal/CE-005_PACK_SETUP_SCOPE_AND_DEPENDENCIES.md` | v0.1 Review bounded scope, module mapping, P1-P7 sequence | Current P1 candidate drafting route; no general master progression |
+| `08_Workflows_and_Prompts/Discovery_Pack_Tool/README.md` / `BUILD_REVIEW.md` | CE-005-PACK-001 v0.1 Draft local tool; D89 fictional development; live generation blocked | Two Codex-environment packs assessed under D90; content review next. Automatic API route incomplete; not approved real client use |
+| `02_Discovery/Internal/Full_Discovery/Trials/CE-S049/START_HERE.html` | Full fictional answers plus provisional brief/instructions/report/guide v0.1 Review | Current D56 demo review; assistant-authored outputs, not an automatic generator |
+| `02_Discovery/CE-005_FICTIONAL_WORKED_EXAMPLE.md` | Selected fictional answers in form order, v0.6 Review | Understand the form; no actual client evidence or permission |
+| `02_Discovery/CE-005_FACILITATOR_GUIDE.md` | Discovery-only beginner guidance, v0.7 Review | Ask/check/write/follow-up steps; not the full CE-009 programme |
+| `02_Discovery/CE-005_ASSESSMENT_BACKGROUND.md` | Shared checks/delivery/readiness/learning record, v0.6 Review | Sources, checks, coverage codes, decisions, stops and proposed-only trials |
+| `00_Governance/Source_Review/CE-002_ADVERSARIAL_METHOD_REVIEW.md` | Source-linked method findings, full stage tables, delivery proposals and future test briefs, v0.2 REVIEW | CE-002 review and later architecture inputs; recommendations, not standards |
+| `11_Training_and_Adoption/CE-017_GUIDED_SETUP_STRUCTURE.md` | Existing v0.1 Draft guided-step idea | Future delivery design; not an approved procedure or installed wizard |
+| `00_Governance/Source_Review/CE-002_SOURCE_INVENTORY.json` | Observed source paths, sizes and SHA-256 fingerprints | Verify source identity or archive duplicates |
+| `00_Governance/Sessions/Checkpoints/` | Dated task evidence and session history | Detailed continuation or investigate a specific event |
+
+## Stable project facts
+
+- Brad's service direction under D28-D29 is an established setup/alignment offering for Auckland NZ businesses with 1–30 staff, tailored through substantive discovery and staged teaching/use, followed by an intended six-month retainer. D64 now requests website offers for ChatGPT, Claude, Gemini, Grok and Copilot. Marketing scope does not establish provider delivery readiness or actual account features. Exact commercial/support terms remain open; see CE-R020/CE-S020 and CE-R057/CE-S057.
+- Clarity Engine owns reusable business AI setup methods. BOOST is the client pilot, not the master business profile.
+- The client package comprises a Setup Workbook, AI Configuration Pack and Quick Guide, approved in the current build manifest.
+- The local master folder is authoritative. The repository remote is recorded as `Clarity-EngineAI/Clarity-Engine-SMB-Strategies`; that is configuration evidence, not proof of a current remote backup.
+- The 12 numbered library folders are content categories, not 12 separate ChatGPT Projects.
+- CE-001 through CE-018 are tasks for building the reusable library. The historical 12-stage playbook and 17-stage execution draft describe client deployment. These are different levels of planning.
+- Under manifest D13 (8 October 2026), the 12-stage version is retired from active development and retained unchanged as historical evidence. The 17-stage version is the sole candidate method for review and improvement; it is not yet an approved master standard.
+- No completed client deployment or approved final brand system is established by the transfer reports.
+
+## Longer references
+
+All paths below are relative to the master root. They are retained source references, not approved operating instructions.
+
+| Source | Useful sections | Limitations |
+|---|---|---|
+| `Clarity_Engine_Conversation_Handover.md` | §§1-4 purpose, brand proposals and variables; §§8-11 instruction provenance and migration limits | Summary, not a complete chat export |
+| `Clarity_Engine_Knowledge_Transfer_Report_Business_AI_Setup_and_BOOST_Pilot.md` | §§1-2 methods; §4 derived prompts; §5 source claims; §§7-10 gaps and architecture; Appendix A playbook; Appendix B pilot execution prompt; Appendix C generic derivative | Older approval claims do not override the current manifest. Appendix B matches the supplied standalone text; original conversation provenance is unestablished |
+| `Clarity_Engine_Knowledge_Transfer_Report_OpenAI_Setup_Systems.md` | §2 detailed methods; §3 stage index; §4 facilitator commands and reconstructed prompts; §§7,9,12 missing originals and limits | Explicitly says it does not reproduce the original execution prompt verbatim |
+| `Clarity_Engine_Complete_Handover.zip` | Eight common source members plus the conversation handover | Import bundle, not a live library; read members without migrating originals |
+| `Clarity_Engine_OpenAI_Setup_Transfer.zip` | Same eight common members | Keep until migration approval; common members match the complete bundle byte for byte |
+| `LIve files/PROJECT_MANIFEST.md` | Historical version 0.1 only | Stale. Do not resume CE-001 from it |
+
+Within either ZIP, `Clarity_Engine_Transfer/02_Methodology_Reference/` contains the assessment DOCX and earlier setup playbook TXT. `01_Brand_Sources/` contains four HTML references and a logomark. `03_Migration_Notes/START_HERE.md` is an earlier transfer brief. Use the inventory for exact member names.
+
+## Context and privacy rules
+
+Load the smallest source set that can support the current decision. Do not re-read both complete reports on every session. A section reference reduces unnecessary reading but is not a substitute for checking the full scope when deriving a master asset.
+
+Keep original sources unchanged until a migration decision is recorded. Client sources can contain examples and private context; sanitise derivatives before promoting them into reusable assets. Store operational client records outside this master repository.
+
+Brad supplied his full instruction draft directly in chat after attachment access failed. Condensed working instructions are now saved in root AGENTS.md, within 8,000 characters, and require next-session model recommendations. Instruction intake is resolved; attachments remain historical references.
+
+## Historical session notes | CE-S006 to CE-S009
+
+Retained unchanged below. Version and “latest” statements describe their dated sessions, not today's routing. Current state comes from the manifest and NEXT_SESSION.md; CE-R014/CE-S014 now provide the latest audit pair.
+
+### CE-S006 supplied-source update
+
+`Archive/BOOST_Facilitator_Command_Guide.docx` and `Archive/full 17-stage execution prompt.md` are now readable source copies. The prompt body exactly matches S02 Appendix B. Full guide text confirms its general approval gate, decision log and restart controls; no layout approval. Use source reconciliation v0.4 and inventory v0.2 for checks and narrower provenance limits. CE-002 remains REVIEW; source supply is not acceptance. Earlier missing/access statements in historical handovers do not describe current availability.
+
+### CE-S007 review decision
+
+Brad explicitly answered, “Accept CE-002 with those limits; proceed to CE-003 assessment”. D16 accepts source register v0.5, inventory v0.2 and adversarial review v0.2 as architecture inputs, retaining the recorded limits. It does not adopt their remedies or final methodology. Manifest v1.3 now places CE-002 APPROVED within that scope and CE-003 REVIEW. Architecture assessment v0.1 is saved; Brad's architecture decision is next, before CE-004. Eight files and 17 ZIP member entries were reverified unchanged; no tests were run. Current Git status failed again; remote backup remains unverified. Historical pending-review text in CE-S006 and earlier files is superseded for current routing by D16 and CE-R007.
+
+### CE-S008 architecture refinement
+
+Brad requested resolution of architecture gates and dependency tradeoffs before the baseline. D17 authorises assessment refinement; architecture approval remains STATUS: NOT CONFIRMED. Manifest v1.4 leaves CE-003 REVIEW and CE-004 BACKLOG. Assessment v0.2 adds exact task amendments (4.1), named gate contracts (6.1), first-route and specialist ownership (6.2), narrow current public checks (6.3) and a bounded approval package (7.1). Review A1-A5 next. Amendments remain proposed; baseline details and final release rules remain later gates. CE-R008 / CE-S008 are the latest handover. All inventoried sources are unchanged. Git status still fails after escalation; backup is unverified. Earlier v0.1/v1.3 routing above records the historical CE-S007 event, not current state.
+
+### CE-S009 approval-scope review
+
+Brad requested review of architecture approval scope before opening the baseline. D18 authorises that review only. CE-S009 recommends accepting unchanged architecture v0.2 A1-A5 within its limits: A1-A4 adopt architecture and dependencies; A5 separately authorises CE-004 drafting after acceptance is recorded. D05 detail and client actions/release remain later gates. Manifest v1.5 keeps CE-003 REVIEW and CE-004 BACKLOG. No amendments applied or baseline drafted. CE-R009 / CE-S009 are now the latest handover. Source fingerprints and Git state were not rechecked; prior backup and CE-002 limits remain. Earlier CE-S007/CE-S008 routing is historical.

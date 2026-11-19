@@ -1,0 +1,74 @@
+{
+  "session": "CE-S130-SAVING-20261013-3f82",
+  "checked_at": "2026-10-13T14:39:21.958651+13:00",
+  "root_branch": "main",
+  "root_head": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "root_index_tree": "1255f6855c91ceb8be2838dced5cfb353688023e",
+  "private": true,
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "remote_main": "a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "machine_branch": "codex/the-machine-diagram-20261010",
+  "machine_tip": "9260dbf87e311b4e7dd895938e2340eec7d055f1",
+  "existing_pr": {
+    "number": 1,
+    "state": "OPEN",
+    "draft": true,
+    "treatment": "unchanged; no overlapping diagram files included"
+  },
+  "github_api": {
+    "workflows": 0,
+    "webhooks": 0,
+    "deployments": 0,
+    "has_pages": false
+  },
+  "apps_ui": {
+    "Codex": {
+      "selection": "Only select repositories",
+      "selected_repositories": 1,
+      "target_selected": true,
+      "read": [
+        "checks",
+        "commit statuses",
+        "metadata"
+      ],
+      "read_write": [
+        "actions",
+        "code",
+        "issues",
+        "pull requests",
+        "workflows"
+      ],
+      "purpose": "existing ChatGPT and Codex repository connection",
+      "owner": "Brad Friis / Clarity-EngineAI"
+    },
+    "Claude": {
+      "selection": "All repositories",
+      "read": [
+        "commit statuses",
+        "metadata"
+      ],
+      "read_write": [
+        "actions",
+        "checks",
+        "code",
+        "discussions",
+        "issues",
+        "pull requests",
+        "repository hooks",
+        "workflows"
+      ],
+      "purpose": "existing Claude Code pull request and issue connection",
+      "owner": "Brad Friis / Clarity-EngineAI",
+      "pending_permission_update": "observed; untouched"
+    },
+    "SonarCloud": "absent from target repository Apps"
+  },
+  "limits": [
+    "App event subscriptions not exposed in installation UI; API user/installations returned 403.",
+    "External hosting dashboards and OAuth consumers not fully inspected. No sensitive client or licensed material in this named group.",
+    "No website, executable, workflow or deployment configuration change in this group.",
+    "Read-only browser inspection; no permissions or settings changed."
+  ],
+  "eligibility": "new project-authored plain text/JSON plus reviewed operating instructions, README and two preserved saving reports; no third-party binaries or client responses"
+}

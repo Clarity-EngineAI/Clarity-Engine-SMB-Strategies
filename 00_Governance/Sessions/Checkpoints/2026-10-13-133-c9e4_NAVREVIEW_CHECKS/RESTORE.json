@@ -1,0 +1,96 @@
+{
+  "session": "CE-S133-NAVREVIEW-20261013-c9e4",
+  "content_commit": "615bfb8207b05e5cb69487498e3713c35d55bb2d",
+  "branch": "codex/routine-saving-20261013-3f82",
+  "verified_at": "2026-10-13T15:39:55.693986+13:00",
+  "method": "Fresh network GitHub clone into a separate folder; restore each named file, compare bytes/SHA-256 and GitHub tree blob; UTF-8 read and JSON parse.",
+  "files": [
+    {
+      "path": "04_Memory_and_Knowledge/PROJECT_CONTEXT.md",
+      "sha256": "4b4b1764529559fa010a29646a2264fc60db57c8b32a8c667ad1375f9bb801de",
+      "github_blob_sha": "b2511006c1371731291c0a5f5f68a8e656aeddbb",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-132-7c42_NAVIGATION_ELIGIBILITY.md",
+      "sha256": "3d9e80af7a9701ae50135fec106061a0483864de13c869d72d14506b3446859d",
+      "github_blob_sha": "f9a8e868da9de76a353bfdc164fb7d3e2568fe36",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-132-7c42_CE-R132-NAVREVIEW.md",
+      "sha256": "869358c90d62bb5ff5fc526642b2ac61481f2cb37ee1b7bdb92e66163ca291dd",
+      "github_blob_sha": "223e083df673aebed82007335bb3b018ed8cd341",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/CE-133_NAVIGATION_SAVE_REVIEW.md",
+      "sha256": "d1834e0c0323489e35783d30c3810723d978203c4fdcbac48f5c7cbf6d115894",
+      "github_blob_sha": "d420997017048e2bbeb5e252dbb30c19fdde1f8d",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/SAVING_STATUS.md",
+      "sha256": "129df64b51928166f59adff3b2328520794e9f63b162d302d4d02a8861da1314",
+      "github_blob_sha": "4851809ec289e6762b16aef045bf9bad5ef218d0",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVIGATION_REVIEW.md",
+      "sha256": "c344af0ccf17401847be6c60ab27cab6530c6874c8ddb6560882af63ada2a5c5",
+      "github_blob_sha": "9c1c89790ce854d8b5990ecdb885160796ca4d0a",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-13-133-c9e4_CE-R133-NAVREVIEW.md",
+      "sha256": "d92512783a74365c292f59c4038ec64320cf669e719701197c260658eb874913",
+      "github_blob_sha": "756b64eee986dfd184768c53ec5ffb0de15d9c2e",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/PREFLIGHT.json",
+      "sha256": "30673f7190971afc320a65b2b077d47746ae16f7999c6784cebce60c4bccefa0",
+      "github_blob_sha": "83fc7d2da3e28f2b9a6720bd85e77b2f53280dee",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-13-133-c9e4_NAVREVIEW_CHECKS/INCLUSION.json",
+      "sha256": "beba98c3341ec06af5752468155fa943d307bbdbff05de30a82883743b85354f",
+      "github_blob_sha": "5faed7dcb47a9aa5d0fd0c0f18d3bf1013fc63bb",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/REUSABLE_WORK_COVERAGE_REVIEW.md",
+      "sha256": "7531df02ae65baaed5fab0103e6f3308c416b9502f1da6341d578dca8f48380e",
+      "github_blob_sha": "ee79a040d8217d98a225e1389c31becfb8a6138b",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/DISCOVERY_SESSION_ADDITIONS_REVIEW.md",
+      "sha256": "39c874bf6f86284bc958fe38495256bc1c632d2dd96dc7cec5cc3105b713cae8",
+      "github_blob_sha": "a710ae0188c4acd784cac6d12c6d9226598f66cf",
+      "readable_utf8": true,
+      "restored_matches": true
+    },
+    {
+      "path": "02_Discovery/Review/CE-S133-REUSE-20261013-c9e4/COVERAGE_CHECKS.json",
+      "sha256": "fb068a7e412916dd4c2bcba56d3d04ae3c69a97e56343e112b2b1d9fc6fa744b",
+      "github_blob_sha": "92ca99a75ea9a3577df54589cd5d86388667353b",
+      "readable_utf8": true,
+      "restored_matches": true
+    }
+  ],
+  "status": "PASS",
+  "scope": 12,
+  "limitations": "Only the twelve-file named content group; linked evidence, client files and whole-workspace/excluded recovery untested."
+}
