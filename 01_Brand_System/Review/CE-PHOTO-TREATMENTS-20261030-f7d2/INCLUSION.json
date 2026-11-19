@@ -1,0 +1,35 @@
+{
+  "task": "CE-PHOTO-TREATMENTS-20261030-f7d2",
+  "privacy": "generated review images based on user-supplied website photos; no client record or contact data included",
+  "authority": "direct image task plus D-SAVE-130-3f82; private review save only",
+  "checks": "all nine PNG CRCs and compressed pixel data valid; all dimensions 1536 x 1024; visually reviewed",
+  "eligible": [
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/02-paper-stage.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/08-arch-emerald-coral.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/06-shared-work.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/05-colour-echo.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/01-open-arch.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/03-ink-impression.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/09-arch-teal-raspberry.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/07-arch-cobalt-gold.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/images/04-painted-daylight.png",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/README.md",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/BACKGROUND.md",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/PROMPTS.json",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/CHECKS.json",
+    "01_Brand_System/Review/CE-PHOTO-TREATMENTS-20261030-f7d2/SHARED_ADDITIONS.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-30-PHOTO-TREATMENTS-f7d2_COMPLETE.md",
+    "00_Governance/Sessions/Prompts/2026-10-30-PHOTO-TREATMENTS-f7d2_REVIEW.md"
+  ],
+  "exclusions": [
+    "original photo files and website/current brand files",
+    "all unrelated unfinished work",
+    "full shared histories; bounded additions are saved in SHARED_ADDITIONS.json",
+    "COPY_LIST.json and SHARED_BASELINES.json are local working evidence"
+  ],
+  "limitations": [
+    "no full-workspace backup",
+    "no website/mobile/participant/12-photo trial",
+    "no exact pixel or colour preservation guarantee"
+  ]
+}

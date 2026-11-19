@@ -1,0 +1,94 @@
+{
+  "tool": "built-in image_gen",
+  "common": "Use case: compositing. Create ONE finished Clarity Engine website photo treatment, 1536 x 1024 pixels landscape 3:2. Edit the provided source photograph, retaining the SAME people, exact recognisable faces, expressions, realistic skin, hair, hands, clothing and activity. People remain full-colour photographic, naturally warm and sharp. This is a polished editorial graphic composition, not a colour filter. Pure white space, vivid clean saturated colours, carefully balanced confident modern studio design. No text of any kind, no labels, no logos, no watermarks, no extra people, no pastel background, no muddy brown/orange/plum, no duotone on faces. Avoid decorative clutter. Preserve the interaction and useful work context. Source is edit target, not just inspiration. ",
+  "concepts": [
+    {
+      "key": "01-open-arch",
+      "source": "team-learning.jpg",
+      "recipe": "OPEN ARCH. On pure white, place the source pair and their laptop/table in one broad architectural arch photo window occupying the right 78% of the composition, approximately x=320 to 1450, top=110 to bottom=925. Arch rounded at top, broad enough to retain BOTH heads comfortably. Allow carefully extracted hair and shoulders to break the top edge slightly. One flat Tide teal #005860 arch offset 40px left and 35px down behind the photo, plus one small flat Kōwhai #FCBB20 semicircle peeking from lower right. Plenty of white, open left margin. Clean hard graphic edges, no texture, no shadow. Keep full real face detail, not invented simplified people. Photo environment retained only within the arch."
+    },
+    {
+      "key": "02-paper-stage",
+      "source": "business-work.jpg",
+      "recipe": "PAPER STAGE. Pure white editorial paper collage. Source photo is a broad landscape rectangle at x=310,y=145,width=1110,height=740, very slightly rotated 2 degrees counterclockwise, all of woman's head and hand retained. Behind photo, one bold cobalt blue #2455F5 rectangular sheet tilted 7 degrees clockwise, visible at top-right and bottom-left. One vivid coral-red #FF534D smaller rectangular sheet beneath lower-left corner. Give photo one hand-torn lower edge with finely visible white fibres, the other three edges clean. Very subtle real paper lift shadow, maximum 8 pixels. Photo remains completely natural. White space about 25%, no labels, no extra symbols. This should feel like a physical editorial layout on white, not a card interface."
+    },
+    {
+      "key": "03-ink-impression",
+      "source": "team-learning.jpg",
+      "recipe": "INK IMPRESSION. An editorial print composition with natural full-colour photo occupying centre-right ~75% width, framed by broad white margins. Preserve both people, all faces and hands as realistic uninterrupted photography. Along the LEFT and BOTTOM outer photographic edges only, use graphic screenprinted cyan #00B8D9 and vibrant raspberry #E93678 overprint: large coarse halftone circles and two subtly misregistered broad colour passes. Intentional physical soy-ink grain confined to graphic ink areas and a narrow 60px background-edge band, NEVER over any face, skin or eyes. A small flat Tide #005860 rectangular anchoring block on far left. White background >30%, no illegible type. Asymmetric sophisticated Japanese print-poster energy with sparse large colour shapes. Not a duotone, not a full image gradient map."
+    },
+    {
+      "key": "04-painted-daylight",
+      "source": "business-work.jpg",
+      "recipe": "PAINTED DAYLIGHT. Full-colour original woman's face, pose and hands kept absolutely natural. Let the source scene occupy a large organic horizontal opening across the centre-right, with its room/window background gently falling into pure white at the far left edge. Behind and outside the photographic subject create TWO expansive flat opaque hand-painted swaths, one clean emerald #00A878 arcing above-left, one rich clean Kōwhai gold #FCBB20 sweeping under the desk toward bottom-right. Broad confident brush edge with small dry-brush gaps onto white, not watercolour pastel. Painterly reflected sunshine may softly warm the distant window/background only, NEVER tint skin green/yellow. At least 30% white paper. This is a purposeful energetic painted backdrop combined with untouched real photograph, no cartoon outlines or all-over paint filter."
+    },
+    {
+      "key": "05-colour-echo",
+      "source": "business-work.jpg",
+      "recipe": "COLOUR ECHO. A disciplined geometric editorial composition on pure white. Place the source photograph of the woman working inside a large horizontal capsule window (rounded ends, not a tiny pill) centred at x=300 to 1430, y=135 to 890. Retain face, hand, laptop and useful desk detail. Place TWO identical solid capsule silhouettes behind it, offset 48px down-left then 96px down-left, visible as bold clean echoes: inner bright violet #7046EB and outer sharp aqua #00B8D9. Use violet as a clear saturated electric colour, never murky plum. No shadow, no gradients, no extra dots, no extra graphic symbols. Three layer construction with crisp cut edges, about 30% white space, generous left area. The photographic skin and clothing unchanged, no coloured outline on face."
+    },
+    {
+      "key": "06-shared-work",
+      "source": "both",
+      "recipe": "SHARED WORK. Use BOTH supplied photographs in one precise asymmetrical editorial collage on pure white, no tilt or shadows. Main source 1 (two people learning) is a broad rectangular crop occupying x=100..1050,y=135..760, preserving BOTH faces, their laptop and hands. Source 2 (solo woman working) is a smaller near-square crop x=970..1460,y=490..970, overlapping the first photo slightly, with a pure white 20px separator edge and whole face visible. Behind the two photographs, one large flat clean emerald #00A878 rectangle visible above/right of main photo, and one Kōwhai #FCBB20 square visible at bottom-left of main photo. Precise magazine spread balance, hierarchy, enough white margin and breathing space (~30%). No rounded UI cards, no decorative small symbols, no text. Show the connection between learning together and doing work independently. Both photos stay natural colour, no tint."
+    }
+  ],
+  "variants": [
+    {
+      "key": "07-arch-cobalt-gold",
+      "name": "Open Arch: Cobalt and Gold",
+      "colours": "main arch cobalt #2455F5; small lower-right semicircle Kōwhai gold #FCBB20",
+      "prompt": "Use case: precise-object-edit. Edit the supplied finished Open Arch photo treatment. ONE image 1536 x 1024 landscape. Change ONLY the colour of the two graphic shapes: main arch cobalt #2455F5; small lower-right semicircle Kōwhai gold #FCBB20. Preserve exactly the existing photograph, recognisable faces, expressions, hands, bodies, clothes, laptop, desk, arch photo window, crop, shape positions, white margins and composition. No relighting, no tint on photo, no other design changes. Graphic fills clean and flat, no gradient or texture. No text, no logo. Preserve pure white background. This is an alternative colourway of the SAME finished artwork, not a different scene."
+    },
+    {
+      "key": "08-arch-emerald-coral",
+      "name": "Open Arch: Emerald and Coral",
+      "colours": "main arch emerald #00A878; small lower-right semicircle clean coral-red #FF534D",
+      "prompt": "Use case: precise-object-edit. Edit the supplied finished Open Arch photo treatment. ONE image 1536 x 1024 landscape. Change ONLY the colour of the two graphic shapes: main arch emerald #00A878; small lower-right semicircle clean coral-red #FF534D. Preserve exactly the existing photograph, recognisable faces, expressions, hands, bodies, clothes, laptop, desk, arch photo window, crop, shape positions, white margins and composition. No relighting, no tint on photo, no other design changes. Graphic fills clean and flat, no gradient or texture. No text, no logo. Preserve pure white background. This is an alternative colourway of the SAME finished artwork, not a different scene."
+    },
+    {
+      "key": "09-arch-teal-raspberry",
+      "name": "Open Arch: Teal and Raspberry",
+      "colours": "main arch Tide teal #005860; small lower-right semicircle vibrant raspberry #E93678",
+      "prompt": "Use case: precise-object-edit. Edit the supplied finished Open Arch photo treatment. ONE image 1536 x 1024 landscape. Change ONLY the colour of the two graphic shapes: main arch Tide teal #005860; small lower-right semicircle vibrant raspberry #E93678. Preserve exactly the existing photograph, recognisable faces, expressions, hands, bodies, clothes, laptop, desk, arch photo window, crop, shape positions, white margins and composition. No relighting, no tint on photo, no other design changes. Graphic fills clean and flat, no gradient or texture. No text, no logo. Preserve pure white background. This is an alternative colourway of the SAME finished artwork, not a different scene."
+    }
+  ],
+  "outputs": [
+    {
+      "key": "01-open-arch",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-a2e925ca-44a3-49af-af0f-dc14b73f70c9.png"
+    },
+    {
+      "key": "02-paper-stage",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-3a43141a-c6ed-4a28-9e74-48b3028fdb3e.png"
+    },
+    {
+      "key": "03-ink-impression",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-28b71ded-5f91-4d29-8b37-064eab054157.png"
+    },
+    {
+      "key": "04-painted-daylight",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-d53d02ea-f59a-4361-bd02-b593fb1afe39.png"
+    },
+    {
+      "key": "05-colour-echo",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-252b3fd7-a93f-420c-ba09-0cedf9bee404.png"
+    },
+    {
+      "key": "06-shared-work",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-8d7aaf61-8afb-4064-9c66-1098e83de4f5.png"
+    },
+    {
+      "key": "07-arch-cobalt-gold",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-6b931fd1-382b-487f-87eb-1058005b2ce8.png"
+    },
+    {
+      "key": "08-arch-emerald-coral",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-bc6f7270-8cd7-4b80-9c3d-aa48f69ecfc5.png"
+    },
+    {
+      "key": "09-arch-teal-raspberry",
+      "path": "/Users/admin/.codex/generated_images/01a189c3-b48c-71a2-9b5c-c9ab5474d807/exec-c627ad60-cc05-4f57-923d-f36dc45be205.png"
+    }
+  ]
+}
