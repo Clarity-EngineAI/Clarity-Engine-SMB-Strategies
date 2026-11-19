@@ -1,0 +1,41 @@
+{
+  "task": "CE-IMAGES-20261029-f4c8",
+  "date": "2026-10-29",
+  "state": "Review",
+  "authority": "Brad directly handed Codex the image-generation step; routine save under CE-130 v1.1, no merge or publication.",
+  "destination": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/nz-worker-images-20261029-f4c8",
+  "base": "main a1b8bd4ff2538917c81be8ed92fa6048b312a909",
+  "included": [
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/01-trades-office.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/02-workshop-measuring.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/03-cafe-stock-check.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/04-orchard-packing.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/05-office-paperwork.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/README.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/PROMPTS.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/CHECKS.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/GENERATION_SOURCES.json",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/ASSET_REGISTER.json",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/SHARED_UPDATES.json",
+    "00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-f4c8_IMAGES_COMPLETE.md",
+    "00_Governance/Sessions/Prompts/2026-10-29-IMAGES-f4c8_IMAGE_REVIEW.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/INCLUSION.json"
+  ],
+  "review": {
+    "privacy": "Generated generic workplaces; no real client material. Reference paths identify supplied project files only. Both user-provided originals remain outside this inclusion.",
+    "rights": "Generated outputs made at Brad's direct request with supplied style references. No third-party logo or licensed brand/font binaries included; no representation of real clients.",
+    "preflight": "Authenticated Clarity-EngineAI; private repository confirmed. Remote main and Claude branch tips checked. No active local hooks, remote webhooks or Actions workflows found. Pages endpoint returned 404; no Pages setting changed.",
+    "visual": "All five outputs viewed, no obvious logos, clear faces or readable business information found; limits in CHECKS.md."
+  },
+  "excluded": [
+    "All existing source references and website assets/code",
+    "All unrelated dirty root files and unsaved work",
+    "Aggregate PROJECT_MANIFEST.md, NEXT_SESSION.md and NEXT_SESSION_MANIFEST.md: bounded additions saved locally and mirrored in SHARED_UPDATES.json; entire historical aggregates not cleared for this scope",
+    "Existing untracked SAVING_STATUS.md owned outside this task",
+    "local-evidence/before snapshots and local fingerprints",
+    "Generated original copies under Codex home",
+    "Optional downloadable ZIP as duplicate convenience package"
+  ],
+  "limitation": "A scoped remote save is not a complete backup; native image size 1672x941 remains below recorded hero minimum."
+}

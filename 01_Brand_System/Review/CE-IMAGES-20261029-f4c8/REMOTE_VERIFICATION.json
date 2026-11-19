@@ -1,0 +1,94 @@
+{
+  "commit": "c68c68066d7acebf0b122b1492a5143744d29d03",
+  "verified_utc": "2026-10-29T04:02:41.773762+00:00",
+  "method": "fresh network clone at exact commit, selected Git blobs written to separate restore folder and read back",
+  "files": [
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/01-trades-office.png",
+      "bytes": 2270615,
+      "sha256": "b241911235133cd8afab12eee34c3a2841700338a2ff9fdb0c1f41190d01e4c1",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/02-workshop-measuring.png",
+      "bytes": 2172135,
+      "sha256": "3e15246d6eae2f5d68e1a15c346706b418607e44ecb174336a82e97b24847285",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/03-cafe-stock-check.png",
+      "bytes": 2071669,
+      "sha256": "d7b9d69308ac6cd1290733d3c365c22a81bb93fa56c49fb1940a13cbf78cdd42",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/04-orchard-packing.png",
+      "bytes": 2427629,
+      "sha256": "e2b9267f5d0dbae076a6262e142b3b99cba4bfecd78bf4a027dbf516bb3c2101",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/assets/05-office-paperwork.png",
+      "bytes": 1920195,
+      "sha256": "52d5fef68ba42bf2f0cbc6d3887004b97cbb07ced39bd790091620f359b4eb00",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/README.md",
+      "bytes": 2391,
+      "sha256": "1bede32b59265798aa5c9d9141bf59cf8418a2c16b0a1aa7ae11d11f02f4d8fc",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/PROMPTS.md",
+      "bytes": 14868,
+      "sha256": "1000ab0e01d0f635bf09662db29b2f8900a4991a60d63fc1dcd8cd96e75c823c",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/CHECKS.md",
+      "bytes": 2932,
+      "sha256": "6554d468b317ae3cf3d64ef31811f4f5ea9e56ddc11503962b3e5ff473d99d32",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/GENERATION_SOURCES.json",
+      "bytes": 1119,
+      "sha256": "3465da61d0f8beb630f0d3c38c0843b49ac0f635af82b3f94b839a983f6ed115",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/ASSET_REGISTER.json",
+      "bytes": 2080,
+      "sha256": "44a2c316f56fbf87ca9571cb818c8f50bd54453da233b6632258fc6a11555c33",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/SHARED_UPDATES.json",
+      "bytes": 3301,
+      "sha256": "439ef561e59bbcb37398da6892da417038ab6c6285001e012667b821b129df53",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-f4c8_IMAGES_COMPLETE.md",
+      "bytes": 2120,
+      "sha256": "3371ae1d23a62fe77516c80cf1156b12ee5c6ee5ca6bad7971eeffc5ebf84a39",
+      "matches": true
+    },
+    {
+      "path": "00_Governance/Sessions/Prompts/2026-10-29-IMAGES-f4c8_IMAGE_REVIEW.md",
+      "bytes": 2572,
+      "sha256": "31fc8feae54e5a7eb9a5a903498b9698d1b7e4d46edea74da72e4fdfdb006491",
+      "matches": true
+    },
+    {
+      "path": "01_Brand_System/Review/CE-IMAGES-20261029-f4c8/INCLUSION.json",
+      "bytes": 2985,
+      "sha256": "365eb4b41db03fa48224de7b81bbf79031cf1d0d5a227be72d59ad277d54aed5",
+      "matches": true
+    }
+  ],
+  "result": "PASS",
+  "scope": "14 explicit content paths only; no complete backup claim",
+  "earlier_attempt": "GitHub raw contents command failed on binary transform; no restore success inferred. Fresh Git clone and blob read-back succeeded."
+}

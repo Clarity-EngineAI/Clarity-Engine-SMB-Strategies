@@ -1,0 +1,40 @@
+{
+  "task": "CE-IMAGES-20261029-b7e2",
+  "date": "2026-10-29",
+  "state": "Review",
+  "authority": "Brad directly handed Codex this image enlargement/new-scene step and desk-prop corrections; routine saving under CE-130 v1.1.",
+  "repository": "Clarity-EngineAI/Clarity-Engine-SMB-Strategies",
+  "branch": "codex/nz-worker-images-20261029-f4c8",
+  "prior_tip": "b96fb109bdbbd26a2d98bfde0698e9194c54080f",
+  "draft_review": "https://github.com/Clarity-EngineAI/Clarity-Engine-SMB-Strategies/pull/180",
+  "included": [
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/01-trades-office-hero-2048x1152.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/02-site-office-writing-phone-2048x1152.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/03-construction-writing-laptop-2048x1152.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/assets/04-van-phone-and-pad-2048x1152.png",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/README.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/CHECKS.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/PROMPTS.md",
+    "00_Governance/Sessions/Checkpoints/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_COMPLETE.md",
+    "00_Governance/Sessions/Prompts/2026-10-29-IMAGES-b7e2_HERO_AND_MANUAL_REVIEW.md",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/GENERATION_SOURCES.json",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/ASSET_REGISTER.json",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/SHARED_UPDATES.json",
+    "01_Brand_System/Review/CE-IMAGES-20261029-b7e2/INCLUSION.json"
+  ],
+  "review": {
+    "privacy": "Generic generated workplace scenes, no actual clients or protected business records. Only user-supplied project reference image used.",
+    "rights": "Generated images and user-requested resize of previously generated project image. No licensed brand/font binaries or external logos included.",
+    "checks": "All four final images viewed, dimensions verified exact 2048x1152. Four source hashes unchanged. Clear face/extra limb/logo/readable business text checks performed by visual inspection; not OCR.",
+    "preflight": "Authenticated Clarity-EngineAI; repository private; existing draft PR open, head matches expected prior commit; no active local hooks, remote webhooks or Actions workflows found."
+  },
+  "excluded": [
+    "Historical aggregate PROJECT_MANIFEST.md, NEXT_SESSION.md and NEXT_SESSION_MANIFEST.md; new entries saved locally and mirrored remotely in SHARED_UPDATES.json",
+    "Existing untracked SAVING_STATUS.md and all unrelated dirty work",
+    "Original/reference images outside this task and Codex-home intermediate generation outputs",
+    "local-evidence records and fresh recovery copies",
+    "Convenience downloadable ZIP duplicates the explicitly saved image content",
+    "Client/private/runtime/uncertain historical rights and licensed files"
+  ],
+  "limitation": "Interpolated enlargement satisfies requested dimensions, not added source detail. Assets Review, no website replacement, merge or publication. Scoped saving is not complete backup."
+}
