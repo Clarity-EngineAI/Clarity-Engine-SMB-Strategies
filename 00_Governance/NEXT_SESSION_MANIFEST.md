@@ -599,3 +599,12 @@ Task CE-S270-CLAUDE-DESIGN-20261025-f3a9. Design implemented, guides Review; log
 Recommended next-session model: gpt-6.1-sol.
 Reasoning level: high.
 Reason: Check the exported guide page by page and resolve logo/layout feedback without changing preserved content or crossing live-form gates.
+
+
+## CE-S271-c6b2 | 25 October 2026 | Claude HTML print correction handover
+
+Task CE-S271-CLAUDE-PRINT-20261025-c6b2. Handover complete; source correction in progress; v0.5 candidates unverified. HTML master, PDF validation only; user path known privately. Full prompt `00_Governance/Sessions/Prompts/2026-10-25-271-c6b2_CLAUDE_HTML_PRINT_CORRECTION.md`; checkpoint `00_Governance/Sessions/Checkpoints/2026-10-25-271-c6b2_CLAUDE_HTML_PRINT_HANDOVER.md`. Snippet: Clarity Engine Claude HTML print correction: resume Clarity Engine from 00_Governance/NEXT_SESSION.md.
+
+Recommended next-session model: gpt-6.1-sol.
+Reasoning level: high.
+Reason: Correct print behaviour in the HTML master, preserve guide content and verify the resulting pages within the browser access limits.
